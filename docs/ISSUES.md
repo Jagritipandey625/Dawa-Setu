@@ -151,7 +151,7 @@ How to use:
   - all brand products **with a key**;
   - brands without a key: name only (`k: null`), for type-ahead → Tier 0.
 - `src/data/loadBundle.ts`: fetch all JSON once, map short fields → `Product` type, build lookup maps (`byId`, `byKey`), cache in memory; convert `ageHours` → `lastUpdatedAt = loadTime − age`.
-- `npm run data:build` runs the Python scripts in order.
+- `npm run data:build` runs the Python scripts in order (`scripts/data/build_all.py`: outlets → demo data → bundle).
 **Acceptance:**
 - [ ] `public/data/` gzipped total ≤ 3.5 MB (print the sizes).
 - [ ] The loader returns typed products in < 1.5 s on a mid phone (DevTools 4× CPU throttle).

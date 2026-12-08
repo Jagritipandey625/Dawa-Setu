@@ -1,0 +1,977 @@
+source,code,medicine,raw_text,reason
+NHSRC_AAM_EML,1,Activated Charcoal,,molecule not in our 58 salts: activated charcoal
+NHSRC_AAM_EML,1,Boro-Spirit,,molecule not in our 58 salts: boro-spirit
+NHSRC_AAM_EML,10,Ampicillin,,molecule not in our 58 salts: ampicillin
+NHSRC_AAM_EML,10,Escitalopram,,molecule not in our 58 salts: escitalopram
+NHSRC_AAM_EML,100,Oxytocin (Should be use with Caution) * Only for Delivery Points,,molecule not in our 58 salts: oxytocin * only for delivery points
+NHSRC_AAM_EML,101,Pantoprazole,,molecule not on an NLEM PHC key of ours
+NHSRC_AAM_EML,103,Permethrin,,molecule not in our 58 salts: permethrin
+NHSRC_AAM_EML,104,Pheniramine Maleate,,molecule not in our 58 salts: pheniramine
+NHSRC_AAM_EML,105,Phenobarbitone,,molecule not in our 58 salts: phenobarbitone
+NHSRC_AAM_EML,107,Povidone Iodine,,molecule not in our 58 salts: povidone iodine
+NHSRC_AAM_EML,108,Prednisolone,,molecule not in our 58 salts: prednisolone
+NHSRC_AAM_EML,109,Promethazine,,molecule not in our 58 salts: promethazine
+NHSRC_AAM_EML,11,Antacid,,molecule not in our 58 salts: antacid
+NHSRC_AAM_EML,11,Ferric Carboxy Maltose,,molecule not in our 58 salts: ferric carboxy maltose
+NHSRC_AAM_EML,110,Rabies vaccines,,molecule not in our 58 salts: rabies vaccines
+NHSRC_AAM_EML,111,Anti- Rabies serum,,molecule not in our 58 salts: anti- rabies serum
+NHSRC_AAM_EML,112,Ringer Lactate,,molecule not in our 58 salts: ringer
+NHSRC_AAM_EML,113,Salbutamol,,molecule not in our 58 salts: salbutamol
+NHSRC_AAM_EML,114,Silver sulphadiazine,,molecule not in our 58 salts: silver sulphadiazine
+NHSRC_AAM_EML,115,Snake Venom,,molecule not in our 58 salts: snake venom
+NHSRC_AAM_EML,116,"Sodium chloride (Injection 0.9%, Drop 0.9%)",,molecule not in our 58 salts: chloride
+NHSRC_AAM_EML,117,Sodium Valproate,,molecule not in our 58 salts: valproate
+NHSRC_AAM_EML,118,Calcium with Phosphate in ratio 2:1 with,,molecule not in our 58 salts: with in ratio 2:1 with
+NHSRC_AAM_EML,12,Ascorbic acid (Vitamin C),,molecule not in our 58 salts: ascorbic acid
+NHSRC_AAM_EML,12,Fluoxetine,,molecule not in our 58 salts: fluoxetine
+NHSRC_AAM_EML,120,Thiamine,,molecule not in our 58 salts: thiamine
+NHSRC_AAM_EML,121,Tramadol,,molecule not in our 58 salts: tramadol
+NHSRC_AAM_EML,122,Tranexamic Acid,,molecule not in our 58 salts: tranexamic acid
+NHSRC_AAM_EML,123,Vitamin A,,molecule not in our 58 salts: vitamin a
+NHSRC_AAM_EML,124,Vitamin K1,,molecule not in our 58 salts: vitamin k1
+NHSRC_AAM_EML,125,Water for Injection,,molecule not in our 58 salts: water for injection
+NHSRC_AAM_EML,126,Xylometazoline,,molecule not in our 58 salts: xylometazoline
+NHSRC_AAM_EML,127,Zinc sulphate,,molecule not in our 58 salts: zinc
+NHSRC_AAM_EML,128,As per Current National Universal Immunization Programme Guidelines,,molecule not in our 58 salts: as per current national universal immunization programme guidelines
+NHSRC_AAM_EML,129,As per Leprosy program guidelines,,molecule not in our 58 salts: as per leprosy program guidelines
+NHSRC_AAM_EML,13,Glibenclamide,,molecule not in our 58 salts: glibenclamide
+NHSRC_AAM_EML,130,As per Malaria Program guidelines,,molecule not in our 58 salts: as per malaria program guidelines
+NHSRC_AAM_EML,131,As per Tuberculosis program guidelines,,molecule not in our 58 salts: as per tuberculosis program guidelines
+NHSRC_AAM_EML,132,Family Planning commodities as per program guidelines Family planning commodities &,,molecule not in our 58 salts: family planning commodities as per program guidelines family planning commodities &
+NHSRC_AAM_EML,14,Atenolol,,molecule not on an NLEM PHC key of ours
+NHSRC_AAM_EML,14,Glipizide,,molecule not on an NLEM PHC key of ours
+NHSRC_AAM_EML,15,Atorvastatin Hypolipidemic,,molecule not in our 58 salts: atorvastatin hypolipidemic
+NHSRC_AAM_EML,15,Hydroxyurea,,molecule not in our 58 salts: hydroxyurea
+NHSRC_AAM_EML,16,Atropine,,molecule not in our 58 salts: atropine
+NHSRC_AAM_EML,16,Ispaghula,,molecule not in our 58 salts: ispaghula
+NHSRC_AAM_EML,17,Ketamine,,molecule not in our 58 salts: ketamine
+NHSRC_AAM_EML,18,B Complex,,molecule not in our 58 salts: b complex
+NHSRC_AAM_EML,18,Levetiracetam,,molecule not in our 58 salts: levetiracetam
+NHSRC_AAM_EML,19,Beclomethasone,,molecule not in our 58 salts: beclomethasone
+NHSRC_AAM_EML,19,Levodopa (A) + Carbidopa (B),,molecule not in our 58 salts: levodopa + carbidopa
+NHSRC_AAM_EML,2,Acyclovir,,molecule not in our 58 salts: acyclovir
+NHSRC_AAM_EML,2,Bupivacaine,,molecule not in our 58 salts: bupivacaine
+NHSRC_AAM_EML,20,Benzoyl Peroxide,,molecule not in our 58 salts: benzoyl peroxide
+NHSRC_AAM_EML,20,Loperamide,,molecule not in our 58 salts: loperamide
+NHSRC_AAM_EML,21,Betamethasone (including nebulising solution),,molecule not in our 58 salts: betamethasone
+NHSRC_AAM_EML,21,Lorazepam,,molecule not in our 58 salts: lorazepam
+NHSRC_AAM_EML,22,Bisacodyl,,molecule not in our 58 salts: bisacodyl
+NHSRC_AAM_EML,22,Methylrosanilinium chloride (Gentian Violet),,molecule not in our 58 salts: methylrosanilinium chloride
+NHSRC_AAM_EML,23,Bromhexine Hydrochloride,,molecule not in our 58 salts: bromhexine
+NHSRC_AAM_EML,23,MMA Kit (Combi Pack with Mifepristone + Misoprostol) (Oral/Vaginal),,molecule not in our 58 salts: mma kit
+NHSRC_AAM_EML,24,Budesonide,,molecule not in our 58 salts: budesonide
+NHSRC_AAM_EML,24,Neostigmine,,molecule not in our 58 salts: neostigmine
+NHSRC_AAM_EML,25,Calamine,,molecule not in our 58 salts: calamine
+NHSRC_AAM_EML,25,Pentazocine,,molecule not in our 58 salts: pentazocine
+NHSRC_AAM_EML,26,Calcium Carbonate,,molecule not in our 58 salts: carbonate
+NHSRC_AAM_EML,26,Risperidone,,molecule not in our 58 salts: risperidone
+NHSRC_AAM_EML,27,Calcium Gluconate,,molecule not in our 58 salts: 
+NHSRC_AAM_EML,27,Sodium Cromoglycolate,,molecule not in our 58 salts: cromoglycolate
+NHSRC_AAM_EML,28,Thiopentone,,molecule not in our 58 salts: thiopentone
+NHSRC_AAM_EML,29,Carboxymethylcellulose,,molecule not in our 58 salts: carboxymethylcellulose
+NHSRC_AAM_EML,29,Tinidazole,,molecule not in our 58 salts: tinidazole
+NHSRC_AAM_EML,3,Adrenaline (Epinephrine),,molecule not in our 58 salts: adrenaline
+NHSRC_AAM_EML,3,Cefadroxil,,molecule not in our 58 salts: cefadroxil
+NHSRC_AAM_EML,30,Cefixime,,molecule not on an NLEM PHC key of ours
+NHSRC_AAM_EML,30,Trihexyphenidyl,,molecule not in our 58 salts: trihexyphenidyl
+NHSRC_AAM_EML,31,Cefotaxime,,molecule not in our 58 salts: cefotaxime
+NHSRC_AAM_EML,31,Tropicamide,,molecule not in our 58 salts: tropicamide
+NHSRC_AAM_EML,32,Ceftriaxone,,molecule not in our 58 salts: ceftriaxone
+NHSRC_AAM_EML,32,Turpentine Oil,,molecule not in our 58 salts: turpentine oil
+NHSRC_AAM_EML,33,Chlorhexidine Gluconate,,molecule not in our 58 salts: chlorhexidine
+NHSRC_AAM_EML,33,Vecuronium,,molecule not in our 58 salts: vecuronium
+NHSRC_AAM_EML,34,Cholecalciferol (Vitamin D3),,molecule not on an NLEM PHC key of ours
+NHSRC_AAM_EML,34,Potassium Permanganate,,molecule not in our 58 salts: permanganate
+NHSRC_AAM_EML,35,Liquid Paraffin-Menthol Drops,,molecule not in our 58 salts: liquid paraffin-menthol drops
+NHSRC_AAM_EML,36,Tannic Acid Astringent Gum Paint,,molecule not in our 58 salts: tannic acid astringent gum paint
+NHSRC_AAM_EML,37,Buprenorphine,,molecule not in our 58 salts: buprenorphine
+NHSRC_AAM_EML,37,Clotrimazole,,molecule not in our 58 salts: clotrimazole
+NHSRC_AAM_EML,38,Clove Oil,,molecule not in our 58 salts: clove oil
+NHSRC_AAM_EML,38,Combo ear drop: Chloramphenicol(A) + Clotrimazole(B) + Lignocaine Hydrochloride(C ),,molecule not in our 58 salts: combo ear drop: chloramphenicol + clotrimazole + lignocaine
+NHSRC_AAM_EML,39,Co-trimoxazole [Sulphamethoxazole (A) +Trimethoprim (B)],,molecule not in our 58 salts: co-trimoxazole [sulphamethoxazole +trimethoprim ]
+NHSRC_AAM_EML,39,Donepezil,,molecule not in our 58 salts: donepezil
+NHSRC_AAM_EML,4,Albendazole,,molecule not in our 58 salts: albendazole
+NHSRC_AAM_EML,4,Chloramphenicol,,molecule not in our 58 salts: chloramphenicol
+NHSRC_AAM_EML,40,Dexamethasone,,molecule not in our 58 salts: dexamethasone
+NHSRC_AAM_EML,40,Fluphenazine,,molecule not in our 58 salts: fluphenazine
+NHSRC_AAM_EML,41,Dextromethorphan,,molecule not in our 58 salts: dextromethorphan
+NHSRC_AAM_EML,41,Memantine,,molecule not in our 58 salts: memantine
+NHSRC_AAM_EML,42,Dextrose,,molecule not in our 58 salts: dextrose
+NHSRC_AAM_EML,42,Morphine,,molecule not in our 58 salts: morphine
+NHSRC_AAM_EML,43,Diazepam,,molecule not in our 58 salts: diazepam
+NHSRC_AAM_EML,43,Naloxone,,molecule not in our 58 salts: naloxone
+NHSRC_AAM_EML,44,Diclofenac Sodium,,molecule not on an NLEM PHC key of ours
+NHSRC_AAM_EML,44,Naltrexone,,molecule not in our 58 salts: naltrexone
+NHSRC_AAM_EML,45,Dicyclomine,,molecule not in our 58 salts: dicyclomine
+NHSRC_AAM_EML,45,Tenofovir Disproxil Fumerate,,molecule not in our 58 salts: tenofovir disproxil fumerate
+NHSRC_AAM_EML,46,Diethylcarbamazine,,molecule not in our 58 salts: diethylcarbamazine
+NHSRC_AAM_EML,46,Galantamine,,molecule not in our 58 salts: galantamine
+NHSRC_AAM_EML,47,Rivastigmin,,molecule not in our 58 salts: rivastigmin
+NHSRC_AAM_EML,49,Ear wax solvent drops,,molecule not in our 58 salts: ear wax solvent drops
+NHSRC_AAM_EML,5,Aminophylline,,molecule not in our 58 salts: aminophylline
+NHSRC_AAM_EML,5,Chlorine,,molecule not in our 58 salts: chlorine
+NHSRC_AAM_EML,51,Ethamsylate,,molecule not in our 58 salts: ethamsylate
+NHSRC_AAM_EML,52,Ethyl Alcohol (denatured),,molecule not in our 58 salts: ethyl alcohol
+NHSRC_AAM_EML,53,Etofyllin B Plus (A) + Anhydrous Theophylline (B),,molecule not in our 58 salts: etofyllin b plus + theophylline
+NHSRC_AAM_EML,54,Ferrous Salt (A) + Folic Acid (B),,molecule not in our 58 salts: ferrous salt + folic acid
+NHSRC_AAM_EML,55,Fluconazole,,molecule not in our 58 salts: fluconazole
+NHSRC_AAM_EML,57,Framycetin,,molecule not in our 58 salts: framycetin
+NHSRC_AAM_EML,59,Fusidic Acid,,molecule not in our 58 salts: fusidic acid
+NHSRC_AAM_EML,6,Amitryptyline,,molecule not in our 58 salts: amitryptyline
+NHSRC_AAM_EML,6,Chlorpromazine,,molecule not in our 58 salts: chlorpromazine
+NHSRC_AAM_EML,60,Gamma Benzene Hexachloride,,molecule not in our 58 salts: gamma benzene hexachloride
+NHSRC_AAM_EML,61,Gentamicin,,molecule not in our 58 salts: gentamicin
+NHSRC_AAM_EML,63,Glucose Packet for OGTT Test,,molecule not in our 58 salts: glucose packet for ogtt test
+NHSRC_AAM_EML,64,Glucose with Sodium Chloride/ Saline,,molecule not in our 58 salts: glucose with chloride/ saline
+NHSRC_AAM_EML,65,Glyceryl trinitrate (Nitroglycerin),,molecule not in our 58 salts: glyceryl trinitrate
+NHSRC_AAM_EML,67,Hydrocortisone Succinate,,molecule not in our 58 salts: hydrocortisone
+NHSRC_AAM_EML,68,Hydrogen Peroxide,,molecule not in our 58 salts: hydrogen peroxide
+NHSRC_AAM_EML,69,Hyoscinebutylbromide,,molecule not in our 58 salts: hyoscinebutylbromide
+NHSRC_AAM_EML,7,Clobazam,,molecule not in our 58 salts: clobazam
+NHSRC_AAM_EML,71,Insulin,,molecule not in our 58 salts: insulin
+NHSRC_AAM_EML,72,Ipratropium,,molecule not in our 58 salts: ipratropium
+NHSRC_AAM_EML,73,Iron Sucrose,,molecule not in our 58 salts: iron sucrose
+NHSRC_AAM_EML,74,Isosorbide dinitrate,,molecule not in our 58 salts: isosorbide dinitrate
+NHSRC_AAM_EML,75,Isosorbide-5- mononitrate,,molecule not in our 58 salts: isosorbide-5- mononitrate
+NHSRC_AAM_EML,76,Labetalol,,molecule not in our 58 salts: labetalol
+NHSRC_AAM_EML,77,Lactulose,,molecule not in our 58 salts: lactulose
+NHSRC_AAM_EML,78,Levocetirizine,,molecule not on an NLEM PHC key of ours
+NHSRC_AAM_EML,79,Levothyroxine Thyroid and,,molecule not in our 58 salts: levothyroxine thyroid and
+NHSRC_AAM_EML,8,Dextran-40,,molecule not in our 58 salts: dextran-40
+NHSRC_AAM_EML,80,Lignocaine,,molecule not in our 58 salts: lignocaine
+NHSRC_AAM_EML,81,Lignocaine (A) + Adrenaline (B),,molecule not in our 58 salts: lignocaine + adrenaline
+NHSRC_AAM_EML,82,Magnesium Sulphate,,molecule not in our 58 salts: 
+NHSRC_AAM_EML,83,Mannintol,,molecule not in our 58 salts: mannintol
+NHSRC_AAM_EML,85,Methyldopa,,molecule not in our 58 salts: methyldopa
+NHSRC_AAM_EML,86,Methylergometrine,,molecule not in our 58 salts: methylergometrine
+NHSRC_AAM_EML,87,Metoclopramide,,molecule not in our 58 salts: metoclopramide
+NHSRC_AAM_EML,88,Metoprolol,,ambiguous salt (no salt word): metoprolol
+NHSRC_AAM_EML,89,Metronidazole,,molecule not in our 58 salts: metronidazole
+NHSRC_AAM_EML,9,Amoxicillin (A) + Clavulanic acid (B),,molecule not in our 58 salts: amoxicillin + clavulanic acid
+NHSRC_AAM_EML,9,Erythromicin,,molecule not in our 58 salts: erythromicin
+NHSRC_AAM_EML,90,Miconazole,,molecule not in our 58 salts: miconazole
+NHSRC_AAM_EML,91,Midazolam,,molecule not in our 58 salts: midazolam
+NHSRC_AAM_EML,92,Misoprostol,,molecule not in our 58 salts: misoprostol
+NHSRC_AAM_EML,93,Monteleukast,,molecule not in our 58 salts: monteleukast
+NHSRC_AAM_EML,94,Mupirocin,,molecule not in our 58 salts: mupirocin
+NHSRC_AAM_EML,95,Nifedipine,,molecule not in our 58 salts: nifedipine
+NHSRC_AAM_EML,96,Norfloxacin,,molecule not in our 58 salts: norfloxacin
+NHSRC_AAM_EML,97,Ondansetron,,molecule not in our 58 salts: ondansetron
+NHSRC_AAM_EML,98,Oral rehydration salts (ORS),,molecule not in our 58 salts: oral rehydration salts
+NHSRC_AAM_EML,99,Oxygen,,molecule not in our 58 salts: oxygen
+NLEM_2022,1.1.1,Halothane,Liquid for inhalation,molecule not in our 58 salts: halothane
+NLEM_2022,1.1.2,Isoflurane,Liquid for inhalation,molecule not in our 58 salts: isoflurane
+NLEM_2022,1.1.3,Ketamine,Injection 10 mg/mL,molecule not in our 58 salts: ketamine
+NLEM_2022,1.1.3,Ketamine,Injection 50 mg/mL,molecule not in our 58 salts: ketamine
+NLEM_2022,1.1.4,Nitrous oxide,As licensed for medical purpose,parse_status=missing_strength
+NLEM_2022,1.1.5,Oxygen,As licensed for medical purpose,parse_status=missing_strength
+NLEM_2022,1.1.6,Propofol,Injection 10 mg/mL,molecule not in our 58 salts: propofol
+NLEM_2022,1.1.7,Sevoflurane,Liquid for inhalation,molecule not in our 58 salts: sevoflurane
+NLEM_2022,1.1.8,Thiopentone,Powder for injection 0.5 g,molecule not in our 58 salts: thiopentone
+NLEM_2022,1.1.8,Thiopentone,Powder for injection 1 g,molecule not in our 58 salts: thiopentone
+NLEM_2022,1.2.1,Bupivacaine,Injection 0.25 %,molecule not in our 58 salts: bupivacaine
+NLEM_2022,1.2.1,Bupivacaine,Injection 0.5 %,molecule not in our 58 salts: bupivacaine
+NLEM_2022,1.2.1,Bupivacaine,Injection 0.5 % with 7.5 %,molecule not in our 58 salts: bupivacaine
+NLEM_2022,1.2.2,Lignocaine,Injection 1 %,molecule not in our 58 salts: lignocaine
+NLEM_2022,1.2.2,Lignocaine,Injection 2 %,molecule not in our 58 salts: lignocaine
+NLEM_2022,1.2.2,Lignocaine,Injection 5 % with 7.5 % glucose,molecule not in our 58 salts: lignocaine
+NLEM_2022,1.2.2,Lignocaine,Topical forms 2-5 %,parse_status=no_form
+NLEM_2022,1.2.3,Lignocaine (A) + Adrenaline (B),(5 mcg/mL) (B),parse_status=missing_strength
+NLEM_2022,1.2.3,Lignocaine (A) + Adrenaline (B),(5 mcg/mL) (B),parse_status=missing_strength
+NLEM_2022,1.2.3,Lignocaine (A) + Adrenaline (B),Injection 1% (A) + 1:200000,molecule not in our 58 salts: lignocaine a
+NLEM_2022,1.2.3,Lignocaine (A) + Adrenaline (B),Injection 2% (A) + 1:200000,molecule not in our 58 salts: lignocaine a
+NLEM_2022,1.3.1,Atropine,Injection 0.6 mg/mL,molecule not in our 58 salts: atropine
+NLEM_2022,1.3.2,Glycopyrrolate,Injection 0.2 mg/mL,molecule not in our 58 salts: glycopyrrolate
+NLEM_2022,1.3.3,Midazolam,Injection 1 mg/mL,molecule not in our 58 salts: midazolam
+NLEM_2022,1.3.3,Midazolam,Injection 5 mg/mL,molecule not in our 58 salts: midazolam
+NLEM_2022,1.3.3,Midazolam,Nasal,parse_status=missing_strength
+NLEM_2022,1.3.3,Midazolam,Nasal,parse_status=missing_strength
+NLEM_2022,1.3.3,Midazolam,Spray 0.5mg,molecule not in our 58 salts: midazolam
+NLEM_2022,1.3.3,Midazolam,Spray 1.25 mg,molecule not in our 58 salts: midazolam
+NLEM_2022,1.3.3,Midazolam,Tablet 7.5 mg,molecule not in our 58 salts: midazolam
+NLEM_2022,1.3.4,Morphine,Injection 10 mg/mL,molecule not in our 58 salts: morphine
+NLEM_2022,1.3.4,Morphine,Injection 15 mg/mL,molecule not in our 58 salts: morphine
+NLEM_2022,1.4.1,Atracurium,Injection 10 mg/mL,molecule not in our 58 salts: atracurium
+NLEM_2022,1.4.2,Baclofen,Tablet  5 mg,molecule not in our 58 salts: baclofen
+NLEM_2022,1.4.2,Baclofen,Tablet 10 mg,molecule not in our 58 salts: baclofen
+NLEM_2022,1.4.2,Baclofen,Tablet 20 mg,molecule not in our 58 salts: baclofen
+NLEM_2022,1.4.3,Neostigmine,Injection 0.5 mg/mL,molecule not in our 58 salts: neostigmine
+NLEM_2022,1.4.3,Neostigmine,Tablet 15 mg,molecule not in our 58 salts: neostigmine
+NLEM_2022,1.4.4,Succinylcholine,Injection 50 mg/mL,molecule not in our 58 salts: succinylcholine
+NLEM_2022,1.4.5,Vecuronium,Powder for injection   4 mg,molecule not in our 58 salts: vecuronium
+NLEM_2022,1.4.5,Vecuronium,Powder for injection 10 mg,molecule not in our 58 salts: vecuronium
+NLEM_2022,10.1.1,Diltiazem,Injection 5 mg/mL,molecule not in our 58 salts: diltiazem
+NLEM_2022,10.1.1,Diltiazem,Modified Release Tablet 180 mg,molecule not in our 58 salts: diltiazem
+NLEM_2022,10.1.1,Diltiazem,Tablet 30 mg,molecule not in our 58 salts: diltiazem
+NLEM_2022,10.1.1,Diltiazem,Tablet 60 mg,molecule not in our 58 salts: diltiazem
+NLEM_2022,10.1.2,Glyceryl trinitrate,Injection 5 mg/mL,molecule not in our 58 salts: glyceryl trinitrate
+NLEM_2022,10.1.2,Glyceryl trinitrate,Sublingual,parse_status=missing_strength
+NLEM_2022,10.1.2,Glyceryl trinitrate,Tablet 0.5 mg,molecule not in our 58 salts: glyceryl trinitrate
+NLEM_2022,10.1.3,Isosorbide dinitrate,Tablet 10 mg,molecule not in our 58 salts: isosorbide dinitrate
+NLEM_2022,10.1.3,Isosorbide dinitrate,Tablet 5 mg,molecule not in our 58 salts: isosorbide dinitrate
+NLEM_2022,10.1.4,Metoprolol,Injection 1 mg/mL,ambiguous salt (no salt word): Metoprolol
+NLEM_2022,10.1.4,Metoprolol,Modified Release Tablet 100 mg,ambiguous salt (no salt word): Metoprolol
+NLEM_2022,10.1.4,Metoprolol,Tablet 100 mg,ambiguous salt (no salt word): Metoprolol
+NLEM_2022,10.1.4,Metoprolol,Tablet 25 mg,ambiguous salt (no salt word): Metoprolol
+NLEM_2022,10.1.4,Metoprolol,Tablet 50 mg,ambiguous salt (no salt word): Metoprolol
+NLEM_2022,10.2.1,Adenosine,Injection 3 mg/mL,molecule not in our 58 salts: adenosine
+NLEM_2022,10.2.2,Amiodarone,Injection 50 mg/mL,molecule not in our 58 salts: amiodarone
+NLEM_2022,10.2.2,Amiodarone,Tablet 100 mg,molecule not in our 58 salts: amiodarone
+NLEM_2022,10.2.2,Amiodarone,Tablet 200 mg,molecule not in our 58 salts: amiodarone
+NLEM_2022,10.2.3,Digoxin,Injection 0.25 mg/mL,no product in our list with key digoxin:0.25:mg/ml|injection|IR
+NLEM_2022,10.2.3,Digoxin,Oral liquid 0.05 mg/mL,no product in our list with key digoxin:0.05:mg/ml|syrup|IR
+NLEM_2022,10.2.4,Esmolol,Injection 10 mg/mL,molecule not in our 58 salts: esmolol
+NLEM_2022,10.2.5,Lignocaine,Injection 2%,molecule not in our 58 salts: lignocaine
+NLEM_2022,10.2.6,Verapamil,Injection 2.5 mg/ mL,molecule not in our 58 salts: verapamil
+NLEM_2022,10.2.6,Verapamil,Tablet 40 mg,molecule not in our 58 salts: verapamil
+NLEM_2022,10.2.6,Verapamil,Tablet 80 mg,molecule not in our 58 salts: verapamil
+NLEM_2022,10.3.4,Labetalol,Injection 5 mg/mL,molecule not in our 58 salts: labetalol
+NLEM_2022,10.3.4,Labetalol,Tablet 100 mg,molecule not in our 58 salts: labetalol
+NLEM_2022,10.3.4,Labetalol,Tablet 50 mg,molecule not in our 58 salts: labetalol
+NLEM_2022,10.3.6,Sodium nitroprusside,Injection 10 mg/mL,molecule not in our 58 salts: nitroprusside
+NLEM_2022,10.4.1,Digoxin,Injection 0.25 mg/mL,no product in our list with key digoxin:0.25:mg/ml|injection|IR
+NLEM_2022,10.4.1,Digoxin,Oral liquid 0.05 mg/mL,no product in our list with key digoxin:0.05:mg/ml|syrup|IR
+NLEM_2022,10.4.2,Dobutamine,Injection 50 mg/mL,molecule not in our 58 salts: dobutamine
+NLEM_2022,10.4.3,Dopamine,Injection 40 mg/mL,molecule not in our 58 salts: dopamine
+NLEM_2022,10.4.4,Noradrenaline,Injection 2 mg/mL,molecule not in our 58 salts: noradrenaline
+NLEM_2022,10.5.1,Acetylsalicylic acid,Enteric coated Tablet 100 mg,no product in our list with key acetylsalicylic_acid:100:mg|tablet|DR
+NLEM_2022,10.5.3,Dabigatran,Tablet 110 mg,molecule not in our 58 salts: dabigatran
+NLEM_2022,10.5.3,Dabigatran,Tablet 150 mg,molecule not in our 58 salts: dabigatran
+NLEM_2022,10.5.4,Enoxaparin,Injection 40 mg/ 0.4 mL,molecule not in our 58 salts: enoxaparin
+NLEM_2022,10.5.4,Enoxaparin,Injection 60 mg/ 0.6 mL,molecule not in our 58 salts: enoxaparin
+NLEM_2022,10.5.5,Heparin,Injection 1000 IU/mL,molecule not in our 58 salts: heparin
+NLEM_2022,10.5.5,Heparin,Injection 5000 IU/mL,molecule not in our 58 salts: heparin
+NLEM_2022,10.5.6,Streptokinase,"Injection 750,000 IU  Injection 15,00,000 IU",molecule not in our 58 salts: streptokinase
+NLEM_2022,10.5.7,Tenecteplase,Injection 30 mg/vial,molecule not in our 58 salts: tenecteplase
+NLEM_2022,10.5.7,Tenecteplase,Injection 40 mg/vial,molecule not in our 58 salts: tenecteplase
+NLEM_2022,11.1.1,Clotrimazole,Cream 1 %,molecule not in our 58 salts: clotrimazole
+NLEM_2022,11.1.1,Clotrimazole,Lotion 1 %,molecule not in our 58 salts: clotrimazole
+NLEM_2022,11.2.1,Framycetin,Cream 1 %,molecule not in our 58 salts: framycetin
+NLEM_2022,11.2.2,Fusidic acid,Cream 2 %,molecule not in our 58 salts: fusidic acid
+NLEM_2022,11.2.3,Silver sulphadiazine,Cream 1 %,molecule not in our 58 salts: silver sulphadiazine
+NLEM_2022,11.3.1,Betamethasone valerate,Cream 0.05 %,molecule not in our 58 salts: betamethasone valerate
+NLEM_2022,11.3.1,Betamethasone valerate,Cream 0.1 %,molecule not in our 58 salts: betamethasone valerate
+NLEM_2022,11.3.2,Calamine,Lotion (As per IP),molecule not in our 58 salts: calamine
+NLEM_2022,11.4.1,Benzoyl peroxide,Gel 2.5 % - 5 %,molecule not in our 58 salts: benzoyl peroxide
+NLEM_2022,11.4.2,Coal tar (A) + Salicylic Acid (B),Solution 1 % (A) + 3 % (B),molecule not in our 58 salts: coal tar a
+NLEM_2022,11.4.3,Podophyllin resin,Solution 20 %,molecule not in our 58 salts: podophyllin resin
+NLEM_2022,11.4.4,Salicylic acid,Ointment 3-6 %,molecule not in our 58 salts: salicylic acid
+NLEM_2022,11.5.1,Permethrin,Cream 5 %,molecule not in our 58 salts: permethrin
+NLEM_2022,11.5.1,Permethrin,Lotion 1 %,molecule not in our 58 salts: permethrin
+NLEM_2022,11.6.1,Glycerin/glycerol  (as mentioned in IP),Topical,parse_status=missing_strength
+NLEM_2022,12.1.1,Fluorescein,Ophthalmic Strips,parse_status=missing_strength
+NLEM_2022,12.1.2,Proparacaine,Eye Drops 0.5%,molecule not in our 58 salts: proparacaine
+NLEM_2022,12.1.3,Tropicamide,Eye drop 1 %,molecule not in our 58 salts: tropicamide
+NLEM_2022,12.2.1,Barium sulphate,Liquid 95% w/v,molecule not in our 58 salts: barium
+NLEM_2022,12.2.1,Barium sulphate,Oral,parse_status=missing_strength
+NLEM_2022,12.2.2,Gadobenate dimeglumine,Injection 529 mg/mL,molecule not in our 58 salts: gadobenate dimeglumine
+NLEM_2022,12.2.3,Iohexol,Injection 140 to 350 mg iodine/mL,molecule not in our 58 salts: iohexol
+NLEM_2022,12.2.4,Meglumine diatrizoate,Injection 60 % w/v Injection 76 % w/v,molecule not in our 58 salts: meglumine diatrizoate
+NLEM_2022,13.1,Haemodialysis fluid,As licensed,parse_status=missing_strength
+NLEM_2022,13.2,Peritoneal dialysis solution,As licensed,molecule not in our 58 salts: peritoneal dialysis
+NLEM_2022,14.1.1,Chlorhexidine,Solution 5% (Concentrate),molecule not in our 58 salts: chlorhexidine
+NLEM_2022,14.1.2,Ethyl alcohol (Denatured),Solution 70%,molecule not in our 58 salts: ethyl alcohol denatured
+NLEM_2022,14.1.3,Hydrogen peroxide,Solution 6 %,molecule not in our 58 salts: hydrogen peroxide
+NLEM_2022,14.1.5,Povidone iodine,Solution 4 % to 10 %,molecule not in our 58 salts: povidone iodine
+NLEM_2022,14.2.1,Glutaraldehyde,As Licensed,parse_status=missing_strength
+NLEM_2022,14.2.2,Potassium permanganate,Crystals for topical solution,molecule not in our 58 salts: permanganate crystals for topical
+NLEM_2022,15.2,Hydrochlorothiazide,Tablet 50 mg,no product in our list with key hydrochlorothiazide:50:mg|tablet|IR
+NLEM_2022,15.3,Mannitol,Injection 10 %,molecule not in our 58 salts: mannitol
+NLEM_2022,15.3,Mannitol,Injection 20 %,molecule not in our 58 salts: mannitol
+NLEM_2022,16.1,Budesonide,Nasal,parse_status=missing_strength
+NLEM_2022,16.1,Budesonide,Spray 100 mcg/dose,molecule not in our 58 salts: budesonide
+NLEM_2022,16.1,Budesonide,Spray 50 mcg/dose Nasal,molecule not in our 58 salts: budesonide
+NLEM_2022,16.3,Clotrimazole,Drops 1 %,molecule not in our 58 salts: clotrimazole
+NLEM_2022,16.4,Xylometazoline,Nasal drops 0.05 %,molecule not in our 58 salts: xylometazoline
+NLEM_2022,16.4,Xylometazoline,Nasal drops 0.1 %,molecule not in our 58 salts: xylometazoline
+NLEM_2022,17.1.1,Omeprazole,Powder for oral liquid 20 mg,no product in our list with key omeprazole:20:mg|syrup|IR
+NLEM_2022,17.2.1,Domperidone,Oral,parse_status=missing_strength
+NLEM_2022,17.2.2,Metoclopramide,Injection 5 mg/mL,molecule not in our 58 salts: metoclopramide
+NLEM_2022,17.2.2,Metoclopramide,Tablet 10 mg,molecule not in our 58 salts: metoclopramide
+NLEM_2022,17.2.3,Ondansetron,Injection 2 mg/ mL,molecule not in our 58 salts: ondansetron
+NLEM_2022,17.2.3,Ondansetron,Liquid 2 mg/5 mL (p),molecule not in our 58 salts: ondansetron
+NLEM_2022,17.2.3,Ondansetron,Oral,parse_status=missing_strength
+NLEM_2022,17.2.3,Ondansetron,Tablet 4 mg,molecule not in our 58 salts: ondansetron
+NLEM_2022,17.4.1,Dicyclomine,Injection 10 mg/ mL,molecule not in our 58 salts: dicyclomine
+NLEM_2022,17.4.1,Dicyclomine,Oral,parse_status=missing_strength
+NLEM_2022,17.4.1,Dicyclomine,Solution 10 mg/5mL,molecule not in our 58 salts: dicyclomine
+NLEM_2022,17.4.1,Dicyclomine,Tablet 10 mg,molecule not in our 58 salts: dicyclomine
+NLEM_2022,17.4.2,Hyoscine  butyl bromide,Injection 20 mg/ mL,molecule not in our 58 salts: hyoscine butyl
+NLEM_2022,17.4.2,Hyoscine  butyl bromide,Tablet 100 mg,molecule not in our 58 salts: hyoscine butyl
+NLEM_2022,17.5.1,Bisacodyl,Suppository 5 mg,parse_status=no_form
+NLEM_2022,17.5.1,Bisacodyl,Tablet 5 mg,molecule not in our 58 salts: bisacodyl
+NLEM_2022,17.5.2,Ispaghula,Granules/ Husk/ Powder,molecule not in our 58 salts: ispaghula
+NLEM_2022,17.5.3,Lactulose,Liquid 10 g/15 mL,molecule not in our 58 salts: lactulose
+NLEM_2022,17.5.3,Lactulose,Oral,parse_status=missing_strength
+NLEM_2022,17.6.1,Oral rehydration salts,As licensed,parse_status=missing_strength
+NLEM_2022,17.6.2,Zinc Sulphate,Dispersible Tablet 20 mg,molecule not in our 58 salts: zinc dispersible
+NLEM_2022,17.7.1,Somatostatin,Powder for Injection 3 mg,molecule not in our 58 salts: somatostatin
+NLEM_2022,18.1.1,Dexamethasone,Injection 4 mg/mL,molecule not in our 58 salts: dexamethasone
+NLEM_2022,18.1.1,Dexamethasone,Tablet 0.5 mg,molecule not in our 58 salts: dexamethasone
+NLEM_2022,18.1.2,Fludrocortisone,Tablet 0.1 mg,molecule not in our 58 salts: fludrocortisone
+NLEM_2022,18.1.3,Hydrocortisone,Powder for Injection 100 mg,molecule not in our 58 salts: hydrocortisone
+NLEM_2022,18.1.3,Hydrocortisone,Tablet 10 mg,molecule not in our 58 salts: hydrocortisone
+NLEM_2022,18.1.3,Hydrocortisone,Tablet 20 mg,molecule not in our 58 salts: hydrocortisone
+NLEM_2022,18.1.3,Hydrocortisone,Tablet 5 mg,molecule not in our 58 salts: hydrocortisone
+NLEM_2022,18.1.4,Methylprednisolone,Injection 40mg/mL,molecule not in our 58 salts: methylprednisolone
+NLEM_2022,18.1.5,Prednisolone,Oral liquid   5 mg/5 mL (p),molecule not in our 58 salts: prednisolone
+NLEM_2022,18.1.5,Prednisolone,Oral liquid 15 mg/5 mL (p),molecule not in our 58 salts: prednisolone
+NLEM_2022,18.1.5,Prednisolone,Tablet 10 mg,molecule not in our 58 salts: prednisolone
+NLEM_2022,18.1.5,Prednisolone,Tablet 20 mg,molecule not in our 58 salts: prednisolone
+NLEM_2022,18.1.5,Prednisolone,Tablet 5 mg,molecule not in our 58 salts: prednisolone
+NLEM_2022,18.2.1.1,Ethinylestradiol (A)+ Levonorgestrel (B),Tablet 0.03 mg (A) +  Tablet 0.15  mg (B),molecule not in our 58 salts: ethinylestradiol a
+NLEM_2022,18.2.1.2,Levonorgestrel,Tablet 0.75 mg,molecule not in our 58 salts: levonorgestrel
+NLEM_2022,18.2.1.2,Levonorgestrel,Tablet 1.5 mg,molecule not in our 58 salts: levonorgestrel
+NLEM_2022,18.2.1.3,Ormeloxifene (Centchroman),Tablet 30 mg,molecule not in our 58 salts: ormeloxifene centchroman
+NLEM_2022,18.2.2.1,Hormone releasing IUD,Contains 52 mg of Levonorgestrel,parse_status=no_form
+NLEM_2022,18.2.2.2,IUD containing Copper,As licensed,parse_status=missing_strength
+NLEM_2022,18.2.3.1,Condom,"As Licensed  as per the standards of  Drugs Rules, 1945",parse_status=missing_strength
+NLEM_2022,18.3.1.2,Insulin (Soluble),Injection 40 IU/mL,molecule not in our 58 salts: insulin soluble
+NLEM_2022,18.3.1.4,Insulin Glargine,Injection 100 IU/mL,molecule not in our 58 salts: insulin glargine
+NLEM_2022,18.3.2.1,Glucose,Injection 25 %,molecule not in our 58 salts: glucose
+NLEM_2022,18.4.1,Clomiphene citrate,Tablet 100 mg,molecule not in our 58 salts: clomiphene
+NLEM_2022,18.4.1,Clomiphene citrate,Tablet 50 mg,molecule not in our 58 salts: clomiphene
+NLEM_2022,18.4.2,Human chorionic gonadotropin,Injection 2000 IU Injection 5000 IU Injection 10000 IU,molecule not in our 58 salts: human chorionic gonadotropin
+NLEM_2022,18.5.1,Medroxyprogesterone acetate,Injection 150 mg/ mL,molecule not in our 58 salts: medroxyprogesterone
+NLEM_2022,18.5.1,Medroxyprogesterone acetate,Tablet 10 mg,molecule not in our 58 salts: medroxyprogesterone
+NLEM_2022,18.5.1,Medroxyprogesterone acetate,Tablet 5 mg,molecule not in our 58 salts: medroxyprogesterone
+NLEM_2022,18.5.2,Norethisterone,Tablet 5 mg,molecule not in our 58 salts: norethisterone
+NLEM_2022,18.6.1,Carbimazole,Tablet 10 mg,molecule not in our 58 salts: carbimazole
+NLEM_2022,18.6.1,Carbimazole,Tablet 20 mg,molecule not in our 58 salts: carbimazole
+NLEM_2022,18.6.1,Carbimazole,Tablet 5 mg,molecule not in our 58 salts: carbimazole
+NLEM_2022,18.6.2,Levothyroxine,"88,100, 112mcg. Therefore, it was",parse_status=missing_strength
+NLEM_2022,18.6.2,Levothyroxine,"market such as 12.5,25,50,62.5, 75,",parse_status=missing_strength
+NLEM_2022,19.2.1,Anti-rabies immunoglobulin,As Licensed,parse_status=missing_strength
+NLEM_2022,19.2.3,Anti-D immunoglobulin,As Licensed,parse_status=missing_strength
+NLEM_2022,19.2.4,Diphtheria antitoxin,As Licensed,parse_status=missing_strength
+NLEM_2022,19.2.6,Human normal immunoglobulin,As Licensed,parse_status=missing_strength
+NLEM_2022,19.3.1,BCG vaccine,As licensed,parse_status=missing_strength
+NLEM_2022,19.3.2,DPT+ Hib+ Hep B vaccine,As licensed,parse_status=missing_strength
+NLEM_2022,19.3.3,DPT vaccine,As licensed,parse_status=missing_strength
+NLEM_2022,19.3.4,Hepatitis B vaccine,As licensed,parse_status=missing_strength
+NLEM_2022,19.3.5,Japanese encephalitis vaccine,As licensed,parse_status=missing_strength
+NLEM_2022,19.3.6,Measles vaccine,As licensed,parse_status=missing_strength
+NLEM_2022,19.3.7,Oral poliomyelitis vaccine,As licensed,parse_status=missing_strength
+NLEM_2022,19.3.8,Rotavirus vaccine,As licensed,parse_status=missing_strength
+NLEM_2022,19.3.9,Tetanus toxoid,As licensed,parse_status=missing_strength
+NLEM_2022,19.4.1,Rabies vaccine,As licensed,parse_status=missing_strength
+NLEM_2022,2.1.1,Acetylsalicylic acid,coated Tablet 300 mg to 500 mg,molecule not in our 58 salts: acetylsalicylic acid coated
+NLEM_2022,2.1.2,Diclofenac,Injection 25 mg/mL,ambiguous salt (no salt word): Diclofenac
+NLEM_2022,2.1.2,Diclofenac,Tablet 50 mg,ambiguous salt (no salt word): Diclofenac
+NLEM_2022,2.1.3,Ibuprofen,Oral liquid 100 mg/5 mL (p),no product in our list with key ibuprofen:20:mg/ml|syrup|IR
+NLEM_2022,2.1.4,Mefenamic acid,Oral liquid 100 mg/5 mL (p),molecule not in our 58 salts: mefenamic acid
+NLEM_2022,2.1.4,Mefenamic acid,Tablet 250 mg,molecule not in our 58 salts: mefenamic acid
+NLEM_2022,2.1.5,Paracetamol,Oral,parse_status=missing_strength
+NLEM_2022,2.1.5,Paracetamol,Oral,parse_status=missing_strength
+NLEM_2022,2.1.5,Paracetamol,Suppository 170 mg,parse_status=no_form
+NLEM_2022,2.1.5,Paracetamol,Suppository 80 mg,parse_status=no_form
+NLEM_2022,2.2.1,Fentanyl,Injection 50 mcg/mL,molecule not in our 58 salts: fentanyl
+NLEM_2022,2.2.2,Morphine,Injection 10 mg/mL,molecule not in our 58 salts: morphine
+NLEM_2022,2.2.2,Morphine,Injection 15 mg/mL,molecule not in our 58 salts: morphine
+NLEM_2022,2.2.2,Morphine,Tablet 10 mg,molecule not in our 58 salts: morphine
+NLEM_2022,2.2.3,Tramadol,Capsule  50 mg,molecule not in our 58 salts: tramadol
+NLEM_2022,2.2.3,Tramadol,Capsule 100 mg,molecule not in our 58 salts: tramadol
+NLEM_2022,2.2.3,Tramadol,Injection 50 mg/mL,molecule not in our 58 salts: tramadol
+NLEM_2022,2.3.1,Allopurinol,Tablet 100 mg,molecule not in our 58 salts: allopurinol
+NLEM_2022,2.3.1,Allopurinol,Tablet 300 mg,molecule not in our 58 salts: allopurinol
+NLEM_2022,2.3.2,Colchicine,Tablet 0.5 mg,molecule not in our 58 salts: colchicine
+NLEM_2022,2.4.1,Azathioprine,Tablet 25 mg (p),molecule not in our 58 salts: azathioprine
+NLEM_2022,2.4.1,Azathioprine,Tablet 50 mg,molecule not in our 58 salts: azathioprine
+NLEM_2022,2.4.2,Hydroxychloroquine,Tablet 200 mg,molecule not in our 58 salts: hydroxychloroquine
+NLEM_2022,2.4.2,Hydroxychloroquine,Tablet 400 mg,molecule not in our 58 salts: hydroxychloroquine
+NLEM_2022,2.4.3,Methotrexate,Tablet 10 mg,molecule not in our 58 salts: methotrexate
+NLEM_2022,2.4.3,Methotrexate,Tablet 2.5 mg,molecule not in our 58 salts: methotrexate
+NLEM_2022,2.4.3,Methotrexate,Tablet 5 mg,molecule not in our 58 salts: methotrexate
+NLEM_2022,2.4.4,Sulfasalazine,Tablet 500 mg,molecule not in our 58 salts: sulfasalazine
+NLEM_2022,20.1,Alprostadil,Injection 0.5 mg/mL,molecule not in our 58 salts: alprostadil
+NLEM_2022,20.2,Caffeine,Injection 20 mg/mL,molecule not in our 58 salts: caffeine
+NLEM_2022,20.2,Caffeine,Oral liquid 20 mg/mL,molecule not in our 58 salts: caffeine
+NLEM_2022,20.3,Surfactant,Suspension for intratracheal instillation (As licensed),molecule not in our 58 salts: surfactant
+NLEM_2022,21.1.1,Acyclovir,Ointment 3%,molecule not in our 58 salts: acyclovir
+NLEM_2022,21.1.3,Natamycin,Drops 5 %,molecule not in our 58 salts: natamycin
+NLEM_2022,21.1.4,Povidone iodine,Drops 5 %,molecule not in our 58 salts: povidone iodine
+NLEM_2022,21.2.1,Prednisolone,Drops 1 %,molecule not in our 58 salts: prednisolone
+NLEM_2022,21.2.1,Prednisolone,Opportunistic Infections in People living with HIV Section 6.7.5.1,parse_status=missing_strength
+NLEM_2022,21.2.1,Prednisolone,treating,parse_status=missing_strength
+NLEM_2022,21.3.1,Proparacaine,Drops 0.5 %,molecule not in our 58 salts: proparacaine
+NLEM_2022,21.4.1,Acetazolamide,Tablet 250 mg,molecule not in our 58 salts: acetazolamide
+NLEM_2022,21.4.2,Latanoprost,Drops 0.005 %,molecule not in our 58 salts: latanoprost
+NLEM_2022,21.4.3,Pilocarpine,Drops 2 %,molecule not in our 58 salts: pilocarpine
+NLEM_2022,21.4.3,Pilocarpine,Drops 4 %,molecule not in our 58 salts: pilocarpine
+NLEM_2022,21.4.4,Timolol,Drops 0.25 %,molecule not in our 58 salts: timolol
+NLEM_2022,21.4.4,Timolol,Drops 0.5 %,molecule not in our 58 salts: timolol
+NLEM_2022,21.5.1,Atropine,Drops 1%,molecule not in our 58 salts: atropine
+NLEM_2022,21.5.1,Atropine,Ointment 1%,molecule not in our 58 salts: atropine
+NLEM_2022,21.5.2,Homatropine,Drops 2%,molecule not in our 58 salts: homatropine
+NLEM_2022,21.5.3,Phenylephrine,Drops 10 %,molecule not in our 58 salts: phenylephrine
+NLEM_2022,21.5.3,Phenylephrine,Drops 5 %,molecule not in our 58 salts: phenylephrine
+NLEM_2022,21.5.4,Tropicamide,Drops 1 %,molecule not in our 58 salts: tropicamide
+NLEM_2022,21.6.1,Carboxymethyl cellulose,Drops 0.5%,molecule not in our 58 salts: carboxymethyl cellulose
+NLEM_2022,21.6.1,Carboxymethyl cellulose,Drops 1%,molecule not in our 58 salts: carboxymethyl cellulose
+NLEM_2022,21.6.2,Hydroxypropyl methylcellulose,Injection 2%,molecule not in our 58 salts: hydroxypropyl methylcellulose
+NLEM_2022,22.1.1,Dinoprostone,Gel 0.5 mg,molecule not in our 58 salts: dinoprostone
+NLEM_2022,22.1.1,Dinoprostone,Tablet 0.5 mg,molecule not in our 58 salts: dinoprostone
+NLEM_2022,22.1.2,Methylergometrine,Injection 0.2 mg/mL,molecule not in our 58 salts: methylergometrine
+NLEM_2022,22.1.2,Methylergometrine,Tablet 0.125 mg,molecule not in our 58 salts: methylergometrine
+NLEM_2022,22.1.3,Mifepristone,Tablet 200 mg,molecule not in our 58 salts: mifepristone
+NLEM_2022,22.1.4,Misoprostol,Tablet 100 mcg,molecule not in our 58 salts: misoprostol
+NLEM_2022,22.1.4,Misoprostol,Tablet 200 mcg,molecule not in our 58 salts: misoprostol
+NLEM_2022,22.1.5,Oxytocin,Injection 10 IU/mL,molecule not in our 58 salts: oxytocin
+NLEM_2022,22.1.5,Oxytocin,Injection 5 IU/mL,molecule not in our 58 salts: oxytocin
+NLEM_2022,22.2.1,Betamethasone,Injection 4 mg/mL,molecule not in our 58 salts: betamethasone
+NLEM_2022,22.2.2,Nifedipine,Tablet 10 mg,molecule not in our 58 salts: nifedipine
+NLEM_2022,23.1.1,Clozapine,Tablet 100 mg,molecule not in our 58 salts: clozapine
+NLEM_2022,23.1.1,Clozapine,Tablet 25 mg,molecule not in our 58 salts: clozapine
+NLEM_2022,23.1.1,Clozapine,Tablet 50 mg,molecule not in our 58 salts: clozapine
+NLEM_2022,23.1.2,Fluphenazine,Injection 25 mg/mL,molecule not in our 58 salts: fluphenazine
+NLEM_2022,23.1.3,Haloperidol,Injection 5 mg/mL,molecule not in our 58 salts: haloperidol
+NLEM_2022,23.1.3,Haloperidol,Oral liquid 2 mg/5 mL,molecule not in our 58 salts: haloperidol
+NLEM_2022,23.1.3,Haloperidol,Tablet 10 mg,molecule not in our 58 salts: haloperidol
+NLEM_2022,23.1.3,Haloperidol,Tablet 2 mg,molecule not in our 58 salts: haloperidol
+NLEM_2022,23.1.3,Haloperidol,Tablet 20 mg,molecule not in our 58 salts: haloperidol
+NLEM_2022,23.1.3,Haloperidol,Tablet 5 mg,molecule not in our 58 salts: haloperidol
+NLEM_2022,23.1.4,Risperidone,Injection (Long acting) 25 mg,molecule not in our 58 salts: risperidone
+NLEM_2022,23.1.4,Risperidone,Injection (Long acting) 37.5 mg,molecule not in our 58 salts: risperidone
+NLEM_2022,23.1.4,Risperidone,Oral liquid 1 mg/mL,molecule not in our 58 salts: risperidone
+NLEM_2022,23.1.4,Risperidone,Tablet 1 mg,molecule not in our 58 salts: risperidone
+NLEM_2022,23.1.4,Risperidone,Tablet 2 mg,molecule not in our 58 salts: risperidone
+NLEM_2022,23.1.4,Risperidone,Tablet 4 mg,molecule not in our 58 salts: risperidone
+NLEM_2022,23.2.1.1,Amitriptyline,Tablet 10 mg,molecule not in our 58 salts: amitriptyline
+NLEM_2022,23.2.1.1,Amitriptyline,Tablet 25 mg,molecule not in our 58 salts: amitriptyline
+NLEM_2022,23.2.1.1,Amitriptyline,Tablet 50 mg,molecule not in our 58 salts: amitriptyline
+NLEM_2022,23.2.1.1,Amitriptyline,Tablet 75 mg,molecule not in our 58 salts: amitriptyline
+NLEM_2022,23.2.1.2,Escitalopram,Tablet 10 mg,molecule not in our 58 salts: escitalopram
+NLEM_2022,23.2.1.2,Escitalopram,Tablet 20 mg,molecule not in our 58 salts: escitalopram
+NLEM_2022,23.2.1.2,Escitalopram,Tablet 5 mg,molecule not in our 58 salts: escitalopram
+NLEM_2022,23.2.1.3,Fluoxetine,Capsule 10 mg,molecule not in our 58 salts: fluoxetine
+NLEM_2022,23.2.1.3,Fluoxetine,Capsule 20 mg,molecule not in our 58 salts: fluoxetine
+NLEM_2022,23.2.1.3,Fluoxetine,Capsule 40 mg,molecule not in our 58 salts: fluoxetine
+NLEM_2022,23.2.1.3,Fluoxetine,Capsule 60 mg,molecule not in our 58 salts: fluoxetine
+NLEM_2022,23.2.2.2,Sodium valproate,Tablet 200 mg,molecule not in our 58 salts: valproate
+NLEM_2022,23.2.2.2,Sodium valproate,Tablet 300 mg,molecule not in our 58 salts: valproate
+NLEM_2022,23.2.2.2,Sodium valproate,Tablet 300 mg,molecule not in our 58 salts: valproate
+NLEM_2022,23.2.2.2,Sodium valproate,Tablet 500 mg,molecule not in our 58 salts: valproate
+NLEM_2022,23.2.2.2,Sodium valproate,Tablet 500 mg,molecule not in our 58 salts: valproate
+NLEM_2022,23.2.2.3,Carbamazepine,Oral liquid 100 mg/5 mL (p),no product in our list with key carbamazepine:20:mg/ml|syrup|IR
+NLEM_2022,23.3.1,Clonazepam,Tablet 0.25 mg,molecule not in our 58 salts: clonazepam
+NLEM_2022,23.3.1,Clonazepam,Tablet 0.5 mg,molecule not in our 58 salts: clonazepam
+NLEM_2022,23.3.1,Clonazepam,Tablet 1 mg,molecule not in our 58 salts: clonazepam
+NLEM_2022,23.3.2,Zolpidem,Tablet 10 mg,molecule not in our 58 salts: zolpidem
+NLEM_2022,23.3.2,Zolpidem,Tablet 5 mg,molecule not in our 58 salts: zolpidem
+NLEM_2022,23.4.1,Clomipramine,Capsule 10 mg,molecule not in our 58 salts: clomipramine
+NLEM_2022,23.4.1,Clomipramine,Capsule 25 mg,molecule not in our 58 salts: clomipramine
+NLEM_2022,23.4.1,Clomipramine,Capsule 75 mg,molecule not in our 58 salts: clomipramine
+NLEM_2022,23.4.2,Fluoxetine,Capsule 10 mg,molecule not in our 58 salts: fluoxetine
+NLEM_2022,23.4.2,Fluoxetine,Capsule 20 mg,molecule not in our 58 salts: fluoxetine
+NLEM_2022,23.4.2,Fluoxetine,Capsule 40 mg,molecule not in our 58 salts: fluoxetine
+NLEM_2022,23.4.2,Fluoxetine,Capsule 60 mg,molecule not in our 58 salts: fluoxetine
+NLEM_2022,23.5.1,Buprenorphine,Tablet (Sub-lingual) 0.4 mg,molecule not in our 58 salts: buprenorphine
+NLEM_2022,23.5.2,Buprenorphine (A) + Naloxone (B),+ 0.1 mg (B),parse_status=bad_name
+NLEM_2022,23.5.2,Buprenorphine (A) + Naloxone (B),Tablet (Sub-lingual) 0.4 mg (A),molecule not in our 58 salts: buprenorphine a
+NLEM_2022,23.5.2,Buprenorphine (A) + Naloxone (B),Tablet (Sub-lingual) 2 mg (A) +,molecule not in our 58 salts: buprenorphine a
+NLEM_2022,24.1.1,Budesonide,Inhalation (MDI/DPI) 100,molecule not in our 58 salts: budesonide
+NLEM_2022,24.1.1,Budesonide,Inhalation (MDI/DPI) 200,molecule not in our 58 salts: budesonide
+NLEM_2022,24.1.1,Budesonide,Respirator solution for use in,molecule not in our 58 salts: budesonide respirator
+NLEM_2022,24.1.1,Budesonide,Respirator solution for use in,molecule not in our 58 salts: budesonide respirator
+NLEM_2022,24.1.1,Budesonide,nebulizer 0.5 mg/mL,parse_status=no_form
+NLEM_2022,24.1.1,Budesonide,nebulizer 1 mg/mL,parse_status=no_form
+NLEM_2022,24.1.2,Budesonide (A) + Formoterol (B),+ 6 mcg (B),parse_status=bad_name
+NLEM_2022,24.1.2,Budesonide (A) + Formoterol (B),+ 6 mcg (B),parse_status=bad_name
+NLEM_2022,24.1.2,Budesonide (A) + Formoterol (B),+ 6 mcg (B),parse_status=bad_name
+NLEM_2022,24.1.2,Budesonide (A) + Formoterol (B),Inhalation (MDI/DPI) 100 mcg,molecule not in our 58 salts: budesonide a
+NLEM_2022,24.1.2,Budesonide (A) + Formoterol (B),Inhalation (MDI/DPI) 200 mcg,molecule not in our 58 salts: budesonide a
+NLEM_2022,24.1.2,Budesonide (A) + Formoterol (B),Inhalation (MDI/DPI) 400 mcg,molecule not in our 58 salts: budesonide a
+NLEM_2022,24.1.3,Hydrocortisone,Powder for Injection 100 mg,molecule not in our 58 salts: hydrocortisone
+NLEM_2022,24.1.3,Hydrocortisone,Powder for Injection 200 mg,molecule not in our 58 salts: hydrocortisone
+NLEM_2022,24.1.4,Ipratropium,Inhalation (MDI/DPI) 20,molecule not in our 58 salts: ipratropium
+NLEM_2022,24.1.4,Ipratropium,Respirator solution for use,molecule not in our 58 salts: ipratropium respirator
+NLEM_2022,24.1.4,Ipratropium,in nebulizer 250 mcg/mL,parse_status=no_form
+NLEM_2022,24.1.5,Montelukast,(including chewable tablets),molecule not in our 58 salts: montelukast including chewable
+NLEM_2022,24.1.6,Salbutamol,(Solution for Nebulizer 5 mg/mL),molecule not in our 58 salts: salbutamol
+NLEM_2022,24.1.6,Salbutamol,Inhalation (MDI/DPI*) 100,molecule not in our 58 salts: salbutamol
+NLEM_2022,24.1.6,Salbutamol,Oral liquid 2 mg/5 mL,molecule not in our 58 salts: salbutamol
+NLEM_2022,24.1.6,Salbutamol,Respirator Solution,molecule not in our 58 salts: salbutamol respirator
+NLEM_2022,24.1.6,Salbutamol,Tablet 2 mg,molecule not in our 58 salts: salbutamol
+NLEM_2022,24.1.6,Salbutamol,Tablet 4 mg,molecule not in our 58 salts: salbutamol
+NLEM_2022,24.1.7,Tiotropium,DPI- Dry Powder Inhaler,molecule not in our 58 salts: tiotropium dpi- dry
+NLEM_2022,24.1.7,Tiotropium,Inhalation (MDI) 9 mcg/dose Inhalation (DPI) 18 mcg/dose,molecule not in our 58 salts: tiotropium
+NLEM_2022,24.1.7,Tiotropium,MDI- Metered Dose Inhaler,molecule not in our 58 salts: tiotropium mdi- metered dose
+NLEM_2022,24.1.7,Tiotropium,Solutions correcting,parse_status=missing_strength
+NLEM_2022,24.1.7,Tiotropium,"Water, Electrolyte disturbances",parse_status=missing_strength
+NLEM_2022,25.1.1,Glucose,Injection 10 %,molecule not in our 58 salts: glucose
+NLEM_2022,25.1.1,Glucose,Injection 25 %,molecule not in our 58 salts: glucose
+NLEM_2022,25.1.1,Glucose,Injection 5 %,molecule not in our 58 salts: glucose
+NLEM_2022,25.1.1,Glucose,Injection 50 %,molecule not in our 58 salts: glucose
+NLEM_2022,25.1.2,Glucose(A) + Sodium chloride (B),Injection 5% (A) + 0.9 % (B),molecule not in our 58 salts: glucose a
+NLEM_2022,25.1.3,Oral rehydration salts,As licensed,parse_status=missing_strength
+NLEM_2022,25.1.4,Potassium chloride,Injection 150 mg/mL,molecule not in our 58 salts: chloride
+NLEM_2022,25.1.4,Potassium chloride,Oral liquid 500 mg/5 mL,molecule not in our 58 salts: chloride
+NLEM_2022,25.1.5,Ringer lactate,Injection (as per IP),molecule not in our 58 salts: ringer
+NLEM_2022,25.1.6,Sodium bicarbonate,Injection (as per IP),molecule not in our 58 salts: bicarbonate
+NLEM_2022,25.1.7,Sodium chloride,Injection 0.9%,molecule not in our 58 salts: chloride
+NLEM_2022,25.1.7,Sodium chloride,Injection 3%,molecule not in our 58 salts: chloride
+NLEM_2022,25.2.1,Water for Injection,Injection,molecule not in our 58 salts: water for
+NLEM_2022,26.1,Ascorbic acid (Vitamin C),Tablet 100 mg,molecule not in our 58 salts: ascorbic acid vitamin c
+NLEM_2022,26.1,Ascorbic acid (Vitamin C),Tablet 500 mg,molecule not in our 58 salts: ascorbic acid vitamin c
+NLEM_2022,26.2,Calcium carbonate,Tablet 1250 mg (equivalent to,molecule not in our 58 salts: carbonate
+NLEM_2022,26.2,Calcium carbonate,Tablet 625 mg (equivalent to,molecule not in our 58 salts: carbonate
+NLEM_2022,26.2,Calcium carbonate,elemental calcium 250 mg),parse_status=no_form
+NLEM_2022,26.2,Calcium carbonate,elemental calcium 500 mg),parse_status=no_form
+NLEM_2022,26.3,Calcium gluconate,Injection 100 mg/mL,molecule not in our 58 salts: 
+NLEM_2022,26.4,Cholecalciferol,Oral liquid 400 IU/mL,no product in our list with key cholecalciferol:400:IU/ml|syrup|IR
+NLEM_2022,26.4,Cholecalciferol,Solid oral dosage form 1000 IU,parse_status=no_form
+NLEM_2022,26.4,Cholecalciferol,Solid oral dosage form 60000 IU,parse_status=no_form
+NLEM_2022,26.5,Pyridoxine,Tablet 10 mg,molecule not in our 58 salts: pyridoxine
+NLEM_2022,26.5,Pyridoxine,Tablet 100 mg,molecule not in our 58 salts: pyridoxine
+NLEM_2022,26.5,Pyridoxine,Tablet 50 mg,molecule not in our 58 salts: pyridoxine
+NLEM_2022,26.6,Riboflavin,Tablet 10 mg,molecule not in our 58 salts: riboflavin
+NLEM_2022,26.7,Thiamine,Injection 100 mg/mL,molecule not in our 58 salts: thiamine
+NLEM_2022,26.7,Thiamine,Tablet 100 mg,molecule not in our 58 salts: thiamine
+NLEM_2022,26.8,Vitamin A,(including,parse_status=missing_strength
+NLEM_2022,26.8,Vitamin A,Capsule/Tablet 50000 IU,molecule not in our 58 salts: vitamin a
+NLEM_2022,26.8,Vitamin A,Chewable Tablet),molecule not in our 58 salts: vitamin a chewable
+NLEM_2022,26.8,Vitamin A,Injection 50000 IU/mL,molecule not in our 58 salts: vitamin a
+NLEM_2022,26.8,Vitamin A,Oral liquid 100000 IU/mL,molecule not in our 58 salts: vitamin a
+NLEM_2022,27.1,Dexamethasone,Injection 4 mg/mL,molecule not in our 58 salts: dexamethasone
+NLEM_2022,27.1,Dexamethasone,Oral liquid 0.5 mg/5 mL (p),molecule not in our 58 salts: dexamethasone
+NLEM_2022,27.1,Dexamethasone,Tablet 0.5 mg,molecule not in our 58 salts: dexamethasone
+NLEM_2022,27.1,Dexamethasone,Tablet 2 mg,molecule not in our 58 salts: dexamethasone
+NLEM_2022,27.1,Dexamethasone,Tablet 4 mg,molecule not in our 58 salts: dexamethasone
+NLEM_2022,27.2,Enoxaparin,Injection 40 mg/ 0.4 mL,molecule not in our 58 salts: enoxaparin
+NLEM_2022,27.2,Enoxaparin,Injection 60 mg/ 0.6 mL,molecule not in our 58 salts: enoxaparin
+NLEM_2022,27.3,Methylprednisolone,Injection 40 mg/mL,molecule not in our 58 salts: methylprednisolone
+NLEM_2022,27.4,Paracetamol,Oral,parse_status=missing_strength
+NLEM_2022,27.4,Paracetamol,Oral,parse_status=missing_strength
+NLEM_2022,27.5,Oxygen,As licensed for medical purpose,parse_status=missing_strength
+NLEM_2022,3.1,Adrenaline,Injection 1 mg/mL,molecule not in our 58 salts: adrenaline
+NLEM_2022,3.2,Cetirizine,Oral liquid 5 mg/5 mL (p),molecule not in our 58 salts: cetirizine
+NLEM_2022,3.2,Cetirizine,Tablet 10 mg,molecule not in our 58 salts: cetirizine
+NLEM_2022,3.3,Dexamethasone,Injection 4 mg/mL,molecule not in our 58 salts: dexamethasone
+NLEM_2022,3.3,Dexamethasone,Oral liquid 0.5 mg/5 mL (p),molecule not in our 58 salts: dexamethasone
+NLEM_2022,3.3,Dexamethasone,Tablet 0.5 mg,molecule not in our 58 salts: dexamethasone
+NLEM_2022,3.3,Dexamethasone,Tablet 2 mg,molecule not in our 58 salts: dexamethasone
+NLEM_2022,3.3,Dexamethasone,Tablet 4 mg,molecule not in our 58 salts: dexamethasone
+NLEM_2022,3.4,Hydrocortisone,Powder for Injection 100 mg,molecule not in our 58 salts: hydrocortisone
+NLEM_2022,3.4,Hydrocortisone,Powder for Injection 200 mg,molecule not in our 58 salts: hydrocortisone
+NLEM_2022,3.4,Hydrocortisone,Tablet 10 mg,molecule not in our 58 salts: hydrocortisone
+NLEM_2022,3.4,Hydrocortisone,Tablet 5 mg,molecule not in our 58 salts: hydrocortisone
+NLEM_2022,3.5,Pheniramine,Injection 22.75 mg/mL,molecule not in our 58 salts: pheniramine
+NLEM_2022,3.6,Prednisolone,Oral liquid   5 mg/5 mL (p),molecule not in our 58 salts: prednisolone
+NLEM_2022,3.6,Prednisolone,Oral liquid 15 mg/5 mL (p),molecule not in our 58 salts: prednisolone
+NLEM_2022,3.6,Prednisolone,Tablet 10 mg,molecule not in our 58 salts: prednisolone
+NLEM_2022,3.6,Prednisolone,Tablet 20 mg,molecule not in our 58 salts: prednisolone
+NLEM_2022,3.6,Prednisolone,Tablet 5 mg,molecule not in our 58 salts: prednisolone
+NLEM_2022,4.1.1,Activated Charcoal,Powder (as licensed),molecule not in our 58 salts: activated charcoal
+NLEM_2022,4.2.1,Atropine,Injection 0.6 mg/mL,molecule not in our 58 salts: atropine
+NLEM_2022,4.2.10,Snake venom antiserum,Soluble/ liquid polyvalent -,molecule not in our 58 salts: snake venom antiserum soluble/
+NLEM_2022,4.2.11,Sodium nitrite,Injection 30 mg/mL,molecule not in our 58 salts: nitrite
+NLEM_2022,4.2.12,Sodium thiosulphate,Injection 250 mg/mL,molecule not in our 58 salts: thiosulphate
+NLEM_2022,4.2.12,Sodium thiosulphate,Sera and immunoglobulins (Liquid/ Lyophilized),molecule not in our 58 salts: thiosulphate sera
+NLEM_2022,4.2.2,Calcium gluconate,Injection 100 mg/mL,molecule not in our 58 salts: 
+NLEM_2022,4.2.3,D- Penicillamine,Capsule 150 mg (p),molecule not in our 58 salts: d- penicillamine
+NLEM_2022,4.2.3,D- Penicillamine,Capsule 250 mg,molecule not in our 58 salts: d- penicillamine
+NLEM_2022,4.2.4,Desferrioxamine,Powder for injection 500 mg,molecule not in our 58 salts: desferrioxamine
+NLEM_2022,4.2.6,N-acetylcysteine,Injection 200 mg/mL,molecule not in our 58 salts: n-acetylcysteine
+NLEM_2022,4.2.6,N-acetylcysteine,Sachet 200 mg,molecule not in our 58 salts: n-acetylcysteine
+NLEM_2022,4.2.7,Naloxone,Injection 0.4 mg/mL,molecule not in our 58 salts: naloxone
+NLEM_2022,4.2.8,Neostigmine,Injection 0.5 mg/mL,molecule not in our 58 salts: neostigmine
+NLEM_2022,4.2.9,Pralidoxime chloride (2-PAM),Injection 25 mg/mL,molecule not in our 58 salts: pralidoxime chloride 2-pam
+NLEM_2022,5.1.1,Carbamazepine,Oral liquid 100 mg/5 mL (p),no product in our list with key carbamazepine:20:mg/ml|syrup|IR
+NLEM_2022,5.1.10,Sodium Valproate,Injection 100 mg/mL,molecule not in our 58 salts: valproate
+NLEM_2022,5.1.10,Sodium Valproate,Oral liquid 200 mg/5 mL (p),molecule not in our 58 salts: valproate
+NLEM_2022,5.1.10,Sodium Valproate,Tablet 200 mg,molecule not in our 58 salts: valproate
+NLEM_2022,5.1.10,Sodium Valproate,Tablet 300 mg,molecule not in our 58 salts: valproate
+NLEM_2022,5.1.10,Sodium Valproate,Tablet 300 mg,molecule not in our 58 salts: valproate
+NLEM_2022,5.1.10,Sodium Valproate,Tablet 500 mg,molecule not in our 58 salts: valproate
+NLEM_2022,5.1.10,Sodium Valproate,Tablet 500 mg,molecule not in our 58 salts: valproate
+NLEM_2022,5.1.2,Clobazam,Tablet 10 mg,molecule not in our 58 salts: clobazam
+NLEM_2022,5.1.2,Clobazam,Tablet 5 mg,molecule not in our 58 salts: clobazam
+NLEM_2022,5.1.3,Diazepam,Injection 5 mg/mL,molecule not in our 58 salts: diazepam
+NLEM_2022,5.1.3,Diazepam,Oral liquid 2 mg/5 mL (p),molecule not in our 58 salts: diazepam
+NLEM_2022,5.1.3,Diazepam,Suppository 5 mg,parse_status=no_form
+NLEM_2022,5.1.4,Levetiracetam,Injection 100 mg/mL,molecule not in our 58 salts: levetiracetam
+NLEM_2022,5.1.4,Levetiracetam,Modified Release Tablet 750 mg,molecule not in our 58 salts: levetiracetam
+NLEM_2022,5.1.4,Levetiracetam,Oral liquid 100 mg/mL (p),molecule not in our 58 salts: levetiracetam
+NLEM_2022,5.1.4,Levetiracetam,Tablet 250 mg,molecule not in our 58 salts: levetiracetam
+NLEM_2022,5.1.4,Levetiracetam,Tablet 500 mg,molecule not in our 58 salts: levetiracetam
+NLEM_2022,5.1.4,Levetiracetam,Tablet 750 mg,molecule not in our 58 salts: levetiracetam
+NLEM_2022,5.1.5,Lorazepam,Injection 2 mg/mL,molecule not in our 58 salts: lorazepam
+NLEM_2022,5.1.5,Lorazepam,Injection 4 mg/mL,molecule not in our 58 salts: lorazepam
+NLEM_2022,5.1.5,Lorazepam,Tablet 1 mg,molecule not in our 58 salts: lorazepam
+NLEM_2022,5.1.5,Lorazepam,Tablet 2 mg,molecule not in our 58 salts: lorazepam
+NLEM_2022,5.1.6,Magnesium sulphate,Injection 500 mg/mL,molecule not in our 58 salts: 
+NLEM_2022,5.1.7,Midazolam,Injection 1 mg/mL,molecule not in our 58 salts: midazolam
+NLEM_2022,5.1.7,Midazolam,Injection 5 mg/mL,molecule not in our 58 salts: midazolam
+NLEM_2022,5.1.7,Midazolam,Nasal,parse_status=missing_strength
+NLEM_2022,5.1.7,Midazolam,Nasal,parse_status=missing_strength
+NLEM_2022,5.1.7,Midazolam,Spray 0.5 mg/actuation,molecule not in our 58 salts: midazolam
+NLEM_2022,5.1.7,Midazolam,Spray 1.25 mg/actuation,molecule not in our 58 salts: midazolam
+NLEM_2022,5.1.7,Midazolam,Tablet 15 mg,molecule not in our 58 salts: midazolam
+NLEM_2022,5.1.7,Midazolam,Tablet 7.5 mg,molecule not in our 58 salts: midazolam
+NLEM_2022,5.1.9,Phenytoin,Modified Release Tablet 300 mg,no product in our list with key phenytoin_sodium:300:mg|tablet|MR
+NLEM_2022,5.1.9,Phenytoin,Oral liquid 125 mg/5 mL (p),no product in our list with key phenytoin_sodium:25:mg/ml|syrup|IR
+NLEM_2022,5.1.9,Phenytoin,Oral liquid 30 mg/5 mL (p),no product in our list with key phenytoin_sodium:6:mg/ml|syrup|IR
+NLEM_2022,5.2.1,Acetylsalicylic acid,Effervescent/ Dispersible/ Enteric coated Tablet 300 mg to 500 mg,molecule not in our 58 salts: acetylsalicylic acid effervescent/ dispersible/
+NLEM_2022,5.2.1.1,Amitriptyline,Tablet 10 mg,molecule not in our 58 salts: amitriptyline
+NLEM_2022,5.2.1.1,Amitriptyline,Tablet 25 mg,molecule not in our 58 salts: amitriptyline
+NLEM_2022,5.2.1.1,Amitriptyline,Tablet 75 mg,molecule not in our 58 salts: amitriptyline
+NLEM_2022,5.2.1.2,Flunarizine,Tablet  5 mg,molecule not in our 58 salts: flunarizine
+NLEM_2022,5.2.1.2,Flunarizine,Tablet 10 mg,molecule not in our 58 salts: flunarizine
+NLEM_2022,5.2.1.3,Propranolol,Tablet 10 mg,molecule not in our 58 salts: propranolol
+NLEM_2022,5.2.1.3,Propranolol,Tablet 20 mg,molecule not in our 58 salts: propranolol
+NLEM_2022,5.2.1.3,Propranolol,Tablet 40 mg,molecule not in our 58 salts: propranolol
+NLEM_2022,5.2.2,Ibuprofen,Oral liquid 100 mg/5 mL (p),no product in our list with key ibuprofen:20:mg/ml|syrup|IR
+NLEM_2022,5.2.3,Paracetamol,Oral,parse_status=missing_strength
+NLEM_2022,5.2.3,Paracetamol,Oral,parse_status=missing_strength
+NLEM_2022,5.2.4,Sumatriptan,Tablet 25 mg,molecule not in our 58 salts: sumatriptan
+NLEM_2022,5.2.4,Sumatriptan,Tablet 50 mg,molecule not in our 58 salts: sumatriptan
+NLEM_2022,5.3.1,Levodopa (A) +  Carbidopa (B),Tablet 100 mg (A) + 10 mg (B),molecule not in our 58 salts: levodopa a
+NLEM_2022,5.3.1,Levodopa (A) +  Carbidopa (B),Tablet 100 mg (A) + 25 mg (B),molecule not in our 58 salts: levodopa a
+NLEM_2022,5.3.1,Levodopa (A) +  Carbidopa (B),Tablet 100 mg (A) + 25 mg (B),molecule not in our 58 salts: levodopa a
+NLEM_2022,5.3.1,Levodopa (A) +  Carbidopa (B),Tablet 200 mg (A) + 50 mg (B),molecule not in our 58 salts: levodopa a
+NLEM_2022,5.3.1,Levodopa (A) +  Carbidopa (B),Tablet 250 mg (A) + 25 mg (B),molecule not in our 58 salts: levodopa a
+NLEM_2022,5.3.2,Trihexyphenidyl,Tablet 2 mg,molecule not in our 58 salts: trihexyphenidyl
+NLEM_2022,5.4.1,Donepezil,Tablet  5 mg,molecule not in our 58 salts: donepezil
+NLEM_2022,5.4.1,Donepezil,Tablet 10 mg,molecule not in our 58 salts: donepezil
+NLEM_2022,6.1.1.1,Albendazole,Chewable Tablet 400 mg,molecule not in our 58 salts: albendazole chewable
+NLEM_2022,6.1.1.1,Albendazole,Oral liquid 200 mg/5 mL (p),molecule not in our 58 salts: albendazole
+NLEM_2022,6.1.1.1,Albendazole,Tablet 400 mg,molecule not in our 58 salts: albendazole
+NLEM_2022,6.1.1.2,Mebendazole,Oral liquid 100 mg/5 mL (p),molecule not in our 58 salts: mebendazole
+NLEM_2022,6.1.1.2,Mebendazole,Tablet 100 mg,molecule not in our 58 salts: mebendazole
+NLEM_2022,6.1.2.1,Albendazole,Chewable Tablet 400 mg,molecule not in our 58 salts: albendazole chewable
+NLEM_2022,6.1.2.1,Albendazole,Oral liquid 200 mg/5 mL (p),molecule not in our 58 salts: albendazole
+NLEM_2022,6.1.2.1,Albendazole,Tablet 400 mg,molecule not in our 58 salts: albendazole
+NLEM_2022,6.1.2.2,Diethylcarbamazine (DEC),Oral liquid 120 mg/5 mL (p),molecule not in our 58 salts: diethylcarbamazine dec
+NLEM_2022,6.1.2.2,Diethylcarbamazine (DEC),Tablet   50 mg,molecule not in our 58 salts: diethylcarbamazine dec
+NLEM_2022,6.1.2.2,Diethylcarbamazine (DEC),Tablet 100 mg,molecule not in our 58 salts: diethylcarbamazine dec
+NLEM_2022,6.1.2.3,Ivermectin,Tablet 12 mg,molecule not in our 58 salts: ivermectin
+NLEM_2022,6.1.2.3,Ivermectin,Tablet 6 mg,molecule not in our 58 salts: ivermectin
+NLEM_2022,6.1.3.1,Praziquantel,Tablet 600 mg,molecule not in our 58 salts: praziquantel
+NLEM_2022,6.10.1.1,Artemether (A) + Lumefantrine (B),Tablet 20 mg (A) + 120 mg (B),molecule not in our 58 salts: artemether a
+NLEM_2022,6.10.1.1,Artemether (A) + Lumefantrine (B),Tablet 40 mg (A) + 240 mg (B),molecule not in our 58 salts: artemether a
+NLEM_2022,6.10.1.1,Artemether (A) + Lumefantrine (B),Tablet 80 mg (A) + 480 mg (B),molecule not in our 58 salts: artemether a
+NLEM_2022,6.10.1.2,Artesunate,Powder for Injection 120 mg,molecule not in our 58 salts: artesunate
+NLEM_2022,6.10.1.2,Artesunate,Powder for Injection 60 mg,molecule not in our 58 salts: artesunate
+NLEM_2022,6.10.1.4,Chloroquine,Oral liquid 50 mg/5 mL,molecule not in our 58 salts: chloroquine
+NLEM_2022,6.10.1.4,Chloroquine,Tablet 150 mg,molecule not in our 58 salts: chloroquine
+NLEM_2022,6.10.1.5,Clindamycin,Capsule 150 mg,molecule not in our 58 salts: clindamycin
+NLEM_2022,6.10.1.5,Clindamycin,Capsule 300 mg,molecule not in our 58 salts: clindamycin
+NLEM_2022,6.10.1.6,Primaquine,Tablet 15 mg,molecule not in our 58 salts: primaquine
+NLEM_2022,6.10.1.6,Primaquine,Tablet 2.5 mg,molecule not in our 58 salts: primaquine
+NLEM_2022,6.10.1.6,Primaquine,Tablet 7.5 mg,molecule not in our 58 salts: primaquine
+NLEM_2022,6.10.1.7,Quinine,Injection 300 mg/mL,molecule not in our 58 salts: quinine
+NLEM_2022,6.10.1.7,Quinine,Tablet 300 mg,molecule not in our 58 salts: quinine
+NLEM_2022,6.10.2.1,Doxycycline**#,Capsule 100 mg,molecule not in our 58 salts: doxycycline**#
+NLEM_2022,6.10.2.1,Doxycycline**#,Oral liquid 50 mg/ 5mL,molecule not in our 58 salts: doxycycline**#
+NLEM_2022,6.10.2.2,Mefloquine#,Tablet 250 mg,molecule not in our 58 salts: mefloquine#
+NLEM_2022,6.2.1.1,Amoxicillin,Oral liquid 250 mg/5 mL (p),no product in our list with key amoxicillin_trihydrate:50:mg/ml|syrup|IR
+NLEM_2022,6.2.1.10,Ceftazidime,Powder for Injection 1000 mg,molecule not in our 58 salts: ceftazidime
+NLEM_2022,6.2.1.10,Ceftazidime,Powder for Injection 250 mg,molecule not in our 58 salts: ceftazidime
+NLEM_2022,6.2.1.11,Ceftriaxone,Powder for Injection 1000 mg,molecule not in our 58 salts: ceftriaxone
+NLEM_2022,6.2.1.11,Ceftriaxone,Powder for Injection 2000 mg,molecule not in our 58 salts: ceftriaxone
+NLEM_2022,6.2.1.11,Ceftriaxone,Powder for Injection 250 mg,molecule not in our 58 salts: ceftriaxone
+NLEM_2022,6.2.1.11,Ceftriaxone,Powder for Injection 500 mg,molecule not in our 58 salts: ceftriaxone
+NLEM_2022,6.2.1.12,Cloxacillin,Capsule 250 mg,molecule not in our 58 salts: cloxacillin
+NLEM_2022,6.2.1.12,Cloxacillin,Capsule 500 mg,molecule not in our 58 salts: cloxacillin
+NLEM_2022,6.2.1.12,Cloxacillin,Liquid 125 mg/5 mL (p),molecule not in our 58 salts: cloxacillin
+NLEM_2022,6.2.1.12,Cloxacillin,Oral,parse_status=missing_strength
+NLEM_2022,6.2.1.12,Cloxacillin,Powder for Injection 250 mg,molecule not in our 58 salts: cloxacillin
+NLEM_2022,6.2.1.13,Piperacillin (A) + Tazobactam (B),(A) + 125 mg (B),parse_status=bad_name
+NLEM_2022,6.2.1.13,Piperacillin (A) + Tazobactam (B),(A) + 250 mg (B),parse_status=bad_name
+NLEM_2022,6.2.1.13,Piperacillin (A) + Tazobactam (B),(A) + 500 mg (B),parse_status=bad_name
+NLEM_2022,6.2.1.13,Piperacillin (A) + Tazobactam (B),Powder for Injection 1000 mg,molecule not in our 58 salts: piperacillin a
+NLEM_2022,6.2.1.13,Piperacillin (A) + Tazobactam (B),Powder for Injection 2000 mg,molecule not in our 58 salts: piperacillin a
+NLEM_2022,6.2.1.13,Piperacillin (A) + Tazobactam (B),Powder for Injection 4000 mg,molecule not in our 58 salts: piperacillin a
+NLEM_2022,6.2.1.14,Meropenem,Powder for Injection 1000 mg,molecule not in our 58 salts: meropenem
+NLEM_2022,6.2.1.14,Meropenem,Powder for Injection 500 mg (as,molecule not in our 58 salts: meropenem
+NLEM_2022,6.2.1.2,Amoxicillin (A) + Clavulanic acid (B),(B)/  5 mL (p),parse_status=missing_strength
+NLEM_2022,6.2.1.2,Amoxicillin (A) + Clavulanic acid (B),+ 100 mg (B),parse_status=bad_name
+NLEM_2022,6.2.1.2,Amoxicillin (A) + Clavulanic acid (B),200 mg (B),parse_status=missing_strength
+NLEM_2022,6.2.1.2,Amoxicillin (A) + Clavulanic acid (B),Dry Syrup 125 mg (A) + 31.25,molecule not in our 58 salts: amoxicillin a
+NLEM_2022,6.2.1.2,Amoxicillin (A) + Clavulanic acid (B),Oral liquid 200 mg (A) + 28.5,molecule not in our 58 salts: amoxicillin a
+NLEM_2022,6.2.1.2,Amoxicillin (A) + Clavulanic acid (B),Powder for Injection 1 g (A) +,molecule not in our 58 salts: amoxicillin a
+NLEM_2022,6.2.1.2,Amoxicillin (A) + Clavulanic acid (B),Powder for Injection 500 mg (A),molecule not in our 58 salts: amoxicillin a
+NLEM_2022,6.2.1.2,Amoxicillin (A) + Clavulanic acid (B),Tablet 500 mg (A) + 125 mg (B),molecule not in our 58 salts: amoxicillin a
+NLEM_2022,6.2.1.2,Amoxicillin (A) + Clavulanic acid (B),mg (B)/5 mL (p),parse_status=missing_strength
+NLEM_2022,6.2.1.3,Ampicillin,Powder for Injection 1000 mg,molecule not in our 58 salts: ampicillin
+NLEM_2022,6.2.1.3,Ampicillin,Powder for Injection 500 mg,molecule not in our 58 salts: ampicillin
+NLEM_2022,6.2.1.4,Benzathine benzylpenicillin,Powder for Injection 6 lac units Powder for Injection 12 lac units Powder for injection 24 lac units,molecule not in our 58 salts: benzathine benzylpenicillin
+NLEM_2022,6.2.1.5,Benzylpenicillin,Powder for injection 5 lac units Powder for injection 10 lac units,molecule not in our 58 salts: benzylpenicillin
+NLEM_2022,6.2.1.6,Cefadroxil,Oral liquid 125 mg/5 mL (p),molecule not in our 58 salts: cefadroxil
+NLEM_2022,6.2.1.6,Cefadroxil,Tablet 100 mg,molecule not in our 58 salts: cefadroxil
+NLEM_2022,6.2.1.6,Cefadroxil,Tablet 500 mg,molecule not in our 58 salts: cefadroxil
+NLEM_2022,6.2.1.7,Cefazolin,Powder for Injection 1000 mg,molecule not in our 58 salts: cefazolin
+NLEM_2022,6.2.1.7,Cefazolin,Powder for Injection 500 mg,molecule not in our 58 salts: cefazolin
+NLEM_2022,6.2.1.9,Cefotaxime,Powder for Injection 1000 mg,molecule not in our 58 salts: cefotaxime
+NLEM_2022,6.2.1.9,Cefotaxime,Powder for Injection 250 mg,molecule not in our 58 salts: cefotaxime
+NLEM_2022,6.2.1.9,Cefotaxime,Powder for Injection 500 mg,molecule not in our 58 salts: cefotaxime
+NLEM_2022,6.2.2.10,Nitrofurantoin,Oral liquid 25 mg/5 mL (p),molecule not in our 58 salts: nitrofurantoin
+NLEM_2022,6.2.2.10,Nitrofurantoin,Tablet 100 mg,molecule not in our 58 salts: nitrofurantoin
+NLEM_2022,6.2.2.11,Phenoxymethyl penicillin,Tablet 250 mg,molecule not in our 58 salts: phenoxymethyl penicillin
+NLEM_2022,6.2.2.12,Procaine Benzylpenicillin,Powder for injection  1000 mg (=1 million IU),molecule not in our 58 salts: procaine benzylpenicillin
+NLEM_2022,6.2.2.13,Vancomycin,Capsule 125 mg,molecule not in our 58 salts: vancomycin
+NLEM_2022,6.2.2.13,Vancomycin,Capsule 250 mg,molecule not in our 58 salts: vancomycin
+NLEM_2022,6.2.2.13,Vancomycin,Powder for Injection 1000 mg,molecule not in our 58 salts: vancomycin
+NLEM_2022,6.2.2.13,Vancomycin,Powder for Injection 250 mg,molecule not in our 58 salts: vancomycin
+NLEM_2022,6.2.2.13,Vancomycin,Powder for Injection 500 mg,molecule not in our 58 salts: vancomycin
+NLEM_2022,6.2.2.2,Cefuroxime,Injection 1500 mg,molecule not in our 58 salts: cefuroxime
+NLEM_2022,6.2.2.2,Cefuroxime,Oral liquid 125 mg/ 5 mL (p),molecule not in our 58 salts: cefuroxime
+NLEM_2022,6.2.2.2,Cefuroxime,Tablet 500 mg,molecule not in our 58 salts: cefuroxime
+NLEM_2022,6.2.2.3,Ciprofloxacin,Injection 200 mg/ 100 mL,no product in our list with key ciprofloxacin_hcl:2:mg/ml|injection|IR
+NLEM_2022,6.2.2.3,Ciprofloxacin,Oral liquid 250 mg/ 5 mL (p),no product in our list with key ciprofloxacin_hcl:50:mg/ml|syrup|IR
+NLEM_2022,6.2.2.4,Clarithromycin,Oral liquid 125 mg/5 mL (p),molecule not in our 58 salts: clarithromycin
+NLEM_2022,6.2.2.4,Clarithromycin,Tablet 250 mg,molecule not in our 58 salts: clarithromycin
+NLEM_2022,6.2.2.4,Clarithromycin,Tablet 500 mg,molecule not in our 58 salts: clarithromycin
+NLEM_2022,6.2.2.5,Clindamycin,Capsule 150 mg,molecule not in our 58 salts: clindamycin
+NLEM_2022,6.2.2.5,Clindamycin,Capsule 300 mg,molecule not in our 58 salts: clindamycin
+NLEM_2022,6.2.2.5,Clindamycin,Injection 150 mg /mL,molecule not in our 58 salts: clindamycin
+NLEM_2022,6.2.2.7,Doxycycline,Dry Syrup 50 mg/5 mL (p),no product in our list with key doxycycline_hyclate:10:mg/ml|suspension|IR
+NLEM_2022,6.2.2.7,Doxycycline,Power for Injection 100 mg,molecule not in our 58 salts: doxycycline power for
+NLEM_2022,6.2.2.8,Gentamicin,Injection 10 mg/mL,molecule not in our 58 salts: gentamicin
+NLEM_2022,6.2.2.8,Gentamicin,Injection 40 mg/mL,molecule not in our 58 salts: gentamicin
+NLEM_2022,6.2.2.9,Metronidazole,Injection 500 mg/100 mL,molecule not in our 58 salts: metronidazole
+NLEM_2022,6.2.2.9,Metronidazole,Oral liquid 200 mg/5 mL (p),molecule not in our 58 salts: metronidazole
+NLEM_2022,6.2.2.9,Metronidazole,Tablet 200 mg,molecule not in our 58 salts: metronidazole
+NLEM_2022,6.2.2.9,Metronidazole,Tablet 400 mg,molecule not in our 58 salts: metronidazole
+NLEM_2022,6.3.1,Clofazimine,Capsule 100 mg,molecule not in our 58 salts: clofazimine
+NLEM_2022,6.3.1,Clofazimine,Capsule 50 mg,molecule not in our 58 salts: clofazimine
+NLEM_2022,6.3.2,Dapsone,Tablet 100 mg,molecule not in our 58 salts: dapsone
+NLEM_2022,6.3.2,Dapsone,Tablet 50 mg,molecule not in our 58 salts: dapsone
+NLEM_2022,6.3.3,Rifampicin,Capsule 150 mg,molecule not in our 58 salts: rifampicin
+NLEM_2022,6.3.3,Rifampicin,Capsule 300 mg,molecule not in our 58 salts: rifampicin
+NLEM_2022,6.4.1,Amikacin,Injection 100 mg/mL,molecule not in our 58 salts: amikacin
+NLEM_2022,6.4.1,Amikacin,Injection 250 mg/mL,molecule not in our 58 salts: amikacin
+NLEM_2022,6.4.1,Amikacin,Injection 500 mg/mL,molecule not in our 58 salts: amikacin
+NLEM_2022,6.4.11,Linezolid,Tablet 300 mg,molecule not in our 58 salts: linezolid
+NLEM_2022,6.4.11,Linezolid,Tablet 600 mg,molecule not in our 58 salts: linezolid
+NLEM_2022,6.4.12,Moxifloxacin,Tablet 400 mg,molecule not in our 58 salts: moxifloxacin
+NLEM_2022,6.4.14,Pyrazinamide,Oral liquid 250 mg/5 mL (p),molecule not in our 58 salts: pyrazinamide
+NLEM_2022,6.4.14,Pyrazinamide,Tablet 1000 mg,molecule not in our 58 salts: pyrazinamide
+NLEM_2022,6.4.14,Pyrazinamide,Tablet 1500 mg,molecule not in our 58 salts: pyrazinamide
+NLEM_2022,6.4.14,Pyrazinamide,Tablet 500 mg,molecule not in our 58 salts: pyrazinamide
+NLEM_2022,6.4.14,Pyrazinamide,Tablet 750 mg,molecule not in our 58 salts: pyrazinamide
+NLEM_2022,6.4.15,Rifampicin,Capsule 150 mg,molecule not in our 58 salts: rifampicin
+NLEM_2022,6.4.15,Rifampicin,Capsule 300 mg,molecule not in our 58 salts: rifampicin
+NLEM_2022,6.4.15,Rifampicin,Capsule 450 mg,molecule not in our 58 salts: rifampicin
+NLEM_2022,6.4.15,Rifampicin,Capsule 600 mg,molecule not in our 58 salts: rifampicin
+NLEM_2022,6.4.15,Rifampicin,Oral liquid 100 mg/ 5 mL (p),molecule not in our 58 salts: rifampicin
+NLEM_2022,6.4.16,Streptomycin,Powder for Injection 1000 mg,molecule not in our 58 salts: streptomycin
+NLEM_2022,6.4.16,Streptomycin,Powder for Injection 750 mg,molecule not in our 58 salts: streptomycin
+NLEM_2022,6.4.2,Bedaquiline,Tablet 100 mg,molecule not in our 58 salts: bedaquiline
+NLEM_2022,6.4.3,Clarithromycin,Tablet 250 mg,molecule not in our 58 salts: clarithromycin
+NLEM_2022,6.4.3,Clarithromycin,Tablet 500 mg,molecule not in our 58 salts: clarithromycin
+NLEM_2022,6.4.3,Clarithromycin,Tablet 750 mg,molecule not in our 58 salts: clarithromycin
+NLEM_2022,6.4.4,Clofazimine,Capsule 100 mg,molecule not in our 58 salts: clofazimine
+NLEM_2022,6.4.4,Clofazimine,Capsule 50 mg,molecule not in our 58 salts: clofazimine
+NLEM_2022,6.4.5,Cycloserine,Capsule 125 mg,molecule not in our 58 salts: cycloserine
+NLEM_2022,6.4.5,Cycloserine,Capsule 250 mg,molecule not in our 58 salts: cycloserine
+NLEM_2022,6.4.6,Delamanid,Tablet 50 mg,molecule not in our 58 salts: delamanid
+NLEM_2022,6.4.7,Ethambutol,Tablet 200 mg,molecule not in our 58 salts: ethambutol
+NLEM_2022,6.4.7,Ethambutol,Tablet 400 mg,molecule not in our 58 salts: ethambutol
+NLEM_2022,6.4.7,Ethambutol,Tablet 600 mg,molecule not in our 58 salts: ethambutol
+NLEM_2022,6.4.7,Ethambutol,Tablet 800 mg,molecule not in our 58 salts: ethambutol
+NLEM_2022,6.4.8,Ethionamide,Tablet 125 mg,molecule not in our 58 salts: ethionamide
+NLEM_2022,6.4.8,Ethionamide,Tablet 250 mg,molecule not in our 58 salts: ethionamide
+NLEM_2022,6.4.9,Isoniazid,Liquid 50 mg/5 mL (p),molecule not in our 58 salts: isoniazid
+NLEM_2022,6.4.9,Isoniazid,Oral,parse_status=missing_strength
+NLEM_2022,6.4.9,Isoniazid,Tablet 100 mg,molecule not in our 58 salts: isoniazid
+NLEM_2022,6.4.9,Isoniazid,Tablet 300 mg,molecule not in our 58 salts: isoniazid
+NLEM_2022,6.5.1,Amphotericin B,(conventional) - Injection 50,molecule not in our 58 salts: amphotericin b conventional
+NLEM_2022,6.5.1,Amphotericin B,Injection 50 mg/vial,molecule not in our 58 salts: amphotericin b
+NLEM_2022,6.5.1,Amphotericin B,Injection 50 mg/vial,molecule not in our 58 salts: amphotericin b
+NLEM_2022,6.5.2,Clotrimazole,Pessary 100 mg,parse_status=no_form
+NLEM_2022,6.5.4,Griseofulvin,Tablet 125 mg,molecule not in our 58 salts: griseofulvin
+NLEM_2022,6.5.4,Griseofulvin,Tablet 250 mg,molecule not in our 58 salts: griseofulvin
+NLEM_2022,6.5.4,Griseofulvin,Tablet 375 mg,molecule not in our 58 salts: griseofulvin
+NLEM_2022,6.5.5,Itraconazole,Capsule 100 mg,molecule not in our 58 salts: itraconazole
+NLEM_2022,6.5.5,Itraconazole,Capsule 200 mg,molecule not in our 58 salts: itraconazole
+NLEM_2022,6.5.5,Itraconazole,Oral liquid 10 mg/mL,molecule not in our 58 salts: itraconazole
+NLEM_2022,6.5.6,Mupirocin,Ointment 2%,molecule not in our 58 salts: mupirocin
+NLEM_2022,6.5.7,Nystatin,Liquid 1 Lac IU/mL (p),molecule not in our 58 salts: nystatin
+NLEM_2022,6.5.7,Nystatin,Pessary 1 Lac IU Oral,parse_status=missing_strength
+NLEM_2022,6.5.8,Terbinafine,Cream 1%,molecule not in our 58 salts: terbinafine
+NLEM_2022,6.6.1.1,Acyclovir,Oral liquid 400 mg/5 mL (p),molecule not in our 58 salts: acyclovir
+NLEM_2022,6.6.1.1,Acyclovir,Powder for Injection 250 mg,molecule not in our 58 salts: acyclovir
+NLEM_2022,6.6.1.1,Acyclovir,Powder for Injection 500 mg,molecule not in our 58 salts: acyclovir
+NLEM_2022,6.6.1.1,Acyclovir,Tablet 200 mg,molecule not in our 58 salts: acyclovir
+NLEM_2022,6.6.1.1,Acyclovir,Tablet 400 mg,molecule not in our 58 salts: acyclovir
+NLEM_2022,6.6.1.1,Acyclovir,Tablet 800 mg,molecule not in our 58 salts: acyclovir
+NLEM_2022,6.6.2.1,Valganciclovir,Powder for oral solution 50,molecule not in our 58 salts: valganciclovir
+NLEM_2022,6.6.2.1,Valganciclovir,Tablet 450 mg,molecule not in our 58 salts: valganciclovir
+NLEM_2022,6.7.1.1,Abacavir,Tablet 300 mg,molecule not in our 58 salts: abacavir
+NLEM_2022,6.7.1.1,Abacavir,Tablet 60 mg (p),molecule not in our 58 salts: abacavir
+NLEM_2022,6.7.1.2,Abacavir (A) + Lamivudine (B),Tablet  60 mg (A) + 30 mg (B) (p),molecule not in our 58 salts: abacavir a
+NLEM_2022,6.7.1.2,Abacavir (A) + Lamivudine (B),Tablet 600 mg (A) + 300 mg (B),molecule not in our 58 salts: abacavir a
+NLEM_2022,6.7.1.3,Lamivudine,Tablet 100 mg,molecule not in our 58 salts: lamivudine
+NLEM_2022,6.7.1.3,Lamivudine,Tablet 150 mg,molecule not in our 58 salts: lamivudine
+NLEM_2022,6.7.1.4,Tenofovir Disproxil Fumarate (TDF),Tablet 300 mg,molecule not in our 58 salts: tenofovir disproxil tdf
+NLEM_2022,6.7.1.8,Zidovudine,Oral liquid 50 mg/5 mL (p),molecule not in our 58 salts: zidovudine
+NLEM_2022,6.7.1.8,Zidovudine,Tablet 300 mg,molecule not in our 58 salts: zidovudine
+NLEM_2022,6.7.2.1,Efavirenz,Tablet 200 mg (p),molecule not in our 58 salts: efavirenz
+NLEM_2022,6.7.2.1,Efavirenz,Tablet 600 mg,molecule not in our 58 salts: efavirenz
+NLEM_2022,6.7.2.2,Nevirapine,Dispersible Tablet 50 mg (p),molecule not in our 58 salts: nevirapine dispersible
+NLEM_2022,6.7.2.2,Nevirapine,Oral liquid 50 mg/ 5 mL (p),molecule not in our 58 salts: nevirapine
+NLEM_2022,6.7.2.2,Nevirapine,Tablet 200 mg,molecule not in our 58 salts: nevirapine
+NLEM_2022,6.7.3.1,Dolutegravir,Tablet 50 mg,molecule not in our 58 salts: dolutegravir
+NLEM_2022,6.7.3.2,Raltegravir,Tablet 400 mg,molecule not in our 58 salts: raltegravir
+NLEM_2022,6.7.4.1,Atazanavir (A) + Ritonavir (B),Tablet 300 mg (A) +  Tablet 100 mg (B),molecule not in our 58 salts: atazanavir a
+NLEM_2022,6.7.4.2,Darunavir,Tablet 600 mg,molecule not in our 58 salts: darunavir
+NLEM_2022,6.7.4.5,Ritonavir,Tablet 100 mg,molecule not in our 58 salts: ritonavir
+NLEM_2022,6.7.5.1,Acyclovir,Injection 250 mg,molecule not in our 58 salts: acyclovir
+NLEM_2022,6.7.5.2,Cefotaxime,Injection 1000 mg,molecule not in our 58 salts: cefotaxime
+NLEM_2022,6.7.5.3,Clindamycin,Tablet 300 mg,molecule not in our 58 salts: clindamycin
+NLEM_2022,6.7.5.4,Clotrimazole,Ointment 1 %,molecule not in our 58 salts: clotrimazole
+NLEM_2022,6.7.5.5,Valganciclovir,Tablet/Capsule 450 mg,molecule not in our 58 salts: valganciclovir
+NLEM_2022,6.8.1,Daclatasvir,Tablet 30 mg,molecule not in our 58 salts: daclatasvir
+NLEM_2022,6.8.1,Daclatasvir,Tablet 60 mg,molecule not in our 58 salts: daclatasvir
+NLEM_2022,6.8.2,Entecavir,Oral liquid 0.05 mg/mL (p),molecule not in our 58 salts: entecavir
+NLEM_2022,6.8.2,Entecavir,Tablet 0.5 mg,molecule not in our 58 salts: entecavir
+NLEM_2022,6.8.2,Entecavir,Tablet 1 mg,molecule not in our 58 salts: entecavir
+NLEM_2022,6.8.3,Ribavirin,Capsule 200 mg,molecule not in our 58 salts: ribavirin
+NLEM_2022,6.8.4,Sofosbuvir,Tablet 400 mg,molecule not in our 58 salts: sofosbuvir
+NLEM_2022,6.8.6,Tenofovir Disproxil Fumarate (TDF),Tablet 300 mg,molecule not in our 58 salts: tenofovir disproxil tdf
+NLEM_2022,6.9.1.1,Metronidazole,Injection 500 mg/100 mL,molecule not in our 58 salts: metronidazole
+NLEM_2022,6.9.1.1,Metronidazole,Oral liquid 200 mg/5 mL (p),molecule not in our 58 salts: metronidazole
+NLEM_2022,6.9.1.1,Metronidazole,Tablet 200 mg,molecule not in our 58 salts: metronidazole
+NLEM_2022,6.9.1.1,Metronidazole,Tablet 400 mg,molecule not in our 58 salts: metronidazole
+NLEM_2022,6.9.2.1,Amphotericin B,(conventional)- Injection 50 mg,molecule not in our 58 salts: amphotericin b conventional
+NLEM_2022,6.9.2.1,Amphotericin B,Injection 50 mg,molecule not in our 58 salts: amphotericin b
+NLEM_2022,6.9.2.1,Amphotericin B,Injection 50 mg,molecule not in our 58 salts: amphotericin b
+NLEM_2022,6.9.2.2,Miltefosine,Capsule 50 mg,molecule not in our 58 salts: miltefosine
+NLEM_2022,6.9.2.3,Paromomycin,Injection 375 mg/mL,molecule not in our 58 salts: paromomycin
+NLEM_2022,6.9.3.1,Clindamycin,Capsule 150 mg,molecule not in our 58 salts: clindamycin
+NLEM_2022,6.9.3.1,Clindamycin,Capsule 300 mg,molecule not in our 58 salts: clindamycin
+NLEM_2022,7.1.1,5-Fluorouracil,Injection 250 mg/ 5 mL,molecule not in our 58 salts: 5-fluorouracil
+NLEM_2022,7.1.10,Capecitabine,Tablet 500 mg,molecule not in our 58 salts: capecitabine
+NLEM_2022,7.1.11,Carboplatin,Injection 10 mg/mL,molecule not in our 58 salts: carboplatin
+NLEM_2022,7.1.12,Chlorambucil,Tablet 2 mg,molecule not in our 58 salts: chlorambucil
+NLEM_2022,7.1.12,Chlorambucil,Tablet 5 mg,molecule not in our 58 salts: chlorambucil
+NLEM_2022,7.1.13,Cisplatin,Injection 1mg/mL,molecule not in our 58 salts: cisplatin
+NLEM_2022,7.1.14,Cyclophosphamide,Powder for Injection 500 mg,molecule not in our 58 salts: cyclophosphamide
+NLEM_2022,7.1.14,Cyclophosphamide,Tablet 50 mg,molecule not in our 58 salts: cyclophosphamide
+NLEM_2022,7.1.15,Cytosine arabinoside,Injection  100 mg/vial,molecule not in our 58 salts: cytosine arabinoside
+NLEM_2022,7.1.15,Cytosine arabinoside,Injection  500 mg/vial,molecule not in our 58 salts: cytosine arabinoside
+NLEM_2022,7.1.15,Cytosine arabinoside,Injection 1000 mg/vial,molecule not in our 58 salts: cytosine arabinoside
+NLEM_2022,7.1.16,Dacarbazine,Powder for Injection 200 mg,molecule not in our 58 salts: dacarbazine
+NLEM_2022,7.1.16,Dacarbazine,Powder for Injection 500 mg,molecule not in our 58 salts: dacarbazine
+NLEM_2022,7.1.17,Daunorubicin,Injection 5 mg/mL,molecule not in our 58 salts: daunorubicin
+NLEM_2022,7.1.18,Docetaxel,Powder for Injection 20 mg,molecule not in our 58 salts: docetaxel
+NLEM_2022,7.1.18,Docetaxel,Powder for Injection 80 mg,molecule not in our 58 salts: docetaxel
+NLEM_2022,7.1.19,Doxorubicin,Injection 2 mg/mL,molecule not in our 58 salts: doxorubicin
+NLEM_2022,7.1.2,6-Mercaptopurine,Tablet 50 mg,molecule not in our 58 salts: 6-mercaptopurine
+NLEM_2022,7.1.20,Etoposide,Capsule  50 mg,molecule not in our 58 salts: etoposide
+NLEM_2022,7.1.20,Etoposide,Injection 20 mg/mL,molecule not in our 58 salts: etoposide
+NLEM_2022,7.1.21,Gefitinib,Tablet 250 mg,molecule not in our 58 salts: gefitinib
+NLEM_2022,7.1.22,Gemcitabine,Powder for Injection 1000 mg,molecule not in our 58 salts: gemcitabine
+NLEM_2022,7.1.22,Gemcitabine,Powder for Injection 200 mg,molecule not in our 58 salts: gemcitabine
+NLEM_2022,7.1.23,Hydroxyurea,Capsule 500 mg,molecule not in our 58 salts: hydroxyurea
+NLEM_2022,7.1.24,Ifosfamide,Powder for Injection 1000 mg,molecule not in our 58 salts: ifosfamide
+NLEM_2022,7.1.24,Ifosfamide,Powder for Injection 2000 mg,molecule not in our 58 salts: ifosfamide
+NLEM_2022,7.1.25,Imatinib,Tablet 100 mg,molecule not in our 58 salts: imatinib
+NLEM_2022,7.1.25,Imatinib,Tablet 400 mg,molecule not in our 58 salts: imatinib
+NLEM_2022,7.1.26,Irinotecan HCl trihydrate,Solution for injection 20 mg/ mL,molecule not in our 58 salts: irinotecan
+NLEM_2022,7.1.27,L-Asparaginase,Powder for Injection 5000 KU  Powder for Injection 10000 KU,molecule not in our 58 salts: l-asparaginase
+NLEM_2022,7.1.28,Lenalidomide,Capsule 25 mg,molecule not in our 58 salts: lenalidomide
+NLEM_2022,7.1.28,Lenalidomide,Capsule 5 mg,molecule not in our 58 salts: lenalidomide
+NLEM_2022,7.1.29,Melphalan,Tablet 2 mg,molecule not in our 58 salts: melphalan
+NLEM_2022,7.1.29,Melphalan,Tablet 5 mg,molecule not in our 58 salts: melphalan
+NLEM_2022,7.1.3,Actinomycin D,Powder for Injection 0.5 mg,molecule not in our 58 salts: actinomycin d
+NLEM_2022,7.1.30,Methotrexate,Injection 50 mg/mL,molecule not in our 58 salts: methotrexate
+NLEM_2022,7.1.30,Methotrexate,Tablet 10 mg,molecule not in our 58 salts: methotrexate
+NLEM_2022,7.1.30,Methotrexate,Tablet 2.5 mg,molecule not in our 58 salts: methotrexate
+NLEM_2022,7.1.30,Methotrexate,Tablet 5 mg,molecule not in our 58 salts: methotrexate
+NLEM_2022,7.1.31,Oxaliplatin,Injection 5 mg/mL in 10 mL vial,molecule not in our 58 salts: oxaliplatin
+NLEM_2022,7.1.31,Oxaliplatin,Injection 5 mg/mL in 20 mL vial,molecule not in our 58 salts: oxaliplatin
+NLEM_2022,7.1.32,Paclitaxel,Injection 100 mg/16.7 mL,molecule not in our 58 salts: paclitaxel
+NLEM_2022,7.1.32,Paclitaxel,Injection 30 mg/5 mL,molecule not in our 58 salts: paclitaxel
+NLEM_2022,7.1.33,Rituximab,Injection 10 mg/mL,molecule not in our 58 salts: rituximab
+NLEM_2022,7.1.34,Temozolomide,Capsule 100 mg,molecule not in our 58 salts: temozolomide
+NLEM_2022,7.1.34,Temozolomide,Capsule 20 mg,molecule not in our 58 salts: temozolomide
+NLEM_2022,7.1.34,Temozolomide,Capsule 250 mg,molecule not in our 58 salts: temozolomide
+NLEM_2022,7.1.35,Thalidomide,Capsule 100 mg,molecule not in our 58 salts: thalidomide
+NLEM_2022,7.1.35,Thalidomide,Capsule 50 mg,molecule not in our 58 salts: thalidomide
+NLEM_2022,7.1.36,Trastuzumab,Injection 440 mg/50 mL,molecule not in our 58 salts: trastuzumab
+NLEM_2022,7.1.37,Vinblastine,Injection 1 mg/mL,molecule not in our 58 salts: vinblastine
+NLEM_2022,7.1.38,Vincristine,Injection 1 mg/mL,molecule not in our 58 salts: vincristine
+NLEM_2022,7.1.4,All-trans retinoic acid,Capsule 10 mg,molecule not in our 58 salts: all-trans retinoic acid
+NLEM_2022,7.1.5,Arsenic trioxide,Injection 1mg/ mL,molecule not in our 58 salts: arsenic trioxide
+NLEM_2022,7.1.6,Bendamustine hydrochloride,Injection 100 mg/vial,molecule not in our 58 salts: bendamustine
+NLEM_2022,7.1.6,Bendamustine hydrochloride,Injection 25 mg/ vial,molecule not in our 58 salts: bendamustine
+NLEM_2022,7.1.7,Bleomycin,Powder for Injection 15 units,molecule not in our 58 salts: bleomycin
+NLEM_2022,7.1.8,Bortezomib,Powder for Injection 2 mg,molecule not in our 58 salts: bortezomib
+NLEM_2022,7.1.9,Calcium folinate,Injection 3 mg/mL,molecule not in our 58 salts: folinate
+NLEM_2022,7.1.9,Calcium folinate,Tablet 15 mg,molecule not in our 58 salts: folinate
+NLEM_2022,7.2.1,Bicalutamide,Tablet 50 mg,molecule not in our 58 salts: bicalutamide
+NLEM_2022,7.2.2,Letrozole,Tablet 2.5 mg,molecule not in our 58 salts: letrozole
+NLEM_2022,7.2.3,Leuprolide acetate,Powder for injection 11.25 mg,molecule not in our 58 salts: leuprolide
+NLEM_2022,7.2.3,Leuprolide acetate,Powder for injection 22.5 mg,molecule not in our 58 salts: leuprolide
+NLEM_2022,7.2.3,Leuprolide acetate,Powder for injection 3.75 mg,molecule not in our 58 salts: leuprolide
+NLEM_2022,7.2.4,Prednisolone,Injection 20 mg/2 mL,molecule not in our 58 salts: prednisolone
+NLEM_2022,7.2.4,Prednisolone,Oral liquid 15 mg/5 mL (p),molecule not in our 58 salts: prednisolone
+NLEM_2022,7.2.4,Prednisolone,Oral liquid 5 mg/5 mL (p),molecule not in our 58 salts: prednisolone
+NLEM_2022,7.2.4,Prednisolone,Tablet 10 mg,molecule not in our 58 salts: prednisolone
+NLEM_2022,7.2.4,Prednisolone,Tablet 20 mg,molecule not in our 58 salts: prednisolone
+NLEM_2022,7.2.4,Prednisolone,Tablet 40 mg,molecule not in our 58 salts: prednisolone
+NLEM_2022,7.2.5,Tamoxifen,Tablet 10 mg,molecule not in our 58 salts: tamoxifen
+NLEM_2022,7.2.5,Tamoxifen,Tablet 20 mg,molecule not in our 58 salts: tamoxifen
+NLEM_2022,7.3.1,Azathioprine,Tablet 50 mg,molecule not in our 58 salts: azathioprine
+NLEM_2022,7.3.2,Cyclosporine,Injection 50 mg/mL,no product in our list with key cyclosporine:50:mg/ml|injection|IR
+NLEM_2022,7.3.3,Mycophenolate mofetil,Tablet 250 mg,molecule not in our 58 salts: mycophenolate mofetil
+NLEM_2022,7.3.3,Mycophenolate mofetil,Tablet 500 mg,molecule not in our 58 salts: mycophenolate mofetil
+NLEM_2022,7.4.1,Allopurinol,Tablet 100 mg,molecule not in our 58 salts: allopurinol
+NLEM_2022,7.4.11,Mesna,Injection 100 mg/mL,molecule not in our 58 salts: mesna
+NLEM_2022,7.4.12,Midazolam,Injection 1 mg/mL,molecule not in our 58 salts: midazolam
+NLEM_2022,7.4.13,Morphine,Modified Release Tablet 30 mg,molecule not in our 58 salts: morphine
+NLEM_2022,7.4.13,Morphine,Tablet 10 mg,molecule not in our 58 salts: morphine
+NLEM_2022,7.4.14,Ondansetron,Injection 2 mg/mL,molecule not in our 58 salts: ondansetron
+NLEM_2022,7.4.14,Ondansetron,Oral liquid 2 mg/5 mL (p),molecule not in our 58 salts: ondansetron
+NLEM_2022,7.4.14,Ondansetron,Tablet 4 mg,molecule not in our 58 salts: ondansetron
+NLEM_2022,7.4.14,Ondansetron,Tablet 8 mg,molecule not in our 58 salts: ondansetron
+NLEM_2022,7.4.15,Tramadol,Capsule 100 mg,molecule not in our 58 salts: tramadol
+NLEM_2022,7.4.15,Tramadol,Capsule 50 mg,molecule not in our 58 salts: tramadol
+NLEM_2022,7.4.15,Tramadol,Injection 50 mg/mL,molecule not in our 58 salts: tramadol
+NLEM_2022,7.4.16,Zoledronic acid,Powder for Injection 4 mg,molecule not in our 58 salts: zoledronic acid
+NLEM_2022,7.4.2,Amitriptyline,Tablet 10 mg,molecule not in our 58 salts: amitriptyline
+NLEM_2022,7.4.2,Amitriptyline,Tablet 25 mg,molecule not in our 58 salts: amitriptyline
+NLEM_2022,7.4.3,Dexamethasone,Injection 4 mg/mL,molecule not in our 58 salts: dexamethasone
+NLEM_2022,7.4.3,Dexamethasone,Tablet 0.5 mg,molecule not in our 58 salts: dexamethasone
+NLEM_2022,7.4.3,Dexamethasone,Tablet 4 mg,molecule not in our 58 salts: dexamethasone
+NLEM_2022,7.4.4,Diazepam,Injection 5 mg/mL,molecule not in our 58 salts: diazepam
+NLEM_2022,7.4.4,Diazepam,Tablet 2 mg,molecule not in our 58 salts: diazepam
+NLEM_2022,7.4.4,Diazepam,Tablet 5 mg,molecule not in our 58 salts: diazepam
+NLEM_2022,7.4.5,Filgrastim,Injection 300 mcg,molecule not in our 58 salts: filgrastim
+NLEM_2022,7.4.6,Fluoxetine,Capsule 20 mg,molecule not in our 58 salts: fluoxetine
+NLEM_2022,7.4.7,Haloperidol,Injection 5 mg/mL,molecule not in our 58 salts: haloperidol
+NLEM_2022,7.4.7,Haloperidol,Tablet 1.5 mg,molecule not in our 58 salts: haloperidol
+NLEM_2022,7.4.7,Haloperidol,Tablet 5 mg,molecule not in our 58 salts: haloperidol
+NLEM_2022,7.4.8,Lactulose,Oral liquid 10 g/15 mL,molecule not in our 58 salts: lactulose
+NLEM_2022,7.4.9,Loperamide,Tablet 2 mg,molecule not in our 58 salts: loperamide
+NLEM_2022,8.1.1,Erythropoietin,Injection 10000 IU/mL,molecule not in our 58 salts: erythropoietin
+NLEM_2022,8.1.1,Erythropoietin,Injection 2000 IU/mL,molecule not in our 58 salts: erythropoietin
+NLEM_2022,8.1.3,Ferrous Salt (A)+ Folic acid (B),(A) + 100 mcg/mL (B) (p),parse_status=missing_strength
+NLEM_2022,8.1.3,Ferrous Salt (A)+ Folic acid (B),(A) + 500 mcg (B),parse_status=bad_name
+NLEM_2022,8.1.3,Ferrous Salt (A)+ Folic acid (B),+ 400 mcg (B),parse_status=bad_name
+NLEM_2022,8.1.3,Ferrous Salt (A)+ Folic acid (B),Oral liquid 20 mg elemental iron,molecule not in our 58 salts: ferrous salt a
+NLEM_2022,8.1.3,Ferrous Salt (A)+ Folic acid (B),Tablet 100 mg elemental iron,molecule not in our 58 salts: ferrous salt a
+NLEM_2022,8.1.3,Ferrous Salt (A)+ Folic acid (B),Tablet 45 mg elemental iron (A),molecule not in our 58 salts: ferrous salt a
+NLEM_2022,8.1.4,Folic Acid,Tablet 1 mg,no product in our list with key folic_acid:1:mg|tablet|IR
+NLEM_2022,8.1.5,Hydroxocobalamin,Injection 1 mg/mL,molecule not in our 58 salts: hydroxocobalamin
+NLEM_2022,8.1.6,Hydroxyurea,Capsule 500 mg,molecule not in our 58 salts: hydroxyurea
+NLEM_2022,8.1.7,Iron sucrose,Injection 20 mg/mL,molecule not in our 58 salts: iron sucrose
+NLEM_2022,8.2.1,Enoxaparin,Injection 40 mg/ 0.4 mL,molecule not in our 58 salts: enoxaparin
+NLEM_2022,8.2.1,Enoxaparin,Injection 60 mg/ 0.6 mL,molecule not in our 58 salts: enoxaparin
+NLEM_2022,8.2.2,Heparin,Injection 1000 IU/mL,molecule not in our 58 salts: heparin
+NLEM_2022,8.2.2,Heparin,Injection 5000 IU/mL,molecule not in our 58 salts: heparin
+NLEM_2022,8.2.3,Phytomenadione (Vitamin K1),Injection 10 mg/mL,molecule not in our 58 salts: phytomenadione vitamin k1
+NLEM_2022,8.2.3,Phytomenadione (Vitamin K1),Tablet 10 mg,molecule not in our 58 salts: phytomenadione vitamin k1
+NLEM_2022,8.2.4,Protamine Sulphate,Injection 10 mg/mL,molecule not in our 58 salts: protamine
+NLEM_2022,8.2.5,Tranexamic acid,Injection 100 mg/mL,molecule not in our 58 salts: tranexamic acid
+NLEM_2022,8.2.5,Tranexamic acid,Tablet 500 mg,molecule not in our 58 salts: tranexamic acid
+NLEM_2022,9.1.1,Fresh frozen plasma,As licensed,parse_status=missing_strength
+NLEM_2022,9.1.2,Platelet rich plasma/ Platelet concentrates,As licensed,parse_status=missing_strength
+NLEM_2022,9.1.3,Red blood cells/  Packed RBCs,As licensed,parse_status=missing_strength
+NLEM_2022,9.1.4,Whole blood,As licensed,parse_status=missing_strength
+NLEM_2022,9.2.1,Dextran-40,Injection 10 %,molecule not in our 58 salts: dextran-40
+NLEM_2022,9.3.1,Coagulation factor IX,Powder for Injection 600 IU,molecule not in our 58 salts: coagulation factor ix
+NLEM_2022,9.3.2,Coagulation factor VIII,Powder for Injection 250 IU Powder for Injection 500 IU,molecule not in our 58 salts: coagulation factor viii
+NLEM_2022,9.3.3,Cryoprecipitate,As licensed,parse_status=missing_strength
