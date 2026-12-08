@@ -8,6 +8,7 @@
     "build": "tsc -b && vite build",
     "preview": "vite preview",
     "test": "vitest run",
+    "test:perf": "vitest run --mode perf src/core/nameMatcher.test.ts",
     "test:watch": "vitest",
     "lint": "oxlint",
     "data:build": "python scripts/data/build_all.py",
