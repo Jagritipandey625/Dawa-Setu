@@ -12,3 +12,4 @@ export { scoreStock, badgeKind, makeOutlookOf, parseEvidenceLine, rowEvidence, s
 export type { Evidence, EvidenceLine, BadgeKind } from './stockScore'
 export { normalize, buildNameIndex, matchLine, search, weightedLevenshtein, MATCH_THRESHOLD } from './nameMatcher'
 export type { NameIndex, MatchCandidate } from './nameMatcher'
+export { mergeStock, comparePrimary, primaryRow, PRECEDENCE } from './stockMerge'
