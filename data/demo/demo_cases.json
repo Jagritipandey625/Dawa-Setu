@@ -1,0 +1,82 @@
+{
+ "facility": "govt_osm_way_212503396",
+ "facilityName": "Balrampur Hospital, Lucknow (District Hospital)",
+ "campusKendra": "ja_PMBJK03980",
+ "nearbyKendra": "ja_PMBJK05300",
+ "sheetOutlets": {
+  "ja": "ja_PMBJK03980",
+  "ddc": "govt_osm_way_212503396",
+  "private": "pvt_osm_node_13426592963"
+ },
+ "lines": [
+  {
+   "key": "metformin_hcl:500:mg|tablet|SR",
+   "brand": "Glycomet 500 SR Tablet",
+   "brandProductId": "p_15042",
+   "jaProductId": "p_0081",
+   "listedAt": [],
+   "dns": false,
+   "story": "SR != IR catch: only SR alternatives; NLEM lists metformin 500 IR, not SR -> not on the free list"
+  },
+  {
+   "key": "amlodipine_besilate:5:mg|tablet|IR",
+   "brand": "Amlopres 5 Tablet",
+   "brandProductId": "p_1721",
+   "jaProductId": "p_0057",
+   "listedAt": [
+    "CHC",
+    "DH",
+    "MC",
+    "PHC"
+   ],
+   "dns": false,
+   "story": "listed free (NLEM P) -> counter slip; counter 'Available'"
+  },
+  {
+   "key": "telmisartan:40:mg|tablet|IR",
+   "brand": "Telma 40 Tablet",
+   "brandProductId": "p_32626",
+   "jaProductId": "p_0074",
+   "listedAt": [
+    "CHC",
+    "DH",
+    "MC",
+    "PHC"
+   ],
+   "dns": false,
+   "story": "listed free but counter 'Reported out' -> Not given -> campus Kendra; radar hotspot"
+  },
+  {
+   "key": "atorvastatin_calcium:10:mg|tablet|IR",
+   "brand": "Lipvas 10 Tablet",
+   "brandProductId": "p_19307",
+   "jaProductId": "p_0059",
+   "listedAt": [
+    "CHC",
+    "DH",
+    "MC",
+    "PHC"
+   ],
+   "dns": false,
+   "story": "listed free, counter mixed reports; campus Kendra out -> nearby Kendra 'Possibly available'; a counter tap on phone B turns it into 'Available'"
+  },
+  {
+   "key": "levothyroxine_sodium:50:mcg|tablet|IR",
+   "brand": "Thyronorm 50mcg Tablet",
+   "brandProductId": "p_33839",
+   "jaProductId": "p_0142",
+   "listedAt": [],
+   "dns": true,
+   "story": "do-not-substitute -> hard stop, no alternatives"
+  },
+  {
+   "key": "pantoprazole_sodium:40:mg|tablet|DR",
+   "brand": null,
+   "brandProductId": null,
+   "jaProductId": "p_0044",
+   "listedAt": [],
+   "dns": false,
+   "story": "optional 6th line: tablet not on NLEM (only the injection is) -> straight to Jan Aushadhi"
+  }
+ ]
+}
