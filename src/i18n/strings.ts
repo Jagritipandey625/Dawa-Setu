@@ -72,6 +72,7 @@ const en = {
   'action.gotIt': 'Got it',
   'action.notGiven': 'Not given',
   'action.undo': 'Undo',
+  'action.newPrescription': 'New prescription',
 
   // Relative time — every stock claim is shown with its age (CLAUDE.md §2)
   'time.justNow': 'just now',
@@ -148,6 +149,7 @@ const hi: Record<StringKey, string> = {
   'action.gotIt': 'मिल गई',
   'action.notGiven': 'नहीं मिली',
   'action.undo': 'वापस',
+  'action.newPrescription': 'नई पर्ची',
 
   // Relative time
   'time.justNow': 'अभी',
