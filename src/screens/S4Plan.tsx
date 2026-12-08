@@ -15,6 +15,7 @@ import {
   TierHeader,
   useT,
 } from '../ui'
+import { RefreshStock } from './RefreshStock'
 
 /** Distance text, with "about" whenever the outlet's location is only known roughly. */
 export function DistanceText({ ranked }: { ranked: RankedOutlet }) {
@@ -160,6 +161,8 @@ export default function S4Plan() {
             </li>
           ))}
         </ul>
+
+        <RefreshStock />
 
         <div className="mt-auto flex flex-col gap-2">
           <BigButton icon="counter" onClick={() => setStep('slip')}>
