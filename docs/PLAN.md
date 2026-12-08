@@ -176,7 +176,7 @@ sheet edit on B changes the badge on A after "Refresh stock"; a "Not given" on A
 | ID | Screen | Content | Must-haves |
 |---|---|---|---|
 | S1 | **Home** | App name + tagline; "Take a photo of the prescription" (primary), "Type the medicine name" (secondary), "Check a medicine strip" (tertiary); **"Which hospital are you at?"** facility picker (nearest govt facilities if location allowed, else searchable list); language toggle | Demo-data ribbon; works offline |
-| S2 | **Photo / OCR** | Camera or gallery input → compress to ≤1600 px JPEG → `/api/ocr` → "Reading the prescription…" | 4 s timeout → S3 type-ahead with "Couldn't read the photo — type the name" |
+| S2 | **Photo / OCR** | Camera or gallery input → compress to ≤1600 px JPEG → `/api/ocr` → "Reading the prescription…" | 8 s timeout (D10) → S3 type-ahead with "Couldn't read the photo — type the name" |
 | S3 | **Confirm medicines** | One card per line: OCR text as read + **top-3 candidate chips** (none pre-selected) + "None of these → type the name"; add/remove line | **Human gate 1**; score <0.45 → no chips; Tier-0 (name-only) items marked "Composition not known — show this to the pharmacist" |
 | S4 | **Medicine plan** | Per medicine card: `CompositionLine`; ① govt badge ("Listed as free · CHC level" + source chip) **plus the facility counter's stock badge**; ② JA price/unit + saving + nearest Kendra badge; ③ private = legal max price; hard-stop banner when DNS | Fixed tier order; no ✅ on alternatives; `SourceChip` on every number |
 | S5 | **Counter slip** | Big-type list "Ask for these medicines at the counter": generic, strength, form, release (brand in small text). Each row: **Got it** / **Not given**, one tap, undo toast | Text ≥20 px; works offline; every tap records a signal |
@@ -293,9 +293,9 @@ timestamps at load (`lastUpdatedAt = loadTime − ageHours`) so the demo looks r
 
 | File | Shape |
 |---|---|
-| `meta.json` | `{ builtAt, schemaVersion, files: [{ name, kind: 'real'|'derived'|'demo', sources: [{id, name, url, date}] }], counts, nsqMonths }` |
-| `products.min.json` | `{ id, n, a, t ('ja'|'brand'), k (key|null), c ([saltId,strength,unit]…), f, r, mrp, ppu, ps (price source id), pd (price date), dns }[]` |
-| `compositions.min.json` | `key → { ids, ja (JA product id|null), cheapestPpu }` |
+| `meta.json` | `{ schemaVersion, version (content hash), dataAsOf, files: [{ name, kind: 'real'|'derived'|'demo', bytes, gzipBytes, sha256, sources: [{id, name, url, date}] }], counts, nsqMonths }` — no build timestamp, so re-runs are byte-identical |
+| `products.min.json` | `{ kind: 'derived', salts: { saltId → name }, keys: string[], products: { id, n, a? (only aliases the matcher can't derive), t ('ja'|'brand'), k (index into keys | null), mrp, ppu, ps (price source id), pd (price date), dns? (1), c/f/r only when k is null }[] }`. Keyed rows read components/form/release back from the key (the builder checks they match), keeping the file < 5 MB |
+| `compositions.min.json` | `{ kind: 'derived', compositions: key → { ids (cheapest first), ja (JA product id|null), cheapestPpu, nlem (0|1) } }` |
 | `free_lists.json` | §5.2 |
 | `nppa.json` | `key → { ceilingPpu, date, sourceRef }` |
 | `outlets.json` | govt + ja + private with `kind` |
@@ -417,8 +417,9 @@ buildMedicinePlan(line, ctx) -> PlanLine {
 - `aggregate(seed, local, remote, now, days=7)` → `[{facilityId, key, notGiven, got, last}]` for the radar.
 
 ### 6.9 Confidence engine — `stockScore.ts` (pure, injected `now`)
-Input: all stock evidence for one `(outlet, key)` in the last 72 h — the outlet-sheet row, counter taps, patient
-signals (local + remote). Each piece gets a weight `w = base(source) × 0.5^(ageHours / halfLife)`:
+Input: all stock evidence for one `(outlet, key)` in the last 72 h — the newest outlet-sheet row, the newest counter
+tap (a newer one replaces the older: it is the outlet's current state, DECISIONS D9), and every patient signal
+(local + remote). Each piece gets a weight `w = base(source) × 0.5^(ageHours / halfLife)`:
 
 | Source | base | halfLife |
 |---|---|---|
@@ -427,7 +428,7 @@ signals (local + remote). Each piece gets a weight `w = base(source) × 0.5^(age
 | `patient_report` / patient signal | 0.5 | 12 h |
 
 `in_stock` adds `+w`, `out_of_stock` adds `−w`. Output `StockOutlook`:
-- `evidence = Σw`; `evidence < 0.5` → `outlook: 'unknown'`.
+- `evidence = Σw`; `evidence < 0.1` → `outlook: 'unknown'` (was 0.5; changed so one patient tap can count, T27 — DECISIONS D8).
 - else `net = Σ signed w`; `net > 0.3·evidence` → `recently_in`; `net < −0.3·evidence` → `recently_out`; else `mixed`.
 - `newest` = the most recent piece (source + ts) → `confidenceOf(newest)` gives VERIFIED/ESTIMATED/UNKNOWN.
 - `strength` = 1–5 (evidence bucketed) — shown only inside the "How do we know?" sheet, never as a probability.
@@ -560,8 +561,8 @@ export interface StripCheckResult { result: 'flagged' | 'no_match' | 'need_more'
   judge quality or authenticity."*
 - `temperature: 0`, `responseMimeType: application/json`. Model from env `GEMINI_MODEL` (a current Flash model),
   key from env `GEMINI_API_KEY` (Pages secret).
-- Server: 3.5 s upstream timeout; reject images > 2 MB; no logging of image bodies.
-- Client: 4 s timeout → on fail, go to manual entry / type-ahead. The app is fully usable without the proxy.
+- Server: 7.5 s upstream budget with one retry on 429/500/503 (DECISIONS D10); reject images > 2 MB; no logging of image bodies.
+- Client: 8 s timeout → on fail, go to manual entry / type-ahead. The app is fully usable without the proxy.
 - **Never** send real patient prescriptions; use the synthetic demo slips and mock strips (§12.2).
 
 ### 7.4 Offline / PWA
