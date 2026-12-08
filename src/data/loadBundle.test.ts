@@ -49,6 +49,15 @@ function fixture(): BundleFiles {
       ],
     },
     radar: { kind: 'demo', signals: [{ facilityId: 'govt_a', key: K_AMLO, status: 'not_given', ageHours: 24, source: 'patient_tap' }] },
+    nsq: {
+      schemaVersion: 1,
+      kind: 'real',
+      months: ['2026-10'],
+      source: { id: 'cdsco_nsq', name: 'CDSCO', url: null, date: '2026-12-09' },
+      rows: [{ product: 'Paracetamol Tablets IP 500 mg', batchNo: 'KFP25B114', manufacturer: 'Kesarbagh Formulations Pvt. Ltd.',
+        mfgDate: '02/2026', expDate: '01/2028', reason: 'Dissolution', lab: null, category: 'NSQ', alertMonth: '2026-10',
+        sourceUrl: 'demo', demo: true }],
+    },
   }
 }
 
@@ -107,6 +116,13 @@ describe('parseBundle (#8)', () => {
     const [s] = parseBundle(fixture(), NOW).radarSeed
     expect(s).toEqual({ facilityId: 'govt_a', key: K_AMLO, status: 'not_given', ts: '2026-12-08T07:30:00.000Z', source: 'patient_tap' })
     expect(Object.keys(s!).sort()).toEqual(['facilityId', 'key', 'source', 'status', 'ts'])
+  })
+
+  it('exposes the NSQ lists for the strip check (#42/#43)', () => {
+    const { nsq } = parseBundle(fixture(), NOW)
+    expect(nsq.months).toEqual(['2026-10'])
+    expect(nsq.rows).toHaveLength(1)
+    expect(nsq.rows[0]).toMatchObject({ batchNo: 'KFP25B114', demo: true })
   })
 })
 
@@ -167,6 +183,13 @@ describe('the generated bundle in public/data (#8)', () => {
     for (const k of b.freeLists.keys()) if (k.split('|')[0]!.includes(':')) expect(b.compositions.has(k as CompositionKey), k).toBe(true)
     // DNS products carry the flag
     expect(b.byKey.get(K_LEVO)!.every((p) => p.dns)).toBe(true)
+    // #42: real CDSCO months are listed in meta and in nsq.json; demo rows are fictional-maker rows tagged demo
+    expect(listed.get('nsq.json')).toBe('real')
+    expect(b.nsq.months.length).toBeGreaterThanOrEqual(1)
+    expect(files.meta.nsqMonths).toEqual(b.nsq.months)
+    const demoRows = b.nsq.rows.filter((r) => r.demo)
+    expect(demoRows.map((r) => r.batchNo).sort()).toEqual(['CHL2604A', 'KFP25B114'])
+    expect(b.nsq.rows.filter((r) => !r.demo).every((r) => b.nsq.months.includes(r.alertMonth) && r.batchNo && r.product && r.manufacturer)).toBe(true)
     expect(ms).toBeLessThan(1500)
   })
 })

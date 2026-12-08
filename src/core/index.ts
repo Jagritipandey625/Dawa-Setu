@@ -12,4 +12,8 @@ export { scoreStock, badgeKind, makeOutlookOf, parseEvidenceLine, rowEvidence, s
 export type { Evidence, EvidenceLine, BadgeKind } from './stockScore'
 export { normalize, buildNameIndex, matchLine, search, weightedLevenshtein, MATCH_THRESHOLD } from './nameMatcher'
 export type { NameIndex, MatchCandidate } from './nameMatcher'
+export { replan, remainingLines, MAX_STOPS, PLANNER_CANDIDATES, LEFTOVER_KENDRAS } from './planner'
+export type { Replan, Stop, StopLine, Leftover, LeftoverReason, ReplanOptions } from './planner'
+export { checkStrip, stripMissing, normalizeBatch, productSimilarity, makerSimilarity, makerName, STRIP_MATCH_THRESHOLD } from './stripCheck'
+export type { StripQuery, NsqLists, StripMissing } from './stripCheck'
 export { mergeStock, comparePrimary, primaryRow, PRECEDENCE } from './stockMerge'
