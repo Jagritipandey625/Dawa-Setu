@@ -7,7 +7,7 @@
 //            -> the app goes to type-ahead / manual entry. The app works fully without this endpoint.
 //
 // Rules: the key comes only from env (Cloudflare secret / local .dev.vars) and never reaches the browser; the image
-// is never logged or stored; temperature 0; JSON-only response; upstream timeout 3.5 s by default (GEMINI_TIMEOUT_MS). Only synthetic demo slips
+// is never logged or stored; temperature 0; JSON-only response; 7.5 s upstream budget with one retry on 429/500/503 (GEMINI_TIMEOUT_MS, DECISIONS D10). Only synthetic demo slips
 // and mock strips are ever sent (never a real patient's prescription).
 
 import { sanitizeRxLines, sanitizeStrip, type OcrMode } from '../../src/core/ocrResult'
@@ -16,7 +16,7 @@ export interface OcrEnv {
   GEMINI_API_KEY?: string
   /** A current Gemini Flash model id; default below. */
   GEMINI_MODEL?: string
-  /** Upstream timeout in ms (wrangler.toml [vars]); clamped to 1000-3800, default UPSTREAM_TIMEOUT_MS. */
+  /** Upstream budget in ms (wrangler.toml [vars]); clamped to 1000-7500, default UPSTREAM_TIMEOUT_MS. */
   GEMINI_TIMEOUT_MS?: string
   /** Optional thinking setting: 'minimal' | 'low' | 'medium' | 'high' -> thinkingLevel; digits -> thinkingBudget; unset -> not
    *  sent (default). Only set it for a model that accepts it: the flash-lite model rejected both with 400 (2026-12-09). */
@@ -25,7 +25,12 @@ export interface OcrEnv {
 
 // Measured live 2026-12-09: flash-lite read the demo slip in 1.1-1.8 s; gemini-flash-latest took > 9 s every time.
 export const DEFAULT_MODEL = 'gemini-flash-lite-latest'
-export const UPSTREAM_TIMEOUT_MS = 3500
+/** Total upstream budget, retry included (DECISIONS D10). The client waits 8 s (src/data/ocr.ts). */
+export const UPSTREAM_TIMEOUT_MS = 7500
+/** A retry starts only if at least this much of the budget is left. */
+export const MIN_RETRY_MS = 2500
+/** Google's "overloaded / rate limited" answers: worth exactly one retry. */
+const RETRYABLE = new Set([429, 500, 503])
 /** 2 MB of image = about 2.67 MB of base64 text. */
 export const MAX_IMAGE_BYTES = 2 * 1024 * 1024
 const MAX_BODY_CHARS = Math.ceil((MAX_IMAGE_BYTES * 4) / 3) + 1024
@@ -59,10 +64,10 @@ const json = (body: unknown, status = 200, extra: Record<string, string> = {}) =
   new Response(JSON.stringify(body), { status, headers: { 'content-type': 'application/json; charset=utf-8', 'cache-control': 'no-store', ...extra } })
 const fail = (status: number, error: string, extra: Record<string, string> = {}) => json({ error }, status, extra)
 
-/** Timeout from env, clamped so the client (4 s, src/data/ocr.ts) always outlasts the server. */
+/** Budget from env, clamped so the client (8 s, src/data/ocr.ts) always outlasts the server. */
 export function timeoutFromEnv(env: OcrEnv, fallback: number): number {
   const n = Number(env.GEMINI_TIMEOUT_MS)
-  return Number.isFinite(n) && n > 0 ? Math.min(3800, Math.max(1000, Math.round(n))) : fallback
+  return Number.isFinite(n) && n > 0 ? Math.min(7500, Math.max(1000, Math.round(n))) : fallback
 }
 
 /** Gemini thinking config from env; undefined leaves the model default. */
@@ -98,30 +103,40 @@ export async function handleOcr(request: Request, env: OcrEnv, fetchImpl: typeof
   const url = `https://generativelanguage.googleapis.com/v1beta/models/${encodeURIComponent(model)}:generateContent`
   const limit = timeoutMs ?? timeoutFromEnv(env, UPSTREAM_TIMEOUT_MS)
   const thinking = thinkingFromEnv(env)
-  const controller = new AbortController()
-  const timer = setTimeout(() => controller.abort(), limit)
   const started = Date.now()
-  // Diagnostics only: upstream time and status code. Never the image, the key or the upstream body.
+  let attempts = 0
+  // Diagnostics only: upstream time, attempts and status code. Never the image, the key or the upstream body.
   const diag = (status?: number): Record<string, string> => ({
     'server-timing': `upstream;dur=${Date.now() - started}`,
+    'x-upstream-attempts': String(attempts),
     ...(status ? { 'x-upstream-status': String(status) } : {}),
   })
-  let upstream: Response
-  try {
-    upstream = await fetchImpl(url, {
-      method: 'POST',
-      signal: controller.signal,
-      headers: { 'content-type': 'application/json', 'x-goog-api-key': env.GEMINI_API_KEY },
-      body: JSON.stringify({
-        contents: [{ role: 'user', parts: [{ text: PROMPTS[mode] }, { inline_data: { mime_type: 'image/jpeg', data: raw } }] }],
-        generationConfig: { temperature: 0, responseMimeType: 'application/json', responseSchema: SCHEMAS[mode], ...(thinking ? { thinkingConfig: thinking } : {}) },
-      }),
-    })
-  } catch (e) {
-    const aborted = (e as { name?: string })?.name === 'AbortError'
-    return fail(aborted ? 504 : 502, aborted ? 'timeout' : 'upstream_error', diag())
-  } finally {
-    clearTimeout(timer)
+  const requestBody = JSON.stringify({
+    contents: [{ role: 'user', parts: [{ text: PROMPTS[mode] }, { inline_data: { mime_type: 'image/jpeg', data: raw } }] }],
+    generationConfig: { temperature: 0, responseMimeType: 'application/json', responseSchema: SCHEMAS[mode], ...(thinking ? { thinkingConfig: thinking } : {}) },
+  })
+  let upstream: Response | null = null
+  // One deadline for the whole call; at most one retry, and only when Google says it is overloaded.
+  for (;;) {
+    const left = limit - (Date.now() - started)
+    const controller = new AbortController()
+    const timer = setTimeout(() => controller.abort(), Math.max(0, left))
+    attempts += 1
+    try {
+      upstream = await fetchImpl(url, {
+        method: 'POST',
+        signal: controller.signal,
+        headers: { 'content-type': 'application/json', 'x-goog-api-key': env.GEMINI_API_KEY },
+        body: requestBody,
+      })
+    } catch (e) {
+      const aborted = (e as { name?: string })?.name === 'AbortError'
+      return fail(aborted ? 504 : 502, aborted ? 'timeout' : 'upstream_error', diag())
+    } finally {
+      clearTimeout(timer)
+    }
+    const retry = attempts === 1 && RETRYABLE.has(upstream.status) && limit - (Date.now() - started) >= MIN_RETRY_MS
+    if (!retry) break
   }
   if (!upstream.ok) return fail(502, 'upstream_error', diag(upstream.status)) // status only; the upstream body is not echoed or logged
 

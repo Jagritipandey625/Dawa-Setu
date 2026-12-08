@@ -86,7 +86,7 @@ describe('POST /api/ocr (#23, PLAN §7.3)', () => {
   it('reads timeout and thinking from env, with safe bounds', () => {
     expect(timeoutFromEnv({}, 3500)).toBe(3500)
     expect(timeoutFromEnv({ GEMINI_TIMEOUT_MS: '2500' }, 3500)).toBe(2500)
-    expect(timeoutFromEnv({ GEMINI_TIMEOUT_MS: '60000' }, 3500)).toBe(3800)
+    expect(timeoutFromEnv({ GEMINI_TIMEOUT_MS: '60000' }, 3500)).toBe(7500)
     expect(timeoutFromEnv({ GEMINI_TIMEOUT_MS: 'abc' }, 3500)).toBe(3500)
     expect(thinkingFromEnv({})).toBeUndefined()
     expect(thinkingFromEnv({ GEMINI_THINKING: 'Minimal' })).toEqual({ thinkingLevel: 'minimal' })
@@ -103,5 +103,30 @@ describe('POST /api/ocr (#23, PLAN §7.3)', () => {
     expect(res.headers.get('x-upstream-status')).toBe('400')
     expect(res.headers.get('server-timing')).toMatch(/^upstream;dur=\d+$/)
     expect(await res.text()).not.toContain('secret detail')
+  })
+
+  it('retries once when Google is overloaded, never more, and never on a 400', async () => {
+    const ok = () => new Response(JSON.stringify({ candidates: [{ content: { parts: [{ text: '{"lines":[{"text":"Tab X 5 mg"}]}' }] } }] }))
+    const env = { GEMINI_API_KEY: KEY }
+    const once = vi.fn().mockResolvedValueOnce(new Response('', { status: 503 })).mockResolvedValueOnce(ok())
+    const r1 = await handleOcr(req({ imageBase64: IMG, mode: 'rx' }), env, once)
+    expect(r1.status).toBe(200)
+    expect(once).toHaveBeenCalledTimes(2)
+    expect(r1.headers.get('x-upstream-attempts')).toBe('2')
+
+    const always = vi.fn(async () => new Response('', { status: 429 }))
+    expect((await handleOcr(req({ imageBase64: IMG, mode: 'rx' }), env, always)).status).toBe(502)
+    expect(always).toHaveBeenCalledTimes(2)
+
+    const bad = vi.fn(async () => new Response('', { status: 400 }))
+    expect((await handleOcr(req({ imageBase64: IMG, mode: 'rx' }), env, bad)).status).toBe(502)
+    expect(bad).toHaveBeenCalledTimes(1)
+  })
+
+  it('does not retry when too little of the budget is left', async () => {
+    const slow503 = vi.fn(() => new Promise<Response>((r) => setTimeout(() => r(new Response('', { status: 503 })), 60)))
+    const res = await handleOcr(req({ imageBase64: IMG, mode: 'rx' }), { GEMINI_API_KEY: KEY }, slow503, 1000)
+    expect(res.status).toBe(502)
+    expect(slow503).toHaveBeenCalledTimes(1)
   })
 })
