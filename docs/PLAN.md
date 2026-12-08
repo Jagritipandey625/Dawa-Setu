@@ -293,9 +293,9 @@ timestamps at load (`lastUpdatedAt = loadTime − ageHours`) so the demo looks r
 
 | File | Shape |
 |---|---|
-| `meta.json` | `{ builtAt, schemaVersion, files: [{ name, kind: 'real'|'derived'|'demo', sources: [{id, name, url, date}] }], counts, nsqMonths }` |
-| `products.min.json` | `{ id, n, a, t ('ja'|'brand'), k (key|null), c ([saltId,strength,unit]…), f, r, mrp, ppu, ps (price source id), pd (price date), dns }[]` |
-| `compositions.min.json` | `key → { ids, ja (JA product id|null), cheapestPpu }` |
+| `meta.json` | `{ schemaVersion, version (content hash), dataAsOf, files: [{ name, kind: 'real'|'derived'|'demo', bytes, gzipBytes, sha256, sources: [{id, name, url, date}] }], counts, nsqMonths }` — no build timestamp, so re-runs are byte-identical |
+| `products.min.json` | `{ kind: 'derived', salts: { saltId → name }, keys: string[], products: { id, n, a? (only aliases the matcher can't derive), t ('ja'|'brand'), k (index into keys | null), mrp, ppu, ps (price source id), pd (price date), dns? (1), c/f/r only when k is null }[] }`. Keyed rows read components/form/release back from the key (the builder checks they match), keeping the file < 5 MB |
+| `compositions.min.json` | `{ kind: 'derived', compositions: key → { ids (cheapest first), ja (JA product id|null), cheapestPpu, nlem (0|1) } }` |
 | `free_lists.json` | §5.2 |
 | `nppa.json` | `key → { ceilingPpu, date, sourceRef }` |
 | `outlets.json` | govt + ja + private with `kind` |
@@ -417,8 +417,9 @@ buildMedicinePlan(line, ctx) -> PlanLine {
 - `aggregate(seed, local, remote, now, days=7)` → `[{facilityId, key, notGiven, got, last}]` for the radar.
 
 ### 6.9 Confidence engine — `stockScore.ts` (pure, injected `now`)
-Input: all stock evidence for one `(outlet, key)` in the last 72 h — the outlet-sheet row, counter taps, patient
-signals (local + remote). Each piece gets a weight `w = base(source) × 0.5^(ageHours / halfLife)`:
+Input: all stock evidence for one `(outlet, key)` in the last 72 h — the newest outlet-sheet row, the newest counter
+tap (a newer one replaces the older: it is the outlet's current state, DECISIONS D9), and every patient signal
+(local + remote). Each piece gets a weight `w = base(source) × 0.5^(ageHours / halfLife)`:
 
 | Source | base | halfLife |
 |---|---|---|
@@ -427,7 +428,7 @@ signals (local + remote). Each piece gets a weight `w = base(source) × 0.5^(age
 | `patient_report` / patient signal | 0.5 | 12 h |
 
 `in_stock` adds `+w`, `out_of_stock` adds `−w`. Output `StockOutlook`:
-- `evidence = Σw`; `evidence < 0.5` → `outlook: 'unknown'`.
+- `evidence = Σw`; `evidence < 0.1` → `outlook: 'unknown'` (was 0.5; changed so one patient tap can count, T27 — DECISIONS D8).
 - else `net = Σ signed w`; `net > 0.3·evidence` → `recently_in`; `net < −0.3·evidence` → `recently_out`; else `mixed`.
 - `newest` = the most recent piece (source + ts) → `confidenceOf(newest)` gives VERIFIED/ESTIMATED/UNKNOWN.
 - `strength` = 1–5 (evidence bucketed) — shown only inside the "How do we know?" sheet, never as a probability.
