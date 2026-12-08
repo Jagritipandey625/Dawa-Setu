@@ -1,0 +1,10 @@
+#!/bin/sh
+# Rejects AI co-author / "generated with" trailers. Enable once per clone:
+#   git config core.hooksPath .githooks
+msg_file="$1"
+if grep -Eiq '^[[:space:]]*co-authored-by:.*(claude|anthropic|openai|chatgpt|gpt|copilot|gemini|noreply@anthropic)' "$msg_file" \
+   || grep -Eiq 'generated (with|by) .*(claude|ai|copilot|chatgpt)' "$msg_file"; then
+  echo "commit-msg hook: remove the AI co-author / 'Generated with' line. The human is the only author (see CLAUDE.md §6)." >&2
+  exit 1
+fi
+exit 0
