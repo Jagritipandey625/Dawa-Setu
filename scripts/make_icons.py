@@ -75,5 +75,5 @@ if __name__ == "__main__":
                              ("icon-maskable-512", 512, True), ("apple-touch-icon", 180, True)]:
         png(OUT / "icons" / f"{name}.png", size, size, draw(size, mask))
         print("wrote", f"icons/{name}.png")
-    (OUT / "favicon.svg").write_text(SVG, encoding="utf-8")
+    (OUT / "favicon.svg").write_text(SVG, encoding="utf-8", newline="\n")
     print("wrote favicon.svg")
