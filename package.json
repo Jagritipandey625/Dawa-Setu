@@ -10,7 +10,7 @@
     "test": "vitest run",
     "test:watch": "vitest",
     "lint": "oxlint",
-    "data:build": "python scripts/data/build_bundle.py",
+    "data:build": "python scripts/data/build_all.py",
     "data:validate": "python scripts/data/validate_bundle.py"
   },
   "dependencies": {
