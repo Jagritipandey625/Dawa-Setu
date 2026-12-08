@@ -4,17 +4,22 @@ Wrangler is a dev dependency. Always run it through `npm run cf -- …` (`script
 login token, cache, logs and temp files inside the repo folder (`.wrangler/`, `tmp/`, both gitignored) — nothing on C:.
 
 ## Current deployment (2026-12-09)
-- Production: **https://dawa-setu.pages.dev** (Pages project `dawa-setu`, production branch `main`, direct upload).
-- Served build: the integration branch `feat/33-counter-screen` = `main` + every open PR (#53-#64) + demo counter mode
-  + Jagriti's screens (#3, #4, #5, #15). Redeploy from `main` once those PRs are merged: `npm run pages:deploy`.
-- KV `DS_KV` id `977f1ec6ebb949989dde065827806320` (bound in `wrangler.toml`).
-- Secrets set: `COUNTER_PIN` (demo PIN; the value is in the local, gitignored `.dev.vars`). **Not set yet:**
-  `GEMINI_API_KEY` -> `/api/ocr` answers 503 and the app uses type-ahead until the key owner runs
-  `npm run cf -- pages secret put GEMINI_API_KEY --project-name dawa-setu`, then redeploys once so a new
-  deployment picks the secret up.
-- Checked live: `/`, manifest, service worker, `/data/*` (brotli: products 4.4 MB -> 0.64 MB), `/api/ocr` 503
-  without key, `/api/stock/tap` 401 wrong PIN / 201 with PIN / GET reads it back.
+- Production: **https://dawa-setu.pages.dev** (Pages project `dawa-setu`, production branch `main`, direct upload),
+  deployed from `main` at `158d85c` (all PRs up to #77 merged). Redeploy after each merge to `main`, from `main`:
+  `npm run pages:deploy`.
+- KV `DS_KV` id `977f1ec6ebb949989dde065827806320` (bound in `wrangler.toml`): counter taps (`tap:`) and patient
+  signals (`sig:`).
+- Secrets set: `GEMINI_API_KEY` (photo reading, model `gemini-flash-lite-latest`, DECISIONS D10) and `COUNTER_PIN`
+  (demo PIN; the value is in the local, gitignored `.dev.vars`).
+- **Not configured yet:** `SHEETS_API_KEY` (secret) and `STOCK_SHEETS` (var in `wrangler.toml`), so `/api/stock`
+  answers 503 `stock_unavailable` and the app uses demo stock plus counter taps. Set both once the outlet sheets
+  exist (#36), then redeploy.
+- Checked live from `main`: `/`, manifest, service worker, `/data/*` (incl. `nsq.json`), the sample-prescription
+  photo flow (5 lines read -> plan), `/api/signal` GET 200, `/api/stock/tap` 401 with a wrong PIN, and the offline
+  cold-start journey in headless Chrome at 360 px (type-ahead -> plan works with the network off; the photo button
+  falls back to "Couldn't read the photo"). Still to do by hand: install on an Android phone (T13).
 - Wrangler login: run wrangler only through `npm run cf -- ...`; the token lives in `.wrangler/config` (gitignored).
+  The OAuth token expires; if wrangler says "Not logged in" or error 9109, run `! npm run cf -- login` again.
 
 ## Local run (real Cloudflare runtime)
 ```bash
