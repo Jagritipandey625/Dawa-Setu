@@ -2,10 +2,27 @@
 
 /*
  * Tailwind v4 has no tailwind.config.js: the theme lives in this @theme block.
- * Design tokens (navy/teal/amber/red/light/grey, sizes) are added here in issue #3 (Jagriti).
- * See docs/PLAN.md §8. Issue #1 leaves it empty on purpose.
+ * Design tokens from docs/PLAN.md §8 (issue #3).
+ * Status is always colour + icon + word, never colour alone.
  */
 @theme {
+  --color-navy: #0f2a43;
+  --color-teal: #0e8c7f;
+  --color-teal-tint: #e3f2ef;
+  --color-amber: #e0a100;
+  --color-amber-tint: #fdf3d8;
+  --color-red: #c0392b;
+  --color-red-tint: #fbe9e7;
+  --color-light: #eef4f7;
+  --color-grey: #5b6b78;
+  --color-grey-tint: #e7edf1;
+
+  /* Slip text is read at arm's length by a pharmacist (PLAN §8: 20-24 px). */
+  --text-slip: 1.25rem;
+  --text-slip--line-height: 1.75rem;
+
+  /* Phone-width column for patient screens on a desktop browser. */
+  --container-phone: 480px;
 }
 
 html {
@@ -18,4 +35,21 @@ html {
 body {
   margin: 0;
   min-height: 100dvh;
+  background-color: var(--color-light);
+  color: var(--color-navy);
+}
+
+/* Every tap target is at least 48 px (CLAUDE.md §7.8). */
+button,
+[role="button"] {
+  min-height: 48px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
 }
