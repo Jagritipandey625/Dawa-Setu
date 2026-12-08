@@ -3,6 +3,19 @@
 Wrangler is a dev dependency. Always run it through `npm run cf -- …` (`scripts/cf.mjs`): that keeps wrangler's
 login token, cache, logs and temp files inside the repo folder (`.wrangler/`, `tmp/`, both gitignored) — nothing on C:.
 
+## Current deployment (2026-12-09)
+- Production: **https://dawa-setu.pages.dev** (Pages project `dawa-setu`, production branch `main`, direct upload).
+- Served build: the integration branch `feat/33-counter-screen` = `main` + every open PR (#53-#64) + demo counter mode
+  + Jagriti's screens (#3, #4, #5, #15). Redeploy from `main` once those PRs are merged: `npm run pages:deploy`.
+- KV `DS_KV` id `977f1ec6ebb949989dde065827806320` (bound in `wrangler.toml`).
+- Secrets set: `COUNTER_PIN` (demo PIN; the value is in the local, gitignored `.dev.vars`). **Not set yet:**
+  `GEMINI_API_KEY` -> `/api/ocr` answers 503 and the app uses type-ahead until the key owner runs
+  `npm run cf -- pages secret put GEMINI_API_KEY --project-name dawa-setu`, then redeploys once so a new
+  deployment picks the secret up.
+- Checked live: `/`, manifest, service worker, `/data/*` (brotli: products 4.4 MB -> 0.64 MB), `/api/ocr` 503
+  without key, `/api/stock/tap` 401 wrong PIN / 201 with PIN / GET reads it back.
+- Wrangler login: run wrangler only through `npm run cf -- ...`; the token lives in `.wrangler/config` (gitignored).
+
 ## Local run (real Cloudflare runtime)
 ```bash
 cp .dev.vars.example .dev.vars   # then put your own Gemini key in .dev.vars yourself (gitignored)
