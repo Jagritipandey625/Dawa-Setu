@@ -10,13 +10,14 @@ export function SourceChip({ source, className = '' }: { source: SourceRef; clas
   const body = (
     <>
       <Icon name="info" className="shrink-0 text-sm" />
-      <span>{source.label}</span>
+      <span className="min-w-0 [overflow-wrap:anywhere]">{source.label}</span>
       {source.date ? <span className="text-grey">· {source.date}</span> : null}
       {source.demo ? <DemoTag /> : null}
     </>
   )
 
-  const shared = `inline-flex items-center gap-1.5 rounded-md bg-grey-tint px-2 py-1 text-sm text-navy ${className}`
+  // max-w-full + flex-wrap: a long source name (a file path, a URL) wraps instead of widening the page at 320 px.
+  const shared = `inline-flex max-w-full flex-wrap items-center gap-1.5 rounded-md bg-grey-tint px-2 py-1 text-sm text-navy ${className}`
 
   if (!source.url) return <span className={shared}>{body}</span>
 
