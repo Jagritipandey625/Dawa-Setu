@@ -100,7 +100,7 @@ export default function S2Capture() {
             <BigButton variant="secondary" icon="pill" disabled={!nameIndex} onClick={() => void readSample()}>
               <DemoTag /> {tr('s2.useSample')}
             </BigButton>
-            <p className="text-sm text-grey">{tr('s2.privacy')}</p>
+            <p className="text-base text-grey">{tr('s2.privacy')}</p>
           </>
         )}
 
