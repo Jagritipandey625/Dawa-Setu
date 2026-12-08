@@ -10,7 +10,7 @@ HERE = pathlib.Path(__file__).resolve().parent
 STEPS = [
     "curate_govt_facilities.py",  # data/raw OSM -> data/clean/govt_facilities_lucknow.csv (#13)
     "build_outlets.py",           # -> public/data/outlets.json (#13)
-    # "build_free_lists.py",      # -> public/data/free_lists.json (#10) — add when it lands
+    "build_free_lists.py",        # -> public/data/free_lists.json (#10); demo stock uses it
     "make_demo_data.py",          # -> stock.demo.json, radar.seed.json, data/demo/* (#14)
     "build_bundle.py",            # -> products/compositions/safety + meta.json + functions/api/_data (#8), runs last
 ]
