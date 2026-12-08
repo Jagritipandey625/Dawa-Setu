@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "version": "9198b4f94682",
+ "version": "bd4c5e560661",
  "dataAsOf": "2026-12-08",
  "note": "Bundle index (#8). Every file has a kind: real (public source as published), derived (built by our scripts from public sources), demo (generated; shown with a Demo tag).",
  "files": [
@@ -97,15 +97,21 @@
   {
    "name": "free_lists.json",
    "kind": "derived",
-   "bytes": 96756,
-   "gzipBytes": 2387,
-   "sha256": "1b3f2c1b1e5bf82e",
+   "bytes": 124100,
+   "gzipBytes": 3060,
+   "sha256": "b253466a60a832fc",
    "sources": [
     {
      "id": "nlem_2022",
      "name": "National List of Essential Medicines 2022",
      "url": "https://qps.nhsrcindia.org/sites/default/files/2022-09/nlem2022.pdf",
      "date": "2022-09"
+    },
+    {
+     "id": "nhsrc_facility_edl",
+     "name": "NHSRC Facility-wise Essential Drug List (SC/PHC/CHC/DH, based on NLEM 2015; only entries still in NLEM 2022 are used)",
+     "url": null,
+     "date": "2016-07"
     },
     {
      "id": "nhsrc_aam_eml",

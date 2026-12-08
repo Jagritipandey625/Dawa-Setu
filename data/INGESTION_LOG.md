@@ -194,3 +194,23 @@ Known limits (do NOT treat as verified composition):
 - NHSRC AAM-PHC EML has names only: added as a second PHC source on keys NLEM already lists at PHC; never a listing by itself.
 - Known gap: the NLEM levothyroxine row did not parse (strength text garbled in the PDF) -> not listed. Missed, never wrong. NHSRC facility-wise EDL is #29.
 - Demo stock (#14) now uses this file instead of the interim lookup; demo-path states unchanged.
+
+## NHSRC facility-wise EDL parsed into the free lists (issue #29) — 2026-12-09
+- Source: `data/raw/nhsrc_facility_wise_edl.pdf` (46 pp, "Facility-wise EDL based on NLEM 2015", sections Sub Centre, Primary
+  Health Centre, Community Health Centre, District Hospital; no SDH section found in the text). PDF creation date 2016-07 (used as
+  the source date). The download URL was not recorded when the file was collected, so `url` is null (not guessed).
+- Parser: `scripts/data/parse_nhsrc_edl.py` (stdlib + `pdftotext -layout`; not part of `data:build`, re-run by hand) ->
+  `data/clean/nhsrc_facility_edl.csv`, 1,257 dosage rows (SC 53, PHC 267, CHC 430, DH 507). The drug name is a merged cell
+  centred across its dosage lines, so each dosage line is paired with the nearest name line on the same page; ties
+  (`align=ambiguous`, 103) and names more than 4 lines away (`align=far`, 108) stay in the CSV but are never used. Combination
+  cells, strength ranges ("300 mg to 500 mg") and qualified strengths ("equivalent to ... elemental iron") are marked, not used.
+- `build_free_lists.py` adds it as source `NHSRC_EDL` for that row's level only (never "and above"), exact keys only (no
+  molecule_form), sourceRef label with the level and page. Cross-check: the key must also be in NLEM 2022 (any level); 19 rows
+  failed it and are in `data/free_lists_unmatched.csv` (atenolol 50/100, ranitidine 150 + syrup, metformin 750, cefixime,
+  cholecalciferol 60000 IU, ciprofloxacin 250 inj: medicines/strengths the 2022 list dropped or does not have, so a 2016 list is
+  not enough to call them listed today). 134 EDL rows used.
+- Coverage of our 883 keys (exact), before -> after: SC 0 -> 10, PHC 75 -> 75, CHC 89 -> 89, DH 89 -> 89, MC 96 -> 96. The EDL
+  is a second source on 25 PHC / 48 CHC / 47 DH keys; the new SC listings are amoxicillin 250/500 caps, ciprofloxacin 250/500 tab
+  + 0.3% drops/ointment, domperidone 10, folic acid 5, paracetamol 500/650. No govt outlet in `outlets.json` is level SC yet, so
+  the SC lists do not show in the demo. Demo-path facts unchanged (Amlopres listed at DH; metformin 500 SR and pantoprazole 40
+  tablet not listed).

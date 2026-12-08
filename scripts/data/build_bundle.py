@@ -38,6 +38,8 @@ SOURCES = {
                   "url": "https://qps.nhsrcindia.org/sites/default/files/2022-09/nlem2022.pdf", "date": "2022-09"},
     "nhsrc_aam_eml": {"name": "NHSRC Essential Medicines List, AAM-PHC/UPHC (names only; confirms NLEM PHC keys)",
                       "url": None, "date": None},
+    "nhsrc_facility_edl": {"name": "NHSRC Facility-wise Essential Drug List (SC/PHC/CHC/DH, based on NLEM 2015; "
+                                   "only entries still in NLEM 2022 are used)", "url": None, "date": "2016-07"},
     "osm": {"name": "OpenStreetMap contributors (Overpass API)", "url": "https://www.openstreetmap.org/copyright",
             "date": "2026-12-08"},
     "pmbi_kendras": {"name": "PMBI Kendra search, Lucknow", "url": "https://www.pmbi.co.in/KendraDetails.aspx",
@@ -55,7 +57,7 @@ FILES = [
     ("compositions.min.json", "derived", ["pmbi_mrp", "kaggle_1mg", "nlem_2022"]),
     ("safety.json", "derived", ["starter_dns"]),
     ("outlets.json", "derived", ["osm", "pmbi_kendras"]),
-    ("free_lists.json", "derived", ["nlem_2022", "nhsrc_aam_eml"]),  # issue #10
+    ("free_lists.json", "derived", ["nlem_2022", "nhsrc_facility_edl", "nhsrc_aam_eml"]),  # issues #10, #29
     ("nppa.json", "real", []),                          # later
     ("nsq.json", "real", []),                           # issue #42 (demo rows tagged per row)
     ("stock.demo.json", "demo", ["make_demo_data"]),

@@ -2,6 +2,7 @@
 
 Reads   data/clean/nlem2022_split.csv  (NLEM 2022 rows: levels P/S/T, components, form, release)
         data/clean/aam_phc_eml.csv     (NHSRC AAM-PHC/UPHC essential list: medicine names only)
+        data/clean/nhsrc_facility_edl.csv (NHSRC facility-wise EDL, NLEM 2015 based: SC/PHC/CHC/DH; parse_nhsrc_edl.py, #29)
         data/salts.json                (our curated salts), data/mvp/compositions.json (our 883 keys)
 Writes  public/data/free_lists.json    { lists: { key -> [{ level, source, sourceRef, match, note? }] } }
         data/free_lists_unmatched.csv  every source row we could not match, with the reason (nothing is guessed)
@@ -13,6 +14,12 @@ Level mapping (PLAN §5.2): NLEM P -> PHC, CHC, DH, MC · S -> CHC, DH, MC · T 
 - PPI oral solids (omeprazole, pantoprazole, rabeprazole, esomeprazole): the product list treats every marketed
   tablet/capsule of these salts as delayed-release (DR); NLEM rows are read with the same documented rule so
   "Omeprazole capsule 20 mg" matches our DR capsules. Such entries carry `note: "release_assumed_dr"`.
+- NHSRC facility-wise EDL (#29): each row lists a drug for ONE facility level (SC / PHC / CHC / DH), never "and
+  above". Only rows the parser paired with confidence (`align == ok`) and with a numeric strength are used, and only
+  as exact composition keys we already have (no molecule_form from this source). The same exact key must also be in
+  NLEM 2022 (any level), else the row goes to the unmatched CSV ("not in NLEM 2022") instead of the list. Two
+  reasons: it guards against a mis-paired PDF row, and the EDL (2016, NLEM 2015 based) still lists medicines the
+  current national list dropped (e.g. ranitidine, atenolol). Entries carry the page number in sourceRef.label.
 - AAM-PHC EML: our CSV has names only (no strength/form). It is added as a second source on keys NLEM already lists
   at PHC with the same molecule; it never creates a listing by itself.
 Disclaimer shown in the app: national lists (NLEM / NHSRC) — UP's own list may differ.
@@ -35,6 +42,10 @@ IMPLICIT_DR = {"pantoprazole_sodium", "rabeprazole_sodium", "esomeprazole_magnes
 
 NLEM_REF = {"id": "nlem_2022", "label": "National List of Essential Medicines 2022", "date": "2022-09",
             "url": "https://qps.nhsrcindia.org/sites/default/files/2022-09/nlem2022.pdf"}
+EDL_REF = {"id": "nhsrc_facility_edl", "label": "NHSRC Facility-wise Essential Drug List (based on NLEM 2015)",
+           "date": "2016-07"}  # PDF creation date; download URL not recorded
+EDL_LEVEL_NAME = {"SC": "Sub Centre", "PHC": "Primary Health Centre", "CHC": "Community Health Centre",
+                  "DH": "District Hospital"}
 AAM_REF = {"id": "nhsrc_aam_phc_eml", "label": "NHSRC Essential Medicines List, AAM-PHC/UPHC", "date": None}
 
 sys.path.insert(0, str(ROOT / "data/scripts"))
@@ -71,6 +82,65 @@ def resolve_salt(name: str) -> tuple[str | None, str | None]:
 def num(v: str):
     f = float(v)
     return int(f) if f == int(f) else round(f, 4)
+
+
+def row_components(r: dict) -> tuple[list | None, str | None, str, str | None, str | None]:
+    """A parsed source row (nlem2022_split.csv columns) -> (components, form, release, note, why-not)."""
+    form, rel = r["dosage_form"], r["release_type"]
+    if r["parse_status"] in ("no_form", "bad_name") or not form:
+        return None, form, rel, None, f"parse_status={r['parse_status']}"
+    comps = []
+    for part in r["components"].split(" + "):
+        nm, v, u = part.rsplit(":", 2)
+        sid, why = resolve_salt(nm)
+        if not sid:
+            return None, form, rel, None, why
+        comps.append((sid, v.strip(), u.strip()))
+    note = None
+    if rel == "IR" and form in ("tablet", "capsule") and any(c[0] in IMPLICIT_DR for c in comps):
+        rel, note = "DR", "release_assumed_dr"
+    return comps, form, rel, note, None
+
+
+def exact_key(comps: list, form: str, rel: str) -> str | None:
+    if all(v and re.fullmatch(r"\d+(\.\d+)?", v) for _, v, _ in comps):
+        return "+".join(sorted(f"{s}:{num(v)}:{u}" for s, v, u in comps)) + f"|{form}|{rel}"
+    return None
+
+
+def edl_rows(comp_keys: set[str], nlem_exact: set[str]):
+    """NHSRC facility-wise EDL -> entries[(key, level, page, note)], unmatched rows. Exact keys only."""
+    entries, unmatched = [], []
+    path = ROOT / "data/clean/nhsrc_facility_edl.csv"
+    for n, r in enumerate(csv.DictReader(path.open(encoding="utf-8")), start=2):
+        code = f"{r['level']} p{r['page']}"
+
+        def miss(reason: str) -> None:
+            unmatched.append(("NHSRC_EDL", code, r["medicine"], r["raw_text"], reason))
+
+        if r["level"] not in EDL_LEVEL_NAME:
+            miss(f"level {r['level']} has no app level")
+            continue
+        if r["align"] != "ok":
+            miss(f"row/name pairing {r['align']} in the PDF table (not used)")
+            continue
+        if r["parse_status"] != "ok":
+            miss(f"parse_status={r['parse_status']}")
+            continue
+        comps, form, rel, note, why = row_components(r)
+        if why:
+            miss(why)
+            continue
+        key = exact_key(comps, form, rel)
+        if not key:
+            miss("non-numeric strength")
+        elif key not in comp_keys:
+            miss(f"no product in our list with key {key}")
+        elif key not in nlem_exact:
+            miss(f"not in NLEM 2022 (dropped from the current national list, or a mis-paired PDF row): {key}")
+        else:
+            entries.append((key, r["level"], r["page"], note))
+    return entries, unmatched
 
 
 def nlem_rows(comp_keys: set[str]):
@@ -122,12 +192,23 @@ def nlem_rows(comp_keys: set[str]):
 def main() -> None:
     comp_keys = set(json.loads((ROOT / "data/mvp/compositions.json").read_text(encoding="utf-8")))
     entries, unmatched = nlem_rows(comp_keys)
+    nlem_exact = {e[0] for e in entries if e[2] == "exact"}
+    edl_entries, edl_unmatched = edl_rows(comp_keys, nlem_exact)
+    unmatched += edl_unmatched
 
     lists: dict[str, dict[tuple, dict]] = collections.defaultdict(dict)
     for key, lv, match, note, code in sorted(entries):
         e = lists[key].setdefault((lv, "NLEM_2022"), {"level": lv, "source": "NLEM_2022",
                                                       "sourceRef": dict(NLEM_REF, label=f"{NLEM_REF['label']} ({code})"),
                                                       "match": match})
+        if note:
+            e["note"] = note
+
+    # NHSRC facility-wise EDL: its own level only (exact keys, cross-checked above)
+    for key, lv, page, note in sorted(edl_entries):
+        e = lists[key].setdefault((lv, "NHSRC_EDL"), {"level": lv, "source": "NHSRC_EDL",
+                                                      "sourceRef": dict(EDL_REF, label=f"{EDL_REF['label']}, {EDL_LEVEL_NAME[lv]}, p. {page}"),
+                                                      "match": "exact"})
         if note:
             e["note"] = note
 
@@ -153,7 +234,7 @@ def main() -> None:
     OUT.write_text(json.dumps({
         "schemaVersion": 1, "kind": "derived",
         "note": "Free medicine lists by facility level, built by scripts/data/build_free_lists.py (#10). National lists "
-                "(NLEM 2022, NHSRC AAM-PHC EML) — UP's own list may differ. Keys are exact composition keys "
+                "(NLEM 2022, NHSRC facility-wise EDL, NHSRC AAM-PHC EML) — UP's own list may differ. Keys are exact composition keys "
                 "(match 'exact') or 'saltId|form|release' (match 'molecule_form': strength not given in the list; "
                 "label only, never an alternative).",
         "lists": out}, ensure_ascii=False, separators=(",", ":")), encoding="utf-8", newline="\n")
@@ -171,6 +252,12 @@ def main() -> None:
         print(f"  {lv:<4} {sum(any(e['level'] == lv for e in v) for v in exact.values())}")
     reasons = collections.Counter(re.sub(r":.*", "", u[4]) for u in unmatched)
     print("unmatched by reason:", dict(reasons.most_common()))
+    print(f"NHSRC facility EDL: {len(edl_entries)} rows used; per level (exact keys listed by this source / "
+          f"keys it adds that no other source lists at that level):")
+    for lv in EDL_LEVEL_NAME:
+        mine = {k for k, l, _, _ in edl_entries if l == lv}
+        only = {k for k in mine if all(e["source"] == "NHSRC_EDL" for e in out[k] if e["level"] == lv)}
+        print(f"  {lv:<4} {len(mine):>3} / {len(only):>3} new")
     print("PPI rows read as DR:", sum(1 for v in out.values() for e in v if e.get("note")))
 
 
