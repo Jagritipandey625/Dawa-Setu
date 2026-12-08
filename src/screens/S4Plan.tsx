@@ -1,6 +1,6 @@
 import { useMemo } from 'react'
 import { formatDistance, mapsUrl } from '../core/geo'
-import type { PlanLine, RankedOutlet } from '../core/types'
+import type { PlanLine, Product, RankedOutlet } from '../core/types'
 import { useSession } from '../store'
 import {
   AppShell,
@@ -12,6 +12,7 @@ import {
   HardStopBanner,
   Icon,
   StockBadge,
+  SourceChip,
   TierHeader,
   useT,
 } from '../ui'
@@ -55,10 +56,26 @@ export function OutletRow({ ranked, now }: { ranked: RankedOutlet; now: Date }) 
 }
 
 /** Price, or the honest empty state. Never 0, never a guess (CLAUDE.md §2). */
-export function Price({ ppu }: { ppu: number | null }) {
+export function Price({ ppu, product }: { ppu: number | null; product?: Product }) {
   const tr = useT()
   if (ppu == null) return <span className="text-base text-grey">{tr('price.notAvailable')}</span>
-  return <span className="text-base font-bold">₹{ppu}</span>
+  const demo = product?.priceSource === 'demo'
+  return (
+    <span className="inline-flex flex-wrap items-center gap-2">
+      <span className="text-base font-bold">{tr('price.perUnit', { price: ppu.toFixed(2) })}</span>
+      {/* Every number shows its source and date (CLAUDE.md §2). */}
+      {product?.priceSource ? (
+        <SourceChip
+          source={{
+            id: product.priceSource,
+            label: demo ? tr('demo.price') : product.priceSource === 'pmbi_mrp' ? 'PMBI MRP' : product.priceSource,
+            date: product.priceDate,
+            demo,
+          }}
+        />
+      ) : null}
+    </span>
+  )
 }
 
 export function PlanCard({ line, now }: { line: PlanLine; now: Date }) {
@@ -73,7 +90,7 @@ export function PlanCard({ line, now }: { line: PlanLine; now: Date }) {
           components={line.product.components}
           dosageForm={line.product.dosageForm}
           releaseType={line.product.releaseType}
-          className="mt-1 text-sm font-normal text-grey"
+          className="mt-1 text-base font-normal text-grey"
         />
       </div>
 
@@ -82,12 +99,15 @@ export function PlanCard({ line, now }: { line: PlanLine; now: Date }) {
       {/* Tier 1 — government free. Always first, even when a shop is nearer or cheaper. */}
       <section className="flex flex-col gap-2">
         <TierHeader tier="govt_free" />
-        {govt.listed ? (
+        {govt.listed && govt.match === 'molecule_form' ? (
+          // Only the molecule and form are on the list, not this strength: say so, never claim it.
+          <p className="text-base font-semibold text-teal">{tr('govt.listedMoleculeForm')}</p>
+        ) : govt.listed ? (
           <>
             <p className="text-base font-semibold text-teal">
               {tr('govt.listedFree', { level: govt.counter?.outlet.level ?? '' })}
             </p>
-            <p className="text-sm text-grey">{tr('s4.askAtCounter')}</p>
+            <p className="text-base text-grey">{tr('s4.askAtCounter')}</p>
             <p className="text-slip font-bold">
               {[govt.askFor.genericName, govt.askFor.strength, govt.askFor.form, govt.askFor.release]
                 .filter(Boolean)
@@ -102,7 +122,14 @@ export function PlanCard({ line, now }: { line: PlanLine; now: Date }) {
             <OutletRow ranked={govt.counter} now={now} />
           </ul>
         ) : null}
-        <p className="text-xs text-grey">{tr('govt.nationalListNote')}</p>
+        {govt.listed && govt.sources.length > 0 ? (
+          <p className="flex flex-wrap gap-2">
+            {govt.sources.map((src) => (
+              <SourceChip key={src.id} source={src} />
+            ))}
+          </p>
+        ) : null}
+        <p className="text-sm text-grey">{tr('govt.nationalListNote')}</p>
       </section>
 
       {/* Tier 2 — government low-cost. Absent entirely for a do-not-substitute medicine. */}
@@ -110,13 +137,16 @@ export function PlanCard({ line, now }: { line: PlanLine; now: Date }) {
         <section className="flex flex-col gap-2">
           <TierHeader tier="jan_aushadhi" />
           <p className="text-base font-semibold">{ja.product.name}</p>
-          <p className="text-sm text-navy">{tr('alt.sameComposition')}</p>
+          <p className="text-base text-navy">{tr('alt.sameComposition')}</p>
           <div className="flex flex-wrap items-center gap-2">
-            <Price ppu={ja.ppu} />
-            {ja.saving != null ? (
-              <span className="text-sm text-teal">{tr('s4.saving', { amount: ja.saving })}</span>
-            ) : null}
+            <Price ppu={ja.ppu} product={ja.product} />
           </div>
+          {ja.saving != null ? (
+            <p className="text-base text-teal">
+              {tr('s4.saving', { amount: ja.saving.toFixed(2) })}
+              <span className="block text-sm text-grey">{tr('s4.savingSource')}</span>
+            </p>
+          ) : null}
           <ul className="list-none">
             {ja.outlets.map((o) => (
               <OutletRow key={o.outlet.id} ranked={o} now={now} />

@@ -43,17 +43,25 @@ export default function S3Confirm() {
     setQuery(rawText.replace(/^(tab|tablet|cap|capsule|syp|syrup|inj)\.?\s+/i, ''))
   }
 
+  /** Type-ahead: the patient tapped this exact product, so it is their choice. Never added twice. */
   function addProduct(product: Product) {
+    setQuery('')
+    if (rxLines.some((l) => l.chosen?.id === product.id)) return
     const id = addRxLine(product.name, [product])
     chooseCandidate(id, product)
-    setQuery('')
   }
 
+  /**
+   * The sample prescription: one line per medicine written on it, each with the matcher's real
+   * shortlist. Nothing is chosen here — the patient still taps every medicine (human gate 1).
+   */
   function fillDemoPrescription() {
-    if (!bundle) return
+    if (!bundle || !nameIndex) return
     for (const id of DEMO_PRODUCT_IDS) {
-      const product = bundle.byId.get(id)
-      if (product) addProduct(product)
+      const written = bundle.byId.get(id)
+      if (!written) continue
+      const shortlist = searchNames(written.name, nameIndex, 3)
+      addRxLine(written.name, shortlist.length > 0 ? shortlist : [written])
     }
   }
 
@@ -172,7 +180,7 @@ export default function S3Confirm() {
           </ul>
         ) : null}
         {rxLines.length === 0 ? (
-          <BigButton variant="secondary" icon="pill" onClick={fillDemoPrescription} disabled={!bundle}>
+          <BigButton variant="secondary" icon="pill" onClick={fillDemoPrescription} disabled={!nameIndex}>
             {tr('demo.tag')}: {tr('s3.addMedicine')}
           </BigButton>
         ) : null}

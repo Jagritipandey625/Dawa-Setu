@@ -4,6 +4,7 @@ import { readFileSync } from 'node:fs'
 import type { Product } from '../core/types'
 import { BUNDLE_FILES, parseBundle } from '../data'
 import type { BundleFiles } from '../data/loadBundle'
+import { buildNameIndex, search } from '../core/nameMatcher'
 import { buildPlan } from './plan'
 
 /**
@@ -98,5 +99,21 @@ describe('demo plan at Balrampur Hospital', () => {
     expect(lines).toHaveLength(ids.length)
     expect(lines.map((l) => l.product.id)).toEqual(ids)
     expect(lines.every((l) => l.status === 'pending')).toBe(true)
+  })
+})
+
+describe('demo prescription on S3 (human gate 1)', () => {
+  const index = buildNameIndex(bundle.products)
+  const written = ['p_15042', 'p_1721', 'p_32626', 'p_19307', 'p_33839']
+
+  it('offers a real top-3 shortlist that contains the medicine written on the slip', () => {
+    for (const id of written) {
+      const product = bundle.byId.get(id)
+      expect(product, id).toBeTruthy()
+      const shortlist = search(product!.name, index, 3)
+      expect(shortlist.length, product!.name).toBeGreaterThan(0)
+      expect(shortlist.length).toBeLessThanOrEqual(3)
+      expect(shortlist.map((p) => p.id), product!.name).toContain(id)
+    }
   })
 })
