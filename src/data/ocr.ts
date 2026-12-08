@@ -1,10 +1,10 @@
 // Browser client for /api/ocr (issue #23; used by S2 #24 and the strip check #45). Owner: Manoj.
-// 4 s timeout; any failure -> { ok: false } and the UI goes to type-ahead / manual entry. The photo is sent once and
+// 8 s timeout (DECISIONS D10; the server's budget is 7.5 s); any failure -> { ok: false } and the UI goes to type-ahead / manual entry. The photo is sent once and
 // never stored (not in localStorage, not in the store).
 
 import { sanitizeRxLines, sanitizeStrip, type OcrLine, type OcrMode, type StripRead } from '@/core/ocrResult'
 
-export const CLIENT_TIMEOUT_MS = 4000
+export const CLIENT_TIMEOUT_MS = 8000
 export const OCR_ENDPOINT = '/api/ocr'
 
 export type OcrFailure = 'offline' | 'timeout' | 'unavailable' | 'too_large' | 'error'
