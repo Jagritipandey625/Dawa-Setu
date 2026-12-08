@@ -1,0 +1,110 @@
+// POST /api/ocr — Gemini OCR proxy (issue #23, docs/PLAN.md §7.3). Owner: Manoj.
+//
+// Body: { imageBase64: string (JPEG, <= 1600 px, <= 2 MB), mode: 'rx' | 'strip' }
+// 200 rx:    { lines: [{ text, strength, form }] }          ('?' = illegible line)
+// 200 strip: { product, batchNo, manufacturer, mfgDate, expDate }  (each nullable)
+// Errors:    400 bad body · 405 not POST · 413 too large · 502 upstream / unreadable output · 503 no key · 504 timeout
+//            -> the app goes to type-ahead / manual entry. The app works fully without this endpoint.
+//
+// Rules: the key comes only from env (Cloudflare secret / local .dev.vars) and never reaches the browser; the image
+// is never logged or stored; temperature 0; JSON-only response; 3.5 s upstream timeout. Only synthetic demo slips
+// and mock strips are ever sent (never a real patient's prescription).
+
+import { sanitizeRxLines, sanitizeStrip, type OcrMode } from '../../src/core/ocrResult'
+
+export interface OcrEnv {
+  GEMINI_API_KEY?: string
+  /** A current Gemini Flash model id; default below. */
+  GEMINI_MODEL?: string
+}
+
+export const DEFAULT_MODEL = 'gemini-flash-latest'
+export const UPSTREAM_TIMEOUT_MS = 3500
+/** 2 MB of image = about 2.67 MB of base64 text. */
+export const MAX_IMAGE_BYTES = 2 * 1024 * 1024
+const MAX_BODY_CHARS = Math.ceil((MAX_IMAGE_BYTES * 4) / 3) + 1024
+
+export const PROMPTS: Record<OcrMode, string> = {
+  rx:
+    'You read Indian medical prescriptions. Return JSON only: {"lines":[{"text","strength","form"}]}. ' +
+    'Copy each medicine line exactly as written. Do not guess. If a line is illegible return text "?". ' +
+    'Do not add dosage advice.',
+  strip:
+    'Read the printed text on this medicine strip. Return JSON only: ' +
+    '{"product","batchNo","manufacturer","mfgDate","expDate"}. Copy exactly; return null for anything you cannot ' +
+    'read. Do not judge quality or authenticity.',
+}
+
+const S = { type: 'STRING' }
+const NS = { type: 'STRING', nullable: true }
+const SCHEMAS: Record<OcrMode, unknown> = {
+  rx: {
+    type: 'OBJECT',
+    properties: { lines: { type: 'ARRAY', items: { type: 'OBJECT', properties: { text: S, strength: NS, form: NS }, required: ['text'] } } },
+    required: ['lines'],
+  },
+  strip: {
+    type: 'OBJECT',
+    properties: { product: NS, batchNo: NS, manufacturer: NS, mfgDate: NS, expDate: NS },
+  },
+}
+
+const json = (body: unknown, status = 200) =>
+  new Response(JSON.stringify(body), { status, headers: { 'content-type': 'application/json; charset=utf-8', 'cache-control': 'no-store' } })
+const fail = (status: number, error: string) => json({ error }, status)
+
+/** The whole handler, with `fetch` injectable for tests. */
+export async function handleOcr(request: Request, env: OcrEnv, fetchImpl: typeof fetch = fetch, timeoutMs = UPSTREAM_TIMEOUT_MS): Promise<Response> {
+  if (request.method !== 'POST') return fail(405, 'method_not_allowed')
+  if (!env.GEMINI_API_KEY) return fail(503, 'ocr_unavailable') // fast: before reading the body
+
+  const declared = Number(request.headers.get('content-length') ?? '0')
+  if (declared > MAX_BODY_CHARS) return fail(413, 'image_too_large')
+  let body: { imageBase64?: unknown; mode?: unknown }
+  try {
+    const text = await request.text()
+    if (text.length > MAX_BODY_CHARS) return fail(413, 'image_too_large')
+    body = JSON.parse(text) as typeof body
+  } catch {
+    return fail(400, 'bad_request')
+  }
+  const mode = body?.mode === 'strip' ? 'strip' : body?.mode === 'rx' || body?.mode === undefined ? 'rx' : null
+  const raw = typeof body?.imageBase64 === 'string' ? body.imageBase64.replace(/^data:image\/[a-z]+;base64,/, '') : ''
+  if (!mode || !raw || !/^[A-Za-z0-9+/]+={0,2}$/.test(raw)) return fail(400, 'bad_request')
+  if (Math.floor((raw.length * 3) / 4) > MAX_IMAGE_BYTES) return fail(413, 'image_too_large')
+
+  const model = env.GEMINI_MODEL || DEFAULT_MODEL
+  const url = `https://generativelanguage.googleapis.com/v1beta/models/${encodeURIComponent(model)}:generateContent`
+  const controller = new AbortController()
+  const timer = setTimeout(() => controller.abort(), timeoutMs)
+  let upstream: Response
+  try {
+    upstream = await fetchImpl(url, {
+      method: 'POST',
+      signal: controller.signal,
+      headers: { 'content-type': 'application/json', 'x-goog-api-key': env.GEMINI_API_KEY },
+      body: JSON.stringify({
+        contents: [{ role: 'user', parts: [{ text: PROMPTS[mode] }, { inline_data: { mime_type: 'image/jpeg', data: raw } }] }],
+        generationConfig: { temperature: 0, responseMimeType: 'application/json', responseSchema: SCHEMAS[mode] },
+      }),
+    })
+  } catch (e) {
+    return fail((e as { name?: string })?.name === 'AbortError' ? 504 : 502, (e as { name?: string })?.name === 'AbortError' ? 'timeout' : 'upstream_error')
+  } finally {
+    clearTimeout(timer)
+  }
+  if (!upstream.ok) return fail(502, 'upstream_error') // status only; the upstream body is not echoed or logged
+
+  let parsed: unknown
+  try {
+    const out = (await upstream.json()) as { candidates?: { content?: { parts?: { text?: string }[] } }[] }
+    const text = out.candidates?.[0]?.content?.parts?.map((p) => p.text ?? '').join('') ?? ''
+    parsed = JSON.parse(text.replace(/^```(?:json)?\s*|\s*```$/g, ''))
+  } catch {
+    return fail(502, 'unreadable_output')
+  }
+  return mode === 'rx' ? json({ lines: sanitizeRxLines(parsed) }) : json(sanitizeStrip(parsed))
+}
+
+/** Pages entry point (all methods; anything but POST gets 405). */
+export const onRequest = (ctx: { request: Request; env: OcrEnv }): Promise<Response> => handleOcr(ctx.request, ctx.env)
