@@ -1,6 +1,7 @@
 import { useState } from 'react'
 import type { Product } from '../core/types'
 import { cacheRemoteRows, fetchCounterTaps } from '../data/counterTaps'
+import { refreshLiveStock } from '../data/liveStock'
 import { useSession } from '../store'
 import { BigButton, useT } from '../ui'
 import { buildPlan } from './plan'
@@ -22,8 +23,10 @@ export function RefreshStock() {
   async function refresh() {
     if (!bundle || state === 'busy') return
     setState('busy')
-    const rows = await fetchCounterTaps()
-    if (rows && typeof localStorage !== 'undefined') cacheRemoteRows(localStorage, rows)
+    // counter taps (GET /api/stock/tap) and outlet sheets (GET /api/stock), in parallel, 4 s each; both cache themselves
+    const store = typeof localStorage !== 'undefined' ? localStorage : null
+    const [rows, sheets] = await Promise.all([fetchCounterTaps(), store ? refreshLiveStock(store) : Promise.resolve(null)])
+    if (rows && store) cacheRemoteRows(store, rows)
     // Rebuild even when the fetch failed: this phone's own counter taps may be newer than the plan.
     const { rxLines, planLines } = useSession.getState()
     const lines = rxLines
@@ -32,8 +35,8 @@ export function RefreshStock() {
     const status = new Map(planLines.map((p) => [p.rxLineId, p.status]))
     const now = new Date()
     setPlanLines(buildPlan(bundle, facility, lines, now).map((p) => ({ ...p, status: status.get(p.rxLineId) ?? p.status })))
-    if (rows) setStockFetchedAt(now.toISOString())
-    setState(rows ? 'done' : 'failed')
+    if (rows || sheets) setStockFetchedAt(now.toISOString())
+    setState(rows || sheets ? 'done' : 'failed')
   }
 
   return (
