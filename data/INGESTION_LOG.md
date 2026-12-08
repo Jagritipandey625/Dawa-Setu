@@ -185,3 +185,12 @@ Known limits (do NOT treat as verified composition):
   list -> Jan Aushadhi"; metformin 500 **SR** is not on NLEM (500 IR is), which is the SR != IR story.
 - Sample sheet times are absolute (`--anchor`, default 2026-12-09 13:00 IST). Re-run with the real demo slot before importing
   the CSVs into Google Sheets (#36).
+
+## Free lists by facility level (issue #10) — 2026-12-09
+- `scripts/data/build_free_lists.py` -> `public/data/free_lists.json` (+ `data/free_lists_unmatched.csv`, every unmatched row with its reason).
+- NLEM 2022 levels P -> PHC/CHC/DH/MC, S -> CHC/DH/MC, T -> MC; salt names resolved with the same rule as the product builder (one curated salt or nothing).
+- Coverage of our 883 composition keys (exact): SC 0, PHC 75, CHC 89, DH 89, MC 96. 976 source rows unmatched (853 are molecules outside our 58 salts).
+- PPI oral solids read as delayed-release (same documented rule as the product list): 12 entries carry `note: release_assumed_dr` (e.g. omeprazole 20 mg capsule).
+- NHSRC AAM-PHC EML has names only: added as a second PHC source on keys NLEM already lists at PHC; never a listing by itself.
+- Known gap: the NLEM levothyroxine row did not parse (strength text garbled in the PDF) -> not listed. Missed, never wrong. NHSRC facility-wise EDL is #29.
+- Demo stock (#14) now uses this file instead of the interim lookup; demo-path states unchanged.

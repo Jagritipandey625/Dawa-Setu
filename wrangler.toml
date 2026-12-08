@@ -1,0 +1,13 @@
+# Cloudflare Pages config (issue #25). Secrets (GEMINI_API_KEY, SHEETS_API_KEY, COUNTER_PIN) are set with
+# `npm run cf -- pages secret put <NAME> --project-name dawa-setu` or in the dashboard, never in this file.
+# KV namespace DS_KV: demo counter taps (#33), later patient signals (#41). The id is not a secret.
+name = "dawa-setu"
+pages_build_output_dir = "./dist"
+compatibility_date = "2026-12-01"
+
+[vars]
+GEMINI_MODEL = "gemini-flash-lite-latest"
+
+[[kv_namespaces]]
+binding = "DS_KV"
+id = "977f1ec6ebb949989dde065827806320"

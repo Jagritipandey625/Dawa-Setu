@@ -123,7 +123,7 @@ Breaking any of these is a blocking bug, not a style issue. Reviewers reject PRs
 | State | **Zustand** + `localStorage` persist (no router; one typed step machine) |
 | Core logic | `src/core/` — **pure TypeScript, no React, no fetch, injected `now`** |
 | Tests | **Vitest** on `src/**/*.test.ts` (key, matcher, freshness, confidence, cascade, planner, signals, strip check) |
-| Online AI | **Gemini** (prescription and strip photo → JSON) via a Cloudflare Pages Function. **The API key never reaches the browser.** 4 s timeout → type-ahead / manual entry |
+| Online AI | **Gemini** (prescription and strip photo → JSON) via a Cloudflare Pages Function. **The API key never reaches the browser.** 8 s timeout (DECISIONS D10) → type-ahead / manual entry |
 | Server | **Cloudflare Pages Functions** (`/api/ocr`, `/api/stock`, `/api/stock/tap`, `/api/signal`) + **Cloudflare KV**. Google Sheets API v4 read-only key held as a secret. No other backend, no database, no login |
 | Offline | Precached app shell, font, data bundle; live stock and signals cached/queued in localStorage; type-ahead always works |
 | Maps | **Haversine** in TS + Google Maps deep link. No map tiles, no Maps SDK |

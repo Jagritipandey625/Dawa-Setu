@@ -133,7 +133,7 @@ def main() -> None:
     order = {"MC": 0, "DH": 1, "CHC": 2, "PHC": 3}
     rows.sort(key=lambda r: (order[r["level"]], r["name"].lower()))
     with OUT.open("w", encoding="utf-8", newline="") as f:
-        w = csv.DictWriter(f, fieldnames=list(rows[0].keys()))
+        w = csv.DictWriter(f, fieldnames=list(rows[0].keys()), lineterminator="\n")
         w.writeheader()
         w.writerows(rows)
     counts = {lvl: sum(1 for r in rows if r["level"] == lvl) for lvl in order}
