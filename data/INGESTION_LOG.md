@@ -145,3 +145,25 @@ Known limits (do NOT treat as verified composition):
 - Access: two packages (Terminology Integrated Package = SNOMED extension needing the International release; Flat Files Package = simpler). Both go to SNOMED CT AFFILIATE LICENSEES via SNOMED's MLDS, under the SNOMED CT Affiliate License (nrces.in/services/national-releases#drug_codes). Help contact in the notes: nrc-help@cdac.in. nrces.in/download returns 403.
 - Contents (Aug 2026 notes): 93,911 branded + 10,305 generic medicines incl. the International edition; 72,284 product names; scope covers NLEM 2015 and 2022 and (per the truncated scope text) the PMBJP/Jan Aushadhi list; contributors include AIIMS and 1mg. Modeled to ISO IDMP (dose form, route, unit of presentation).
 - NOT verified: licence cost/eligibility for a student team, approval time, redistribution limits (likely cannot ship the data inside a public repo/app), hackathon use. The registrant must be a person/organisation: not done on the user's behalf.
+
+## Government facilities + outlets (issue #13) — 2026-12-08
+- New raw (public, OpenStreetMap via Overpass, generic User-Agent, script `scripts/data/fetch_osm.py`):
+  - `data/raw/osm_health_centres_lucknow.json` (96 elements, broad name query for PHC/UPHC/CHC/Urban Health Centre).
+  - `data/raw/osm_pharmacies_extra_lucknow.json` (37 elements: pharmacy + chemist + medical_supply + "medical store"-type names).
+  - One Overpass call answered 502; the script now retries. The health-centre file was saved from an identical earlier call.
+- `scripts/data/curate_govt_facilities.py` -> `data/clean/govt_facilities_lucknow.csv`: **74 facilities** — MC 2 (KGMU, Queen Mary),
+  DH 9 (Balrampur, SPM Civil, RML Combined, Lokbandhu, Rani Laxmi Bai, Ram Sagar Mishra 100-bed, Bhau Rao Deoras, Jhalkari Bai,
+  Avanti Bai), CHC 12, PHC/UPHC 51. Level by name rules (`level_basis` column). Excluded: SGPGI (autonomous, paid), CGHS / ESIC /
+  Railway / Cantonment (central schemes), TB hospital, generic or duplicate names, and Deva / Kursi / Nawabganj / Sharifabad
+  (Barabanki district).
+- `low_cost_on_campus` (6 facilities, sourced only): KGMU HRF counters (Amar Ujala, 7 Dec 2025); Jan Aushadhi Kendras whose PMBI
+  address names the hospital: PMBJK03980 Balrampur, PMBJK03981 RML, PMBJK03982 SPM Civil, PMBJK03985 "R. N. Joint Hospital,
+  Kanpur Road" (Lokbandhu Raj Narain), PMBJK03992 "100 beded hospital BKT" (Ram Sagar Mishra). Those Kendras are placed at the
+  hospital (0.3 km accuracy) in the outlet file.
+- Hindi names only for the 11 large hospitals, written by the team (`name_hi_source = team (unverified)`); health centres have none yet.
+- `scripts/data/build_outlets.py` -> `public/data/outlets.json` (app `Outlet` shape): 74 govt + 208 Kendras (4 without a usable
+  geocode skipped) + **21 private** pharmacies.
+- KNOWN GAP: OSM knows very few Lucknow private pharmacies (21 usable after removing unnamed/generic names, Kendras, dispensaries,
+  surgical-supply and delivery-only entries). We keep only real shops; no invented pharmacies. Improve later with field visits or a
+  licensed-seller list if one becomes public.
+- Nothing in the earlier collected files was changed.

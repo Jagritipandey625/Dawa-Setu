@@ -1,0 +1,465 @@
+{
+ "version": 0.6,
+ "generator": "Overpass API 0.7.62.11 87bfad18",
+ "osm3s": {
+  "timestamp_osm_base": "2026-12-08T17:34:15Z",
+  "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+ },
+ "elements": [
+  {
+   "type": "node",
+   "id": 1944291972,
+   "lat": 26.8739181,
+   "lon": 80.9577993,
+   "tags": {
+    "amenity": "pharmacy",
+    "level": "-1",
+    "name": "Shakun Medical Store"
+   }
+  },
+  {
+   "type": "node",
+   "id": 4166022492,
+   "lat": 26.8542571,
+   "lon": 81.0086687,
+   "tags": {
+    "amenity": "pharmacy",
+    "name": "Hind Medicals"
+   }
+  },
+  {
+   "type": "node",
+   "id": 4169483138,
+   "lat": 26.8779227,
+   "lon": 80.9969109,
+   "tags": {
+    "amenity": "pharmacy"
+   }
+  },
+  {
+   "type": "node",
+   "id": 4577939793,
+   "lat": 26.8912023,
+   "lon": 81.064664,
+   "tags": {
+    "amenity": "pharmacy",
+    "name:en": "Yadav Pharmacy"
+   }
+  },
+  {
+   "type": "node",
+   "id": 4577953291,
+   "lat": 26.890983,
+   "lon": 81.0646623,
+   "tags": {
+    "amenity": "pharmacy",
+    "name:en": "Pharmacy"
+   }
+  },
+  {
+   "type": "node",
+   "id": 5435285222,
+   "lat": 26.9049676,
+   "lon": 80.9433725,
+   "tags": {
+    "addr:city": "Lucknow",
+    "addr:district": "Lucknow",
+    "addr:housenumber": "First Floor, Krishna Complex",
+    "addr:postcode": "226024",
+    "addr:street": "Ram Ram Bank Chauraha",
+    "description": "Rigmeds is one of the best online e-pharmacy in Lucknow India. Most trusted online pharmacy and medical store that provides medicines on prescription. order online healthcare products and get the fastest delivery.",
+    "healthcare": "alternative",
+    "name": "Rigmeds Pharmacy",
+    "name:en": "Ram ram bank chauraha",
+    "operator": "Ashish K Verma",
+    "phone": "9648414507",
+    "website": "https://rigmeds.com/"
+   }
+  },
+  {
+   "type": "node",
+   "id": 8752312545,
+   "lat": 26.8686139,
+   "lon": 80.974618,
+   "tags": {
+    "name": "Mishti Medical Store",
+    "shop": "medical_supply"
+   }
+  },
+  {
+   "type": "node",
+   "id": 8911017290,
+   "lat": 26.8975341,
+   "lon": 80.9450164,
+   "tags": {
+    "name": "Medi At Door( Medicine Home delivery)",
+    "shop": "medical_supply"
+   }
+  },
+  {
+   "type": "node",
+   "id": 9103952888,
+   "lat": 26.8708121,
+   "lon": 80.9427732,
+   "tags": {
+    "name": "ESIC DISPENSARY",
+    "shop": "medical_supply"
+   }
+  },
+  {
+   "type": "node",
+   "id": 9817516890,
+   "lat": 26.7786121,
+   "lon": 80.9425956,
+   "tags": {
+    "addr:city": "Lucknow",
+    "addr:postcode": "226029",
+    "addr:street": "Telibagh",
+    "amenity": "pharmacy",
+    "dispensing": "yes",
+    "drive_through": "no",
+    "healthcare": "pharmacy",
+    "name": "Aparna Medical Store"
+   }
+  },
+  {
+   "type": "node",
+   "id": 10605470644,
+   "lat": 26.8763066,
+   "lon": 80.9845078,
+   "tags": {
+    "amenity": "pharmacy",
+    "brand": "Apollo Pharmacy",
+    "brand:wikidata": "Q62562612",
+    "healthcare": "pharmacy",
+    "name": "Apollo Pharmacy"
+   }
+  },
+  {
+   "type": "node",
+   "id": 10605651817,
+   "lat": 26.8833594,
+   "lon": 80.9911906,
+   "tags": {
+    "amenity": "pharmacy",
+    "healthcare": "pharmacy",
+    "name": "Jai Medicals"
+   }
+  },
+  {
+   "type": "node",
+   "id": 10605651818,
+   "lat": 26.8832277,
+   "lon": 80.9911816,
+   "tags": {
+    "amenity": "pharmacy",
+    "healthcare": "pharmacy",
+    "name": "Shiva Medicine Store"
+   }
+  },
+  {
+   "type": "node",
+   "id": 11404750537,
+   "lat": 26.8830376,
+   "lon": 80.9911897,
+   "tags": {
+    "amenity": "pharmacy",
+    "healthcare": "pharmacy",
+    "name": "Davainya"
+   }
+  },
+  {
+   "type": "node",
+   "id": 11404750538,
+   "lat": 26.883201,
+   "lon": 80.9911825,
+   "tags": {
+    "amenity": "pharmacy",
+    "healthcare": "pharmacy",
+    "name": "Nidhish Medicals"
+   }
+  },
+  {
+   "type": "node",
+   "id": 11690648412,
+   "lat": 26.8854325,
+   "lon": 80.9982049,
+   "tags": {
+    "amenity": "pharmacy",
+    "brand": "Apollo Pharmacy",
+    "brand:wikidata": "Q62562612",
+    "healthcare": "pharmacy",
+    "name": "Apollo Pharmacy"
+   }
+  },
+  {
+   "type": "node",
+   "id": 11711407685,
+   "lat": 26.885106,
+   "lon": 81.0010052,
+   "tags": {
+    "name": "patanjali chikitsalay",
+    "shop": "chemist"
+   }
+  },
+  {
+   "type": "node",
+   "id": 11711413531,
+   "lat": 26.8853821,
+   "lon": 81.0040451,
+   "tags": {
+    "amenity": "pharmacy",
+    "healthcare": "pharmacy",
+    "name": "medical store"
+   }
+  },
+  {
+   "type": "node",
+   "id": 11711444472,
+   "lat": 26.8858751,
+   "lon": 81.0014558,
+   "tags": {
+    "name": "Jyoti surgical supply store",
+    "shop": "medical_supply"
+   }
+  },
+  {
+   "type": "node",
+   "id": 11716024188,
+   "lat": 26.8853027,
+   "lon": 81.0041331,
+   "tags": {
+    "amenity": "pharmacy",
+    "healthcare": "pharmacy",
+    "name": "medical store"
+   }
+  },
+  {
+   "type": "node",
+   "id": 11716239453,
+   "lat": 26.8854004,
+   "lon": 81.0064626,
+   "tags": {
+    "amenity": "pharmacy",
+    "healthcare": "pharmacy",
+    "name": "Adil medical store"
+   }
+  },
+  {
+   "type": "node",
+   "id": 12596331354,
+   "lat": 26.8893541,
+   "lon": 80.9954125,
+   "tags": {
+    "shop": "medical_supply"
+   }
+  },
+  {
+   "type": "node",
+   "id": 12643048042,
+   "lat": 26.9718108,
+   "lon": 81.009197,
+   "tags": {
+    "addr:city": "Lucknow",
+    "addr:district": "Lucknow",
+    "addr:housenumber": "509",
+    "addr:postcode": "226026",
+    "addr:street": "Kursi Road",
+    "amenity": "pharmacy",
+    "dispensing": "yes",
+    "healthcare": "pharmacy",
+    "mobile": "+919554809030",
+    "name": "Lifecare Medicals",
+    "opening_hours": "Mo-Su 09:00-23:00",
+    "operator": "Mohd Adil",
+    "payment:paytm": "yes"
+   }
+  },
+  {
+   "type": "node",
+   "id": 13043015711,
+   "lat": 26.8777079,
+   "lon": 81.0265847,
+   "tags": {
+    "addr:floor": "G",
+    "amenity": "pharmacy",
+    "check_date": "2025-08-02",
+    "healthcare": "pharmacy",
+    "level": "0",
+    "name": "Govind Pharmacy"
+   }
+  },
+  {
+   "type": "node",
+   "id": 13124599341,
+   "lat": 26.8423632,
+   "lon": 80.927449,
+   "tags": {
+    "level": "0",
+    "name:en": "Anshu Medical Store",
+    "name:hi": "अंशु मेडिकल स्टोर",
+    "shop": "chemist"
+   }
+  },
+  {
+   "type": "node",
+   "id": 13390483036,
+   "lat": 26.8744705,
+   "lon": 80.9577248,
+   "tags": {
+    "amenity": "pharmacy",
+    "healthcare": "pharmacy",
+    "name": "Shakun Medical Store"
+   }
+  },
+  {
+   "type": "node",
+   "id": 13426592963,
+   "lat": 26.8711306,
+   "lon": 80.946698,
+   "tags": {
+    "amenity": "pharmacy",
+    "healthcare": "pharmacy",
+    "name": "Sahiyog Medicals"
+   }
+  },
+  {
+   "type": "node",
+   "id": 13426620297,
+   "lat": 26.8744154,
+   "lon": 80.9578752,
+   "tags": {
+    "amenity": "pharmacy",
+    "brand": "Pradhan Mantri Bharatiya Janaushadhi Pariyojana Kendra",
+    "brand:wikidata": "Q39058281",
+    "healthcare": "pharmacy",
+    "mobile": "9335025310",
+    "name": "Jan Aushadhi",
+    "official_name": "Pradhan Mantri Bharatiya Janaushadhi Pariyojana Kendra",
+    "phone": "05224916810"
+   }
+  },
+  {
+   "type": "node",
+   "id": 13447389377,
+   "lat": 26.8731546,
+   "lon": 80.957415,
+   "tags": {
+    "amenity": "pharmacy",
+    "fixme": "GSTIN: 09AA0FM5578K1ZE",
+    "healthcare": "pharmacy",
+    "name": "M.R. Pharma",
+    "phone": "05224950477"
+   }
+  },
+  {
+   "type": "node",
+   "id": 13721026832,
+   "lat": 26.8741435,
+   "lon": 80.9572101,
+   "tags": {
+    "amenity": "pharmacy",
+    "healthcare": "pharmacy",
+    "level": "0",
+    "name": "Shukla Medical Store"
+   }
+  },
+  {
+   "type": "way",
+   "id": 232975269,
+   "center": {
+    "lat": 26.8779409,
+    "lon": 80.9971901
+   },
+   "tags": {
+    "amenity": "pharmacy"
+   }
+  },
+  {
+   "type": "way",
+   "id": 1176838311,
+   "center": {
+    "lat": 26.839504,
+    "lon": 80.8512353
+   },
+   "tags": {
+    "addr:housenumber": "BAJRANG VIHAR, Mohan Rd, Budheshwar, Lucknow, Uttar Pradesh 226017",
+    "building": "yes",
+    "name": "PRADHAN MANTRI JAN AUSHADHI KENDRA",
+    "opening_hours": "Sunday 8 am-9 pm  Monday 8 am-9 pm  Tuesday 8 am-9 pm  Wednesday 8 am-9 pm  Thursday 8 am-9 pm  Friday 8 am-9 pm  Saturday 8 am-9 pm",
+    "phone": "08381969456",
+    "shop": "chemist"
+   }
+  },
+  {
+   "type": "way",
+   "id": 1176838759,
+   "center": {
+    "lat": 26.8395715,
+    "lon": 80.8522391
+   },
+   "tags": {
+    "addr:housenumber": "r.s plaza, opp c.n.g patrol pump, buddheswar churaha, Lucknow, Uttar Pradesh 226017",
+    "building": "yes",
+    "name": "Prasad Medical Store",
+    "phone": "09458858897",
+    "shop": "chemist"
+   }
+  },
+  {
+   "type": "way",
+   "id": 1176841318,
+   "center": {
+    "lat": 26.8402474,
+    "lon": 80.8500875
+   },
+   "tags": {
+    "addr:housenumber": "RVR2+33M, Saleem Khera, Buddeshwar Mandir, Budheshwar, Lucknow, Uttar Pradesh 226017",
+    "building": "yes",
+    "name": "Mahi Medical Store",
+    "shop": "chemist"
+   }
+  },
+  {
+   "type": "way",
+   "id": 1288664337,
+   "center": {
+    "lat": 26.8655628,
+    "lon": 80.9385899
+   },
+   "tags": {
+    "building": "college",
+    "name": "Chemistry"
+   }
+  },
+  {
+   "type": "way",
+   "id": 1360699140,
+   "center": {
+    "lat": 26.8892436,
+    "lon": 80.9962853
+   },
+   "tags": {
+    "building": "yes",
+    "name": "Mahi Medical Store",
+    "shop": "medical_supply"
+   }
+  },
+  {
+   "type": "way",
+   "id": 1360699141,
+   "center": {
+    "lat": 26.8892342,
+    "lon": 80.9964033
+   },
+   "tags": {
+    "building": "yes",
+    "name": "Balaji Medical store",
+    "shop": "medical_supply"
+   }
+  }
+ ],
+ "_fetched_at": "2026-12-08T17:36:42+00:00",
+ "_query": "[out:json][timeout:60];(nwr[\"amenity\"=\"pharmacy\"](26.6,80.7,27.1,81.2);nwr[\"healthcare\"=\"pharmacy\"](26.6,80.7,27.1,81.2);nwr[\"shop\"=\"chemist\"](26.6,80.7,27.1,81.2);nwr[\"shop\"=\"medical_supply\"](26.6,80.7,27.1,81.2);nwr[\"name\"~\"medical store|medicos|medicals|pharmacy|chemist|drug house\",i](26.6,80.7,27.1,81.2););out center tags;",
+ "_source": "OpenStreetMap contributors via Overpass API (ODbL)"
+}
