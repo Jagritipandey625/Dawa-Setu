@@ -1,0 +1,1527 @@
+{
+ "_note": "PubChem + RxClass enrichment. formula/CAS are for the compound named in matched_query. salt_form_matched=False means the formula is the base molecule, NOT the salt. ATC candidates are every class RxNorm links to the ingredient (includes combination/topical classes); atc_primary is deliberately null until a person picks one.",
+ "generated_on": "2026-12-05",
+ "salts": {
+  "metformin_hcl": {
+   "display_name": "Metformin Hydrochloride",
+   "base_molecule": "metformin",
+   "matched_query": "Metformin Hydrochloride",
+   "salt_form_matched": true,
+   "pubchem": {
+    "cid": 14219,
+    "formula": "C4H12ClN5",
+    "mol_weight": "165.62",
+    "title": "Metformin Hydrochloride",
+    "cas": [
+     "1115-70-4",
+     "15537-72-1"
+    ]
+   },
+   "rxcui": "235743",
+   "atc": [
+    {
+     "code": "A10BD",
+     "name": "Combinations of oral blood glucose lowering drugs"
+    },
+    {
+     "code": "A10BA",
+     "name": "Biguanides"
+    }
+   ],
+   "atc_primary": null
+  },
+  "glimepiride": {
+   "display_name": "Glimepiride",
+   "base_molecule": "glimepiride",
+   "matched_query": "Glimepiride",
+   "salt_form_matched": true,
+   "pubchem": {
+    "cid": 3476,
+    "formula": "C24H34N4O5S",
+    "mol_weight": "490.6",
+    "title": "1H-Pyrrole-1-carboxamide, 3-ethyl-2,5-dihydro-4-methyl-N-2-4-(trans-4-methylcyclohexyl)aminocarbonylaminosulfonylphenylethyl-2-oxo-",
+    "cas": [
+     "93479-97-1",
+     "684286-46-2",
+     "261361-60-8"
+    ]
+   },
+   "rxcui": "25789",
+   "atc": [
+    {
+     "code": "A10BB",
+     "name": "Sulfonylureas"
+    },
+    {
+     "code": "A10BD",
+     "name": "Combinations of oral blood glucose lowering drugs"
+    }
+   ],
+   "atc_primary": null
+  },
+  "glipizide": {
+   "display_name": "Glipizide",
+   "base_molecule": "glipizide",
+   "matched_query": "Glipizide",
+   "salt_form_matched": true,
+   "pubchem": {
+    "cid": 3478,
+    "formula": "C21H27N5O4S",
+    "mol_weight": "445.5",
+    "title": "Glipizide",
+    "cas": [
+     "29094-61-9",
+     "172964-66-8"
+    ]
+   },
+   "rxcui": "4821",
+   "atc": [
+    {
+     "code": "A10BB",
+     "name": "Sulfonylureas"
+    }
+   ],
+   "atc_primary": null
+  },
+  "gliclazide": {
+   "display_name": "Gliclazide",
+   "base_molecule": "gliclazide",
+   "matched_query": "Gliclazide",
+   "salt_form_matched": true,
+   "pubchem": {
+    "cid": 3475,
+    "formula": "C15H21N3O3S",
+    "mol_weight": "323.4",
+    "title": "Gliclazide",
+    "cas": [
+     "21187-98-4"
+    ]
+   },
+   "rxcui": "4816",
+   "atc": [
+    {
+     "code": "A10BB",
+     "name": "Sulfonylureas"
+    }
+   ],
+   "atc_primary": null
+  },
+  "pioglitazone_hcl": {
+   "display_name": "Pioglitazone Hydrochloride",
+   "base_molecule": "pioglitazone",
+   "matched_query": "Pioglitazone Hydrochloride",
+   "salt_form_matched": true,
+   "pubchem": {
+    "cid": 60560,
+    "formula": "C19H21ClN2O3S",
+    "mol_weight": "392.9",
+    "title": "Pioglitazone Hydrochloride",
+    "cas": [
+     "112529-15-4",
+     "127676-30-6"
+    ]
+   },
+   "rxcui": "259319",
+   "atc": [
+    {
+     "code": "A10BG",
+     "name": "Thiazolidinediones"
+    }
+   ],
+   "atc_primary": null
+  },
+  "sitagliptin_phosphate": {
+   "display_name": "Sitagliptin Phosphate",
+   "base_molecule": "sitagliptin",
+   "matched_query": "Sitagliptin Phosphate",
+   "salt_form_matched": true,
+   "pubchem": {
+    "cid": 11591741,
+    "formula": "C16H20F6N5O6P",
+    "mol_weight": "523.32",
+    "title": "Sitagliptin Phosphate Monohydrate",
+    "cas": [
+     "654671-77-9",
+     "654671-78-0"
+    ]
+   },
+   "rxcui": "2716481",
+   "atc": [
+    {
+     "code": "A10BH",
+     "name": "Dipeptidyl peptidase 4 (DPP-4) inhibitors"
+    }
+   ],
+   "atc_primary": null
+  },
+  "vildagliptin": {
+   "display_name": "Vildagliptin",
+   "base_molecule": "vildagliptin",
+   "matched_query": "Vildagliptin",
+   "salt_form_matched": true,
+   "pubchem": {
+    "cid": 6918537,
+    "formula": "C17H25N3O2",
+    "mol_weight": "303.4",
+    "title": "Vildagliptin",
+    "cas": [
+     "274901-16-5"
+    ]
+   },
+   "rxcui": "596554",
+   "atc": [
+    {
+     "code": "A10BH",
+     "name": "Dipeptidyl peptidase 4 (DPP-4) inhibitors"
+    }
+   ],
+   "atc_primary": null
+  },
+  "teneligliptin_hbr": {
+   "display_name": "Teneligliptin Hydrobromide",
+   "base_molecule": "teneligliptin",
+   "matched_query": "Teneligliptin Hydrobromide",
+   "salt_form_matched": true,
+   "pubchem": {
+    "cid": 11996485,
+    "formula": "C44H65Br5N12O2S2",
+    "mol_weight": "1257.7",
+    "title": "teneligliptin hydrobromide anhydrous",
+    "cas": [
+     "906093-29-6"
+    ]
+   },
+   "rxcui": null,
+   "atc": [],
+   "atc_primary": null
+  },
+  "atorvastatin_calcium": {
+   "display_name": "Atorvastatin Calcium",
+   "base_molecule": "atorvastatin",
+   "matched_query": "Atorvastatin Calcium",
+   "salt_form_matched": true,
+   "pubchem": {
+    "cid": 60822,
+    "formula": "C66H68CaF2N4O10",
+    "mol_weight": "1155.3",
+    "title": "Atorvastatin Calcium",
+    "cas": [
+     "134523-03-8",
+     "363599-71-7",
+     "1316891-47-0"
+    ]
+   },
+   "rxcui": "83367",
+   "atc": [
+    {
+     "code": "C10BA",
+     "name": "Combinations of various lipid modifying agents"
+    },
+    {
+     "code": "C10BX",
+     "name": "Lipid modifying agents in combination with other drugs"
+    },
+    {
+     "code": "C10AA",
+     "name": "HMG CoA reductase inhibitors"
+    }
+   ],
+   "atc_primary": null
+  },
+  "rosuvastatin_calcium": {
+   "display_name": "Rosuvastatin Calcium",
+   "base_molecule": "rosuvastatin",
+   "matched_query": "Rosuvastatin Calcium",
+   "salt_form_matched": true,
+   "pubchem": {
+    "cid": 5282455,
+    "formula": "C44H54CaF2N6O12S2",
+    "mol_weight": "1001.1",
+    "title": "Rosuvastatin Calcium",
+    "cas": [
+     "147098-20-2"
+    ]
+   },
+   "rxcui": "301542",
+   "atc": [
+    {
+     "code": "C10BA",
+     "name": "Combinations of various lipid modifying agents"
+    },
+    {
+     "code": "C10AA",
+     "name": "HMG CoA reductase inhibitors"
+    }
+   ],
+   "atc_primary": null
+  },
+  "simvastatin": {
+   "display_name": "Simvastatin",
+   "base_molecule": "simvastatin",
+   "matched_query": "Simvastatin",
+   "salt_form_matched": true,
+   "pubchem": {
+    "cid": 54454,
+    "formula": "C25H38O5",
+    "mol_weight": "418.6",
+    "title": "Simvastatin",
+    "cas": [
+     "79902-63-9"
+    ]
+   },
+   "rxcui": "36567",
+   "atc": [
+    {
+     "code": "A10BH",
+     "name": "Dipeptidyl peptidase 4 (DPP-4) inhibitors"
+    },
+    {
+     "code": "C10BA",
+     "name": "Combinations of various lipid modifying agents"
+    },
+    {
+     "code": "C10AA",
+     "name": "HMG CoA reductase inhibitors"
+    }
+   ],
+   "atc_primary": null
+  },
+  "fenofibrate": {
+   "display_name": "Fenofibrate",
+   "base_molecule": "fenofibrate",
+   "matched_query": "Fenofibrate",
+   "salt_form_matched": true,
+   "pubchem": {
+    "cid": 3339,
+    "formula": "C20H21ClO4",
+    "mol_weight": "360.8",
+    "title": "Fenofibrate",
+    "cas": [
+     "49562-28-9"
+    ]
+   },
+   "rxcui": "8703",
+   "atc": [
+    {
+     "code": "C10BA",
+     "name": "Combinations of various lipid modifying agents"
+    },
+    {
+     "code": "C10AB",
+     "name": "Fibrates"
+    }
+   ],
+   "atc_primary": null
+  },
+  "amlodipine_besilate": {
+   "display_name": "Amlodipine Besilate",
+   "base_molecule": "amlodipine",
+   "matched_query": "Amlodipine Besilate",
+   "salt_form_matched": true,
+   "pubchem": {
+    "cid": 60496,
+    "formula": "C26H31ClN2O8S",
+    "mol_weight": "567.1",
+    "title": "Amlodipine Besylate",
+    "cas": [
+     "111470-99-6"
+    ]
+   },
+   "rxcui": "104416",
+   "atc": [
+    {
+     "code": "C08CA",
+     "name": "Dihydropyridine derivatives"
+    }
+   ],
+   "atc_primary": null
+  },
+  "telmisartan": {
+   "display_name": "Telmisartan",
+   "base_molecule": "telmisartan",
+   "matched_query": "Telmisartan",
+   "salt_form_matched": true,
+   "pubchem": {
+    "cid": 65999,
+    "formula": "C33H30N4O2",
+    "mol_weight": "514.6",
+    "title": "Telmisartan",
+    "cas": [
+     "144701-48-4"
+    ]
+   },
+   "rxcui": "73494",
+   "atc": [
+    {
+     "code": "C09CA",
+     "name": "Angiotensin II receptor blockers (ARBs), plain"
+    },
+    {
+     "code": "C09DB",
+     "name": "Angiotensin II receptor blockers (ARBs) and calcium channel blockers"
+    }
+   ],
+   "atc_primary": null
+  },
+  "losartan_potassium": {
+   "display_name": "Losartan Potassium",
+   "base_molecule": "losartan",
+   "matched_query": "Losartan Potassium",
+   "salt_form_matched": true,
+   "pubchem": {
+    "cid": 11751549,
+    "formula": "C22H22ClKN6O",
+    "mol_weight": "461.0",
+    "title": "Losartan Potassium",
+    "cas": [
+     "124750-99-8"
+    ]
+   },
+   "rxcui": "52175",
+   "atc": [
+    {
+     "code": "C09CA",
+     "name": "Angiotensin II receptor blockers (ARBs), plain"
+    }
+   ],
+   "atc_primary": null
+  },
+  "olmesartan_medoxomil": {
+   "display_name": "Olmesartan Medoxomil",
+   "base_molecule": "olmesartan",
+   "matched_query": "Olmesartan Medoxomil",
+   "salt_form_matched": true,
+   "pubchem": {
+    "cid": 130881,
+    "formula": "C29H30N6O6",
+    "mol_weight": "558.6",
+    "title": "Olmesartan Medoxomil",
+    "cas": [
+     "144689-63-4"
+    ]
+   },
+   "rxcui": "321064",
+   "atc": [
+    {
+     "code": "C09CA",
+     "name": "Angiotensin II receptor blockers (ARBs), plain"
+    }
+   ],
+   "atc_primary": null
+  },
+  "ramipril": {
+   "display_name": "Ramipril",
+   "base_molecule": "ramipril",
+   "matched_query": "Ramipril",
+   "salt_form_matched": true,
+   "pubchem": {
+    "cid": 5362129,
+    "formula": "C23H32N2O5",
+    "mol_weight": "416.5",
+    "title": "Ramipril",
+    "cas": [
+     "87333-19-5",
+     "1028843-43-7"
+    ]
+   },
+   "rxcui": "35296",
+   "atc": [
+    {
+     "code": "C09AA",
+     "name": "ACE inhibitors, plain"
+    },
+    {
+     "code": "C09BB",
+     "name": "ACE inhibitors and calcium channel blockers"
+    }
+   ],
+   "atc_primary": null
+  },
+  "enalapril_maleate": {
+   "display_name": "Enalapril Maleate",
+   "base_molecule": "enalapril",
+   "matched_query": "Enalapril Maleate",
+   "salt_form_matched": true,
+   "pubchem": {
+    "cid": 5388961,
+    "formula": "C24H32N2O9",
+    "mol_weight": "492.5",
+    "title": "Enalapril Maleate",
+    "cas": [
+     "76095-16-4"
+    ]
+   },
+   "rxcui": "203123",
+   "atc": [
+    {
+     "code": "C09AA",
+     "name": "ACE inhibitors, plain"
+    }
+   ],
+   "atc_primary": null
+  },
+  "atenolol": {
+   "display_name": "Atenolol",
+   "base_molecule": "atenolol",
+   "matched_query": "Atenolol",
+   "salt_form_matched": true,
+   "pubchem": {
+    "cid": 2249,
+    "formula": "C14H22N2O3",
+    "mol_weight": "266.34",
+    "title": "Atenolol",
+    "cas": [
+     "29122-68-7",
+     "60966-51-0",
+     "1309283-25-7"
+    ]
+   },
+   "rxcui": "1202",
+   "atc": [
+    {
+     "code": "C07AB",
+     "name": "Beta blocking agents, selective"
+    },
+    {
+     "code": "C07FB",
+     "name": "Beta blocking agents and calcium channel blockers"
+    }
+   ],
+   "atc_primary": null
+  },
+  "metoprolol_succinate": {
+   "display_name": "Metoprolol Succinate",
+   "base_molecule": "metoprolol",
+   "matched_query": "Metoprolol Succinate",
+   "salt_form_matched": true,
+   "pubchem": {
+    "cid": 62937,
+    "formula": "C34H56N2O10",
+    "mol_weight": "652.8",
+    "title": "Metoprolol Succinate",
+    "cas": [
+     "98418-47-4",
+     "123245-49-8"
+    ]
+   },
+   "rxcui": "221124",
+   "atc": [
+    {
+     "code": "C07AB",
+     "name": "Beta blocking agents, selective"
+    }
+   ],
+   "atc_primary": null
+  },
+  "metoprolol_tartrate": {
+   "display_name": "Metoprolol Tartrate",
+   "base_molecule": "metoprolol",
+   "matched_query": "Metoprolol Tartrate",
+   "salt_form_matched": true,
+   "pubchem": {
+    "cid": 441308,
+    "formula": "C34H56N2O12",
+    "mol_weight": "684.8",
+    "title": "Metoprolol Tartrate",
+    "cas": [
+     "56392-17-7"
+    ]
+   },
+   "rxcui": "221124",
+   "atc": [
+    {
+     "code": "C07AB",
+     "name": "Beta blocking agents, selective"
+    }
+   ],
+   "atc_primary": null
+  },
+  "bisoprolol_fumarate": {
+   "display_name": "Bisoprolol Fumarate",
+   "base_molecule": "bisoprolol",
+   "matched_query": "Bisoprolol Fumarate",
+   "salt_form_matched": true,
+   "pubchem": {
+    "cid": 5281064,
+    "formula": "C40H66N2O12",
+    "mol_weight": "767.0",
+    "title": "Bisoprolol Fumarate",
+    "cas": [
+     "104344-23-2"
+    ]
+   },
+   "rxcui": "19484",
+   "atc": [
+    {
+     "code": "C07AB",
+     "name": "Beta blocking agents, selective"
+    }
+   ],
+   "atc_primary": null
+  },
+  "carvedilol": {
+   "display_name": "Carvedilol",
+   "base_molecule": "carvedilol",
+   "matched_query": "Carvedilol",
+   "salt_form_matched": true,
+   "pubchem": {
+    "cid": 2585,
+    "formula": "C24H26N2O4",
+    "mol_weight": "406.5",
+    "title": "Carvedilol",
+    "cas": [
+     "72956-09-3",
+     "107741-96-8"
+    ]
+   },
+   "rxcui": "20352",
+   "atc": [
+    {
+     "code": "C07AG",
+     "name": "Alpha and beta blocking agents"
+    }
+   ],
+   "atc_primary": null
+  },
+  "hydrochlorothiazide": {
+   "display_name": "Hydrochlorothiazide",
+   "base_molecule": "hydrochlorothiazide",
+   "matched_query": "Hydrochlorothiazide",
+   "salt_form_matched": true,
+   "pubchem": {
+    "cid": 3639,
+    "formula": "C7H8ClN3O4S2",
+    "mol_weight": "297.7",
+    "title": "Hydrochlorothiazide",
+    "cas": [
+     "58-93-5",
+     "8049-49-8",
+     "125727-50-6"
+    ]
+   },
+   "rxcui": "5487",
+   "atc": [
+    {
+     "code": "C09XA",
+     "name": "Renin-inhibitors"
+    },
+    {
+     "code": "C03AA",
+     "name": "Thiazides, plain"
+    },
+    {
+     "code": "C09DX",
+     "name": "Angiotensin II receptor blockers (ARBs), other combinations"
+    }
+   ],
+   "atc_primary": null
+  },
+  "chlorthalidone": {
+   "display_name": "Chlorthalidone",
+   "base_molecule": "chlorthalidone",
+   "matched_query": "Chlorthalidone",
+   "salt_form_matched": true,
+   "pubchem": {
+    "cid": 2732,
+    "formula": "C14H11ClN2O4S",
+    "mol_weight": "338.8",
+    "title": "Chlorthalidone",
+    "cas": [
+     "77-36-1",
+     "74658-80-3"
+    ]
+   },
+   "rxcui": "2409",
+   "atc": [
+    {
+     "code": "C03BA",
+     "name": "Sulfonamides, plain"
+    }
+   ],
+   "atc_primary": null
+  },
+  "furosemide": {
+   "display_name": "Furosemide",
+   "base_molecule": "furosemide",
+   "matched_query": "Furosemide",
+   "salt_form_matched": true,
+   "pubchem": {
+    "cid": 3440,
+    "formula": "C12H11ClN2O5S",
+    "mol_weight": "330.74",
+    "title": "Furosemide",
+    "cas": [
+     "54-31-9"
+    ]
+   },
+   "rxcui": "4603",
+   "atc": [
+    {
+     "code": "C03CB",
+     "name": "Sulfonamides and potassium in combination"
+    },
+    {
+     "code": "C03CA",
+     "name": "Sulfonamides, plain"
+    }
+   ],
+   "atc_primary": null
+  },
+  "spironolactone": {
+   "display_name": "Spironolactone",
+   "base_molecule": "spironolactone",
+   "matched_query": "Spironolactone",
+   "salt_form_matched": true,
+   "pubchem": {
+    "cid": 5833,
+    "formula": "C24H32O4S",
+    "mol_weight": "416.6",
+    "title": "Spironolactone",
+    "cas": [
+     "52-01-7"
+    ]
+   },
+   "rxcui": "9997",
+   "atc": [
+    {
+     "code": "C03DA",
+     "name": "Aldosterone antagonists"
+    }
+   ],
+   "atc_primary": null
+  },
+  "clopidogrel_bisulfate": {
+   "display_name": "Clopidogrel Bisulfate",
+   "base_molecule": "clopidogrel",
+   "matched_query": "Clopidogrel Bisulfate",
+   "salt_form_matched": true,
+   "pubchem": {
+    "cid": 115366,
+    "formula": "C16H18ClNO6S2",
+    "mol_weight": "419.9",
+    "title": "Clopidogrel Bisulfate",
+    "cas": [
+     "120202-66-6",
+     "144077-07-6",
+     "120202-48-4"
+    ]
+   },
+   "rxcui": "236991",
+   "atc": [
+    {
+     "code": "B01AC",
+     "name": "Platelet aggregation inhibitors excl. heparin"
+    }
+   ],
+   "atc_primary": null
+  },
+  "acetylsalicylic_acid": {
+   "display_name": "Acetylsalicylic Acid (Aspirin)",
+   "base_molecule": "aspirin",
+   "matched_query": "Acetylsalicylic Acid",
+   "salt_form_matched": true,
+   "pubchem": {
+    "cid": 2244,
+    "formula": "C9H8O4",
+    "mol_weight": "180.16",
+    "title": "Aspirin",
+    "cas": [
+     "50-78-2",
+     "98201-60-6",
+     "11126-35-5"
+    ]
+   },
+   "rxcui": "1191",
+   "atc": [
+    {
+     "code": "A01AD",
+     "name": "Other agents for local oral treatment"
+    },
+    {
+     "code": "B01AC",
+     "name": "Platelet aggregation inhibitors excl. heparin"
+    },
+    {
+     "code": "N02BA",
+     "name": "Salicylic acid and derivatives"
+    },
+    {
+     "code": "N02AJ",
+     "name": "Opioids in combination with non-opioid analgesics"
+    }
+   ],
+   "atc_primary": null
+  },
+  "pantoprazole_sodium": {
+   "display_name": "Pantoprazole Sodium",
+   "base_molecule": "pantoprazole",
+   "matched_query": "Pantoprazole Sodium",
+   "salt_form_matched": true,
+   "pubchem": {
+    "cid": 15008962,
+    "formula": "C16H14F2N3NaO4S",
+    "mol_weight": "405.4",
+    "title": "Pantoprazole Sodium",
+    "cas": []
+   },
+   "rxcui": "40790",
+   "atc": [
+    {
+     "code": "A02BC",
+     "name": "Proton pump inhibitors"
+    }
+   ],
+   "atc_primary": null
+  },
+  "omeprazole": {
+   "display_name": "Omeprazole",
+   "base_molecule": "omeprazole",
+   "matched_query": "Omeprazole",
+   "salt_form_matched": true,
+   "pubchem": {
+    "cid": 4594,
+    "formula": "C17H19N3O3S",
+    "mol_weight": "345.4",
+    "title": "Omeprazole",
+    "cas": [
+     "73590-58-6",
+     "326602-80-6",
+     "668985-31-7"
+    ]
+   },
+   "rxcui": "283742",
+   "atc": [
+    {
+     "code": "A02BC",
+     "name": "Proton pump inhibitors"
+    },
+    {
+     "code": "M01AE",
+     "name": "Propionic acid derivatives"
+    }
+   ],
+   "atc_primary": null
+  },
+  "rabeprazole_sodium": {
+   "display_name": "Rabeprazole Sodium",
+   "base_molecule": "rabeprazole",
+   "matched_query": "Rabeprazole Sodium",
+   "salt_form_matched": true,
+   "pubchem": {
+    "cid": 14720269,
+    "formula": "C18H20N3NaO3S",
+    "mol_weight": "381.4",
+    "title": "Rabeprazole Sodium",
+    "cas": [
+     "117976-90-6",
+     "171440-19-0"
+    ]
+   },
+   "rxcui": "114979",
+   "atc": [
+    {
+     "code": "A02BC",
+     "name": "Proton pump inhibitors"
+    }
+   ],
+   "atc_primary": null
+  },
+  "esomeprazole_magnesium": {
+   "display_name": "Esomeprazole Magnesium",
+   "base_molecule": "esomeprazole",
+   "matched_query": "Esomeprazole Magnesium",
+   "salt_form_matched": true,
+   "pubchem": {
+    "cid": 9568613,
+    "formula": "C34H36MgN6O6S2",
+    "mol_weight": "713.1",
+    "title": "Esomeprazole Magnesium",
+    "cas": [
+     "161973-10-0"
+    ]
+   },
+   "rxcui": "283742",
+   "atc": [
+    {
+     "code": "A02BC",
+     "name": "Proton pump inhibitors"
+    },
+    {
+     "code": "M01AE",
+     "name": "Propionic acid derivatives"
+    }
+   ],
+   "atc_primary": null
+  },
+  "domperidone": {
+   "display_name": "Domperidone",
+   "base_molecule": "domperidone",
+   "matched_query": "Domperidone",
+   "salt_form_matched": true,
+   "pubchem": {
+    "cid": 3151,
+    "formula": "C22H24ClN5O2",
+    "mol_weight": "425.9",
+    "title": "Domperidone",
+    "cas": [
+     "57808-66-9"
+    ]
+   },
+   "rxcui": "236099",
+   "atc": [
+    {
+     "code": "A03FA",
+     "name": "Propulsives"
+    }
+   ],
+   "atc_primary": null
+  },
+  "ranitidine_hcl": {
+   "display_name": "Ranitidine Hydrochloride",
+   "base_molecule": "ranitidine",
+   "matched_query": "Ranitidine Hydrochloride",
+   "salt_form_matched": true,
+   "pubchem": {
+    "cid": 3033332,
+    "formula": "C13H23ClN4O3S",
+    "mol_weight": "350.87",
+    "title": "Ranitidine Hydrochloride",
+    "cas": [
+     "66357-59-3",
+     "71130-06-8"
+    ]
+   },
+   "rxcui": "203136",
+   "atc": [
+    {
+     "code": "A02BA",
+     "name": "H2-receptor antagonists"
+    }
+   ],
+   "atc_primary": null
+  },
+  "azithromycin": {
+   "display_name": "Azithromycin",
+   "base_molecule": "azithromycin",
+   "matched_query": "Azithromycin",
+   "salt_form_matched": true,
+   "pubchem": {
+    "cid": 447043,
+    "formula": "C38H72N2O12",
+    "mol_weight": "749.0",
+    "title": "Azithromycin",
+    "cas": [
+     "83905-01-5"
+    ]
+   },
+   "rxcui": "1298839",
+   "atc": [
+    {
+     "code": "J01FA",
+     "name": "Macrolides"
+    },
+    {
+     "code": "S01AA",
+     "name": "Antibiotics"
+    }
+   ],
+   "atc_primary": null
+  },
+  "amoxicillin_trihydrate": {
+   "display_name": "Amoxicillin Trihydrate",
+   "base_molecule": "amoxicillin",
+   "matched_query": "Amoxicillin Trihydrate",
+   "salt_form_matched": true,
+   "pubchem": {
+    "cid": 62883,
+    "formula": "C16H25N3O8S",
+    "mol_weight": "419.5",
+    "title": "Amoxicillin Trihydrate",
+    "cas": [
+     "61336-70-7"
+    ]
+   },
+   "rxcui": "133008",
+   "atc": [
+    {
+     "code": "J01CA",
+     "name": "Penicillins with extended spectrum"
+    }
+   ],
+   "atc_primary": null
+  },
+  "clavulanate_potassium": {
+   "display_name": "Potassium Clavulanate",
+   "base_molecule": "clavulanic acid",
+   "matched_query": "Potassium Clavulanate",
+   "salt_form_matched": true,
+   "pubchem": {
+    "cid": 23665591,
+    "formula": "C8H8KNO5",
+    "mol_weight": "237.25",
+    "title": "Potassium Clavulanate",
+    "cas": [
+     "61177-45-5"
+    ]
+   },
+   "rxcui": null,
+   "atc": [],
+   "atc_primary": null
+  },
+  "cefixime": {
+   "display_name": "Cefixime",
+   "base_molecule": "cefixime",
+   "matched_query": "Cefixime",
+   "salt_form_matched": true,
+   "pubchem": {
+    "cid": 5362065,
+    "formula": "C16H15N5O7S2",
+    "mol_weight": "453.5",
+    "title": "Cefixime",
+    "cas": [
+     "79350-37-1"
+    ]
+   },
+   "rxcui": "25033",
+   "atc": [
+    {
+     "code": "J01DD",
+     "name": "Third-generation cephalosporins"
+    }
+   ],
+   "atc_primary": null
+  },
+  "ciprofloxacin_hcl": {
+   "display_name": "Ciprofloxacin Hydrochloride",
+   "base_molecule": "ciprofloxacin",
+   "matched_query": "Ciprofloxacin Hydrochloride",
+   "salt_form_matched": true,
+   "pubchem": {
+    "cid": 62998,
+    "formula": "C17H21ClFN3O4",
+    "mol_weight": "385.8",
+    "title": "Ciprofloxacin hydrochloride monohydrate",
+    "cas": [
+     "86393-32-0",
+     "128074-72-6"
+    ]
+   },
+   "rxcui": "235851",
+   "atc": [
+    {
+     "code": "J01MA",
+     "name": "Fluoroquinolones"
+    },
+    {
+     "code": "S01AE",
+     "name": "Fluoroquinolones"
+    },
+    {
+     "code": "S02AA",
+     "name": "Antiinfectives"
+    },
+    {
+     "code": "S03AA",
+     "name": "Antiinfectives"
+    }
+   ],
+   "atc_primary": null
+  },
+  "levofloxacin": {
+   "display_name": "Levofloxacin",
+   "base_molecule": "levofloxacin",
+   "matched_query": "Levofloxacin",
+   "salt_form_matched": true,
+   "pubchem": {
+    "cid": 149096,
+    "formula": "C18H20FN3O4",
+    "mol_weight": "361.4",
+    "title": "Levofloxacin",
+    "cas": [
+     "100986-85-4"
+    ]
+   },
+   "rxcui": "82122",
+   "atc": [
+    {
+     "code": "J01MA",
+     "name": "Fluoroquinolones"
+    },
+    {
+     "code": "S01AE",
+     "name": "Fluoroquinolones"
+    }
+   ],
+   "atc_primary": null
+  },
+  "doxycycline_hyclate": {
+   "display_name": "Doxycycline Hyclate",
+   "base_molecule": "doxycycline",
+   "matched_query": "Doxycycline Hyclate",
+   "salt_form_matched": true,
+   "pubchem": {
+    "cid": 54686183,
+    "formula": "C46H58Cl2N4O18",
+    "mol_weight": "1025.9",
+    "title": "Doryx",
+    "cas": [
+     "24390-14-5"
+    ]
+   },
+   "rxcui": "203122",
+   "atc": [
+    {
+     "code": "A01AB",
+     "name": "Antiinfectives and antiseptics for local oral treatment"
+    },
+    {
+     "code": "J01AA",
+     "name": "Tetracyclines"
+    }
+   ],
+   "atc_primary": null
+  },
+  "paracetamol": {
+   "display_name": "Paracetamol",
+   "base_molecule": "paracetamol",
+   "matched_query": "Paracetamol",
+   "salt_form_matched": true,
+   "pubchem": {
+    "cid": 1983,
+    "formula": "C8H9NO2",
+    "mol_weight": "151.16",
+    "title": "Acetaminophen",
+    "cas": [
+     "103-90-2"
+    ]
+   },
+   "rxcui": "161",
+   "atc": [
+    {
+     "code": "N02BE",
+     "name": "Anilides"
+    },
+    {
+     "code": "N02AJ",
+     "name": "Opioids in combination with non-opioid analgesics"
+    }
+   ],
+   "atc_primary": null
+  },
+  "diclofenac_sodium": {
+   "display_name": "Diclofenac Sodium",
+   "base_molecule": "diclofenac",
+   "matched_query": "Diclofenac Sodium",
+   "salt_form_matched": true,
+   "pubchem": {
+    "cid": 5018304,
+    "formula": "C14H10Cl2NNaO2",
+    "mol_weight": "318.1",
+    "title": "Diclofenac sodium",
+    "cas": [
+     "15307-79-6"
+    ]
+   },
+   "rxcui": "3355",
+   "atc": [
+    {
+     "code": "D11AX",
+     "name": "Other dermatologicals"
+    },
+    {
+     "code": "M01AB",
+     "name": "Acetic acid derivatives and related substances"
+    },
+    {
+     "code": "M02AA",
+     "name": "Antiinflammatory preparations, non-steroids for topical use"
+    },
+    {
+     "code": "S01BC",
+     "name": "Antiinflammatory agents, non-steroids"
+    }
+   ],
+   "atc_primary": null
+  },
+  "diclofenac_potassium": {
+   "display_name": "Diclofenac Potassium",
+   "base_molecule": "diclofenac",
+   "matched_query": "Diclofenac Potassium",
+   "salt_form_matched": true,
+   "pubchem": {
+    "cid": 23667642,
+    "formula": "C14H10Cl2KNO2",
+    "mol_weight": "334.2",
+    "title": "Diclofenac Potassium",
+    "cas": [
+     "15307-81-0"
+    ]
+   },
+   "rxcui": "3355",
+   "atc": [
+    {
+     "code": "D11AX",
+     "name": "Other dermatologicals"
+    },
+    {
+     "code": "M01AB",
+     "name": "Acetic acid derivatives and related substances"
+    },
+    {
+     "code": "M02AA",
+     "name": "Antiinflammatory preparations, non-steroids for topical use"
+    },
+    {
+     "code": "S01BC",
+     "name": "Antiinflammatory agents, non-steroids"
+    }
+   ],
+   "atc_primary": null
+  },
+  "ibuprofen": {
+   "display_name": "Ibuprofen",
+   "base_molecule": "ibuprofen",
+   "matched_query": "Ibuprofen",
+   "salt_form_matched": true,
+   "pubchem": {
+    "cid": 3672,
+    "formula": "C13H18O2",
+    "mol_weight": "206.28",
+    "title": "Ibuprofen, (+-)-",
+    "cas": [
+     "58560-75-1",
+     "15687-27-1"
+    ]
+   },
+   "rxcui": "5640",
+   "atc": [
+    {
+     "code": "N02AJ",
+     "name": "Opioids in combination with non-opioid analgesics"
+    },
+    {
+     "code": "C01EB",
+     "name": "Other cardiac preparations"
+    },
+    {
+     "code": "G02CC",
+     "name": "Antiinflammatory products for vaginal administration"
+    },
+    {
+     "code": "M01AE",
+     "name": "Propionic acid derivatives"
+    },
+    {
+     "code": "M02AA",
+     "name": "Antiinflammatory preparations, non-steroids for topical use"
+    },
+    {
+     "code": "R02AX",
+     "name": "Other throat preparations"
+    }
+   ],
+   "atc_primary": null
+  },
+  "levocetirizine_dihcl": {
+   "display_name": "Levocetirizine Dihydrochloride",
+   "base_molecule": "levocetirizine",
+   "matched_query": "Levocetirizine Dihydrochloride",
+   "salt_form_matched": true,
+   "pubchem": {
+    "cid": 9955977,
+    "formula": "C21H27Cl3N2O3",
+    "mol_weight": "461.8",
+    "title": "Levocetirizine Dihydrochloride",
+    "cas": [
+     "130018-87-0"
+    ]
+   },
+   "rxcui": "356887",
+   "atc": [
+    {
+     "code": "R06AE",
+     "name": "Piperazine derivatives"
+    }
+   ],
+   "atc_primary": null
+  },
+  "montelukast_sodium": {
+   "display_name": "Montelukast Sodium",
+   "base_molecule": "montelukast",
+   "matched_query": "Montelukast Sodium",
+   "salt_form_matched": true,
+   "pubchem": {
+    "cid": 23663996,
+    "formula": "C35H35ClNNaO3S",
+    "mol_weight": "608.2",
+    "title": "Montelukast Sodium",
+    "cas": [
+     "151767-02-1"
+    ]
+   },
+   "rxcui": "88249",
+   "atc": [
+    {
+     "code": "R03DC",
+     "name": "Leukotriene receptor antagonists"
+    }
+   ],
+   "atc_primary": null
+  },
+  "folic_acid": {
+   "display_name": "Folic Acid",
+   "base_molecule": "folic acid",
+   "matched_query": "Folic Acid",
+   "salt_form_matched": true,
+   "pubchem": {
+    "cid": 135398658,
+    "formula": "C19H19N7O6",
+    "mol_weight": "441.4",
+    "title": "Folic Acid",
+    "cas": [
+     "59-30-3",
+     "112339-08-9",
+     "112339-32-9"
+    ]
+   },
+   "rxcui": "4511",
+   "atc": [
+    {
+     "code": "B03AD",
+     "name": "Iron in combination with folic acid"
+    },
+    {
+     "code": "B03BB",
+     "name": "Folic acid and derivatives"
+    },
+    {
+     "code": "V04CX",
+     "name": "Other diagnostic agents"
+    }
+   ],
+   "atc_primary": null
+  },
+  "cholecalciferol": {
+   "display_name": "Cholecalciferol (Vitamin D3)",
+   "base_molecule": "cholecalciferol",
+   "matched_query": "Cholecalciferol",
+   "salt_form_matched": true,
+   "pubchem": {
+    "cid": 5280795,
+    "formula": "C27H44O",
+    "mol_weight": "384.6",
+    "title": "Vitamin D3",
+    "cas": [
+     "67-97-0",
+     "22350-41-0",
+     "2416217-93-9"
+    ]
+   },
+   "rxcui": "2418",
+   "atc": [
+    {
+     "code": "A11CC",
+     "name": "Vitamin D and analogues"
+    }
+   ],
+   "atc_primary": null
+  },
+  "warfarin_sodium": {
+   "display_name": "Warfarin Sodium",
+   "base_molecule": "warfarin",
+   "matched_query": "Warfarin Sodium",
+   "salt_form_matched": true,
+   "pubchem": {
+    "cid": 16204922,
+    "formula": "C19H15NaO4",
+    "mol_weight": "330.3",
+    "title": "Warfarin Sodium",
+    "cas": [
+     "129-06-6",
+     "5543-79-3",
+     "67430-45-9"
+    ]
+   },
+   "rxcui": "11289",
+   "atc": [
+    {
+     "code": "B01AA",
+     "name": "Vitamin K antagonists"
+    }
+   ],
+   "atc_primary": null
+  },
+  "levothyroxine_sodium": {
+   "display_name": "Levothyroxine Sodium",
+   "base_molecule": "levothyroxine",
+   "matched_query": "Levothyroxine Sodium",
+   "salt_form_matched": true,
+   "pubchem": {
+    "cid": 23666112,
+    "formula": "C15H10I4NNaO4",
+    "mol_weight": "798.85",
+    "title": "Levothyroxine Sodium",
+    "cas": [
+     "55-03-8",
+     "25416-65-3",
+     "50809-32-0"
+    ]
+   },
+   "rxcui": "10582",
+   "atc": [
+    {
+     "code": "H03AA",
+     "name": "Thyroid hormones"
+    }
+   ],
+   "atc_primary": null
+  },
+  "phenytoin_sodium": {
+   "display_name": "Phenytoin Sodium",
+   "base_molecule": "phenytoin",
+   "matched_query": "Phenytoin Sodium",
+   "salt_form_matched": true,
+   "pubchem": {
+    "cid": 657302,
+    "formula": "C15H11N2NaO2",
+    "mol_weight": "274.25",
+    "title": "Phenytoin Sodium",
+    "cas": [
+     "630-93-3"
+    ]
+   },
+   "rxcui": "8183",
+   "atc": [
+    {
+     "code": "N03AB",
+     "name": "Hydantoin derivatives"
+    }
+   ],
+   "atc_primary": null
+  },
+  "lithium_carbonate": {
+   "display_name": "Lithium Carbonate",
+   "base_molecule": "lithium",
+   "matched_query": "Lithium Carbonate",
+   "salt_form_matched": true,
+   "pubchem": {
+    "cid": 11125,
+    "formula": "CLi2O3",
+    "mol_weight": "73.9",
+    "title": "Lithium Carbonate",
+    "cas": [
+     "554-13-2"
+    ]
+   },
+   "rxcui": "6448",
+   "atc": [
+    {
+     "code": "N05AN",
+     "name": "Lithium"
+    }
+   ],
+   "atc_primary": null
+  },
+  "digoxin": {
+   "display_name": "Digoxin",
+   "base_molecule": "digoxin",
+   "matched_query": "Digoxin",
+   "salt_form_matched": true,
+   "pubchem": {
+    "cid": 2724385,
+    "formula": "C41H64O14",
+    "mol_weight": "780.9",
+    "title": "Digoxin",
+    "cas": [
+     "20830-75-5"
+    ]
+   },
+   "rxcui": "3407",
+   "atc": [
+    {
+     "code": "C01AA",
+     "name": "Digitalis glycosides"
+    }
+   ],
+   "atc_primary": null
+  },
+  "carbamazepine": {
+   "display_name": "Carbamazepine",
+   "base_molecule": "carbamazepine",
+   "matched_query": "Carbamazepine",
+   "salt_form_matched": true,
+   "pubchem": {
+    "cid": 2554,
+    "formula": "C15H12N2O",
+    "mol_weight": "236.27",
+    "title": "Carbamazepine",
+    "cas": [
+     "298-46-4"
+    ]
+   },
+   "rxcui": "2002",
+   "atc": [
+    {
+     "code": "N03AF",
+     "name": "Carboxamide derivatives"
+    }
+   ],
+   "atc_primary": null
+  },
+  "cyclosporine": {
+   "display_name": "Cyclosporine",
+   "base_molecule": "cyclosporine",
+   "matched_query": "Cyclosporine",
+   "salt_form_matched": true,
+   "pubchem": {
+    "cid": 5284373,
+    "formula": "C62H111N11O12",
+    "mol_weight": "1202.6",
+    "title": "Cyclosporin A",
+    "cas": [
+     "59865-13-3",
+     "104250-72-8"
+    ]
+   },
+   "rxcui": "3008",
+   "atc": [
+    {
+     "code": "L04AD",
+     "name": "Calcineurin inhibitors"
+    },
+    {
+     "code": "S01XA",
+     "name": "Other ophthalmologicals"
+    }
+   ],
+   "atc_primary": null
+  },
+  "tacrolimus": {
+   "display_name": "Tacrolimus",
+   "base_molecule": "tacrolimus",
+   "matched_query": "Tacrolimus",
+   "salt_form_matched": true,
+   "pubchem": {
+    "cid": 445643,
+    "formula": "C44H69NO12",
+    "mol_weight": "804.0",
+    "title": "Tacrolimus",
+    "cas": [
+     "104987-11-3"
+    ]
+   },
+   "rxcui": "42316",
+   "atc": [
+    {
+     "code": "D11AH",
+     "name": "Agents for dermatitis, excluding corticosteroids"
+    },
+    {
+     "code": "L04AD",
+     "name": "Calcineurin inhibitors"
+    }
+   ],
+   "atc_primary": null
+  }
+ }
+}

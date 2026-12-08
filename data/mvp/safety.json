@@ -1,0 +1,38 @@
+{
+ "do_not_substitute": [
+  {
+   "salt_id": "warfarin_sodium",
+   "reason": "Narrow therapeutic index. Starter list, pharmacist must confirm."
+  },
+  {
+   "salt_id": "levothyroxine_sodium",
+   "reason": "Narrow therapeutic index. Starter list, pharmacist must confirm."
+  },
+  {
+   "salt_id": "phenytoin_sodium",
+   "reason": "Narrow therapeutic index. Starter list, pharmacist must confirm."
+  },
+  {
+   "salt_id": "lithium_carbonate",
+   "reason": "Narrow therapeutic index. Starter list, pharmacist must confirm."
+  },
+  {
+   "salt_id": "digoxin",
+   "reason": "Narrow therapeutic index. Starter list, pharmacist must confirm."
+  },
+  {
+   "salt_id": "carbamazepine",
+   "reason": "Narrow therapeutic index. Starter list, pharmacist must confirm."
+  },
+  {
+   "salt_id": "cyclosporine",
+   "reason": "Narrow therapeutic index. Starter list, pharmacist must confirm."
+  },
+  {
+   "salt_id": "tacrolimus",
+   "reason": "Narrow therapeutic index. Starter list, pharmacist must confirm."
+  }
+ ],
+ "lasa_groups": [],
+ "_note": "starter list from the project docs, not pharmacist-reviewed; lasa_groups not built yet"
+}

@@ -1,0 +1,938 @@
+nlem_code,medicine,levels,raw_text,components,base_names,dosage_form,release_type,parse_status
+1.1.1,Halothane,"S,T",Liquid for inhalation,Halothane::,halothane,inhaler,IR,missing_strength
+1.1.2,Isoflurane,"S,T",Liquid for inhalation,Isoflurane::,isoflurane,inhaler,IR,missing_strength
+1.1.3,Ketamine,"P,S,T",Injection 10 mg/mL,Ketamine:10:mg/ml,ketamine,injection,IR,ok
+1.1.3,Ketamine,"P,S,T",Injection 50 mg/mL,Ketamine:50:mg/ml,ketamine,injection,IR,ok
+1.1.4,Nitrous oxide,"P,S,T",As licensed for medical purpose,Nitrous oxide As licensed for medical purpose::,nitrous oxide as licensed for medical purpose,,IR,missing_strength
+1.1.5,Oxygen,"P,S,T",As licensed for medical purpose,Oxygen As licensed for medical purpose::,oxygen as licensed for medical purpose,,IR,missing_strength
+1.1.6,Propofol,"P,S,T",Injection 10 mg/mL,Propofol:10:mg/ml,propofol,injection,IR,ok
+1.1.7,Sevoflurane,"S,T",Liquid for inhalation,Sevoflurane::,sevoflurane,inhaler,IR,missing_strength
+1.1.8,Thiopentone,"P,S,T",Powder for injection 0.5 g,Thiopentone:0.5:g,thiopentone,injection,IR,ok
+1.1.8,Thiopentone,"P,S,T",Powder for injection 1 g,Thiopentone:1:g,thiopentone,injection,IR,ok
+1.2.1,Bupivacaine,"S,T",Injection 0.25 %,Bupivacaine:0.25:%,bupivacaine,injection,IR,ok
+1.2.1,Bupivacaine,"S,T",Injection 0.5 %,Bupivacaine:0.5:%,bupivacaine,injection,IR,ok
+1.2.1,Bupivacaine,"S,T",Injection 0.5 % with 7.5 %,Bupivacaine:0.5:%,bupivacaine,injection,IR,ok
+1.2.2,Lignocaine,"P,S,T",Topical forms 2-5 %,Lignocaine Topical forms:2-5:%,lignocaine topical forms,,IR,no_form
+1.2.2,Lignocaine,"P,S,T",Injection 1 %,Lignocaine:1:%,lignocaine,injection,IR,ok
+1.2.2,Lignocaine,"P,S,T",Injection 2 %,Lignocaine:2:%,lignocaine,injection,IR,ok
+1.2.2,Lignocaine,"P,S,T",Injection 5 % with 7.5 % glucose,Lignocaine:5:%,lignocaine,injection,IR,ok
+1.2.3,Lignocaine (A) + Adrenaline (B),"P,S,T",Injection 1% (A) + 1:200000,Lignocaine A:: + Adrenaline B::,adrenaline b + lignocaine a,injection,IR,missing_strength
+1.2.3,Lignocaine (A) + Adrenaline (B),"P,S,T",(5 mcg/mL) (B),Lignocaine A:: + Adrenaline B B:5:mcg/ml,adrenaline b b + lignocaine a,,IR,missing_strength
+1.2.3,Lignocaine (A) + Adrenaline (B),"P,S,T",Injection 2% (A) + 1:200000,Lignocaine A:: + Adrenaline B::,adrenaline b + lignocaine a,injection,IR,missing_strength
+1.2.3,Lignocaine (A) + Adrenaline (B),"P,S,T",(5 mcg/mL) (B),Lignocaine A:: + Adrenaline B B:5:mcg/ml,adrenaline b b + lignocaine a,,IR,missing_strength
+1.3.1,Atropine,"P,S,T",Injection 0.6 mg/mL,Atropine:0.6:mg/ml,atropine,injection,IR,ok
+1.3.2,Glycopyrrolate,"S,T",Injection 0.2 mg/mL,Glycopyrrolate:0.2:mg/ml,glycopyrrolate,injection,IR,ok
+1.3.3,Midazolam,"P,S,T",Tablet 7.5 mg,Midazolam:7.5:mg,midazolam,tablet,IR,ok
+1.3.3,Midazolam,"P,S,T",Nasal,Midazolam::,midazolam,,IR,missing_strength
+1.3.3,Midazolam,"P,S,T",Spray 0.5mg,Midazolam:0.5:mg,midazolam,cream,IR,ok
+1.3.3,Midazolam,"P,S,T",Nasal,Midazolam::,midazolam,,IR,missing_strength
+1.3.3,Midazolam,"P,S,T",Spray 1.25 mg,Midazolam:1.25:mg,midazolam,cream,IR,ok
+1.3.3,Midazolam,"P,S,T",Injection 1 mg/mL,Midazolam:1:mg/ml,midazolam,injection,IR,ok
+1.3.3,Midazolam,"P,S,T",Injection 5 mg/mL,Midazolam:5:mg/ml,midazolam,injection,IR,ok
+1.3.4,Morphine,"P,S,T",Injection 10 mg/mL,Morphine:10:mg/ml,morphine,injection,IR,ok
+1.3.4,Morphine,"P,S,T",Injection 15 mg/mL,Morphine:15:mg/ml,morphine,injection,IR,ok
+1.4.1,Atracurium,"S,T",Injection 10 mg/mL,Atracurium:10:mg/ml,atracurium,injection,IR,ok
+1.4.2,Baclofen,"S,T",Tablet  5 mg,Baclofen:5:mg,baclofen,tablet,IR,ok
+1.4.2,Baclofen,"S,T",Tablet 10 mg,Baclofen:10:mg,baclofen,tablet,IR,ok
+1.4.2,Baclofen,"S,T",Tablet 20 mg,Baclofen:20:mg,baclofen,tablet,IR,ok
+1.4.3,Neostigmine,"S,T",Tablet 15 mg,Neostigmine:15:mg,neostigmine,tablet,IR,ok
+1.4.3,Neostigmine,"S,T",Injection 0.5 mg/mL,Neostigmine:0.5:mg/ml,neostigmine,injection,IR,ok
+1.4.4,Succinylcholine,"S,T",Injection 50 mg/mL,Succinylcholine:50:mg/ml,succinylcholine,injection,IR,ok
+1.4.5,Vecuronium,"S,T",Powder for injection   4 mg,Vecuronium:4:mg,vecuronium,injection,IR,ok
+1.4.5,Vecuronium,"S,T",Powder for injection 10 mg,Vecuronium:10:mg,vecuronium,injection,IR,ok
+2.1.1,Acetylsalicylic acid,"P,S,T",Tablet 300 mg to 500 mg,Acetylsalicylic acid:300:mg,acetylsalicylic acid,tablet,IR,ok
+2.1.1,Acetylsalicylic acid,"P,S,T",coated Tablet 300 mg to 500 mg,Acetylsalicylic acid coated:300:mg,acetylsalicylic acid coated,tablet,IR,ok
+2.1.2,Diclofenac,"P,S,T",Tablet 50 mg,Diclofenac:50:mg,diclofenac,tablet,IR,ok
+2.1.2,Diclofenac,"P,S,T",Injection 25 mg/mL,Diclofenac:25:mg/ml,diclofenac,injection,IR,ok
+2.1.3,Ibuprofen,"P,S,T",Tablet 200 mg,Ibuprofen:200:mg,ibuprofen,tablet,IR,ok
+2.1.3,Ibuprofen,"P,S,T",Tablet 400 mg,Ibuprofen:400:mg,ibuprofen,tablet,IR,ok
+2.1.3,Ibuprofen,"P,S,T",Oral liquid 100 mg/5 mL (p),Ibuprofen:20:mg/ml,ibuprofen,syrup,IR,ok
+2.1.4,Mefenamic acid,"P,S,T",Tablet 250 mg,Mefenamic acid:250:mg,mefenamic acid,tablet,IR,ok
+2.1.4,Mefenamic acid,"P,S,T",Oral liquid 100 mg/5 mL (p),Mefenamic acid:20:mg/ml,mefenamic acid,syrup,IR,ok
+2.1.5,Paracetamol,"P,S,T",Tablet 500 mg,Paracetamol:500:mg,paracetamol,tablet,IR,ok
+2.1.5,Paracetamol,"P,S,T",Tablet 650 mg,Paracetamol:650:mg,paracetamol,tablet,IR,ok
+2.1.5,Paracetamol,"P,S,T",Oral liquid 120 mg/5 mL (p),Paracetamol:24:mg/ml,paracetamol,syrup,IR,ok
+2.1.5,Paracetamol,"P,S,T",Oral,Paracetamol::,paracetamol,,IR,missing_strength
+2.1.5,Paracetamol,"P,S,T",Liquid 125 mg/5 mL (p),Paracetamol:25:mg/ml,paracetamol,syrup,IR,ok
+2.1.5,Paracetamol,"P,S,T",Oral,Paracetamol::,paracetamol,,IR,missing_strength
+2.1.5,Paracetamol,"P,S,T",Liquid 250 mg/5 mL (p),Paracetamol:50:mg/ml,paracetamol,syrup,IR,ok
+2.1.5,Paracetamol,"P,S,T",Injection 150 mg/ mL,Paracetamol:150:mg/ml,paracetamol,injection,IR,ok
+2.1.5,Paracetamol,"P,S,T",Suppository 80 mg,Paracetamol Suppository:80:mg,paracetamol suppository,,IR,no_form
+2.1.5,Paracetamol,"P,S,T",Suppository 170 mg,Paracetamol Suppository:170:mg,paracetamol suppository,,IR,no_form
+2.2.1,Fentanyl,"S,T",Injection 50 mcg/mL,Fentanyl:50:mcg/ml,fentanyl,injection,IR,ok
+2.2.2,Morphine,"P,S,T",Tablet 10 mg,Morphine:10:mg,morphine,tablet,IR,ok
+2.2.2,Morphine,"P,S,T",Injection 10 mg/mL,Morphine:10:mg/ml,morphine,injection,IR,ok
+2.2.2,Morphine,"P,S,T",Injection 15 mg/mL,Morphine:15:mg/ml,morphine,injection,IR,ok
+2.2.3,Tramadol,"S,T",Capsule  50 mg,Tramadol:50:mg,tramadol,capsule,IR,ok
+2.2.3,Tramadol,"S,T",Capsule 100 mg,Tramadol:100:mg,tramadol,capsule,IR,ok
+2.2.3,Tramadol,"S,T",Injection 50 mg/mL,Tramadol:50:mg/ml,tramadol,injection,IR,ok
+2.3.1,Allopurinol,"P,S,T",Tablet 100 mg,Allopurinol:100:mg,allopurinol,tablet,IR,ok
+2.3.1,Allopurinol,"P,S,T",Tablet 300 mg,Allopurinol:300:mg,allopurinol,tablet,IR,ok
+2.3.2,Colchicine,"P,S,T",Tablet 0.5 mg,Colchicine:0.5:mg,colchicine,tablet,IR,ok
+2.4.1,Azathioprine,"S,T",Tablet 25 mg (p),Azathioprine:25:mg,azathioprine,tablet,IR,ok
+2.4.1,Azathioprine,"S,T",Tablet 50 mg,Azathioprine:50:mg,azathioprine,tablet,IR,ok
+2.4.2,Hydroxychloroquine,"P,S,T",Tablet 200 mg,Hydroxychloroquine:200:mg,hydroxychloroquine,tablet,IR,ok
+2.4.2,Hydroxychloroquine,"P,S,T",Tablet 400 mg,Hydroxychloroquine:400:mg,hydroxychloroquine,tablet,IR,ok
+2.4.3,Methotrexate,"P,S,T",Tablet 2.5 mg,Methotrexate:2.5:mg,methotrexate,tablet,IR,ok
+2.4.3,Methotrexate,"P,S,T",Tablet 5 mg,Methotrexate:5:mg,methotrexate,tablet,IR,ok
+2.4.3,Methotrexate,"P,S,T",Tablet 10 mg,Methotrexate:10:mg,methotrexate,tablet,IR,ok
+2.4.4,Sulfasalazine,"S,T",Tablet 500 mg,Sulfasalazine:500:mg,sulfasalazine,tablet,IR,ok
+3.1,Adrenaline,"P,S,T",Injection 1 mg/mL,Adrenaline:1:mg/ml,adrenaline,injection,IR,ok
+3.2,Cetirizine,"P,S,T",Tablet 10 mg,Cetirizine:10:mg,cetirizine,tablet,IR,ok
+3.2,Cetirizine,"P,S,T",Oral liquid 5 mg/5 mL (p),Cetirizine:1:mg/ml,cetirizine,syrup,IR,ok
+3.3,Dexamethasone,"P,S,T",Tablet 0.5 mg,Dexamethasone:0.5:mg,dexamethasone,tablet,IR,ok
+3.3,Dexamethasone,"P,S,T",Tablet 2 mg,Dexamethasone:2:mg,dexamethasone,tablet,IR,ok
+3.3,Dexamethasone,"P,S,T",Tablet 4 mg,Dexamethasone:4:mg,dexamethasone,tablet,IR,ok
+3.3,Dexamethasone,"P,S,T",Oral liquid 0.5 mg/5 mL (p),Dexamethasone:0.1:mg/ml,dexamethasone,syrup,IR,ok
+3.3,Dexamethasone,"P,S,T",Injection 4 mg/mL,Dexamethasone:4:mg/ml,dexamethasone,injection,IR,ok
+3.4,Hydrocortisone,"P,S,T",Tablet 5 mg,Hydrocortisone:5:mg,hydrocortisone,tablet,IR,ok
+3.4,Hydrocortisone,"P,S,T",Tablet 10 mg,Hydrocortisone:10:mg,hydrocortisone,tablet,IR,ok
+3.4,Hydrocortisone,"P,S,T",Powder for Injection 100 mg,Hydrocortisone:100:mg,hydrocortisone,injection,IR,ok
+3.4,Hydrocortisone,"P,S,T",Powder for Injection 200 mg,Hydrocortisone:200:mg,hydrocortisone,injection,IR,ok
+3.5,Pheniramine,"P,S,T",Injection 22.75 mg/mL,Pheniramine:22.75:mg/ml,pheniramine,injection,IR,ok
+3.6,Prednisolone,"P,S,T",Tablet 5 mg,Prednisolone:5:mg,prednisolone,tablet,IR,ok
+3.6,Prednisolone,"P,S,T",Tablet 10 mg,Prednisolone:10:mg,prednisolone,tablet,IR,ok
+3.6,Prednisolone,"P,S,T",Tablet 20 mg,Prednisolone:20:mg,prednisolone,tablet,IR,ok
+3.6,Prednisolone,"P,S,T",Oral liquid   5 mg/5 mL (p),Prednisolone:1:mg/ml,prednisolone,syrup,IR,ok
+3.6,Prednisolone,"P,S,T",Oral liquid 15 mg/5 mL (p),Prednisolone:3:mg/ml,prednisolone,syrup,IR,ok
+4.1.1,Activated Charcoal,"P,S,T",Powder (as licensed),Activated Charcoal::,activated charcoal,tablet,IR,missing_strength
+4.2.1,Atropine,"P,S,T",Injection 0.6 mg/mL,Atropine:0.6:mg/ml,atropine,injection,IR,ok
+4.2.2,Calcium gluconate,"P,S,T",Injection 100 mg/mL,Calcium gluconate:100:mg/ml,,injection,IR,ok
+4.2.3,D- Penicillamine,"P,S,T",Capsule 150 mg (p),D- Penicillamine:150:mg,d- penicillamine,capsule,IR,ok
+4.2.3,D- Penicillamine,"P,S,T",Capsule 250 mg,D- Penicillamine:250:mg,d- penicillamine,capsule,IR,ok
+4.2.4,Desferrioxamine,"S,T",Powder for injection 500 mg,Desferrioxamine:500:mg,desferrioxamine,injection,IR,ok
+4.2.6,N-acetylcysteine,"P,S,T",Sachet 200 mg,N-acetylcysteine:200:mg,n-acetylcysteine,tablet,IR,ok
+4.2.6,N-acetylcysteine,"P,S,T",Injection 200 mg/mL,N-acetylcysteine:200:mg/ml,n-acetylcysteine,injection,IR,ok
+4.2.7,Naloxone,"P,S,T",Injection 0.4 mg/mL,Naloxone:0.4:mg/ml,naloxone,injection,IR,ok
+4.2.8,Neostigmine,"P,S,T",Injection 0.5 mg/mL,Neostigmine:0.5:mg/ml,neostigmine,injection,IR,ok
+4.2.9,Pralidoxime chloride (2-PAM),"P,S,T",Injection 25 mg/mL,Pralidoxime chloride 2-PAM:25:mg/ml,pralidoxime chloride 2-pam,injection,IR,ok
+4.2.10,Snake venom antiserum,"P,S,T",Soluble/ liquid polyvalent -,Snake venom antiserum Soluble/::,snake venom antiserum soluble,syrup,IR,missing_strength
+4.2.11,Sodium nitrite,"S,T",Injection 30 mg/mL,Sodium nitrite:30:mg/ml,nitrite,injection,IR,ok
+4.2.12,Sodium thiosulphate,"S,T",Injection 250 mg/mL,Sodium thiosulphate:250:mg/ml,thiosulphate,injection,IR,ok
+4.2.12,Sodium thiosulphate,"S,T",Sera and immunoglobulins (Liquid/ Lyophilized),Sodium thiosulphate Sera:: + immunoglobulins::,immunoglobulins + thiosulphate sera,syrup,IR,missing_strength
+5.1.1,Carbamazepine,"P,S,T",Tablet 100 mg,Carbamazepine:100:mg,carbamazepine,tablet,IR,ok
+5.1.1,Carbamazepine,"P,S,T",Tablet 200 mg,Carbamazepine:200:mg,carbamazepine,tablet,IR,ok
+5.1.1,Carbamazepine,"P,S,T",Tablet 400 mg,Carbamazepine:400:mg,carbamazepine,tablet,IR,ok
+5.1.1,Carbamazepine,"P,S,T",Tablet 200 mg,Carbamazepine:200:mg,carbamazepine,tablet,IR,ok
+5.1.1,Carbamazepine,"P,S,T",Tablet 400 mg,Carbamazepine:400:mg,carbamazepine,tablet,IR,ok
+5.1.1,Carbamazepine,"P,S,T",Oral liquid 100 mg/5 mL (p),Carbamazepine:20:mg/ml,carbamazepine,syrup,IR,ok
+5.1.2,Clobazam,"S,T",Tablet 5 mg,Clobazam:5:mg,clobazam,tablet,IR,ok
+5.1.2,Clobazam,"S,T",Tablet 10 mg,Clobazam:10:mg,clobazam,tablet,IR,ok
+5.1.3,Diazepam,"P,S,T",Oral liquid 2 mg/5 mL (p),Diazepam:0.4:mg/ml,diazepam,syrup,IR,ok
+5.1.3,Diazepam,"P,S,T",Injection 5 mg/mL,Diazepam:5:mg/ml,diazepam,injection,IR,ok
+5.1.3,Diazepam,"P,S,T",Suppository 5 mg,Diazepam Suppository:5:mg,diazepam suppository,,IR,no_form
+5.1.4,Levetiracetam,"S,T",Tablet 250 mg,Levetiracetam:250:mg,levetiracetam,tablet,IR,ok
+5.1.4,Levetiracetam,"S,T",Tablet 500 mg,Levetiracetam:500:mg,levetiracetam,tablet,IR,ok
+5.1.4,Levetiracetam,"S,T",Tablet 750 mg,Levetiracetam:750:mg,levetiracetam,tablet,IR,ok
+5.1.4,Levetiracetam,"S,T",Modified Release Tablet 750 mg,Levetiracetam:750:mg,levetiracetam,tablet,MR,ok
+5.1.4,Levetiracetam,"S,T",Oral liquid 100 mg/mL (p),Levetiracetam:100:mg/ml,levetiracetam,syrup,IR,ok
+5.1.4,Levetiracetam,"S,T",Injection 100 mg/mL,Levetiracetam:100:mg/ml,levetiracetam,injection,IR,ok
+5.1.5,Lorazepam,"P,S,T",Tablet 1 mg,Lorazepam:1:mg,lorazepam,tablet,IR,ok
+5.1.5,Lorazepam,"P,S,T",Tablet 2 mg,Lorazepam:2:mg,lorazepam,tablet,IR,ok
+5.1.5,Lorazepam,"P,S,T",Injection 2 mg/mL,Lorazepam:2:mg/ml,lorazepam,injection,IR,ok
+5.1.5,Lorazepam,"P,S,T",Injection 4 mg/mL,Lorazepam:4:mg/ml,lorazepam,injection,IR,ok
+5.1.6,Magnesium sulphate,"S,T",Injection 500 mg/mL,Magnesium sulphate:500:mg/ml,,injection,IR,ok
+5.1.7,Midazolam,"P,S,T",Tablet 7.5 mg,Midazolam:7.5:mg,midazolam,tablet,IR,ok
+5.1.7,Midazolam,"P,S,T",Tablet 15 mg,Midazolam:15:mg,midazolam,tablet,IR,ok
+5.1.7,Midazolam,"P,S,T",Nasal,Midazolam::,midazolam,,IR,missing_strength
+5.1.7,Midazolam,"P,S,T",Spray 0.5 mg/actuation,Midazolam:0.5:mg,midazolam,cream,IR,ok
+5.1.7,Midazolam,"P,S,T",Nasal,Midazolam::,midazolam,,IR,missing_strength
+5.1.7,Midazolam,"P,S,T",Spray 1.25 mg/actuation,Midazolam:1.25:mg,midazolam,cream,IR,ok
+5.1.7,Midazolam,"P,S,T",Injection 1 mg/mL,Midazolam:1:mg/ml,midazolam,injection,IR,ok
+5.1.7,Midazolam,"P,S,T",Injection 5 mg/mL,Midazolam:5:mg/ml,midazolam,injection,IR,ok
+5.1.9,Phenytoin,"P,S,T",Tablet 50 mg,Phenytoin:50:mg,phenytoin,tablet,IR,ok
+5.1.9,Phenytoin,"P,S,T",Tablet 100 mg,Phenytoin:100:mg,phenytoin,tablet,IR,ok
+5.1.9,Phenytoin,"P,S,T",Tablet 300 mg,Phenytoin:300:mg,phenytoin,tablet,IR,ok
+5.1.9,Phenytoin,"P,S,T",Modified Release Tablet 300 mg,Phenytoin:300:mg,phenytoin,tablet,MR,ok
+5.1.9,Phenytoin,"P,S,T",Oral liquid 30 mg/5 mL (p),Phenytoin:6:mg/ml,phenytoin,syrup,IR,ok
+5.1.9,Phenytoin,"P,S,T",Oral liquid 125 mg/5 mL (p),Phenytoin:25:mg/ml,phenytoin,syrup,IR,ok
+5.1.9,Phenytoin,"P,S,T",Injection 25 mg/mL,Phenytoin:25:mg/ml,phenytoin,injection,IR,ok
+5.1.9,Phenytoin,"P,S,T",Injection 50 mg/mL,Phenytoin:50:mg/ml,phenytoin,injection,IR,ok
+5.1.10,Sodium Valproate,"P,S,T",Tablet 200 mg,Sodium Valproate:200:mg,valproate,tablet,IR,ok
+5.1.10,Sodium Valproate,"P,S,T",Tablet 300 mg,Sodium Valproate:300:mg,valproate,tablet,IR,ok
+5.1.10,Sodium Valproate,"P,S,T",Tablet 500 mg,Sodium Valproate:500:mg,valproate,tablet,IR,ok
+5.1.10,Sodium Valproate,"P,S,T",Tablet 300 mg,Sodium Valproate:300:mg,valproate,tablet,IR,ok
+5.1.10,Sodium Valproate,"P,S,T",Tablet 500 mg,Sodium Valproate:500:mg,valproate,tablet,IR,ok
+5.1.10,Sodium Valproate,"P,S,T",Oral liquid 200 mg/5 mL (p),Sodium Valproate:40:mg/ml,valproate,syrup,IR,ok
+5.1.10,Sodium Valproate,"P,S,T",Injection 100 mg/mL,Sodium Valproate:100:mg/ml,valproate,injection,IR,ok
+5.2.1,Acetylsalicylic acid,"P,S,T",Tablet 300 mg to 500 mg,Acetylsalicylic acid:300:mg,acetylsalicylic acid,tablet,IR,ok
+5.2.1,Acetylsalicylic acid,"P,S,T",Effervescent/ Dispersible/ Enteric coated Tablet 300 mg to 500 mg,Acetylsalicylic acid Effervescent/ Dispersible/:300:mg,acetylsalicylic acid effervescent dispersible,tablet,DR,ok
+5.2.2,Ibuprofen,"P,S,T",Tablet 200 mg,Ibuprofen:200:mg,ibuprofen,tablet,IR,ok
+5.2.2,Ibuprofen,"P,S,T",Tablet 400 mg,Ibuprofen:400:mg,ibuprofen,tablet,IR,ok
+5.2.2,Ibuprofen,"P,S,T",Oral liquid 100 mg/5 mL (p),Ibuprofen:20:mg/ml,ibuprofen,syrup,IR,ok
+5.2.3,Paracetamol,"P,S,T",Tablet 500 mg,Paracetamol:500:mg,paracetamol,tablet,IR,ok
+5.2.3,Paracetamol,"P,S,T",Tablet 650 mg,Paracetamol:650:mg,paracetamol,tablet,IR,ok
+5.2.3,Paracetamol,"P,S,T",Oral liquid   120 mg/5mL (p),Paracetamol:24:mg/ml,paracetamol,syrup,IR,ok
+5.2.3,Paracetamol,"P,S,T",Oral,Paracetamol::,paracetamol,,IR,missing_strength
+5.2.3,Paracetamol,"P,S,T",Liquid 125 mg/5mL (p),Paracetamol:25:mg/ml,paracetamol,syrup,IR,ok
+5.2.3,Paracetamol,"P,S,T",Oral,Paracetamol::,paracetamol,,IR,missing_strength
+5.2.3,Paracetamol,"P,S,T",Liquid 250 mg/5mL (p),Paracetamol:50:mg/ml,paracetamol,syrup,IR,ok
+5.2.4,Sumatriptan,"P,S,T",Tablet 25 mg,Sumatriptan:25:mg,sumatriptan,tablet,IR,ok
+5.2.4,Sumatriptan,"P,S,T",Tablet 50 mg,Sumatriptan:50:mg,sumatriptan,tablet,IR,ok
+5.2.1.1,Amitriptyline,"P,S,T",Tablet 10 mg,Amitriptyline:10:mg,amitriptyline,tablet,IR,ok
+5.2.1.1,Amitriptyline,"P,S,T",Tablet 25 mg,Amitriptyline:25:mg,amitriptyline,tablet,IR,ok
+5.2.1.1,Amitriptyline,"P,S,T",Tablet 75 mg,Amitriptyline:75:mg,amitriptyline,tablet,IR,ok
+5.2.1.2,Flunarizine,"P,S,T",Tablet  5 mg,Flunarizine:5:mg,flunarizine,tablet,IR,ok
+5.2.1.2,Flunarizine,"P,S,T",Tablet 10 mg,Flunarizine:10:mg,flunarizine,tablet,IR,ok
+5.2.1.3,Propranolol,"P,S,T",Tablet 10 mg,Propranolol:10:mg,propranolol,tablet,IR,ok
+5.2.1.3,Propranolol,"P,S,T",Tablet 20 mg,Propranolol:20:mg,propranolol,tablet,IR,ok
+5.2.1.3,Propranolol,"P,S,T",Tablet 40 mg,Propranolol:40:mg,propranolol,tablet,IR,ok
+5.3.1,Levodopa (A) +  Carbidopa (B),"P,S,T",Tablet 100 mg (A) + 10 mg (B),Levodopa A:: + Carbidopa B::,carbidopa b + levodopa a,tablet,IR,missing_strength
+5.3.1,Levodopa (A) +  Carbidopa (B),"P,S,T",Tablet 100 mg (A) + 25 mg (B),Levodopa A:: + Carbidopa B::,carbidopa b + levodopa a,tablet,IR,missing_strength
+5.3.1,Levodopa (A) +  Carbidopa (B),"P,S,T",Tablet 250 mg (A) + 25 mg (B),Levodopa A:: + Carbidopa B::,carbidopa b + levodopa a,tablet,IR,missing_strength
+5.3.1,Levodopa (A) +  Carbidopa (B),"P,S,T",Tablet 100 mg (A) + 25 mg (B),Levodopa A:: + Carbidopa B::,carbidopa b + levodopa a,tablet,IR,missing_strength
+5.3.1,Levodopa (A) +  Carbidopa (B),"P,S,T",Tablet 200 mg (A) + 50 mg (B),Levodopa A:: + Carbidopa B::,carbidopa b + levodopa a,tablet,IR,missing_strength
+5.3.2,Trihexyphenidyl,"P,S,T",Tablet 2 mg,Trihexyphenidyl:2:mg,trihexyphenidyl,tablet,IR,ok
+5.4.1,Donepezil,"S,T",Tablet  5 mg,Donepezil:5:mg,donepezil,tablet,IR,ok
+5.4.1,Donepezil,"S,T",Tablet 10 mg,Donepezil:10:mg,donepezil,tablet,IR,ok
+6.1.1.1,Albendazole,"P,S,T",Tablet 400 mg,Albendazole:400:mg,albendazole,tablet,IR,ok
+6.1.1.1,Albendazole,"P,S,T",Chewable Tablet 400 mg,Albendazole Chewable:400:mg,albendazole chewable,tablet,IR,ok
+6.1.1.1,Albendazole,"P,S,T",Oral liquid 200 mg/5 mL (p),Albendazole:40:mg/ml,albendazole,syrup,IR,ok
+6.1.1.2,Mebendazole,"P,S,T",Tablet 100 mg,Mebendazole:100:mg,mebendazole,tablet,IR,ok
+6.1.1.2,Mebendazole,"P,S,T",Oral liquid 100 mg/5 mL (p),Mebendazole:20:mg/ml,mebendazole,syrup,IR,ok
+6.1.2.1,Albendazole,"P,S,T",Tablet 400 mg,Albendazole:400:mg,albendazole,tablet,IR,ok
+6.1.2.1,Albendazole,"P,S,T",Chewable Tablet 400 mg,Albendazole Chewable:400:mg,albendazole chewable,tablet,IR,ok
+6.1.2.1,Albendazole,"P,S,T",Oral liquid 200 mg/5 mL (p),Albendazole:40:mg/ml,albendazole,syrup,IR,ok
+6.1.2.2,Diethylcarbamazine (DEC),"P,S,T",Tablet   50 mg,Diethylcarbamazine DEC:50:mg,diethylcarbamazine dec,tablet,IR,ok
+6.1.2.2,Diethylcarbamazine (DEC),"P,S,T",Tablet 100 mg,Diethylcarbamazine DEC:100:mg,diethylcarbamazine dec,tablet,IR,ok
+6.1.2.2,Diethylcarbamazine (DEC),"P,S,T",Oral liquid 120 mg/5 mL (p),Diethylcarbamazine DEC:24:mg/ml,diethylcarbamazine dec,syrup,IR,ok
+6.1.2.3,Ivermectin,"P,S,T",Tablet 6 mg,Ivermectin:6:mg,ivermectin,tablet,IR,ok
+6.1.2.3,Ivermectin,"P,S,T",Tablet 12 mg,Ivermectin:12:mg,ivermectin,tablet,IR,ok
+6.1.3.1,Praziquantel,"S,T",Tablet 600 mg,Praziquantel:600:mg,praziquantel,tablet,IR,ok
+6.2.1.1,Amoxicillin,"P,S,T",Capsule 250 mg,Amoxicillin:250:mg,amoxicillin,capsule,IR,ok
+6.2.1.1,Amoxicillin,"P,S,T",Capsule 500 mg,Amoxicillin:500:mg,amoxicillin,capsule,IR,ok
+6.2.1.1,Amoxicillin,"P,S,T",Oral liquid 125 mg/5 mL (p),Amoxicillin:25:mg/ml,amoxicillin,syrup,IR,ok
+6.2.1.1,Amoxicillin,"P,S,T",Oral liquid 250 mg/5 mL (p),Amoxicillin:50:mg/ml,amoxicillin,syrup,IR,ok
+6.2.1.1,Amoxicillin,"P,S,T",Powder for Injection 250 mg,Amoxicillin:250:mg,amoxicillin,injection,IR,ok
+6.2.1.1,Amoxicillin,"P,S,T",Powder for Injection 500 mg,Amoxicillin:500:mg,amoxicillin,injection,IR,ok
+6.2.1.1,Amoxicillin,"P,S,T",Powder for injection 1000 mg,Amoxicillin:1000:mg,amoxicillin,injection,IR,ok
+6.2.1.2,Amoxicillin (A) + Clavulanic acid (B),"P,S,T",Tablet 500 mg (A) + 125 mg (B),Amoxicillin A:: + Clavulanic acid B::,amoxicillin a + clavulanic acid b,tablet,IR,missing_strength
+6.2.1.2,Amoxicillin (A) + Clavulanic acid (B),"P,S,T",Oral liquid 200 mg (A) + 28.5,Amoxicillin A:: + Clavulanic acid B::,amoxicillin a + clavulanic acid b,syrup,IR,missing_strength
+6.2.1.2,Amoxicillin (A) + Clavulanic acid (B),"P,S,T",mg (B)/5 mL (p),Amoxicillin A:: + Clavulanic acid B mg B / p:5:ml,amoxicillin a + clavulanic acid b mg b p,,IR,missing_strength
+6.2.1.2,Amoxicillin (A) + Clavulanic acid (B),"P,S,T",Dry Syrup 125 mg (A) + 31.25,Amoxicillin A:: + Clavulanic acid B::,amoxicillin a + clavulanic acid b,suspension,IR,missing_strength
+6.2.1.2,Amoxicillin (A) + Clavulanic acid (B),"P,S,T",(B)/  5 mL (p),Amoxicillin A:: + Clavulanic acid B B / p:5:ml,amoxicillin a + clavulanic acid b b p,,IR,missing_strength
+6.2.1.2,Amoxicillin (A) + Clavulanic acid (B),"P,S,T",Powder for Injection 500 mg (A),Amoxicillin A:: + Clavulanic acid B::,amoxicillin a + clavulanic acid b,injection,IR,missing_strength
+6.2.1.2,Amoxicillin (A) + Clavulanic acid (B),"P,S,T",+ 100 mg (B),Amoxicillin A:: + Clavulanic acid B:: + B:100:mg,amoxicillin a + b + clavulanic acid b,,IR,bad_name
+6.2.1.2,Amoxicillin (A) + Clavulanic acid (B),"P,S,T",Powder for Injection 1 g (A) +,Amoxicillin A:: + Clavulanic acid B::,amoxicillin a + clavulanic acid b,injection,IR,missing_strength
+6.2.1.2,Amoxicillin (A) + Clavulanic acid (B),"P,S,T",200 mg (B),Amoxicillin A:: + Clavulanic acid B B:200:mg,amoxicillin a + clavulanic acid b b,,IR,missing_strength
+6.2.1.3,Ampicillin,"P,S,T",Powder for Injection 500 mg,Ampicillin:500:mg,ampicillin,injection,IR,ok
+6.2.1.3,Ampicillin,"P,S,T",Powder for Injection 1000 mg,Ampicillin:1000:mg,ampicillin,injection,IR,ok
+6.2.1.4,Benzathine benzylpenicillin,"P,S,T",Powder for Injection 6 lac units Powder for Injection 12 lac units Powder for injection 24 lac units,Benzathine benzylpenicillin::,benzathine benzylpenicillin,injection,IR,missing_strength
+6.2.1.5,Benzylpenicillin,"P,S,T",Powder for injection 5 lac units Powder for injection 10 lac units,Benzylpenicillin::,benzylpenicillin,injection,IR,missing_strength
+6.2.1.6,Cefadroxil,"P,S,T",Tablet 500 mg,Cefadroxil:500:mg,cefadroxil,tablet,IR,ok
+6.2.1.6,Cefadroxil,"P,S,T",Tablet 100 mg,Cefadroxil:100:mg,cefadroxil,tablet,IR,ok
+6.2.1.6,Cefadroxil,"P,S,T",Oral liquid 125 mg/5 mL (p),Cefadroxil:25:mg/ml,cefadroxil,syrup,IR,ok
+6.2.1.7,Cefazolin,"P,S,T",Powder for Injection 500 mg,Cefazolin:500:mg,cefazolin,injection,IR,ok
+6.2.1.7,Cefazolin,"P,S,T",Powder for Injection 1000 mg,Cefazolin:1000:mg,cefazolin,injection,IR,ok
+6.2.1.8,Cefixime,"S,T",Tablet 200 mg,Cefixime:200:mg,cefixime,tablet,IR,ok
+6.2.1.8,Cefixime,"S,T",Tablet 400 mg,Cefixime:400:mg,cefixime,tablet,IR,ok
+6.2.1.8,Cefixime,"S,T",Oral liquid 50 mg/5 mL (p),Cefixime:10:mg/ml,cefixime,syrup,IR,ok
+6.2.1.8,Cefixime,"S,T",Oral liquid 100 mg/5 mL (p),Cefixime:20:mg/ml,cefixime,syrup,IR,ok
+6.2.1.9,Cefotaxime,"S,T",Powder for Injection 250 mg,Cefotaxime:250:mg,cefotaxime,injection,IR,ok
+6.2.1.9,Cefotaxime,"S,T",Powder for Injection 500 mg,Cefotaxime:500:mg,cefotaxime,injection,IR,ok
+6.2.1.9,Cefotaxime,"S,T",Powder for Injection 1000 mg,Cefotaxime:1000:mg,cefotaxime,injection,IR,ok
+6.2.1.10,Ceftazidime,"S,T",Powder for Injection 250 mg,Ceftazidime:250:mg,ceftazidime,injection,IR,ok
+6.2.1.10,Ceftazidime,"S,T",Powder for Injection 1000 mg,Ceftazidime:1000:mg,ceftazidime,injection,IR,ok
+6.2.1.11,Ceftriaxone,"S,T",Powder for Injection 250 mg,Ceftriaxone:250:mg,ceftriaxone,injection,IR,ok
+6.2.1.11,Ceftriaxone,"S,T",Powder for Injection 500 mg,Ceftriaxone:500:mg,ceftriaxone,injection,IR,ok
+6.2.1.11,Ceftriaxone,"S,T",Powder for Injection 1000 mg,Ceftriaxone:1000:mg,ceftriaxone,injection,IR,ok
+6.2.1.11,Ceftriaxone,"S,T",Powder for Injection 2000 mg,Ceftriaxone:2000:mg,ceftriaxone,injection,IR,ok
+6.2.1.12,Cloxacillin,"P,S,T",Capsule 250 mg,Cloxacillin:250:mg,cloxacillin,capsule,IR,ok
+6.2.1.12,Cloxacillin,"P,S,T",Capsule 500 mg,Cloxacillin:500:mg,cloxacillin,capsule,IR,ok
+6.2.1.12,Cloxacillin,"P,S,T",Oral,Cloxacillin::,cloxacillin,,IR,missing_strength
+6.2.1.12,Cloxacillin,"P,S,T",Liquid 125 mg/5 mL (p),Cloxacillin:25:mg/ml,cloxacillin,syrup,IR,ok
+6.2.1.12,Cloxacillin,"P,S,T",Powder for Injection 250 mg,Cloxacillin:250:mg,cloxacillin,injection,IR,ok
+6.2.1.13,Piperacillin (A) + Tazobactam (B),T,Powder for Injection 1000 mg,Piperacillin A:: + Tazobactam B::,piperacillin a + tazobactam b,injection,IR,missing_strength
+6.2.1.13,Piperacillin (A) + Tazobactam (B),T,(A) + 125 mg (B),Piperacillin A:: + Tazobactam B A:: + B:125:mg,b + piperacillin a + tazobactam b a,,IR,bad_name
+6.2.1.13,Piperacillin (A) + Tazobactam (B),T,Powder for Injection 2000 mg,Piperacillin A:: + Tazobactam B::,piperacillin a + tazobactam b,injection,IR,missing_strength
+6.2.1.13,Piperacillin (A) + Tazobactam (B),T,(A) + 250 mg (B),Piperacillin A:: + Tazobactam B A:: + B:250:mg,b + piperacillin a + tazobactam b a,,IR,bad_name
+6.2.1.13,Piperacillin (A) + Tazobactam (B),T,Powder for Injection 4000 mg,Piperacillin A:: + Tazobactam B::,piperacillin a + tazobactam b,injection,IR,missing_strength
+6.2.1.13,Piperacillin (A) + Tazobactam (B),T,(A) + 500 mg (B),Piperacillin A:: + Tazobactam B A:: + B:500:mg,b + piperacillin a + tazobactam b a,,IR,bad_name
+6.2.1.14,Meropenem,T,Powder for Injection 500 mg (as,Meropenem:500:mg,meropenem,injection,IR,ok
+6.2.1.14,Meropenem,T,Powder for Injection 1000 mg,Meropenem:1000:mg,meropenem,injection,IR,ok
+6.2.2.1,Azithromycin,"P,S,T",Tablet 250 mg,Azithromycin:250:mg,azithromycin,tablet,IR,ok
+6.2.2.1,Azithromycin,"P,S,T",Tablet 500 mg,Azithromycin:500:mg,azithromycin,tablet,IR,ok
+6.2.2.1,Azithromycin,"P,S,T",Oral liquid 200 mg/5 mL (p),Azithromycin:40:mg/ml,azithromycin,syrup,IR,ok
+6.2.2.1,Azithromycin,"P,S,T",Powder for Injection 500 mg,Azithromycin:500:mg,azithromycin,injection,IR,ok
+6.2.2.2,Cefuroxime,"P,S,T",Tablet 500 mg,Cefuroxime:500:mg,cefuroxime,tablet,IR,ok
+6.2.2.2,Cefuroxime,"P,S,T",Oral liquid 125 mg/ 5 mL (p),Cefuroxime:25:mg/ml,cefuroxime,syrup,IR,ok
+6.2.2.2,Cefuroxime,"P,S,T",Injection 1500 mg,Cefuroxime:1500:mg,cefuroxime,injection,IR,ok
+6.2.2.3,Ciprofloxacin,"P,S,T",Tablet 250 mg,Ciprofloxacin:250:mg,ciprofloxacin,tablet,IR,ok
+6.2.2.3,Ciprofloxacin,"P,S,T",Tablet 500 mg,Ciprofloxacin:500:mg,ciprofloxacin,tablet,IR,ok
+6.2.2.3,Ciprofloxacin,"P,S,T",Oral liquid 250 mg/ 5 mL (p),Ciprofloxacin:50:mg/ml,ciprofloxacin,syrup,IR,ok
+6.2.2.3,Ciprofloxacin,"P,S,T",Injection 200 mg/ 100 mL,Ciprofloxacin:2:mg/ml,ciprofloxacin,injection,IR,ok
+6.2.2.4,Clarithromycin,"S,T",Tablet 250 mg,Clarithromycin:250:mg,clarithromycin,tablet,IR,ok
+6.2.2.4,Clarithromycin,"S,T",Tablet 500 mg,Clarithromycin:500:mg,clarithromycin,tablet,IR,ok
+6.2.2.4,Clarithromycin,"S,T",Oral liquid 125 mg/5 mL (p),Clarithromycin:25:mg/ml,clarithromycin,syrup,IR,ok
+6.2.2.5,Clindamycin,"P,S,T",Capsule 150 mg,Clindamycin:150:mg,clindamycin,capsule,IR,ok
+6.2.2.5,Clindamycin,"P,S,T",Capsule 300 mg,Clindamycin:300:mg,clindamycin,capsule,IR,ok
+6.2.2.5,Clindamycin,"P,S,T",Injection 150 mg /mL,Clindamycin:150:mg/ml,clindamycin,injection,IR,ok
+6.2.2.7,Doxycycline,"P,S,T",Capsule 100 mg,Doxycycline:100:mg,doxycycline,capsule,IR,ok
+6.2.2.7,Doxycycline,"P,S,T",Dry Syrup 50 mg/5 mL (p),Doxycycline:10:mg/ml,doxycycline,suspension,IR,ok
+6.2.2.7,Doxycycline,"P,S,T",Power for Injection 100 mg,Doxycycline Power for:100:mg,doxycycline power for,injection,IR,ok
+6.2.2.8,Gentamicin,"P,S,T",Injection 10 mg/mL,Gentamicin:10:mg/ml,gentamicin,injection,IR,ok
+6.2.2.8,Gentamicin,"P,S,T",Injection 40 mg/mL,Gentamicin:40:mg/ml,gentamicin,injection,IR,ok
+6.2.2.9,Metronidazole,"P,S,T",Tablet 200 mg,Metronidazole:200:mg,metronidazole,tablet,IR,ok
+6.2.2.9,Metronidazole,"P,S,T",Tablet 400 mg,Metronidazole:400:mg,metronidazole,tablet,IR,ok
+6.2.2.9,Metronidazole,"P,S,T",Oral liquid 200 mg/5 mL (p),Metronidazole:40:mg/ml,metronidazole,syrup,IR,ok
+6.2.2.9,Metronidazole,"P,S,T",Injection 500 mg/100 mL,Metronidazole:5:mg/ml,metronidazole,injection,IR,ok
+6.2.2.10,Nitrofurantoin,"P,S,T",Tablet 100 mg,Nitrofurantoin:100:mg,nitrofurantoin,tablet,IR,ok
+6.2.2.10,Nitrofurantoin,"P,S,T",Oral liquid 25 mg/5 mL (p),Nitrofurantoin:5:mg/ml,nitrofurantoin,syrup,IR,ok
+6.2.2.11,Phenoxymethyl penicillin,"P,S,T",Tablet 250 mg,Phenoxymethyl penicillin:250:mg,phenoxymethyl penicillin,tablet,IR,ok
+6.2.2.12,Procaine Benzylpenicillin,"P,S,T",Powder for injection  1000 mg (=1 million IU),Procaine Benzylpenicillin:1000:mg,procaine benzylpenicillin,injection,IR,ok
+6.2.2.13,Vancomycin,"S,T",Capsule 125 mg,Vancomycin:125:mg,vancomycin,capsule,IR,ok
+6.2.2.13,Vancomycin,"S,T",Capsule 250 mg,Vancomycin:250:mg,vancomycin,capsule,IR,ok
+6.2.2.13,Vancomycin,"S,T",Powder for Injection 250 mg,Vancomycin:250:mg,vancomycin,injection,IR,ok
+6.2.2.13,Vancomycin,"S,T",Powder for Injection 500 mg,Vancomycin:500:mg,vancomycin,injection,IR,ok
+6.2.2.13,Vancomycin,"S,T",Powder for Injection 1000 mg,Vancomycin:1000:mg,vancomycin,injection,IR,ok
+6.3.1,Clofazimine,"P,S,T",Capsule 50 mg,Clofazimine:50:mg,clofazimine,capsule,IR,ok
+6.3.1,Clofazimine,"P,S,T",Capsule 100 mg,Clofazimine:100:mg,clofazimine,capsule,IR,ok
+6.3.2,Dapsone,"P,S,T",Tablet 50 mg,Dapsone:50:mg,dapsone,tablet,IR,ok
+6.3.2,Dapsone,"P,S,T",Tablet 100 mg,Dapsone:100:mg,dapsone,tablet,IR,ok
+6.3.3,Rifampicin,"P,S,T",Capsule 150 mg,Rifampicin:150:mg,rifampicin,capsule,IR,ok
+6.3.3,Rifampicin,"P,S,T",Capsule 300 mg,Rifampicin:300:mg,rifampicin,capsule,IR,ok
+6.4.1,Amikacin,"S,T",Injection 100 mg/mL,Amikacin:100:mg/ml,amikacin,injection,IR,ok
+6.4.1,Amikacin,"S,T",Injection 250 mg/mL,Amikacin:250:mg/ml,amikacin,injection,IR,ok
+6.4.1,Amikacin,"S,T",Injection 500 mg/mL,Amikacin:500:mg/ml,amikacin,injection,IR,ok
+6.4.2,Bedaquiline,T,Tablet 100 mg,Bedaquiline:100:mg,bedaquiline,tablet,IR,ok
+6.4.3,Clarithromycin,"S,T",Tablet 250 mg,Clarithromycin:250:mg,clarithromycin,tablet,IR,ok
+6.4.3,Clarithromycin,"S,T",Tablet 500 mg,Clarithromycin:500:mg,clarithromycin,tablet,IR,ok
+6.4.3,Clarithromycin,"S,T",Tablet 750 mg,Clarithromycin:750:mg,clarithromycin,tablet,IR,ok
+6.4.4,Clofazimine,"S,T",Capsule 50 mg,Clofazimine:50:mg,clofazimine,capsule,IR,ok
+6.4.4,Clofazimine,"S,T",Capsule 100 mg,Clofazimine:100:mg,clofazimine,capsule,IR,ok
+6.4.5,Cycloserine,"S,T",Capsule 125 mg,Cycloserine:125:mg,cycloserine,capsule,IR,ok
+6.4.5,Cycloserine,"S,T",Capsule 250 mg,Cycloserine:250:mg,cycloserine,capsule,IR,ok
+6.4.6,Delamanid,T,Tablet 50 mg,Delamanid:50:mg,delamanid,tablet,IR,ok
+6.4.7,Ethambutol,"P,S,T",Tablet 200 mg,Ethambutol:200:mg,ethambutol,tablet,IR,ok
+6.4.7,Ethambutol,"P,S,T",Tablet 400 mg,Ethambutol:400:mg,ethambutol,tablet,IR,ok
+6.4.7,Ethambutol,"P,S,T",Tablet 600 mg,Ethambutol:600:mg,ethambutol,tablet,IR,ok
+6.4.7,Ethambutol,"P,S,T",Tablet 800 mg,Ethambutol:800:mg,ethambutol,tablet,IR,ok
+6.4.8,Ethionamide,"S,T",Tablet 125 mg,Ethionamide:125:mg,ethionamide,tablet,IR,ok
+6.4.8,Ethionamide,"S,T",Tablet 250 mg,Ethionamide:250:mg,ethionamide,tablet,IR,ok
+6.4.9,Isoniazid,"P,S,T",Tablet 100 mg,Isoniazid:100:mg,isoniazid,tablet,IR,ok
+6.4.9,Isoniazid,"P,S,T",Tablet 300 mg,Isoniazid:300:mg,isoniazid,tablet,IR,ok
+6.4.9,Isoniazid,"P,S,T",Oral,Isoniazid::,isoniazid,,IR,missing_strength
+6.4.9,Isoniazid,"P,S,T",Liquid 50 mg/5 mL (p),Isoniazid:10:mg/ml,isoniazid,syrup,IR,ok
+6.4.10,Levofloxacin,"P,S,T",Tablet 250 mg,Levofloxacin:250:mg,levofloxacin,tablet,IR,ok
+6.4.10,Levofloxacin,"P,S,T",Tablet 500 mg,Levofloxacin:500:mg,levofloxacin,tablet,IR,ok
+6.4.10,Levofloxacin,"P,S,T",Tablet 750 mg,Levofloxacin:750:mg,levofloxacin,tablet,IR,ok
+6.4.11,Linezolid,"P,S,T",Tablet 300 mg,Linezolid:300:mg,linezolid,tablet,IR,ok
+6.4.11,Linezolid,"P,S,T",Tablet 600 mg,Linezolid:600:mg,linezolid,tablet,IR,ok
+6.4.12,Moxifloxacin,"P,S,T",Tablet 400 mg,Moxifloxacin:400:mg,moxifloxacin,tablet,IR,ok
+6.4.14,Pyrazinamide,"P,S,T",Tablet 500 mg,Pyrazinamide:500:mg,pyrazinamide,tablet,IR,ok
+6.4.14,Pyrazinamide,"P,S,T",Tablet 750 mg,Pyrazinamide:750:mg,pyrazinamide,tablet,IR,ok
+6.4.14,Pyrazinamide,"P,S,T",Tablet 1000 mg,Pyrazinamide:1000:mg,pyrazinamide,tablet,IR,ok
+6.4.14,Pyrazinamide,"P,S,T",Tablet 1500 mg,Pyrazinamide:1500:mg,pyrazinamide,tablet,IR,ok
+6.4.14,Pyrazinamide,"P,S,T",Oral liquid 250 mg/5 mL (p),Pyrazinamide:50:mg/ml,pyrazinamide,syrup,IR,ok
+6.4.15,Rifampicin,"P,S,T",Capsule 150 mg,Rifampicin:150:mg,rifampicin,capsule,IR,ok
+6.4.15,Rifampicin,"P,S,T",Capsule 300 mg,Rifampicin:300:mg,rifampicin,capsule,IR,ok
+6.4.15,Rifampicin,"P,S,T",Capsule 450 mg,Rifampicin:450:mg,rifampicin,capsule,IR,ok
+6.4.15,Rifampicin,"P,S,T",Capsule 600 mg,Rifampicin:600:mg,rifampicin,capsule,IR,ok
+6.4.15,Rifampicin,"P,S,T",Oral liquid 100 mg/ 5 mL (p),Rifampicin:20:mg/ml,rifampicin,syrup,IR,ok
+6.4.16,Streptomycin,"P,S,T",Powder for Injection 750 mg,Streptomycin:750:mg,streptomycin,injection,IR,ok
+6.4.16,Streptomycin,"P,S,T",Powder for Injection 1000 mg,Streptomycin:1000:mg,streptomycin,injection,IR,ok
+6.5.1,Amphotericin B,"S,T",(conventional) - Injection 50,Amphotericin B conventional::,amphotericin b conventional,injection,IR,missing_strength
+6.5.1,Amphotericin B,"S,T",Injection 50 mg/vial,Amphotericin B:50:mg,amphotericin b,injection,IR,ok
+6.5.1,Amphotericin B,"S,T",Injection 50 mg/vial,Amphotericin B:50:mg,amphotericin b,injection,IR,ok
+6.5.2,Clotrimazole,"P,S,T",Pessary 100 mg,Clotrimazole Pessary:100:mg,clotrimazole pessary,,IR,no_form
+6.5.4,Griseofulvin,"P,S,T",Tablet 125 mg,Griseofulvin:125:mg,griseofulvin,tablet,IR,ok
+6.5.4,Griseofulvin,"P,S,T",Tablet 250 mg,Griseofulvin:250:mg,griseofulvin,tablet,IR,ok
+6.5.4,Griseofulvin,"P,S,T",Tablet 375 mg,Griseofulvin:375:mg,griseofulvin,tablet,IR,ok
+6.5.5,Itraconazole,"S,T",Capsule 100 mg,Itraconazole:100:mg,itraconazole,capsule,IR,ok
+6.5.5,Itraconazole,"S,T",Capsule 200 mg,Itraconazole:200:mg,itraconazole,capsule,IR,ok
+6.5.5,Itraconazole,"S,T",Oral liquid 10 mg/mL,Itraconazole:10:mg/ml,itraconazole,syrup,IR,ok
+6.5.6,Mupirocin,"P,S,T",Ointment 2%,Mupirocin:2:%,mupirocin,ointment,IR,ok
+6.5.7,Nystatin,"S,T",Pessary 1 Lac IU Oral,Nystatin Pessary 1 Lac IU::,nystatin pessary 1 lac iu,,IR,missing_strength
+6.5.7,Nystatin,"S,T",Liquid 1 Lac IU/mL (p),Nystatin::,nystatin,syrup,IR,missing_strength
+6.5.8,Terbinafine,"P,S,T",Cream 1%,Terbinafine:1:%,terbinafine,cream,IR,ok
+6.6.1.1,Acyclovir,"P,S,T",Tablet 200 mg,Acyclovir:200:mg,acyclovir,tablet,IR,ok
+6.6.1.1,Acyclovir,"P,S,T",Tablet 400 mg,Acyclovir:400:mg,acyclovir,tablet,IR,ok
+6.6.1.1,Acyclovir,"P,S,T",Tablet 800 mg,Acyclovir:800:mg,acyclovir,tablet,IR,ok
+6.6.1.1,Acyclovir,"P,S,T",Powder for Injection 250 mg,Acyclovir:250:mg,acyclovir,injection,IR,ok
+6.6.1.1,Acyclovir,"P,S,T",Powder for Injection 500 mg,Acyclovir:500:mg,acyclovir,injection,IR,ok
+6.6.1.1,Acyclovir,"P,S,T",Oral liquid 400 mg/5 mL (p),Acyclovir:80:mg/ml,acyclovir,syrup,IR,ok
+6.6.2.1,Valganciclovir,"S,T",Tablet 450 mg,Valganciclovir:450:mg,valganciclovir,tablet,IR,ok
+6.6.2.1,Valganciclovir,"S,T",Powder for oral solution 50,Valganciclovir::,valganciclovir,syrup,IR,missing_strength
+6.7.1.1,Abacavir,"S,T",Tablet 60 mg (p),Abacavir:60:mg,abacavir,tablet,IR,ok
+6.7.1.1,Abacavir,"S,T",Tablet 300 mg,Abacavir:300:mg,abacavir,tablet,IR,ok
+6.7.1.2,Abacavir (A) + Lamivudine (B),"S,T",Tablet  60 mg (A) + 30 mg (B) (p),Abacavir A:: + Lamivudine B::,abacavir a + lamivudine b,tablet,IR,missing_strength
+6.7.1.2,Abacavir (A) + Lamivudine (B),"S,T",Tablet 600 mg (A) + 300 mg (B),Abacavir A:: + Lamivudine B::,abacavir a + lamivudine b,tablet,IR,missing_strength
+6.7.1.3,Lamivudine,"S,T",Tablet 100 mg,Lamivudine:100:mg,lamivudine,tablet,IR,ok
+6.7.1.3,Lamivudine,"S,T",Tablet 150 mg,Lamivudine:150:mg,lamivudine,tablet,IR,ok
+6.7.1.4,Tenofovir Disproxil Fumarate (TDF),"S,T",Tablet 300 mg,Tenofovir Disproxil Fumarate TDF:300:mg,tenofovir disproxil tdf,tablet,IR,ok
+6.7.1.8,Zidovudine,"S,T",Tablet 300 mg,Zidovudine:300:mg,zidovudine,tablet,IR,ok
+6.7.1.8,Zidovudine,"S,T",Oral liquid 50 mg/5 mL (p),Zidovudine:10:mg/ml,zidovudine,syrup,IR,ok
+6.7.2.1,Efavirenz,"S,T",Tablet 200 mg (p),Efavirenz:200:mg,efavirenz,tablet,IR,ok
+6.7.2.1,Efavirenz,"S,T",Tablet 600 mg,Efavirenz:600:mg,efavirenz,tablet,IR,ok
+6.7.2.2,Nevirapine,"P,S,T",Tablet 200 mg,Nevirapine:200:mg,nevirapine,tablet,IR,ok
+6.7.2.2,Nevirapine,"P,S,T",Dispersible Tablet 50 mg (p),Nevirapine Dispersible:50:mg,nevirapine dispersible,tablet,IR,ok
+6.7.2.2,Nevirapine,"P,S,T",Oral liquid 50 mg/ 5 mL (p),Nevirapine:10:mg/ml,nevirapine,syrup,IR,ok
+6.7.3.1,Dolutegravir,"S,T",Tablet 50 mg,Dolutegravir:50:mg,dolutegravir,tablet,IR,ok
+6.7.3.2,Raltegravir,"S,T",Tablet 400 mg,Raltegravir:400:mg,raltegravir,tablet,IR,ok
+6.7.4.1,Atazanavir (A) + Ritonavir (B),"S,T",Tablet 300 mg (A) +  Tablet 100 mg (B),Atazanavir A:: + Ritonavir B::,atazanavir a + ritonavir b,tablet,IR,missing_strength
+6.7.4.2,Darunavir,"S,T",Tablet 600 mg,Darunavir:600:mg,darunavir,tablet,IR,ok
+6.7.4.5,Ritonavir,"S,T",Tablet 100 mg,Ritonavir:100:mg,ritonavir,tablet,IR,ok
+6.7.5.1,Acyclovir,"P,S,T",Injection 250 mg,Acyclovir:250:mg,acyclovir,injection,IR,ok
+6.7.5.2,Cefotaxime,"P,S,T",Injection 1000 mg,Cefotaxime:1000:mg,cefotaxime,injection,IR,ok
+6.7.5.3,Clindamycin,"P,S,T",Tablet 300 mg,Clindamycin:300:mg,clindamycin,tablet,IR,ok
+6.7.5.4,Clotrimazole,"P,S,T",Ointment 1 %,Clotrimazole:1:%,clotrimazole,ointment,IR,ok
+6.7.5.5,Valganciclovir,"S,T",Tablet/Capsule 450 mg,Valganciclovir:450:mg,valganciclovir,capsule,IR,ok
+6.7.6.1,Azithromycin,"P,S,T",Tablet 1000 mg,Azithromycin:1000:mg,azithromycin,tablet,IR,ok
+6.8.1,Daclatasvir,"S,T",Tablet 30 mg,Daclatasvir:30:mg,daclatasvir,tablet,IR,ok
+6.8.1,Daclatasvir,"S,T",Tablet 60 mg,Daclatasvir:60:mg,daclatasvir,tablet,IR,ok
+6.8.2,Entecavir,"S,T",Tablet 0.5 mg,Entecavir:0.5:mg,entecavir,tablet,IR,ok
+6.8.2,Entecavir,"S,T",Tablet 1 mg,Entecavir:1:mg,entecavir,tablet,IR,ok
+6.8.2,Entecavir,"S,T",Oral liquid 0.05 mg/mL (p),Entecavir:0.05:mg/ml,entecavir,syrup,IR,ok
+6.8.3,Ribavirin,"S,T",Capsule 200 mg,Ribavirin:200:mg,ribavirin,capsule,IR,ok
+6.8.4,Sofosbuvir,"S,T",Tablet 400 mg,Sofosbuvir:400:mg,sofosbuvir,tablet,IR,ok
+6.8.6,Tenofovir Disproxil Fumarate (TDF),"S,T",Tablet 300 mg,Tenofovir Disproxil Fumarate TDF:300:mg,tenofovir disproxil tdf,tablet,IR,ok
+6.9.1.1,Metronidazole,"P,S,T",Tablet 200 mg,Metronidazole:200:mg,metronidazole,tablet,IR,ok
+6.9.1.1,Metronidazole,"P,S,T",Tablet 400 mg,Metronidazole:400:mg,metronidazole,tablet,IR,ok
+6.9.1.1,Metronidazole,"P,S,T",Injection 500 mg/100 mL,Metronidazole:5:mg/ml,metronidazole,injection,IR,ok
+6.9.1.1,Metronidazole,"P,S,T",Oral liquid 200 mg/5 mL (p),Metronidazole:40:mg/ml,metronidazole,syrup,IR,ok
+6.9.2.1,Amphotericin B,"S,T",(conventional)- Injection 50 mg,Amphotericin B conventional:50:mg,amphotericin b conventional,injection,IR,ok
+6.9.2.1,Amphotericin B,"S,T",Injection 50 mg,Amphotericin B:50:mg,amphotericin b,injection,IR,ok
+6.9.2.1,Amphotericin B,"S,T",Injection 50 mg,Amphotericin B:50:mg,amphotericin b,injection,IR,ok
+6.9.2.2,Miltefosine,"P,S,T",Capsule 50 mg,Miltefosine:50:mg,miltefosine,capsule,IR,ok
+6.9.2.3,Paromomycin,"P,S,T",Injection 375 mg/mL,Paromomycin:375:mg/ml,paromomycin,injection,IR,ok
+6.9.3.1,Clindamycin,"P,S,T",Capsule 150 mg,Clindamycin:150:mg,clindamycin,capsule,IR,ok
+6.9.3.1,Clindamycin,"P,S,T",Capsule 300 mg,Clindamycin:300:mg,clindamycin,capsule,IR,ok
+6.10.1.1,Artemether (A) + Lumefantrine (B),"P,S,T",Tablet 20 mg (A) + 120 mg (B),Artemether A:: + Lumefantrine B::,artemether a + lumefantrine b,tablet,IR,missing_strength
+6.10.1.1,Artemether (A) + Lumefantrine (B),"P,S,T",Tablet 40 mg (A) + 240 mg (B),Artemether A:: + Lumefantrine B::,artemether a + lumefantrine b,tablet,IR,missing_strength
+6.10.1.1,Artemether (A) + Lumefantrine (B),"P,S,T",Tablet 80 mg (A) + 480 mg (B),Artemether A:: + Lumefantrine B::,artemether a + lumefantrine b,tablet,IR,missing_strength
+6.10.1.2,Artesunate,"P,S,T",Powder for Injection 60 mg,Artesunate:60:mg,artesunate,injection,IR,ok
+6.10.1.2,Artesunate,"P,S,T",Powder for Injection 120 mg,Artesunate:120:mg,artesunate,injection,IR,ok
+6.10.1.4,Chloroquine,"P,S,T",Tablet 150 mg,Chloroquine:150:mg,chloroquine,tablet,IR,ok
+6.10.1.4,Chloroquine,"P,S,T",Oral liquid 50 mg/5 mL,Chloroquine:10:mg/ml,chloroquine,syrup,IR,ok
+6.10.1.5,Clindamycin,"P,S,T",Capsule 150 mg,Clindamycin:150:mg,clindamycin,capsule,IR,ok
+6.10.1.5,Clindamycin,"P,S,T",Capsule 300 mg,Clindamycin:300:mg,clindamycin,capsule,IR,ok
+6.10.1.6,Primaquine,"P,S,T",Tablet 2.5 mg,Primaquine:2.5:mg,primaquine,tablet,IR,ok
+6.10.1.6,Primaquine,"P,S,T",Tablet 7.5 mg,Primaquine:7.5:mg,primaquine,tablet,IR,ok
+6.10.1.6,Primaquine,"P,S,T",Tablet 15 mg,Primaquine:15:mg,primaquine,tablet,IR,ok
+6.10.1.7,Quinine,"P,S,T",Tablet 300 mg,Quinine:300:mg,quinine,tablet,IR,ok
+6.10.1.7,Quinine,"P,S,T",Injection 300 mg/mL,Quinine:300:mg/ml,quinine,injection,IR,ok
+6.10.2.1,Doxycycline**#,"P,S,T",Capsule 100 mg,Doxycycline**#:100:mg,doxycycline,capsule,IR,ok
+6.10.2.1,Doxycycline**#,"P,S,T",Oral liquid 50 mg/ 5mL,Doxycycline**#:10:mg/ml,doxycycline,syrup,IR,ok
+6.10.2.2,Mefloquine#,T,Tablet 250 mg,Mefloquine#:250:mg,mefloquine,tablet,IR,ok
+7.1.1,5-Fluorouracil,T,Injection 250 mg/ 5 mL,5-Fluorouracil:50:mg/ml,5-fluorouracil,injection,IR,ok
+7.1.2,6-Mercaptopurine,T,Tablet 50 mg,6-Mercaptopurine:50:mg,6-mercaptopurine,tablet,IR,ok
+7.1.3,Actinomycin D,T,Powder for Injection 0.5 mg,Actinomycin D:0.5:mg,actinomycin d,injection,IR,ok
+7.1.4,All-trans retinoic acid,T,Capsule 10 mg,All-trans retinoic acid:10:mg,all-trans retinoic acid,capsule,IR,ok
+7.1.5,Arsenic trioxide,T,Injection 1mg/ mL,Arsenic trioxide:1:mg/ml,arsenic trioxide,injection,IR,ok
+7.1.6,Bendamustine hydrochloride,T,Injection 25 mg/ vial,Bendamustine hydrochloride:25:mg,bendamustine,injection,IR,ok
+7.1.6,Bendamustine hydrochloride,T,Injection 100 mg/vial,Bendamustine hydrochloride:100:mg,bendamustine,injection,IR,ok
+7.1.7,Bleomycin,T,Powder for Injection 15 units,Bleomycin:15:IU,bleomycin,injection,IR,ok
+7.1.8,Bortezomib,T,Powder for Injection 2 mg,Bortezomib:2:mg,bortezomib,injection,IR,ok
+7.1.9,Calcium folinate,T,Tablet 15 mg,Calcium folinate:15:mg,folinate,tablet,IR,ok
+7.1.9,Calcium folinate,T,Injection 3 mg/mL,Calcium folinate:3:mg/ml,folinate,injection,IR,ok
+7.1.10,Capecitabine,T,Tablet 500 mg,Capecitabine:500:mg,capecitabine,tablet,IR,ok
+7.1.11,Carboplatin,T,Injection 10 mg/mL,Carboplatin:10:mg/ml,carboplatin,injection,IR,ok
+7.1.12,Chlorambucil,T,Tablet 2 mg,Chlorambucil:2:mg,chlorambucil,tablet,IR,ok
+7.1.12,Chlorambucil,T,Tablet 5 mg,Chlorambucil:5:mg,chlorambucil,tablet,IR,ok
+7.1.13,Cisplatin,T,Injection 1mg/mL,Cisplatin:1:mg/ml,cisplatin,injection,IR,ok
+7.1.14,Cyclophosphamide,T,Tablet 50 mg,Cyclophosphamide:50:mg,cyclophosphamide,tablet,IR,ok
+7.1.14,Cyclophosphamide,T,Powder for Injection 500 mg,Cyclophosphamide:500:mg,cyclophosphamide,injection,IR,ok
+7.1.15,Cytosine arabinoside,T,Injection  100 mg/vial,Cytosine arabinoside:100:mg,cytosine arabinoside,injection,IR,ok
+7.1.15,Cytosine arabinoside,T,Injection  500 mg/vial,Cytosine arabinoside:500:mg,cytosine arabinoside,injection,IR,ok
+7.1.15,Cytosine arabinoside,T,Injection 1000 mg/vial,Cytosine arabinoside:1000:mg,cytosine arabinoside,injection,IR,ok
+7.1.16,Dacarbazine,T,Powder for Injection 200 mg,Dacarbazine:200:mg,dacarbazine,injection,IR,ok
+7.1.16,Dacarbazine,T,Powder for Injection 500 mg,Dacarbazine:500:mg,dacarbazine,injection,IR,ok
+7.1.17,Daunorubicin,T,Injection 5 mg/mL,Daunorubicin:5:mg/ml,daunorubicin,injection,IR,ok
+7.1.18,Docetaxel,T,Powder for Injection 20 mg,Docetaxel:20:mg,docetaxel,injection,IR,ok
+7.1.18,Docetaxel,T,Powder for Injection 80 mg,Docetaxel:80:mg,docetaxel,injection,IR,ok
+7.1.19,Doxorubicin,T,Injection 2 mg/mL,Doxorubicin:2:mg/ml,doxorubicin,injection,IR,ok
+7.1.20,Etoposide,T,Capsule  50 mg,Etoposide:50:mg,etoposide,capsule,IR,ok
+7.1.20,Etoposide,T,Injection 20 mg/mL,Etoposide:20:mg/ml,etoposide,injection,IR,ok
+7.1.21,Gefitinib,T,Tablet 250 mg,Gefitinib:250:mg,gefitinib,tablet,IR,ok
+7.1.22,Gemcitabine,T,Powder for Injection 200 mg,Gemcitabine:200:mg,gemcitabine,injection,IR,ok
+7.1.22,Gemcitabine,T,Powder for Injection 1000 mg,Gemcitabine:1000:mg,gemcitabine,injection,IR,ok
+7.1.23,Hydroxyurea,T,Capsule 500 mg,Hydroxyurea:500:mg,hydroxyurea,capsule,IR,ok
+7.1.24,Ifosfamide,T,Powder for Injection 1000 mg,Ifosfamide:1000:mg,ifosfamide,injection,IR,ok
+7.1.24,Ifosfamide,T,Powder for Injection 2000 mg,Ifosfamide:2000:mg,ifosfamide,injection,IR,ok
+7.1.25,Imatinib,T,Tablet 100 mg,Imatinib:100:mg,imatinib,tablet,IR,ok
+7.1.25,Imatinib,T,Tablet 400 mg,Imatinib:400:mg,imatinib,tablet,IR,ok
+7.1.26,Irinotecan HCl trihydrate,T,Solution for injection 20 mg/ mL,Irinotecan HCl trihydrate:20:mg/ml,irinotecan,syrup,IR,ok
+7.1.27,L-Asparaginase,T,Powder for Injection 5000 KU  Powder for Injection 10000 KU,L-Asparaginase::,l-asparaginase,injection,IR,missing_strength
+7.1.28,Lenalidomide,T,Capsule 5 mg,Lenalidomide:5:mg,lenalidomide,capsule,IR,ok
+7.1.28,Lenalidomide,T,Capsule 25 mg,Lenalidomide:25:mg,lenalidomide,capsule,IR,ok
+7.1.29,Melphalan,T,Tablet 2 mg,Melphalan:2:mg,melphalan,tablet,IR,ok
+7.1.29,Melphalan,T,Tablet 5 mg,Melphalan:5:mg,melphalan,tablet,IR,ok
+7.1.30,Methotrexate,"S,T",Tablet 2.5 mg,Methotrexate:2.5:mg,methotrexate,tablet,IR,ok
+7.1.30,Methotrexate,"S,T",Tablet 5 mg,Methotrexate:5:mg,methotrexate,tablet,IR,ok
+7.1.30,Methotrexate,"S,T",Tablet 10 mg,Methotrexate:10:mg,methotrexate,tablet,IR,ok
+7.1.30,Methotrexate,"S,T",Injection 50 mg/mL,Methotrexate:50:mg/ml,methotrexate,injection,IR,ok
+7.1.31,Oxaliplatin,T,Injection 5 mg/mL in 10 mL vial,Oxaliplatin:5:mg/ml,oxaliplatin,injection,IR,ok
+7.1.31,Oxaliplatin,T,Injection 5 mg/mL in 20 mL vial,Oxaliplatin:5:mg/ml,oxaliplatin,injection,IR,ok
+7.1.32,Paclitaxel,T,Injection 30 mg/5 mL,Paclitaxel:6:mg/ml,paclitaxel,injection,IR,ok
+7.1.32,Paclitaxel,T,Injection 100 mg/16.7 mL,Paclitaxel:5.988:mg/ml,paclitaxel,injection,IR,ok
+7.1.33,Rituximab,T,Injection 10 mg/mL,Rituximab:10:mg/ml,rituximab,injection,IR,ok
+7.1.34,Temozolomide,T,Capsule 20 mg,Temozolomide:20:mg,temozolomide,capsule,IR,ok
+7.1.34,Temozolomide,T,Capsule 100 mg,Temozolomide:100:mg,temozolomide,capsule,IR,ok
+7.1.34,Temozolomide,T,Capsule 250 mg,Temozolomide:250:mg,temozolomide,capsule,IR,ok
+7.1.35,Thalidomide,T,Capsule 50 mg,Thalidomide:50:mg,thalidomide,capsule,IR,ok
+7.1.35,Thalidomide,T,Capsule 100 mg,Thalidomide:100:mg,thalidomide,capsule,IR,ok
+7.1.36,Trastuzumab,T,Injection 440 mg/50 mL,Trastuzumab:8.8:mg/ml,trastuzumab,injection,IR,ok
+7.1.37,Vinblastine,T,Injection 1 mg/mL,Vinblastine:1:mg/ml,vinblastine,injection,IR,ok
+7.1.38,Vincristine,T,Injection 1 mg/mL,Vincristine:1:mg/ml,vincristine,injection,IR,ok
+7.2.1,Bicalutamide,T,Tablet 50 mg,Bicalutamide:50:mg,bicalutamide,tablet,IR,ok
+7.2.2,Letrozole,T,Tablet 2.5 mg,Letrozole:2.5:mg,letrozole,tablet,IR,ok
+7.2.3,Leuprolide acetate,T,Powder for injection 3.75 mg,Leuprolide acetate:3.75:mg,leuprolide,injection,IR,ok
+7.2.3,Leuprolide acetate,T,Powder for injection 11.25 mg,Leuprolide acetate:11.25:mg,leuprolide,injection,IR,ok
+7.2.3,Leuprolide acetate,T,Powder for injection 22.5 mg,Leuprolide acetate:22.5:mg,leuprolide,injection,IR,ok
+7.2.4,Prednisolone,"S,T",Tablet 10 mg,Prednisolone:10:mg,prednisolone,tablet,IR,ok
+7.2.4,Prednisolone,"S,T",Tablet 20 mg,Prednisolone:20:mg,prednisolone,tablet,IR,ok
+7.2.4,Prednisolone,"S,T",Tablet 40 mg,Prednisolone:40:mg,prednisolone,tablet,IR,ok
+7.2.4,Prednisolone,"S,T",Oral liquid 5 mg/5 mL (p),Prednisolone:1:mg/ml,prednisolone,syrup,IR,ok
+7.2.4,Prednisolone,"S,T",Oral liquid 15 mg/5 mL (p),Prednisolone:3:mg/ml,prednisolone,syrup,IR,ok
+7.2.4,Prednisolone,"S,T",Injection 20 mg/2 mL,Prednisolone:10:mg/ml,prednisolone,injection,IR,ok
+7.2.5,Tamoxifen,T,Tablet 10 mg,Tamoxifen:10:mg,tamoxifen,tablet,IR,ok
+7.2.5,Tamoxifen,T,Tablet 20 mg,Tamoxifen:20:mg,tamoxifen,tablet,IR,ok
+7.3.1,Azathioprine,T,Tablet 50 mg,Azathioprine:50:mg,azathioprine,tablet,IR,ok
+7.3.2,Cyclosporine,T,Capsule 25 mg,Cyclosporine:25:mg,cyclosporine,capsule,IR,ok
+7.3.2,Cyclosporine,T,Capsule 50 mg,Cyclosporine:50:mg,cyclosporine,capsule,IR,ok
+7.3.2,Cyclosporine,T,Capsule 100 mg,Cyclosporine:100:mg,cyclosporine,capsule,IR,ok
+7.3.2,Cyclosporine,T,Oral liquid 100 mg/mL (p),Cyclosporine:100:mg/ml,cyclosporine,syrup,IR,ok
+7.3.2,Cyclosporine,T,Injection 50 mg/mL,Cyclosporine:50:mg/ml,cyclosporine,injection,IR,ok
+7.3.3,Mycophenolate mofetil,T,Tablet 250 mg,Mycophenolate mofetil:250:mg,mycophenolate mofetil,tablet,IR,ok
+7.3.3,Mycophenolate mofetil,T,Tablet 500 mg,Mycophenolate mofetil:500:mg,mycophenolate mofetil,tablet,IR,ok
+7.3.4,Tacrolimus,T,Capsule 0.5 mg,Tacrolimus:0.5:mg,tacrolimus,capsule,IR,ok
+7.3.4,Tacrolimus,T,Capsule 1 mg,Tacrolimus:1:mg,tacrolimus,capsule,IR,ok
+7.3.4,Tacrolimus,T,Capsule 2 mg,Tacrolimus:2:mg,tacrolimus,capsule,IR,ok
+7.4.1,Allopurinol,"S,T",Tablet 100 mg,Allopurinol:100:mg,allopurinol,tablet,IR,ok
+7.4.2,Amitriptyline,"S,T",Tablet 10 mg,Amitriptyline:10:mg,amitriptyline,tablet,IR,ok
+7.4.2,Amitriptyline,"S,T",Tablet 25 mg,Amitriptyline:25:mg,amitriptyline,tablet,IR,ok
+7.4.3,Dexamethasone,"S,T",Tablet 0.5 mg,Dexamethasone:0.5:mg,dexamethasone,tablet,IR,ok
+7.4.3,Dexamethasone,"S,T",Tablet 4 mg,Dexamethasone:4:mg,dexamethasone,tablet,IR,ok
+7.4.3,Dexamethasone,"S,T",Injection 4 mg/mL,Dexamethasone:4:mg/ml,dexamethasone,injection,IR,ok
+7.4.4,Diazepam,"S,T",Tablet 2 mg,Diazepam:2:mg,diazepam,tablet,IR,ok
+7.4.4,Diazepam,"S,T",Tablet 5 mg,Diazepam:5:mg,diazepam,tablet,IR,ok
+7.4.4,Diazepam,"S,T",Injection 5 mg/mL,Diazepam:5:mg/ml,diazepam,injection,IR,ok
+7.4.5,Filgrastim,T,Injection 300 mcg,Filgrastim:300:mcg,filgrastim,injection,IR,ok
+7.4.6,Fluoxetine,"S,T",Capsule 20 mg,Fluoxetine:20:mg,fluoxetine,capsule,IR,ok
+7.4.7,Haloperidol,"S,T",Tablet 1.5 mg,Haloperidol:1.5:mg,haloperidol,tablet,IR,ok
+7.4.7,Haloperidol,"S,T",Tablet 5 mg,Haloperidol:5:mg,haloperidol,tablet,IR,ok
+7.4.7,Haloperidol,"S,T",Injection 5 mg/mL,Haloperidol:5:mg/ml,haloperidol,injection,IR,ok
+7.4.8,Lactulose,"S,T",Oral liquid 10 g/15 mL,Lactulose:0.6667:g/ml,lactulose,syrup,IR,ok
+7.4.9,Loperamide,"S,T",Tablet 2 mg,Loperamide:2:mg,loperamide,tablet,IR,ok
+7.4.11,Mesna,T,Injection 100 mg/mL,Mesna:100:mg/ml,mesna,injection,IR,ok
+7.4.12,Midazolam,"S,T",Injection 1 mg/mL,Midazolam:1:mg/ml,midazolam,injection,IR,ok
+7.4.13,Morphine,"S,T",Tablet 10 mg,Morphine:10:mg,morphine,tablet,IR,ok
+7.4.13,Morphine,"S,T",Modified Release Tablet 30 mg,Morphine:30:mg,morphine,tablet,MR,ok
+7.4.14,Ondansetron,"S,T",Tablet 4 mg,Ondansetron:4:mg,ondansetron,tablet,IR,ok
+7.4.14,Ondansetron,"S,T",Tablet 8 mg,Ondansetron:8:mg,ondansetron,tablet,IR,ok
+7.4.14,Ondansetron,"S,T",Oral liquid 2 mg/5 mL (p),Ondansetron:0.4:mg/ml,ondansetron,syrup,IR,ok
+7.4.14,Ondansetron,"S,T",Injection 2 mg/mL,Ondansetron:2:mg/ml,ondansetron,injection,IR,ok
+7.4.15,Tramadol,"S,T",Capsule 50 mg,Tramadol:50:mg,tramadol,capsule,IR,ok
+7.4.15,Tramadol,"S,T",Capsule 100 mg,Tramadol:100:mg,tramadol,capsule,IR,ok
+7.4.15,Tramadol,"S,T",Injection 50 mg/mL,Tramadol:50:mg/ml,tramadol,injection,IR,ok
+7.4.16,Zoledronic acid,T,Powder for Injection 4 mg,Zoledronic acid:4:mg,zoledronic acid,injection,IR,ok
+8.1.1,Erythropoietin,"S,T",Injection 2000 IU/mL,Erythropoietin:2000:IU/ml,erythropoietin,injection,IR,ok
+8.1.1,Erythropoietin,"S,T",Injection 10000 IU/mL,Erythropoietin:10000:IU/ml,erythropoietin,injection,IR,ok
+8.1.3,Ferrous Salt (A)+ Folic acid (B),"P,S,T",Tablet 45 mg elemental iron (A),Ferrous Salt A:: + Folic acid B::,ferrous salt a + folic acid b,tablet,IR,missing_strength
+8.1.3,Ferrous Salt (A)+ Folic acid (B),"P,S,T",+ 400 mcg (B),Ferrous Salt A:: + Folic acid B:: + B:400:mcg,b + ferrous salt a + folic acid b,,IR,bad_name
+8.1.3,Ferrous Salt (A)+ Folic acid (B),"P,S,T",Tablet 100 mg elemental iron,Ferrous Salt A:: + Folic acid B::,ferrous salt a + folic acid b,tablet,IR,missing_strength
+8.1.3,Ferrous Salt (A)+ Folic acid (B),"P,S,T",(A) + 500 mcg (B),Ferrous Salt A:: + Folic acid B A:: + B:500:mcg,b + ferrous salt a + folic acid b a,,IR,bad_name
+8.1.3,Ferrous Salt (A)+ Folic acid (B),"P,S,T",Oral liquid 20 mg elemental iron,Ferrous Salt A:: + Folic acid B::,ferrous salt a + folic acid b,syrup,IR,missing_strength
+8.1.3,Ferrous Salt (A)+ Folic acid (B),"P,S,T",(A) + 100 mcg/mL (B) (p),Ferrous Salt A:: + Folic acid B A:: + B p:100:mcg/ml,b p + ferrous salt a + folic acid b a,,IR,missing_strength
+8.1.4,Folic Acid,"P,S,T",Tablet 1 mg,Folic Acid:1:mg,folic acid,tablet,IR,ok
+8.1.4,Folic Acid,"P,S,T",Tablet 5 mg,Folic Acid:5:mg,folic acid,tablet,IR,ok
+8.1.5,Hydroxocobalamin,"P,S,T",Injection 1 mg/mL,Hydroxocobalamin:1:mg/ml,hydroxocobalamin,injection,IR,ok
+8.1.6,Hydroxyurea,"S,T",Capsule 500 mg,Hydroxyurea:500:mg,hydroxyurea,capsule,IR,ok
+8.1.7,Iron sucrose,"S,T",Injection 20 mg/mL,Iron sucrose:20:mg/ml,iron sucrose,injection,IR,ok
+8.2.1,Enoxaparin,"S,T",Injection 40 mg/ 0.4 mL,Enoxaparin:100:mg/ml,enoxaparin,injection,IR,ok
+8.2.1,Enoxaparin,"S,T",Injection 60 mg/ 0.6 mL,Enoxaparin:100:mg/ml,enoxaparin,injection,IR,ok
+8.2.2,Heparin,"S,T",Injection 1000 IU/mL,Heparin:1000:IU/ml,heparin,injection,IR,ok
+8.2.2,Heparin,"S,T",Injection 5000 IU/mL,Heparin:5000:IU/ml,heparin,injection,IR,ok
+8.2.3,Phytomenadione (Vitamin K1),"P,S,T",Tablet 10 mg,Phytomenadione Vitamin K1:10:mg,phytomenadione vitamin k1,tablet,IR,ok
+8.2.3,Phytomenadione (Vitamin K1),"P,S,T",Injection 10 mg/mL,Phytomenadione Vitamin K1:10:mg/ml,phytomenadione vitamin k1,injection,IR,ok
+8.2.4,Protamine Sulphate,"S,T",Injection 10 mg/mL,Protamine Sulphate:10:mg/ml,protamine,injection,IR,ok
+8.2.5,Tranexamic acid,"P,S,T",Tablet 500 mg,Tranexamic acid:500:mg,tranexamic acid,tablet,IR,ok
+8.2.5,Tranexamic acid,"P,S,T",Injection 100 mg/mL,Tranexamic acid:100:mg/ml,tranexamic acid,injection,IR,ok
+8.2.6,Warfarin,"S,T",Tablet 1 mg,Warfarin:1:mg,warfarin,tablet,IR,ok
+8.2.6,Warfarin,"S,T",Tablet 2 mg,Warfarin:2:mg,warfarin,tablet,IR,ok
+8.2.6,Warfarin,"S,T",Tablet 3 mg,Warfarin:3:mg,warfarin,tablet,IR,ok
+8.2.6,Warfarin,"S,T",Tablet 5 mg,Warfarin:5:mg,warfarin,tablet,IR,ok
+9.1.1,Fresh frozen plasma,"S,T",As licensed,Fresh frozen plasma As licensed::,fresh frozen plasma as licensed,,IR,missing_strength
+9.1.2,Platelet rich plasma/ Platelet concentrates,"S,T",As licensed,Platelet rich plasma/ Platelet concentrates As licensed::,platelet rich plasma platelet concentrates as licensed,,IR,missing_strength
+9.1.3,Red blood cells/  Packed RBCs,"S,T",As licensed,Red blood cells/ Packed RBCs As licensed::,red blood cells packed rbcs as licensed,,IR,missing_strength
+9.1.4,Whole blood,"S,T",As licensed,Whole blood As licensed::,whole blood as licensed,,IR,missing_strength
+9.2.1,Dextran-40,"S,T",Injection 10 %,Dextran-40:10:%,dextran-40,injection,IR,ok
+9.3.1,Coagulation factor IX,"S,T",Powder for Injection 600 IU,Coagulation factor IX:600:IU,coagulation factor ix,injection,IR,ok
+9.3.2,Coagulation factor VIII,"S,T",Powder for Injection 250 IU Powder for Injection 500 IU,Coagulation factor VIII:250:IU,coagulation factor viii,injection,IR,ok
+9.3.3,Cryoprecipitate,"S,T",As licensed,Cryoprecipitate As licensed::,cryoprecipitate as licensed,,IR,missing_strength
+10.1.1,Diltiazem,"P,S,T",Tablet 30 mg,Diltiazem:30:mg,diltiazem,tablet,IR,ok
+10.1.1,Diltiazem,"P,S,T",Tablet 60 mg,Diltiazem:60:mg,diltiazem,tablet,IR,ok
+10.1.1,Diltiazem,"P,S,T",Modified Release Tablet 180 mg,Diltiazem:180:mg,diltiazem,tablet,MR,ok
+10.1.1,Diltiazem,"P,S,T",Injection 5 mg/mL,Diltiazem:5:mg/ml,diltiazem,injection,IR,ok
+10.1.2,Glyceryl trinitrate,"P,S,T",Sublingual,Glyceryl trinitrate Sublingual::,glyceryl trinitrate sublingual,,IR,missing_strength
+10.1.2,Glyceryl trinitrate,"P,S,T",Tablet 0.5 mg,Glyceryl trinitrate:0.5:mg,glyceryl trinitrate,tablet,IR,ok
+10.1.2,Glyceryl trinitrate,"P,S,T",Injection 5 mg/mL,Glyceryl trinitrate:5:mg/ml,glyceryl trinitrate,injection,IR,ok
+10.1.3,Isosorbide dinitrate,"P,S,T",Tablet 5 mg,Isosorbide dinitrate:5:mg,isosorbide dinitrate,tablet,IR,ok
+10.1.3,Isosorbide dinitrate,"P,S,T",Tablet 10 mg,Isosorbide dinitrate:10:mg,isosorbide dinitrate,tablet,IR,ok
+10.1.4,Metoprolol,"P,S,T",Tablet 25 mg,Metoprolol:25:mg,metoprolol,tablet,IR,ok
+10.1.4,Metoprolol,"P,S,T",Tablet 50 mg,Metoprolol:50:mg,metoprolol,tablet,IR,ok
+10.1.4,Metoprolol,"P,S,T",Tablet 100 mg,Metoprolol:100:mg,metoprolol,tablet,IR,ok
+10.1.4,Metoprolol,"P,S,T",Modified Release Tablet 100 mg,Metoprolol:100:mg,metoprolol,tablet,MR,ok
+10.1.4,Metoprolol,"P,S,T",Injection 1 mg/mL,Metoprolol:1:mg/ml,metoprolol,injection,IR,ok
+10.2.1,Adenosine,"S,T",Injection 3 mg/mL,Adenosine:3:mg/ml,adenosine,injection,IR,ok
+10.2.2,Amiodarone,"S,T",Tablet 100 mg,Amiodarone:100:mg,amiodarone,tablet,IR,ok
+10.2.2,Amiodarone,"S,T",Tablet 200 mg,Amiodarone:200:mg,amiodarone,tablet,IR,ok
+10.2.2,Amiodarone,"S,T",Injection 50 mg/mL,Amiodarone:50:mg/ml,amiodarone,injection,IR,ok
+10.2.3,Digoxin,"S,T",Tablet 0.25 mg,Digoxin:0.25:mg,digoxin,tablet,IR,ok
+10.2.3,Digoxin,"S,T",Oral liquid 0.05 mg/mL,Digoxin:0.05:mg/ml,digoxin,syrup,IR,ok
+10.2.3,Digoxin,"S,T",Injection 0.25 mg/mL,Digoxin:0.25:mg/ml,digoxin,injection,IR,ok
+10.2.4,Esmolol,"S,T",Injection 10 mg/mL,Esmolol:10:mg/ml,esmolol,injection,IR,ok
+10.2.5,Lignocaine,"S,T",Injection 2%,Lignocaine:2:%,lignocaine,injection,IR,ok
+10.2.6,Verapamil,"S,T",Tablet 40 mg,Verapamil:40:mg,verapamil,tablet,IR,ok
+10.2.6,Verapamil,"S,T",Tablet 80 mg,Verapamil:80:mg,verapamil,tablet,IR,ok
+10.2.6,Verapamil,"S,T",Injection 2.5 mg/ mL,Verapamil:2.5:mg/ml,verapamil,injection,IR,ok
+10.3.1,Amlodipine,"P,S,T",Tablet 2.5 mg,Amlodipine:2.5:mg,amlodipine,tablet,IR,ok
+10.3.1,Amlodipine,"P,S,T",Tablet 5 mg,Amlodipine:5:mg,amlodipine,tablet,IR,ok
+10.3.1,Amlodipine,"P,S,T",Tablet 10 mg,Amlodipine:10:mg,amlodipine,tablet,IR,ok
+10.3.2,Enalapril,"P,S,T",Tablet 2.5 mg,Enalapril:2.5:mg,enalapril,tablet,IR,ok
+10.3.2,Enalapril,"P,S,T",Tablet 5 mg,Enalapril:5:mg,enalapril,tablet,IR,ok
+10.3.3,Hydrochlorothiazide,"P,S,T",Tablet 12.5 mg,Hydrochlorothiazide:12.5:mg,hydrochlorothiazide,tablet,IR,ok
+10.3.3,Hydrochlorothiazide,"P,S,T",Tablet 25 mg,Hydrochlorothiazide:25:mg,hydrochlorothiazide,tablet,IR,ok
+10.3.4,Labetalol,"P,S,T",Tablet 50 mg,Labetalol:50:mg,labetalol,tablet,IR,ok
+10.3.4,Labetalol,"P,S,T",Tablet 100 mg,Labetalol:100:mg,labetalol,tablet,IR,ok
+10.3.4,Labetalol,"P,S,T",Injection 5 mg/mL,Labetalol:5:mg/ml,labetalol,injection,IR,ok
+10.3.5,Ramipril,"P,S,T",Tablet 2.5 mg,Ramipril:2.5:mg,ramipril,tablet,IR,ok
+10.3.5,Ramipril,"P,S,T",Tablet    5 mg,Ramipril:5:mg,ramipril,tablet,IR,ok
+10.3.6,Sodium nitroprusside,"S,T",Injection 10 mg/mL,Sodium nitroprusside:10:mg/ml,nitroprusside,injection,IR,ok
+10.3.7,Telmisartan,"P,S,T",Tablet 20 mg,Telmisartan:20:mg,telmisartan,tablet,IR,ok
+10.3.7,Telmisartan,"P,S,T",Tablet 40 mg,Telmisartan:40:mg,telmisartan,tablet,IR,ok
+10.3.7,Telmisartan,"P,S,T",Tablet 80 mg,Telmisartan:80:mg,telmisartan,tablet,IR,ok
+10.4.1,Digoxin,"S,T",Tablet 0.25 mg,Digoxin:0.25:mg,digoxin,tablet,IR,ok
+10.4.1,Digoxin,"S,T",Oral liquid 0.05 mg/mL,Digoxin:0.05:mg/ml,digoxin,syrup,IR,ok
+10.4.1,Digoxin,"S,T",Injection 0.25 mg/mL,Digoxin:0.25:mg/ml,digoxin,injection,IR,ok
+10.4.2,Dobutamine,"S,T",Injection 50 mg/mL,Dobutamine:50:mg/ml,dobutamine,injection,IR,ok
+10.4.3,Dopamine,"S,T",Injection 40 mg/mL,Dopamine:40:mg/ml,dopamine,injection,IR,ok
+10.4.4,Noradrenaline,"S,T",Injection 2 mg/mL,Noradrenaline:2:mg/ml,noradrenaline,injection,IR,ok
+10.4.5,Spironolactone,"P,S,T",Tablet 25 mg,Spironolactone:25:mg,spironolactone,tablet,IR,ok
+10.4.5,Spironolactone,"P,S,T",Tablet 50 mg,Spironolactone:50:mg,spironolactone,tablet,IR,ok
+10.5.1,Acetylsalicylic acid,"P,S,T",Tablets 150 mg,Acetylsalicylic acid:150:mg,acetylsalicylic acid,tablet,IR,ok
+10.5.1,Acetylsalicylic acid,"P,S,T",Tablets 325 mg,Acetylsalicylic acid:325:mg,acetylsalicylic acid,tablet,IR,ok
+10.5.1,Acetylsalicylic acid,"P,S,T",Enteric coated Tablet   75 mg,Acetylsalicylic acid:75:mg,acetylsalicylic acid,tablet,DR,ok
+10.5.1,Acetylsalicylic acid,"P,S,T",Enteric coated Tablet 100 mg,Acetylsalicylic acid:100:mg,acetylsalicylic acid,tablet,DR,ok
+10.5.2,Clopidogrel,"P,S,T",Tablet 75 mg,Clopidogrel:75:mg,clopidogrel,tablet,IR,ok
+10.5.2,Clopidogrel,"P,S,T",Tablet 150 mg,Clopidogrel:150:mg,clopidogrel,tablet,IR,ok
+10.5.3,Dabigatran,"S,T",Tablet 110 mg,Dabigatran:110:mg,dabigatran,tablet,IR,ok
+10.5.3,Dabigatran,"S,T",Tablet 150 mg,Dabigatran:150:mg,dabigatran,tablet,IR,ok
+10.5.4,Enoxaparin,"S,T",Injection 40 mg/ 0.4 mL,Enoxaparin:100:mg/ml,enoxaparin,injection,IR,ok
+10.5.4,Enoxaparin,"S,T",Injection 60 mg/ 0.6 mL,Enoxaparin:100:mg/ml,enoxaparin,injection,IR,ok
+10.5.5,Heparin,"S,T",Injection 1000 IU/mL,Heparin:1000:IU/ml,heparin,injection,IR,ok
+10.5.5,Heparin,"S,T",Injection 5000 IU/mL,Heparin:5000:IU/ml,heparin,injection,IR,ok
+10.5.6,Streptokinase,"S,T","Injection 750,000 IU  Injection 15,00,000 IU",Streptokinase:750.000:IU,streptokinase,injection,IR,ok
+10.5.7,Tenecteplase,"S,T",Injection 30 mg/vial,Tenecteplase:30:mg,tenecteplase,injection,IR,ok
+10.5.7,Tenecteplase,"S,T",Injection 40 mg/vial,Tenecteplase:40:mg,tenecteplase,injection,IR,ok
+10.6.1,Atorvastatin,"P,S,T",Tablet 10 mg,Atorvastatin:10:mg,atorvastatin,tablet,IR,ok
+10.6.1,Atorvastatin,"P,S,T",Tablet 20 mg,Atorvastatin:20:mg,atorvastatin,tablet,IR,ok
+10.6.1,Atorvastatin,"P,S,T",Tablet 40 mg,Atorvastatin:40:mg,atorvastatin,tablet,IR,ok
+10.6.1,Atorvastatin,"P,S,T",Tablet 80 mg,Atorvastatin:80:mg,atorvastatin,tablet,IR,ok
+11.1.1,Clotrimazole,"P,S,T",Cream 1 %,Clotrimazole:1:%,clotrimazole,cream,IR,ok
+11.1.1,Clotrimazole,"P,S,T",Lotion 1 %,Clotrimazole:1:%,clotrimazole,cream,IR,ok
+11.2.1,Framycetin,"P,S,T",Cream 1 %,Framycetin:1:%,framycetin,cream,IR,ok
+11.2.2,Fusidic acid,"P,S,T",Cream 2 %,Fusidic acid:2:%,fusidic acid,cream,IR,ok
+11.2.3,Silver sulphadiazine,"P,S,T",Cream 1 %,Silver sulphadiazine:1:%,silver sulphadiazine,cream,IR,ok
+11.3.1,Betamethasone valerate,"P,S,T",Cream 0.05 %,Betamethasone valerate:0.05:%,betamethasone valerate,cream,IR,ok
+11.3.1,Betamethasone valerate,"P,S,T",Cream 0.1 %,Betamethasone valerate:0.1:%,betamethasone valerate,cream,IR,ok
+11.3.2,Calamine,"P,S,T",Lotion (As per IP),Calamine::,calamine,cream,IR,missing_strength
+11.4.1,Benzoyl peroxide,"P,S,T",Gel 2.5 % - 5 %,Benzoyl peroxide:2.5:%,benzoyl peroxide,cream,IR,ok
+11.4.2,Coal tar (A) + Salicylic Acid (B),"P,S,T",Solution 1 % (A) + 3 % (B),Coal tar A:: + Salicylic Acid B::,coal tar a + salicylic acid b,syrup,IR,missing_strength
+11.4.3,Podophyllin resin,"S,T",Solution 20 %,Podophyllin resin:20:%,podophyllin resin,syrup,IR,ok
+11.4.4,Salicylic acid,"P,S,T",Ointment 3-6 %,Salicylic acid:3-6:%,salicylic acid,ointment,IR,ok
+11.5.1,Permethrin,"P,S,T",Lotion 1 %,Permethrin:1:%,permethrin,cream,IR,ok
+11.5.1,Permethrin,"P,S,T",Cream 5 %,Permethrin:5:%,permethrin,cream,IR,ok
+11.6.1,Glycerin/glycerol  (as mentioned in IP),"P,S,T",Topical,Glycerin/glycerol as mentioned in Topical::,glycerin glycerol as mentioned in topical,,IR,missing_strength
+12.1.1,Fluorescein,"S,T",Ophthalmic Strips,Fluorescein Strips::,fluorescein strips,,IR,missing_strength
+12.1.2,Proparacaine,"S,T",Eye Drops 0.5%,Proparacaine:0.5:%,proparacaine,drops,IR,ok
+12.1.3,Tropicamide,"S,T",Eye drop 1 %,Tropicamide:1:%,tropicamide,drops,IR,ok
+12.2.1,Barium sulphate,"S,T",Oral,Barium sulphate::,barium,,IR,missing_strength
+12.2.1,Barium sulphate,"S,T",Liquid 95% w/v,Barium sulphate:95:%,barium,syrup,IR,ok
+12.2.2,Gadobenate dimeglumine,T,Injection 529 mg/mL,Gadobenate dimeglumine:529:mg/ml,gadobenate dimeglumine,injection,IR,ok
+12.2.3,Iohexol,"S,T",Injection 140 to 350 mg iodine/mL,Iohexol:350:mg,iohexol,injection,IR,ok
+12.2.4,Meglumine diatrizoate,"S,T",Injection 60 % w/v Injection 76 % w/v,Meglumine diatrizoate:60:%,meglumine diatrizoate,injection,IR,ok
+13.1,Haemodialysis fluid,"S,T",As licensed,Haemodialysis fluid As licensed::,haemodialysis fluid as licensed,,IR,missing_strength
+13.2,Peritoneal dialysis solution,"S,T",As licensed,Peritoneal dialysis::,peritoneal dialysis,syrup,IR,missing_strength
+14.1.1,Chlorhexidine,"P,S,T",Solution 5% (Concentrate),Chlorhexidine:5:%,chlorhexidine,syrup,IR,ok
+14.1.2,Ethyl alcohol (Denatured),"P,S,T",Solution 70%,Ethyl alcohol Denatured:70:%,ethyl alcohol denatured,syrup,IR,ok
+14.1.3,Hydrogen peroxide,"P,S,T",Solution 6 %,Hydrogen peroxide:6:%,hydrogen peroxide,syrup,IR,ok
+14.1.5,Povidone iodine,"P,S,T",Solution 4 % to 10 %,Povidone iodine:4:%,povidone iodine,syrup,IR,ok
+14.2.1,Glutaraldehyde,"S,T",As Licensed,Glutaraldehyde As Licensed::,glutaraldehyde as licensed,,IR,missing_strength
+14.2.2,Potassium permanganate,"P,S,T",Crystals for topical solution,Potassium permanganate Crystals for topical::,permanganate crystals for topical,syrup,IR,missing_strength
+15.1,Furosemide,"P,S,T",Tablet 40 mg,Furosemide:40:mg,furosemide,tablet,IR,ok
+15.1,Furosemide,"P,S,T",Oral liquid 10 mg/mL,Furosemide:10:mg/ml,furosemide,syrup,IR,ok
+15.1,Furosemide,"P,S,T",Injection 10 mg/ mL,Furosemide:10:mg/ml,furosemide,injection,IR,ok
+15.2,Hydrochlorothiazide,"P,S,T",Tablet 25 mg,Hydrochlorothiazide:25:mg,hydrochlorothiazide,tablet,IR,ok
+15.2,Hydrochlorothiazide,"P,S,T",Tablet 50 mg,Hydrochlorothiazide:50:mg,hydrochlorothiazide,tablet,IR,ok
+15.3,Mannitol,"P,S,T",Injection 10 %,Mannitol:10:%,mannitol,injection,IR,ok
+15.3,Mannitol,"P,S,T",Injection 20 %,Mannitol:20:%,mannitol,injection,IR,ok
+15.4,Spironolactone,"P,S,T",Tablet 25 mg,Spironolactone:25:mg,spironolactone,tablet,IR,ok
+15.4,Spironolactone,"P,S,T",Tablet 50 mg,Spironolactone:50:mg,spironolactone,tablet,IR,ok
+16.1,Budesonide,"P,S,T",Nasal,Budesonide::,budesonide,,IR,missing_strength
+16.1,Budesonide,"P,S,T",Spray 50 mcg/dose Nasal,Budesonide:50:mcg,budesonide,cream,IR,ok
+16.1,Budesonide,"P,S,T",Spray 100 mcg/dose,Budesonide:100:mcg,budesonide,cream,IR,ok
+16.2,Ciprofloxacin,"P,S,T",Drops 0.3 %,Ciprofloxacin:0.3:%,ciprofloxacin,drops,IR,ok
+16.3,Clotrimazole,"P,S,T",Drops 1 %,Clotrimazole:1:%,clotrimazole,drops,IR,ok
+16.4,Xylometazoline,"P,S,T",Nasal drops 0.05 %,Xylometazoline:0.05:%,xylometazoline,drops,IR,ok
+16.4,Xylometazoline,"P,S,T",Nasal drops 0.1 %,Xylometazoline:0.1:%,xylometazoline,drops,IR,ok
+17.1.1,Omeprazole,"P,S,T",Capsule 10 mg,Omeprazole:10:mg,omeprazole,capsule,IR,ok
+17.1.1,Omeprazole,"P,S,T",Capsule 20 mg,Omeprazole:20:mg,omeprazole,capsule,IR,ok
+17.1.1,Omeprazole,"P,S,T",Capsule 40 mg,Omeprazole:40:mg,omeprazole,capsule,IR,ok
+17.1.1,Omeprazole,"P,S,T",Powder for oral liquid 20 mg,Omeprazole:20:mg,omeprazole,syrup,IR,ok
+17.1.2,Pantoprazole,"S,T",Injection 40 mg,Pantoprazole:40:mg,pantoprazole,injection,IR,ok
+17.2.1,Domperidone,"P,S,T",Tablet 10 mg,Domperidone:10:mg,domperidone,tablet,IR,ok
+17.2.1,Domperidone,"P,S,T",Oral,Domperidone::,domperidone,,IR,missing_strength
+17.2.1,Domperidone,"P,S,T",Liquid 1 mg/mL,Domperidone:1:mg/ml,domperidone,syrup,IR,ok
+17.2.2,Metoclopramide,"P,S,T",Tablet 10 mg,Metoclopramide:10:mg,metoclopramide,tablet,IR,ok
+17.2.2,Metoclopramide,"P,S,T",Injection 5 mg/mL,Metoclopramide:5:mg/ml,metoclopramide,injection,IR,ok
+17.2.3,Ondansetron,"S,T",Tablet 4 mg,Ondansetron:4:mg,ondansetron,tablet,IR,ok
+17.2.3,Ondansetron,"S,T",Oral,Ondansetron::,ondansetron,,IR,missing_strength
+17.2.3,Ondansetron,"S,T",Liquid 2 mg/5 mL (p),Ondansetron:0.4:mg/ml,ondansetron,syrup,IR,ok
+17.2.3,Ondansetron,"S,T",Injection 2 mg/ mL,Ondansetron:2:mg/ml,ondansetron,injection,IR,ok
+17.4.1,Dicyclomine,"P,S,T",Tablet 10 mg,Dicyclomine:10:mg,dicyclomine,tablet,IR,ok
+17.4.1,Dicyclomine,"P,S,T",Oral,Dicyclomine::,dicyclomine,,IR,missing_strength
+17.4.1,Dicyclomine,"P,S,T",Solution 10 mg/5mL,Dicyclomine:2:mg/ml,dicyclomine,syrup,IR,ok
+17.4.1,Dicyclomine,"P,S,T",Injection 10 mg/ mL,Dicyclomine:10:mg/ml,dicyclomine,injection,IR,ok
+17.4.2,Hyoscine  butyl bromide,"P,S,T",Tablet 100 mg,Hyoscine butyl bromide:100:mg,hyoscine butyl,tablet,IR,ok
+17.4.2,Hyoscine  butyl bromide,"P,S,T",Injection 20 mg/ mL,Hyoscine butyl bromide:20:mg/ml,hyoscine butyl,injection,IR,ok
+17.5.1,Bisacodyl,"P,S,T",Tablet 5 mg,Bisacodyl:5:mg,bisacodyl,tablet,IR,ok
+17.5.1,Bisacodyl,"P,S,T",Suppository 5 mg,Bisacodyl Suppository:5:mg,bisacodyl suppository,,IR,no_form
+17.5.2,Ispaghula,"P,S,T",Granules/ Husk/ Powder,Ispaghula::,ispaghula,tablet,IR,missing_strength
+17.5.3,Lactulose,"S,T",Oral,Lactulose::,lactulose,,IR,missing_strength
+17.5.3,Lactulose,"S,T",Liquid 10 g/15 mL,Lactulose:0.6667:g/ml,lactulose,syrup,IR,ok
+17.6.1,Oral rehydration salts,"P,S,T",As licensed,rehydration salts As licensed::,rehydration salts as licensed,,IR,missing_strength
+17.6.2,Zinc Sulphate,"P,S,T",Dispersible Tablet 20 mg,Zinc Sulphate Dispersible:20:mg,zinc dispersible,tablet,IR,ok
+17.7.1,Somatostatin,T,Powder for Injection 3 mg,Somatostatin:3:mg,somatostatin,injection,IR,ok
+18.1.1,Dexamethasone,"S,T",Tablet 0.5 mg,Dexamethasone:0.5:mg,dexamethasone,tablet,IR,ok
+18.1.1,Dexamethasone,"S,T",Injection 4 mg/mL,Dexamethasone:4:mg/ml,dexamethasone,injection,IR,ok
+18.1.2,Fludrocortisone,"S,T",Tablet 0.1 mg,Fludrocortisone:0.1:mg,fludrocortisone,tablet,IR,ok
+18.1.3,Hydrocortisone,"P,S,T",Tablet 5 mg,Hydrocortisone:5:mg,hydrocortisone,tablet,IR,ok
+18.1.3,Hydrocortisone,"P,S,T",Tablet 10 mg,Hydrocortisone:10:mg,hydrocortisone,tablet,IR,ok
+18.1.3,Hydrocortisone,"P,S,T",Tablet 20 mg,Hydrocortisone:20:mg,hydrocortisone,tablet,IR,ok
+18.1.3,Hydrocortisone,"P,S,T",Powder for Injection 100 mg,Hydrocortisone:100:mg,hydrocortisone,injection,IR,ok
+18.1.4,Methylprednisolone,"S,T",Injection 40mg/mL,Methylprednisolone:40:mg/ml,methylprednisolone,injection,IR,ok
+18.1.5,Prednisolone,"P,S,T",Tablet 5 mg,Prednisolone:5:mg,prednisolone,tablet,IR,ok
+18.1.5,Prednisolone,"P,S,T",Tablet 10 mg,Prednisolone:10:mg,prednisolone,tablet,IR,ok
+18.1.5,Prednisolone,"P,S,T",Tablet 20 mg,Prednisolone:20:mg,prednisolone,tablet,IR,ok
+18.1.5,Prednisolone,"P,S,T",Oral liquid   5 mg/5 mL (p),Prednisolone:1:mg/ml,prednisolone,syrup,IR,ok
+18.1.5,Prednisolone,"P,S,T",Oral liquid 15 mg/5 mL (p),Prednisolone:3:mg/ml,prednisolone,syrup,IR,ok
+18.2.1.1,Ethinylestradiol (A)+ Levonorgestrel (B),"P,S,T",Tablet 0.03 mg (A) +  Tablet 0.15  mg (B),Ethinylestradiol A:: + Levonorgestrel B::,ethinylestradiol a + levonorgestrel b,tablet,IR,missing_strength
+18.2.1.2,Levonorgestrel,"P,S,T",Tablet 0.75 mg,Levonorgestrel:0.75:mg,levonorgestrel,tablet,IR,ok
+18.2.1.2,Levonorgestrel,"P,S,T",Tablet 1.5 mg,Levonorgestrel:1.5:mg,levonorgestrel,tablet,IR,ok
+18.2.1.3,Ormeloxifene (Centchroman),"P,S,T",Tablet 30 mg,Ormeloxifene Centchroman:30:mg,ormeloxifene centchroman,tablet,IR,ok
+18.2.2.1,Hormone releasing IUD,T,Contains 52 mg of Levonorgestrel,Hormone releasing IUD Contains of Levonorgestrel:52:mg,hormone releasing iud contains of levonorgestrel,,IR,no_form
+18.2.2.2,IUD containing Copper,"P,S,T",As licensed,IUD containing Copper As licensed::,iud containing copper as licensed,,IR,missing_strength
+18.2.3.1,Condom,"P,S,T","As Licensed  as per the standards of  Drugs Rules, 1945","Condom As Licensed as per the standards of Drugs Rules, 1945::",condom as licensed as per the standards of drugs rules 1945,,IR,missing_strength
+18.3.1.1,Glimepiride,"P,S,T",Tablet 1 mg,Glimepiride:1:mg,glimepiride,tablet,IR,ok
+18.3.1.1,Glimepiride,"P,S,T",Tablet 2 mg,Glimepiride:2:mg,glimepiride,tablet,IR,ok
+18.3.1.2,Insulin (Soluble),"P,S,T",Injection 40 IU/mL,Insulin Soluble:40:IU/ml,insulin soluble,injection,IR,ok
+18.3.1.4,Insulin Glargine,"P,S,T",Injection 100 IU/mL,Insulin Glargine:100:IU/ml,insulin glargine,injection,IR,ok
+18.3.1.6,Metformin,"P,S,T",Tablet 500 mg,Metformin:500:mg,metformin,tablet,IR,ok
+18.3.1.6,Metformin,"P,S,T",Tablet 1000 mg,Metformin:1000:mg,metformin,tablet,IR,ok
+18.3.1.6,Metformin,"P,S,T",Modified release Tablet 1000 mg,Metformin:1000:mg,metformin,tablet,MR,ok
+18.3.1.7,Teneligliptin,"P,S,T",Tablet 20 mg,Teneligliptin:20:mg,teneligliptin,tablet,IR,ok
+18.3.2.1,Glucose,"P,S,T",Injection 25 %,Glucose:25:%,glucose,injection,IR,ok
+18.4.1,Clomiphene citrate,T,Tablet 50 mg,Clomiphene citrate:50:mg,clomiphene,tablet,IR,ok
+18.4.1,Clomiphene citrate,T,Tablet 100 mg,Clomiphene citrate:100:mg,clomiphene,tablet,IR,ok
+18.4.2,Human chorionic gonadotropin,"S,T",Injection 2000 IU Injection 5000 IU Injection 10000 IU,Human chorionic gonadotropin:2000:IU,human chorionic gonadotropin,injection,IR,ok
+18.5.1,Medroxyprogesterone acetate,"P,S,T",Tablet 5 mg,Medroxyprogesterone acetate:5:mg,medroxyprogesterone,tablet,IR,ok
+18.5.1,Medroxyprogesterone acetate,"P,S,T",Tablet 10 mg,Medroxyprogesterone acetate:10:mg,medroxyprogesterone,tablet,IR,ok
+18.5.1,Medroxyprogesterone acetate,"P,S,T",Injection 150 mg/ mL,Medroxyprogesterone acetate:150:mg/ml,medroxyprogesterone,injection,IR,ok
+18.5.2,Norethisterone,"P,S,T",Tablet 5 mg,Norethisterone:5:mg,norethisterone,tablet,IR,ok
+18.6.1,Carbimazole,"P,S,T",Tablet 5 mg,Carbimazole:5:mg,carbimazole,tablet,IR,ok
+18.6.1,Carbimazole,"P,S,T",Tablet 10 mg,Carbimazole:10:mg,carbimazole,tablet,IR,ok
+18.6.1,Carbimazole,"P,S,T",Tablet 20 mg,Carbimazole:20:mg,carbimazole,tablet,IR,ok
+18.6.2,Levothyroxine,"P,S,T",Tablet 12.5 mcg to 150 mcg*,Levothyroxine:12.5:mcg,levothyroxine,tablet,IR,ok
+18.6.2,Levothyroxine,"P,S,T","market such as 12.5,25,50,62.5, 75,","Levothyroxine market such as 12.5,25,50,62.5, 75::",levothyroxine market such as 12 5 25 50 62 5 75,,IR,missing_strength
+18.6.2,Levothyroxine,"P,S,T","88,100, 112mcg. Therefore, it was",Levothyroxine 88:: + 100:: + . Therefore:112:mcg + it was::,100 + it was + levothyroxine 88 + therefore,,IR,missing_strength
+19.2.1,Anti-rabies immunoglobulin,"P,S,T",As Licensed,Anti-rabies immunoglobulin As Licensed::,anti-rabies immunoglobulin as licensed,,IR,missing_strength
+19.2.3,Anti-D immunoglobulin,"S,T",As Licensed,Anti-D immunoglobulin As Licensed::,anti-d immunoglobulin as licensed,,IR,missing_strength
+19.2.4,Diphtheria antitoxin,"P,S,T",As Licensed,Diphtheria antitoxin As Licensed::,diphtheria antitoxin as licensed,,IR,missing_strength
+19.2.6,Human normal immunoglobulin,T,As Licensed,Human normal immunoglobulin As Licensed::,human normal immunoglobulin as licensed,,IR,missing_strength
+19.3.1,BCG vaccine,"P,S,T",As licensed,BCG vaccine As licensed::,bcg vaccine as licensed,,IR,missing_strength
+19.3.2,DPT+ Hib+ Hep B vaccine,"P,S,T",As licensed,DPT:: + Hib:: + Hep B vaccine As licensed::,dpt + hep b vaccine as licensed + hib,,IR,missing_strength
+19.3.3,DPT vaccine,"P,S,T",As licensed,DPT vaccine As licensed::,dpt vaccine as licensed,,IR,missing_strength
+19.3.4,Hepatitis B vaccine,"P,S,T",As licensed,Hepatitis B vaccine As licensed::,hepatitis b vaccine as licensed,,IR,missing_strength
+19.3.5,Japanese encephalitis vaccine,"P,S,T",As licensed,Japanese encephalitis vaccine As licensed::,japanese encephalitis vaccine as licensed,,IR,missing_strength
+19.3.6,Measles vaccine,"P,S,T",As licensed,Measles vaccine As licensed::,measles vaccine as licensed,,IR,missing_strength
+19.3.7,Oral poliomyelitis vaccine,"P,S,T",As licensed,poliomyelitis vaccine As licensed::,poliomyelitis vaccine as licensed,,IR,missing_strength
+19.3.8,Rotavirus vaccine,"P,S,T",As licensed,Rotavirus vaccine As licensed::,rotavirus vaccine as licensed,,IR,missing_strength
+19.3.9,Tetanus toxoid,"P,S,T",As licensed,Tetanus toxoid As licensed::,tetanus toxoid as licensed,,IR,missing_strength
+19.4.1,Rabies vaccine,"P,S,T",As licensed,Rabies vaccine As licensed::,rabies vaccine as licensed,,IR,missing_strength
+20.1,Alprostadil,"S,T",Injection 0.5 mg/mL,Alprostadil:0.5:mg/ml,alprostadil,injection,IR,ok
+20.2,Caffeine,"S,T",Oral liquid 20 mg/mL,Caffeine:20:mg/ml,caffeine,syrup,IR,ok
+20.2,Caffeine,"S,T",Injection 20 mg/mL,Caffeine:20:mg/ml,caffeine,injection,IR,ok
+20.3,Surfactant,"S,T",Suspension for intratracheal instillation (As licensed),Surfactant::,surfactant,suspension,IR,missing_strength
+21.1.1,Acyclovir,"P,S,T",Ointment 3%,Acyclovir:3:%,acyclovir,ointment,IR,ok
+21.1.2,Ciprofloxacin,"P,S,T",Drops 0.3%,Ciprofloxacin:0.3:%,ciprofloxacin,drops,IR,ok
+21.1.2,Ciprofloxacin,"P,S,T",Ointment 0.3%,Ciprofloxacin:0.3:%,ciprofloxacin,ointment,IR,ok
+21.1.3,Natamycin,"P,S,T",Drops 5 %,Natamycin:5:%,natamycin,drops,IR,ok
+21.1.4,Povidone iodine,"P,S,T",Drops 5 %,Povidone iodine:5:%,povidone iodine,drops,IR,ok
+21.2.1,Prednisolone,"P,S,T",Drops 1 %,Prednisolone:1:%,prednisolone,drops,IR,ok
+21.2.1,Prednisolone,"P,S,T",treating,Prednisolone treating::,prednisolone treating,,IR,missing_strength
+21.2.1,Prednisolone,"P,S,T",Opportunistic Infections in People living with HIV Section 6.7.5.1,Prednisolone Opportunistic Infections in People living with HIV Section 6.7.5.1::,prednisolone opportunistic infections in people living with hiv section 6 7 5 1,,IR,missing_strength
+21.3.1,Proparacaine,"P,S,T",Drops 0.5 %,Proparacaine:0.5:%,proparacaine,drops,IR,ok
+21.4.1,Acetazolamide,"P,S,T",Tablet 250 mg,Acetazolamide:250:mg,acetazolamide,tablet,IR,ok
+21.4.2,Latanoprost,"P,S,T",Drops 0.005 %,Latanoprost:0.005:%,latanoprost,drops,IR,ok
+21.4.3,Pilocarpine,"P,S,T",Drops 2 %,Pilocarpine:2:%,pilocarpine,drops,IR,ok
+21.4.3,Pilocarpine,"P,S,T",Drops 4 %,Pilocarpine:4:%,pilocarpine,drops,IR,ok
+21.4.4,Timolol,"P,S,T",Drops 0.25 %,Timolol:0.25:%,timolol,drops,IR,ok
+21.4.4,Timolol,"P,S,T",Drops 0.5 %,Timolol:0.5:%,timolol,drops,IR,ok
+21.5.1,Atropine,"P,S,T",Drops 1%,Atropine:1:%,atropine,drops,IR,ok
+21.5.1,Atropine,"P,S,T",Ointment 1%,Atropine:1:%,atropine,ointment,IR,ok
+21.5.2,Homatropine,"P,S,T",Drops 2%,Homatropine:2:%,homatropine,drops,IR,ok
+21.5.3,Phenylephrine,"P,S,T",Drops 5 %,Phenylephrine:5:%,phenylephrine,drops,IR,ok
+21.5.3,Phenylephrine,"P,S,T",Drops 10 %,Phenylephrine:10:%,phenylephrine,drops,IR,ok
+21.5.4,Tropicamide,"P,S,T",Drops 1 %,Tropicamide:1:%,tropicamide,drops,IR,ok
+21.6.1,Carboxymethyl cellulose,"P,S,T",Drops 0.5%,Carboxymethyl cellulose:0.5:%,carboxymethyl cellulose,drops,IR,ok
+21.6.1,Carboxymethyl cellulose,"P,S,T",Drops 1%,Carboxymethyl cellulose:1:%,carboxymethyl cellulose,drops,IR,ok
+21.6.2,Hydroxypropyl methylcellulose,T,Injection 2%,Hydroxypropyl methylcellulose:2:%,hydroxypropyl methylcellulose,injection,IR,ok
+22.1.1,Dinoprostone,"S,T",Tablet 0.5 mg,Dinoprostone:0.5:mg,dinoprostone,tablet,IR,ok
+22.1.1,Dinoprostone,"S,T",Gel 0.5 mg,Dinoprostone:0.5:mg,dinoprostone,cream,IR,ok
+22.1.2,Methylergometrine,"P,S,T",Tablet 0.125 mg,Methylergometrine:0.125:mg,methylergometrine,tablet,IR,ok
+22.1.2,Methylergometrine,"P,S,T",Injection 0.2 mg/mL,Methylergometrine:0.2:mg/ml,methylergometrine,injection,IR,ok
+22.1.3,Mifepristone,"P,S,T",Tablet 200 mg,Mifepristone:200:mg,mifepristone,tablet,IR,ok
+22.1.4,Misoprostol,"P,S,T",Tablet 100 mcg,Misoprostol:100:mcg,misoprostol,tablet,IR,ok
+22.1.4,Misoprostol,"P,S,T",Tablet 200 mcg,Misoprostol:200:mcg,misoprostol,tablet,IR,ok
+22.1.5,Oxytocin,"P,S,T",Injection 5 IU/mL,Oxytocin:5:IU/ml,oxytocin,injection,IR,ok
+22.1.5,Oxytocin,"P,S,T",Injection 10 IU/mL,Oxytocin:10:IU/ml,oxytocin,injection,IR,ok
+22.2.1,Betamethasone,"P,S,T",Injection 4 mg/mL,Betamethasone:4:mg/ml,betamethasone,injection,IR,ok
+22.2.2,Nifedipine,"S,T",Tablet 10 mg,Nifedipine:10:mg,nifedipine,tablet,IR,ok
+23.1.1,Clozapine,T,Tablet 25 mg,Clozapine:25:mg,clozapine,tablet,IR,ok
+23.1.1,Clozapine,T,Tablet 50 mg,Clozapine:50:mg,clozapine,tablet,IR,ok
+23.1.1,Clozapine,T,Tablet 100 mg,Clozapine:100:mg,clozapine,tablet,IR,ok
+23.1.2,Fluphenazine,"P,S,T",Injection 25 mg/mL,Fluphenazine:25:mg/ml,fluphenazine,injection,IR,ok
+23.1.3,Haloperidol,"S,T",Tablet 2 mg,Haloperidol:2:mg,haloperidol,tablet,IR,ok
+23.1.3,Haloperidol,"S,T",Tablet 5 mg,Haloperidol:5:mg,haloperidol,tablet,IR,ok
+23.1.3,Haloperidol,"S,T",Tablet 10 mg,Haloperidol:10:mg,haloperidol,tablet,IR,ok
+23.1.3,Haloperidol,"S,T",Tablet 20 mg,Haloperidol:20:mg,haloperidol,tablet,IR,ok
+23.1.3,Haloperidol,"S,T",Oral liquid 2 mg/5 mL,Haloperidol:0.4:mg/ml,haloperidol,syrup,IR,ok
+23.1.3,Haloperidol,"S,T",Injection 5 mg/mL,Haloperidol:5:mg/ml,haloperidol,injection,IR,ok
+23.1.4,Risperidone,"P,S,T",Tablet 1 mg,Risperidone:1:mg,risperidone,tablet,IR,ok
+23.1.4,Risperidone,"P,S,T",Tablet 2 mg,Risperidone:2:mg,risperidone,tablet,IR,ok
+23.1.4,Risperidone,"P,S,T",Tablet 4 mg,Risperidone:4:mg,risperidone,tablet,IR,ok
+23.1.4,Risperidone,"P,S,T",Oral liquid 1 mg/mL,Risperidone:1:mg/ml,risperidone,syrup,IR,ok
+23.1.4,Risperidone,"P,S,T",Injection (Long acting) 25 mg,Risperidone:25:mg,risperidone,injection,IR,ok
+23.1.4,Risperidone,"P,S,T",Injection (Long acting) 37.5 mg,Risperidone:37.5:mg,risperidone,injection,IR,ok
+23.2.1.1,Amitriptyline,"P,S,T",Tablet 10 mg,Amitriptyline:10:mg,amitriptyline,tablet,IR,ok
+23.2.1.1,Amitriptyline,"P,S,T",Tablet 25 mg,Amitriptyline:25:mg,amitriptyline,tablet,IR,ok
+23.2.1.1,Amitriptyline,"P,S,T",Tablet 50 mg,Amitriptyline:50:mg,amitriptyline,tablet,IR,ok
+23.2.1.1,Amitriptyline,"P,S,T",Tablet 75 mg,Amitriptyline:75:mg,amitriptyline,tablet,IR,ok
+23.2.1.2,Escitalopram,"P,S,T",Tablet 5 mg,Escitalopram:5:mg,escitalopram,tablet,IR,ok
+23.2.1.2,Escitalopram,"P,S,T",Tablet 10 mg,Escitalopram:10:mg,escitalopram,tablet,IR,ok
+23.2.1.2,Escitalopram,"P,S,T",Tablet 20 mg,Escitalopram:20:mg,escitalopram,tablet,IR,ok
+23.2.1.3,Fluoxetine,"P,S,T",Capsule 10 mg,Fluoxetine:10:mg,fluoxetine,capsule,IR,ok
+23.2.1.3,Fluoxetine,"P,S,T",Capsule 20 mg,Fluoxetine:20:mg,fluoxetine,capsule,IR,ok
+23.2.1.3,Fluoxetine,"P,S,T",Capsule 40 mg,Fluoxetine:40:mg,fluoxetine,capsule,IR,ok
+23.2.1.3,Fluoxetine,"P,S,T",Capsule 60 mg,Fluoxetine:60:mg,fluoxetine,capsule,IR,ok
+23.2.2.1,Lithium,"S,T",Tablet 300 mg,Lithium:300:mg,lithium,tablet,IR,ok
+23.2.2.2,Sodium valproate,"P,S,T",Tablet 200 mg,Sodium valproate:200:mg,valproate,tablet,IR,ok
+23.2.2.2,Sodium valproate,"P,S,T",Tablet 300 mg,Sodium valproate:300:mg,valproate,tablet,IR,ok
+23.2.2.2,Sodium valproate,"P,S,T",Tablet 500 mg,Sodium valproate:500:mg,valproate,tablet,IR,ok
+23.2.2.2,Sodium valproate,"P,S,T",Tablet 300 mg,Sodium valproate:300:mg,valproate,tablet,IR,ok
+23.2.2.2,Sodium valproate,"P,S,T",Tablet 500 mg,Sodium valproate:500:mg,valproate,tablet,IR,ok
+23.2.2.3,Carbamazepine,"P,S,T",Tablet 100 mg,Carbamazepine:100:mg,carbamazepine,tablet,IR,ok
+23.2.2.3,Carbamazepine,"P,S,T",Tablet 200 mg,Carbamazepine:200:mg,carbamazepine,tablet,IR,ok
+23.2.2.3,Carbamazepine,"P,S,T",Tablet 400 mg,Carbamazepine:400:mg,carbamazepine,tablet,IR,ok
+23.2.2.3,Carbamazepine,"P,S,T",Tablet 200 mg,Carbamazepine:200:mg,carbamazepine,tablet,IR,ok
+23.2.2.3,Carbamazepine,"P,S,T",Tablet 400 mg,Carbamazepine:400:mg,carbamazepine,tablet,IR,ok
+23.2.2.3,Carbamazepine,"P,S,T",Oral liquid 100 mg/5 mL (p),Carbamazepine:20:mg/ml,carbamazepine,syrup,IR,ok
+23.3.1,Clonazepam,"P,S,T",Tablet 0.25 mg,Clonazepam:0.25:mg,clonazepam,tablet,IR,ok
+23.3.1,Clonazepam,"P,S,T",Tablet 0.5 mg,Clonazepam:0.5:mg,clonazepam,tablet,IR,ok
+23.3.1,Clonazepam,"P,S,T",Tablet 1 mg,Clonazepam:1:mg,clonazepam,tablet,IR,ok
+23.3.2,Zolpidem,"P,S,T",Tablet 5 mg,Zolpidem:5:mg,zolpidem,tablet,IR,ok
+23.3.2,Zolpidem,"P,S,T",Tablet 10 mg,Zolpidem:10:mg,zolpidem,tablet,IR,ok
+23.4.1,Clomipramine,"P,S,T",Capsule 10 mg,Clomipramine:10:mg,clomipramine,capsule,IR,ok
+23.4.1,Clomipramine,"P,S,T",Capsule 25 mg,Clomipramine:25:mg,clomipramine,capsule,IR,ok
+23.4.1,Clomipramine,"P,S,T",Capsule 75 mg,Clomipramine:75:mg,clomipramine,capsule,IR,ok
+23.4.2,Fluoxetine,"S,T",Capsule 10 mg,Fluoxetine:10:mg,fluoxetine,capsule,IR,ok
+23.4.2,Fluoxetine,"S,T",Capsule 20 mg,Fluoxetine:20:mg,fluoxetine,capsule,IR,ok
+23.4.2,Fluoxetine,"S,T",Capsule 40 mg,Fluoxetine:40:mg,fluoxetine,capsule,IR,ok
+23.4.2,Fluoxetine,"S,T",Capsule 60 mg,Fluoxetine:60:mg,fluoxetine,capsule,IR,ok
+23.5.1,Buprenorphine,"P,S,T",Tablet (Sub-lingual) 0.4 mg,Buprenorphine:0.4:mg,buprenorphine,tablet,IR,ok
+23.5.2,Buprenorphine (A) + Naloxone (B),"P,S,T",Tablet (Sub-lingual) 0.4 mg (A),Buprenorphine A:: + Naloxone B::,buprenorphine a + naloxone b,tablet,IR,missing_strength
+23.5.2,Buprenorphine (A) + Naloxone (B),"P,S,T",+ 0.1 mg (B),Buprenorphine A:: + Naloxone B:: + B:0.1:mg,b + buprenorphine a + naloxone b,,IR,bad_name
+23.5.2,Buprenorphine (A) + Naloxone (B),"P,S,T",Tablet (Sub-lingual) 2 mg (A) +,Buprenorphine A:: + Naloxone B::,buprenorphine a + naloxone b,tablet,IR,missing_strength
+24.1.1,Budesonide,"P,S,T",Inhalation (MDI/DPI) 100,Budesonide::,budesonide,inhaler,IR,missing_strength
+24.1.1,Budesonide,"P,S,T",Inhalation (MDI/DPI) 200,Budesonide::,budesonide,inhaler,IR,missing_strength
+24.1.1,Budesonide,"P,S,T",Respirator solution for use in,Budesonide Respirator::,budesonide respirator,syrup,IR,missing_strength
+24.1.1,Budesonide,"P,S,T",nebulizer 0.5 mg/mL,Budesonide nebulizer:0.5:mg/ml,budesonide nebulizer,,IR,no_form
+24.1.1,Budesonide,"P,S,T",Respirator solution for use in,Budesonide Respirator::,budesonide respirator,syrup,IR,missing_strength
+24.1.1,Budesonide,"P,S,T",nebulizer 1 mg/mL,Budesonide nebulizer:1:mg/ml,budesonide nebulizer,,IR,no_form
+24.1.2,Budesonide (A) + Formoterol (B),"P,S,T",Inhalation (MDI/DPI) 100 mcg,Budesonide A:: + Formoterol B::,budesonide a + formoterol b,inhaler,IR,missing_strength
+24.1.2,Budesonide (A) + Formoterol (B),"P,S,T",+ 6 mcg (B),Budesonide A:: + Formoterol B:: + B:6:mcg,b + budesonide a + formoterol b,,IR,bad_name
+24.1.2,Budesonide (A) + Formoterol (B),"P,S,T",Inhalation (MDI/DPI) 200 mcg,Budesonide A:: + Formoterol B::,budesonide a + formoterol b,inhaler,IR,missing_strength
+24.1.2,Budesonide (A) + Formoterol (B),"P,S,T",+ 6 mcg (B),Budesonide A:: + Formoterol B:: + B:6:mcg,b + budesonide a + formoterol b,,IR,bad_name
+24.1.2,Budesonide (A) + Formoterol (B),"P,S,T",Inhalation (MDI/DPI) 400 mcg,Budesonide A:: + Formoterol B::,budesonide a + formoterol b,inhaler,IR,missing_strength
+24.1.2,Budesonide (A) + Formoterol (B),"P,S,T",+ 6 mcg (B),Budesonide A:: + Formoterol B:: + B:6:mcg,b + budesonide a + formoterol b,,IR,bad_name
+24.1.3,Hydrocortisone,"P,S,T",Powder for Injection 100 mg,Hydrocortisone:100:mg,hydrocortisone,injection,IR,ok
+24.1.3,Hydrocortisone,"P,S,T",Powder for Injection 200 mg,Hydrocortisone:200:mg,hydrocortisone,injection,IR,ok
+24.1.4,Ipratropium,"P,S,T",Inhalation (MDI/DPI) 20,Ipratropium::,ipratropium,inhaler,IR,missing_strength
+24.1.4,Ipratropium,"P,S,T",Respirator solution for use,Ipratropium Respirator::,ipratropium respirator,syrup,IR,missing_strength
+24.1.4,Ipratropium,"P,S,T",in nebulizer 250 mcg/mL,Ipratropium in nebulizer:250:mcg/ml,ipratropium in nebulizer,,IR,no_form
+24.1.5,Montelukast,"S,T",Tablet 4 mg,Montelukast:4:mg,montelukast,tablet,IR,ok
+24.1.5,Montelukast,"S,T",Tablet 5 mg,Montelukast:5:mg,montelukast,tablet,IR,ok
+24.1.5,Montelukast,"S,T",(including chewable tablets),Montelukast including chewable::,montelukast including chewable,tablet,IR,missing_strength
+24.1.5,Montelukast,"S,T",Tablet 10 mg,Montelukast:10:mg,montelukast,tablet,IR,ok
+24.1.6,Salbutamol,"P,S,T",Tablet 2 mg,Salbutamol:2:mg,salbutamol,tablet,IR,ok
+24.1.6,Salbutamol,"P,S,T",Tablet 4 mg,Salbutamol:4:mg,salbutamol,tablet,IR,ok
+24.1.6,Salbutamol,"P,S,T",Oral liquid 2 mg/5 mL,Salbutamol:0.4:mg/ml,salbutamol,syrup,IR,ok
+24.1.6,Salbutamol,"P,S,T",Inhalation (MDI/DPI*) 100,Salbutamol::,salbutamol,inhaler,IR,missing_strength
+24.1.6,Salbutamol,"P,S,T",Respirator Solution,Salbutamol Respirator::,salbutamol respirator,syrup,IR,missing_strength
+24.1.6,Salbutamol,"P,S,T",(Solution for Nebulizer 5 mg/mL),Salbutamol:5:mg/ml,salbutamol,syrup,IR,ok
+24.1.7,Tiotropium,"P,S,T",Inhalation (MDI) 9 mcg/dose Inhalation (DPI) 18 mcg/dose,Tiotropium:9:mcg,tiotropium,inhaler,IR,ok
+24.1.7,Tiotropium,"P,S,T",MDI- Metered Dose Inhaler,Tiotropium MDI- Metered Dose::,tiotropium mdi- metered dose,inhaler,IR,missing_strength
+24.1.7,Tiotropium,"P,S,T",DPI- Dry Powder Inhaler,Tiotropium DPI- Dry::,tiotropium dpi- dry,inhaler,IR,missing_strength
+24.1.7,Tiotropium,"P,S,T",Solutions correcting,Tiotropium Solutions correcting::,tiotropium solutions correcting,,IR,missing_strength
+24.1.7,Tiotropium,"P,S,T","Water, Electrolyte disturbances","Tiotropium Water, Electrolyte disturbances::",tiotropium water electrolyte disturbances,,IR,missing_strength
+25.1.1,Glucose,"P,S,T",Injection 5 %,Glucose:5:%,glucose,injection,IR,ok
+25.1.1,Glucose,"P,S,T",Injection 10 %,Glucose:10:%,glucose,injection,IR,ok
+25.1.1,Glucose,"P,S,T",Injection 25 %,Glucose:25:%,glucose,injection,IR,ok
+25.1.1,Glucose,"P,S,T",Injection 50 %,Glucose:50:%,glucose,injection,IR,ok
+25.1.2,Glucose(A) + Sodium chloride (B),"P,S,T",Injection 5% (A) + 0.9 % (B),Glucose A:: + Sodium chloride B::,chloride b + glucose a,injection,IR,missing_strength
+25.1.3,Oral rehydration salts,"P,S,T",As licensed,rehydration salts As licensed::,rehydration salts as licensed,,IR,missing_strength
+25.1.4,Potassium chloride,"P,S,T",Oral liquid 500 mg/5 mL,Potassium chloride:100:mg/ml,chloride,syrup,IR,ok
+25.1.4,Potassium chloride,"P,S,T",Injection 150 mg/mL,Potassium chloride:150:mg/ml,chloride,injection,IR,ok
+25.1.5,Ringer lactate,"P,S,T",Injection (as per IP),Ringer lactate::,ringer,injection,IR,missing_strength
+25.1.6,Sodium bicarbonate,"P,S,T",Injection (as per IP),Sodium bicarbonate::,bicarbonate,injection,IR,missing_strength
+25.1.7,Sodium chloride,"P,S,T",Injection 0.9%,Sodium chloride:0.9:%,chloride,injection,IR,ok
+25.1.7,Sodium chloride,"P,S,T",Injection 3%,Sodium chloride:3:%,chloride,injection,IR,ok
+25.2.1,Water for Injection,"P,S,T",Injection,Water for::,water for,injection,IR,missing_strength
+26.1,Ascorbic acid (Vitamin C),"P,S,T",Tablet 100 mg,Ascorbic acid Vitamin C:100:mg,ascorbic acid vitamin c,tablet,IR,ok
+26.1,Ascorbic acid (Vitamin C),"P,S,T",Tablet 500 mg,Ascorbic acid Vitamin C:500:mg,ascorbic acid vitamin c,tablet,IR,ok
+26.2,Calcium carbonate,"P,S,T",Tablet 625 mg (equivalent to,Calcium carbonate:625:mg,carbonate,tablet,IR,ok
+26.2,Calcium carbonate,"P,S,T",elemental calcium 250 mg),Calcium carbonate elemental calcium:250:mg,carbonate elemental,,IR,no_form
+26.2,Calcium carbonate,"P,S,T",Tablet 1250 mg (equivalent to,Calcium carbonate:1250:mg,carbonate,tablet,IR,ok
+26.2,Calcium carbonate,"P,S,T",elemental calcium 500 mg),Calcium carbonate elemental calcium:500:mg,carbonate elemental,,IR,no_form
+26.3,Calcium gluconate,"P,S,T",Injection 100 mg/mL,Calcium gluconate:100:mg/ml,,injection,IR,ok
+26.4,Cholecalciferol,"P,S,T",Solid oral dosage form 1000 IU,Cholecalciferol Solid dosage form:1000:IU,cholecalciferol solid dosage form,,IR,no_form
+26.4,Cholecalciferol,"P,S,T",Solid oral dosage form 60000 IU,Cholecalciferol Solid dosage form:60000:IU,cholecalciferol solid dosage form,,IR,no_form
+26.4,Cholecalciferol,"P,S,T",Oral liquid 400 IU/mL,Cholecalciferol:400:IU/ml,cholecalciferol,syrup,IR,ok
+26.5,Pyridoxine,"P,S,T",Tablet 10 mg,Pyridoxine:10:mg,pyridoxine,tablet,IR,ok
+26.5,Pyridoxine,"P,S,T",Tablet 50 mg,Pyridoxine:50:mg,pyridoxine,tablet,IR,ok
+26.5,Pyridoxine,"P,S,T",Tablet 100 mg,Pyridoxine:100:mg,pyridoxine,tablet,IR,ok
+26.6,Riboflavin,"P,S,T",Tablet 10 mg,Riboflavin:10:mg,riboflavin,tablet,IR,ok
+26.7,Thiamine,"P,S,T",Tablet 100 mg,Thiamine:100:mg,thiamine,tablet,IR,ok
+26.7,Thiamine,"P,S,T",Injection 100 mg/mL,Thiamine:100:mg/ml,thiamine,injection,IR,ok
+26.8,Vitamin A,"P,S,T",Capsule/Tablet 50000 IU,Vitamin A:50000:IU,vitamin a,capsule,IR,ok
+26.8,Vitamin A,"P,S,T",(including,Vitamin A including::,vitamin a including,,IR,missing_strength
+26.8,Vitamin A,"P,S,T",Chewable Tablet),Vitamin A Chewable::,vitamin a chewable,tablet,IR,missing_strength
+26.8,Vitamin A,"P,S,T",Oral liquid 100000 IU/mL,Vitamin A:100000:IU/ml,vitamin a,syrup,IR,ok
+26.8,Vitamin A,"P,S,T",Injection 50000 IU/mL,Vitamin A:50000:IU/ml,vitamin a,injection,IR,ok
+27.1,Dexamethasone,"P,S,T",Tablet 0.5 mg,Dexamethasone:0.5:mg,dexamethasone,tablet,IR,ok
+27.1,Dexamethasone,"P,S,T",Tablet 2 mg,Dexamethasone:2:mg,dexamethasone,tablet,IR,ok
+27.1,Dexamethasone,"P,S,T",Tablet 4 mg,Dexamethasone:4:mg,dexamethasone,tablet,IR,ok
+27.1,Dexamethasone,"P,S,T",Oral liquid 0.5 mg/5 mL (p),Dexamethasone:0.1:mg/ml,dexamethasone,syrup,IR,ok
+27.1,Dexamethasone,"P,S,T",Injection 4 mg/mL,Dexamethasone:4:mg/ml,dexamethasone,injection,IR,ok
+27.2,Enoxaparin,"S,T",Injection 40 mg/ 0.4 mL,Enoxaparin:100:mg/ml,enoxaparin,injection,IR,ok
+27.2,Enoxaparin,"S,T",Injection 60 mg/ 0.6 mL,Enoxaparin:100:mg/ml,enoxaparin,injection,IR,ok
+27.3,Methylprednisolone,"S,T",Injection 40 mg/mL,Methylprednisolone:40:mg/ml,methylprednisolone,injection,IR,ok
+27.4,Paracetamol,"P,S,T",Tablet 500 mg,Paracetamol:500:mg,paracetamol,tablet,IR,ok
+27.4,Paracetamol,"P,S,T",Tablet 650 mg,Paracetamol:650:mg,paracetamol,tablet,IR,ok
+27.4,Paracetamol,"P,S,T",Oral liquid 120 mg/5 mL (p),Paracetamol:24:mg/ml,paracetamol,syrup,IR,ok
+27.4,Paracetamol,"P,S,T",Oral,Paracetamol::,paracetamol,,IR,missing_strength
+27.4,Paracetamol,"P,S,T",Liquid 125 mg/5 mL (p),Paracetamol:25:mg/ml,paracetamol,syrup,IR,ok
+27.4,Paracetamol,"P,S,T",Oral,Paracetamol::,paracetamol,,IR,missing_strength
+27.4,Paracetamol,"P,S,T",Liquid 250 mg/5 mL (p),Paracetamol:50:mg/ml,paracetamol,syrup,IR,ok
+27.5,Oxygen,"P,S,T",As licensed for medical purpose,Oxygen As licensed for medical purpose::,oxygen as licensed for medical purpose,,IR,missing_strength

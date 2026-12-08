@@ -1,0 +1,24 @@
+outlet_id,name,lat,lng,address,phone,opening_hours,outlet_type,source,fetched_at,location_verified
+osm_node_1944291972,Shakun Medical Store,26.8739181,80.9577993,,,,private_pharmacy,osm,2026-12-04T19:07:48Z,False
+osm_node_4166022492,Hind Medicals,26.8542571,81.0086687,,,,private_pharmacy,osm,2026-12-04T19:07:48Z,False
+osm_node_4169483138,,26.8779227,80.9969109,,,,private_pharmacy,osm,2026-12-04T19:07:48Z,False
+osm_node_4577939793,,26.8912023,81.064664,,,,private_pharmacy,osm,2026-12-04T19:07:48Z,False
+osm_node_4577953291,,26.890983,81.0646623,,,,private_pharmacy,osm,2026-12-04T19:07:48Z,False
+osm_node_9817516890,Aparna Medical Store,26.7786121,80.9425956,Telibagh,,,private_pharmacy,osm,2026-12-04T19:07:48Z,False
+osm_node_10605470644,Apollo Pharmacy,26.8763066,80.9845078,,,,private_pharmacy,osm,2026-12-04T19:07:48Z,False
+osm_node_10605651817,Jai Medicals,26.8833594,80.9911906,,,,private_pharmacy,osm,2026-12-04T19:07:48Z,False
+osm_node_10605651818,Shiva Medicine Store,26.8832277,80.9911816,,,,private_pharmacy,osm,2026-12-04T19:07:48Z,False
+osm_node_11404750537,Davainya,26.8830376,80.9911897,,,,private_pharmacy,osm,2026-12-04T19:07:48Z,False
+osm_node_11404750538,Nidhish Medicals,26.883201,80.9911825,,,,private_pharmacy,osm,2026-12-04T19:07:48Z,False
+osm_node_11690648412,Apollo Pharmacy,26.8854325,80.9982049,,,,private_pharmacy,osm,2026-12-04T19:07:48Z,False
+osm_node_11711413531,medical store,26.8853821,81.0040451,,,,private_pharmacy,osm,2026-12-04T19:07:48Z,False
+osm_node_11716024188,medical store,26.8853027,81.0041331,,,,private_pharmacy,osm,2026-12-04T19:07:48Z,False
+osm_node_11716239453,Adil medical store,26.8854004,81.0064626,,,,private_pharmacy,osm,2026-12-04T19:07:48Z,False
+osm_node_12643048042,Lifecare Medicals,26.9718108,81.009197,Kursi Road,,Mo-Su 09:00-23:00,private_pharmacy,osm,2026-12-04T19:07:48Z,False
+osm_node_13043015711,Govind Pharmacy,26.8777079,81.0265847,,,,private_pharmacy,osm,2026-12-04T19:07:48Z,False
+osm_node_13390483036,Shakun Medical Store,26.8744705,80.9577248,,,,private_pharmacy,osm,2026-12-04T19:07:48Z,False
+osm_node_13426592963,Sahiyog Medicals,26.8711306,80.946698,,,,private_pharmacy,osm,2026-12-04T19:07:48Z,False
+osm_node_13426620297,Jan Aushadhi,26.8744154,80.9578752,,05224916810,,private_pharmacy,osm,2026-12-04T19:07:48Z,False
+osm_node_13447389377,M.R. Pharma,26.8731546,80.957415,,05224950477,,private_pharmacy,osm,2026-12-04T19:07:48Z,False
+osm_node_13721026832,Shukla Medical Store,26.8741435,80.9572101,,,,private_pharmacy,osm,2026-12-04T19:07:48Z,False
+osm_way_232975269,,26.8779409,80.9971901,,,,private_pharmacy,osm,2026-12-04T19:07:48Z,False

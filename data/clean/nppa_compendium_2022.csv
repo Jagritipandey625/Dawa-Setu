@@ -1,0 +1,999 @@
+nlem_section,medicine,form_strength,unit_pack,ceiling_price_inr,so_no,notified_on,parse_quality,raw_line
+1.1.1,Halothane,Inhalation,1 ml,6.5,1499(E),30.03.2022,ok,1.1.1 Halothane Inhalation 1 ml 6.5 1499(E) 30.03.2022
+1.1.2,Isoflurane,Inhalation,1 ml,11.61,1499(E),30.03.2022,ok,1.1.2 Isoflurane Inhalation 1 ml 11.61 1499(E) 30.03.2022
+1.1.3,Ketamine,Injection 10 mg/ml,1 ml,11.76,1499(E),30.03.2022,ok,1.1.3 Ketamine Injection 10 mg/ml 1 ml 11.76 1499(E) 30.03.2022
+1.1.3,Ketamine,Injection 50 mg/ml,1 ml,11.61,1499(E),30.03.2022,ok,Injection 50 mg/ml 1 ml 11.61 1499(E) 30.03.2022
+1.1.4,Nitrous oxide,Inhalation,Cubic Meter,259.43,1499(E),30.03.2022,ok,1.1.4 Nitrous oxide Inhalation Cubic Meter 259.43 1499(E) 30.03.2022
+1.1.6,Propofol,Injection 10 mg/ml,1 ml,8.02,1499(E),30.03.2022,ok,1.1.6 Propofol Injection 10 mg/ml 1 ml 8.02 1499(E) 30.03.2022
+1.1.7,Sevoflurane,Inhalation,1 ml,33.21,1499(E),30.03.2022,ok,1.1.7 Sevoflurane Inhalation 1 ml 33.21 1499(E) 30.03.2022
+1.1.8,Thiopentone,Powder for Injection 0.5 g,Each Pack,45.23,1499(E),30.03.2022,ok,1.1.8 Thiopentone Powder for Injection 0.5 g Each Pack 45.23 1499(E) 30.03.2022
+1.1.8,Thiopentone,Powder for Injection 1 g,Each Pack,54.87,1499(E),30.03.2022,ok,Powder for Injection 1 g Each Pack 54.87 1499(E) 30.03.2022
+1.2.1,Bupivacaine,Injection 0.25%,1 ml,2.72,1499(E),30.03.2022,ok,1.2.1 Bupivacaine Injection 0.25% 1 ml 2.72 1499(E) 30.03.2022
+1.2.1,Bupivacaine,Injection 0.5%,1 ml,4.35,1499(E),30.03.2022,ok,Injection 0.5% 1 ml 4.35 1499(E) 30.03.2022
+1.2.1,Injection 0.5% with 7.5% glucose 1,,ml,6.89,1499(E),30.03.2022,check,1 ml 6.89 1499(E) 30.03.2022
+1.2.2,Lignocaine Topical forms 2-5% 1 gm or,,1 ml,1.20,1499(E),30.03.2022,check,1.2.2 Lignocaine Topical forms 2-5% 1 gm or 1 ml 1.20 1499(E) 30.03.2022
+1.2.2,Lignocaine Topical forms 2-5% 1 gm or,Injection 1%,Each Pack,8.82,1499(E),30.03.2022,ok,Injection 1% Each Pack 8.82 1499(E) 30.03.2022
+1.2.2,Lignocaine Topical forms 2-5% 1 gm or,Injection 2%,1 ml,1.10,1499(E),30.03.2022,ok,Injection 2% 1 ml 1.10 1499(E) 30.03.2022
+1.2.2,Injection 5% with 7.5% Glucose 1,,ml,4.09,1499(E),30.03.2022,check,1 ml 4.09 1499(E) 30.03.2022
+1.2.3,Lignocaine (A) + Adrenaline (B) Injection 1% (A) + 1:200000 (5 mcg/ml) (B) 1,,ml,0.50,1499(E),30.03.2022,check,1 ml 0.50 1499(E) 30.03.2022
+1.2.3,Injection 2% (A) + 1:200000 (5 mcg/ml) (B) 1,,ml,1.02,1499(E),30.03.2022,check,1 ml 1.02 1499(E) 30.03.2022
+1.2.4,Prilocaine (A) + Lignocaine (B),Cream 2.5% (A) + 2.5% (B),1 gm,22.71,1499(E),30.03.2022,ok,Cream 2.5% (A) + 2.5% (B) 1 gm 22.71 1499(E) 30.03.2022
+1.3.1,Atropine,Injection 0.6 mg/ml,1 ml,4.65,1499(E),30.03.2022,ok,1.3.1 Atropine Injection 0.6 mg/ml 1 ml 4.65 1499(E) 30.03.2022
+1.3.2,Glycopyrrolate,Injection 0.2 mg/ml,1 ml,13.65,1499(E),30.03.2022,ok,1.3.2 Glycopyrrolate Injection 0.2 mg/ml 1 ml 13.65 1499(E) 30.03.2022
+1.3.3,Midazolam,Tablet 7.5 mg,1 Tablet,24.92,1499(E),30.03.2022,ok,1.3.3 Midazolam Tablet 7.5 mg 1 Tablet 24.92 1499(E) 30.03.2022
+1.3.3,Tablet 15 mg Oral liquid 2 mg/ml,Injection 1 mg/ml,1 ml,6.56,1499(E),30.03.2022,check,Injection 1 mg/ml 1 ml 6.56 1499(E) 30.03.2022
+1.3.3,Tablet 15 mg Oral liquid 2 mg/ml,Injection 5 mg/ml,1 ml,16.12,1499(E),30.03.2022,check,Injection 5 mg/ml 1 ml 16.12 1499(E) 30.03.2022
+1.3.4,Morphine,Injection 10 mg/ml,1 ml,26.37,1499(E),30.03.2022,ok,1.3.4 Morphine Injection 10 mg/ml 1 ml 26.37 1499(E) 30.03.2022
+1.3.4,Morphine,Injection 15 mg/ml,1 ml,32.91,1499(E),30.03.2022,ok,Injection 15 mg/ml 1 ml 32.91 1499(E) 30.03.2022
+2.1.1,Acetylsalicylic acid Tablet 300 mg to 500 mg Effervescent/ Dispersible/ Enteric coated Tablet 100 mg 1,,Tablet,0.20,1499(E),30.03.2022,check,1 Tablet 0.20 1499(E) 30.03.2022
+30.09.2022,"or until further order, whichever is earlier National List of Essential Medicines 2015 1.1–General Anesthetics and oxygen 1.2–Local anesthetics 1.3–Preoperative medication and sedation for short term procedures 2.1– Non-opioid analgesics, antipyretics and nonsteroidal anti-inflammatory medicines Note : Effervescent/ Dispersible/ Enteric coated Tablet 150 mg 1",,Tablet,1.34,1499(E),30.03.2022,check,1 Tablet 1.34 1499(E) 30.03.2022
+30.09.2022,Effervescent/ Dispersible/Enteric coated Tablet 75 mg 1,,Tablet,1.36,1499(E),30.03.2022,check,1 Tablet 1.36 1499(E) 30.03.2022
+30.09.2022,Effervescent/ Dispersible/Enteric coated Tablet 75 mg 1,Tablet 100 mg,1 Tablet,0.19,1499(E),30.03.2022,ok,Tablet 100 mg 1 Tablet 0.19 1499(E) 30.03.2022
+30.09.2022,Effervescent/ Dispersible/Enteric coated Tablet 75 mg 1,Tablet 150 mg,1 Tablet,0.45,1499(E),30.03.2022,ok,Tablet 150 mg 1 Tablet 0.45 1499(E) 30.03.2022
+30.09.2022,Effervescent/ Dispersible/Enteric coated Tablet 75 mg 1,Tablet 325mg,1 Tablet,0.61,1499(E),30.03.2022,ok,Tablet 325mg 1 Tablet 0.61 1499(E) 30.03.2022
+30.09.2022,Effervescent/ Dispersible/Enteric coated Tablet 75 mg 1,Tablet 350mg,1 Tablet,0.34,1499(E),30.03.2022,ok,Tablet 350mg 1 Tablet 0.34 1499(E) 30.03.2022
+30.09.2022,Effervescent/ Dispersible/Enteric coated Tablet 75 mg 1,Tablet 75 mg,1 Tablet,0.34,1499(E),30.03.2022,ok,Tablet 75 mg 1 Tablet 0.34 1499(E) 30.03.2022
+2.1.2,Diclofenac,Tablet 50 mg,1 Tablet,2.13,1499(E),30.03.2022,ok,2.1.2 Diclofenac Tablet 50 mg 1 Tablet 2.13 1499(E) 30.03.2022
+2.1.2,Diclofenac,Capsule 50 mg,1 Capsule,0.68,1499(E),30.03.2022,ok,Capsule 50 mg 1 Capsule 0.68 1499(E) 30.03.2022
+2.1.2,Diclofenac,Injection 25 mg/ml,1 ml,1.63,1499(E),30.03.2022,ok,Injection 25 mg/ml 1 ml 1.63 1499(E) 30.03.2022
+2.1.3,Ibuprofen,Tablet 200 mg,1 Tablet,0.65,1499(E),30.03.2022,ok,2.1.3 Ibuprofen Tablet 200 mg 1 Tablet 0.65 1499(E) 30.03.2022
+2.97,1499(E) 30.03.2022,Tablet 400 mg,1 Tablet,1.15,1499(E),30.03.2022,check,Tablet 400 mg 1 Tablet 1.15 1499(E) 30.03.2022
+2.97,1499(E) 30.03.2022,Capsule 400 mg,1 Capsule,1.17,1499(E),30.03.2022,check,Capsule 400 mg 1 Capsule 1.17 1499(E) 30.03.2022
+2.97,1499(E) 30.03.2022,Oral liquid 100 mg/5 ml,1 ml,0.21,1499(E),30.03.2022,check,Oral liquid 100 mg/5 ml 1 ml 0.21 1499(E) 30.03.2022
+2.1.4,Mefenamic acid Capsule 250 mg Capsule 500 mg,Tablet 250 mg,1 Tablet,2.15,1499(E),30.03.2022,ok,Tablet 250 mg 1 Tablet 2.15 1499(E) 30.03.2022
+2.1.4,Mefenamic acid Capsule 250 mg Capsule 500 mg,Tablet 500 mg,1 Tablet,2.72,1499(E),30.03.2022,ok,Tablet 500 mg 1 Tablet 2.72 1499(E) 30.03.2022
+2.1.4,Mefenamic acid Capsule 250 mg Capsule 500 mg,Oral liquid 100 mg/5 ml,1 ml,0.58,1499(E),30.03.2022,ok,Oral liquid 100 mg/5 ml 1 ml 0.58 1499(E) 30.03.2022
+2.1.5,Paracetamol,Tablet 500 mg,1 Tablet,1.01,1499(E),30.03.2022,ok,2.1.5 Paracetamol Tablet 500 mg 1 Tablet 1.01 1499(E) 30.03.2022
+2.1.5,Paracetamol,Tablet 650 mg,1 Tablet,2.04,1499(E),30.03.2022,ok,Tablet 650 mg 1 Tablet 2.04 1499(E) 30.03.2022
+2.1.5,All licenced oral liquid dosage forms and strengths,Oral Liquid 100 mg/5ml,1 ml,0.56,1499(E),30.03.2022,ok,Oral Liquid 100 mg/5ml 1 ml 0.56 1499(E) 30.03.2022
+2.1.5,All licenced oral liquid dosage forms and strengths,Oral Liquid 120 mg/5ml,1 ml,0.59,1499(E),30.03.2022,ok,Oral Liquid 120 mg/5ml 1 ml 0.59 1499(E) 30.03.2022
+2.1.5,All licenced oral liquid dosage forms and strengths,Oral Liquid 125 mg/5ml,1 ml,0.38,1499(E),30.03.2022,ok,Oral Liquid 125 mg/5ml 1 ml 0.38 1499(E) 30.03.2022
+2.1.5,All licenced oral liquid dosage forms and strengths,Oral Liquid 150 mg/5ml,1 ml,0.64,1499(E),30.03.2022,ok,Oral Liquid 150 mg/5ml 1 ml 0.64 1499(E) 30.03.2022
+2.1.5,All licenced oral liquid dosage forms and strengths,Oral Liquid 250 mg/5ml,1 ml,0.66,1499(E),30.03.2022,ok,Oral Liquid 250 mg/5ml 1 ml 0.66 1499(E) 30.03.2022
+2.1.5,All licenced oral liquid dosage forms and strengths,Oral Liquid 500 mg/5ml,1 ml,0.71,1499(E),30.03.2022,ok,Oral Liquid 500 mg/5ml 1 ml 0.71 1499(E) 30.03.2022
+2.1.5,All licenced oral liquid dosage forms and strengths,Oral Liquid 650 mg/5ml,1 ml,0.58,1499(E),30.03.2022,ok,Oral Liquid 650 mg/5ml 1 ml 0.58 1499(E) 30.03.2022
+2.1.5,100 mg/ml (pediatric),,1 ml,1.79,1499(E),30.03.2022,check,100 mg/ml (pediatric) 1 ml 1.79 1499(E) 30.03.2022
+3.41,1499(E) 30.03.2022,Injection 150 mg/ml Each Pack,(1 ml),4.66,1499(E),30.03.2022,check,Injection 150 mg/ml Each Pack (1 ml) 4.66 1499(E) 30.03.2022
+3.41,1499(E) 30.03.2022,Injection 150 mg/ml Each Pack,(2 ml),7.16,1499(E),30.03.2022,check,Injection 150 mg/ml Each Pack (2 ml) 7.16 1499(E) 30.03.2022
+3.41,1499(E) 30.03.2022,Injection 150 mg/ml Each Pack,(3 ml),9.67,1499(E),30.03.2022,check,Injection 150 mg/ml Each Pack (3 ml) 9.67 1499(E) 30.03.2022
+3.41,1499(E) 30.03.2022,Injection 150 mg/ml Each Pack,(4 ml),12.17,1499(E),30.03.2022,check,Injection 150 mg/ml Each Pack (4 ml) 12.17 1499(E) 30.03.2022
+3.41,1499(E) 30.03.2022,Injection 150 mg/ml Each Pack,(5 ml),14.68,1499(E),30.03.2022,check,Injection 150 mg/ml Each Pack (5 ml) 14.68 1499(E) 30.03.2022
+3.41,1499(E) 30.03.2022,Injection 150 mg/ml Each Pack,(7 ml),19.68,1499(E),30.03.2022,check,Injection 150 mg/ml Each Pack (7 ml) 19.68 1499(E) 30.03.2022
+3.41,Suppository 80 mg,,Each Suppository,7.22,1499(E),30.03.2022,check,Suppository 80 mg Each Suppository 7.22 1499(E) 30.03.2022
+3.41,Suppository 170 mg,,Each Suppository,8.54,1499(E),30.03.2022,check,Suppository 170 mg Each Suppository 8.54 1499(E) 30.03.2022
+2.2.1,Fentanyl,Injection 50 mcg/ml,1 ml,25.21,1499(E),30.03.2022,ok,2.2.1 Fentanyl Injection 50 mcg/ml 1 ml 25.21 1499(E) 30.03.2022
+2.2.2,Morphine,Tablet 10 mg,1 Tablet,5.91,1499(E),30.03.2022,ok,2.2.2 Morphine Tablet 10 mg 1 Tablet 5.91 1499(E) 30.03.2022
+2.2.2,SR,Tablet 30 mg,1 Tablet,6.05,1499(E),30.03.2022,check,SR Tablet 30 mg 1 Tablet 6.05 1499(E) 30.03.2022
+2.2.2,SR,Injection 10 mg/ml,1 ml,26.37,1499(E),30.03.2022,check,Injection 10 mg/ml 1 ml 26.37 1499(E) 30.03.2022
+2.2.2,SR,Injection 15 mg/ml,1 ml,32.91,1499(E),30.03.2022,check,Injection 15 mg/ml 1 ml 32.91 1499(E) 30.03.2022
+2.2.3,Tramadol,Capsule 50 mg,1 Capsule,5.01,1499(E),30.03.2022,ok,2.2.3 Tramadol Capsule 50 mg 1 Capsule 5.01 1499(E) 30.03.2022
+2.2.3,Tramadol,Capsule 100 mg,1 Capsule,10.66,1499(E),30.03.2022,ok,Capsule 100 mg 1 Capsule 10.66 1499(E) 30.03.2022
+2.2.3,Tramadol,Tablet 100 mg,1 Tablet,21.84,1499(E),30.03.2022,ok,Tablet 100 mg 1 Tablet 21.84 1499(E) 30.03.2022
+2.2.3,Tramadol,Tablet 50 mg,1 Tablet,8.95,1499(E),30.03.2022,ok,Tablet 50 mg 1 Tablet 8.95 1499(E) 30.03.2022
+2.2.3,Injection 50 mg/ml (20 ml Pack) 1,,ml,1.38,1499(E),30.03.2022,check,1 ml 1.38 1499(E) 30.03.2022
+2.2.3,Injection 50 mg/ml (upto 2 ml Pack) 1,,ml,11.63,1499(E),30.03.2022,check,1 ml 11.63 1499(E) 30.03.2022
+2.3.1,Allopurinol,Tablet 100 mg,1 Tablet,2.12,1499(E),30.03.2022,ok,2.3.1 Allopurinol Tablet 100 mg 1 Tablet 2.12 1499(E) 30.03.2022
+2.3.1,Allopurinol,Tablet 300 mg,1 Tablet,8.31,1499(E),30.03.2022,ok,Tablet 300 mg 1 Tablet 8.31 1499(E) 30.03.2022
+2.3.2,Colchicine,Tablet 0.5 mg,1 Tablet,3.46,1499(E),30.03.2022,ok,2.3.2 Colchicine Tablet 0.5 mg 1 Tablet 3.46 1499(E) 30.03.2022
+2.4.1,Azathioprine,Tablet 50 mg,1 Tablet,11.26,1499(E),30.03.2022,ok,2.4.1 Azathioprine Tablet 50 mg 1 Tablet 11.26 1499(E) 30.03.2022
+2.4.2,Hydroxychloroquine,Tablet 200 mg,1 Tablet,6.58,1499(E),30.03.2022,ok,2.4.2 Hydroxychloroquine Tablet 200 mg 1 Tablet 6.58 1499(E) 30.03.2022
+2.4.2,Hydroxychloroquine,Tablet 400 mg,1 Tablet,13.26,1499(E),30.03.2022,ok,Tablet 400 mg 1 Tablet 13.26 1499(E) 30.03.2022
+2.4.3,Leflunomide,Tablet 10 mg,1 Tablet,11.11,1499(E),30.03.2022,ok,2.4.3 Leflunomide Tablet 10 mg 1 Tablet 11.11 1499(E) 30.03.2022
+2.4.3,Leflunomide,Tablet 20 mg,1 Tablet,21.69,1499(E),30.03.2022,ok,Tablet 20 mg 1 Tablet 21.69 1499(E) 30.03.2022
+2.4.4,Methotrexate,Injection 25 mg/ml,1 ml,53.41,1499(E),30.03.2022,ok,2.4.4 Methotrexate Injection 25 mg/ml 1 ml 53.41 1499(E) 30.03.2022
+2.4.4,Methotrexate,Injection 50 mg/ml,1 ml,44.47,1499(E),30.03.2022,ok,Injection 50 mg/ml 1 ml 44.47 1499(E) 30.03.2022
+2.4.4,Methotrexate,Tablet 10 mg,1 Tablet,13.48,1499(E),30.03.2022,ok,Tablet 10 mg 1 Tablet 13.48 1499(E) 30.03.2022
+2.4.4,Methotrexate,Tablet 2.5 mg,1 Tablet,5.32,1499(E),30.03.2022,ok,Tablet 2.5 mg 1 Tablet 5.32 1499(E) 30.03.2022
+2.4.4,Methotrexate,Tablet 7.5 mg,1 Tablet,12.86,1499(E),30.03.2022,ok,Tablet 7.5 mg 1 Tablet 12.86 1499(E) 30.03.2022
+2.4.4,Methotrexate,Tablet 5 mg,1 Tablet,9.29,1499(E),30.03.2022,ok,Tablet 5 mg 1 Tablet 9.29 1499(E) 30.03.2022
+2.4.5,Sulfasalazine,Tablet 500 mg,1 Tablet,4.42,1499(E),30.03.2022,ok,2.4.5 Sulfasalazine Tablet 500 mg 1 Tablet 4.42 1499(E) 30.03.2022
+3.1,Adrenaline,Injection 1 mg/ml,1 ml,17.38,1499(E),30.03.2022,ok,3.1 Adrenaline Injection 1 mg/ml 1 ml 17.38 1499(E) 30.03.2022
+3.2,Cetirizine,Tablet 10 mg,1 Tablet,1.84,1499(E),30.03.2022,ok,3.2 Cetirizine Tablet 10 mg 1 Tablet 1.84 1499(E) 30.03.2022
+3.2,Cetirizine,Capsule 10 mg,1 Capsule,2.64,1499(E),30.03.2022,ok,Capsule 10 mg 1 Capsule 2.64 1499(E) 30.03.2022
+3.2,Cetirizine,Oral liquid 5 mg/5 ml,1 ml,0.65,1499(E),30.03.2022,ok,Oral liquid 5 mg/5 ml 1 ml 0.65 1499(E) 30.03.2022
+3.3,Chlorpheniramine,Tablet 4 mg,1 Tablet,0.1,1499(E),30.03.2022,ok,3.3 Chlorpheniramine Tablet 4 mg 1 Tablet 0.1 1499(E) 30.03.2022
+3.4,Dexamethasone,Tablet 0.5 mg,1 Tablet,0.21,1499(E),30.03.2022,ok,3.4 Dexamethasone Tablet 0.5 mg 1 Tablet 0.21 1499(E) 30.03.2022
+15.29,1499(E) 30.03.2022,Injection 4 mg/ml Each Pack,(2 ml),10.35,1499(E),30.03.2022,check,Injection 4 mg/ml Each Pack (2 ml) 10.35 1499(E) 30.03.2022
+3.5,Hydrocortisone,Powder for Injection 100 mg,Each Pack,43.21,1499(E),30.03.2022,ok,3.5 Hydrocortisone Powder for Injection 100 mg Each Pack 43.21 1499(E) 30.03.2022
+3.6,Pheniramine,Injection 22.75 mg/ml (2ml),1 ml,2.54,1499(E),30.03.2022,ok,3.6 Pheniramine Injection 22.75 mg/ml (2ml) 1 ml 2.54 1499(E) 30.03.2022
+3.6,Pheniramine,Injection 22.75 mg/ml(10ml),1 ml,1.89,1499(E),30.03.2022,ok,Injection 22.75 mg/ml(10ml) 1 ml 1.89 1499(E) 30.03.2022
+3.7,Prednisolone,Drops 1%,1 ml,5.58,1499(E),30.03.2022,ok,3.7 Prednisolone Drops 1% 1 ml 5.58 1499(E) 30.03.2022
+3.7,Prednisolone,Injection 20 mg/2ml,1 ml,3.98,1499(E),30.03.2022,ok,Injection 20 mg/2ml 1 ml 3.98 1499(E) 30.03.2022
+3.7,Prednisolone,Oral Liquid 15 mg/ 5ml,1 ml,0.83,1499(E),30.03.2022,ok,Oral Liquid 15 mg/ 5ml 1 ml 0.83 1499(E) 30.03.2022
+3.7,Prednisolone,Oral Liquid 5 mg/ 5ml,1 ml,0.48,1499(E),30.03.2022,ok,Oral Liquid 5 mg/ 5ml 1 ml 0.48 1499(E) 30.03.2022
+3.7,Prednisolone,Tablet 10 mg,1 Tablet,1.09,1499(E),30.03.2022,ok,Tablet 10 mg 1 Tablet 1.09 1499(E) 30.03.2022
+3.7,Prednisolone,Tablet 20 mg,1 Tablet,2.17,1499(E),30.03.2022,ok,Tablet 20 mg 1 Tablet 2.17 1499(E) 30.03.2022
+3.7,Prednisolone,Tablet 40 mg,1 Tablet,3.12,1499(E),30.03.2022,ok,Tablet 40 mg 1 Tablet 3.12 1499(E) 30.03.2022
+3.7,Prednisolone,Tablet 5 mg,1 Tablet,0.62,1499(E),30.03.2022,ok,Tablet 5 mg 1 Tablet 0.62 1499(E) 30.03.2022
+4.2.1,Atropine,Ointment 1%,1 gm,4.20,1499(E),30.03.2022,ok,4.2.1 Atropine Ointment 1% 1 gm 4.20 1499(E) 30.03.2022
+4.2.1,Atropine,Injection 0.6 mg/ml,1 ml,4.65,1499(E),30.03.2022,ok,Injection 0.6 mg/ml 1 ml 4.65 1499(E) 30.03.2022
+4.2.1,Atropine,Drops 1%,1 ml,3.81,1499(E),30.03.2022,ok,Drops 1% 1 ml 3.81 1499(E) 30.03.2022
+4.2.2,Calcium gluconate,Injection 100 mg/ml,1 ml,0.61,1499(E),30.03.2022,ok,4.2.2 Calcium gluconate Injection 100 mg/ml 1 ml 0.61 1499(E) 30.03.2022
+4.2.3,Desferrioxamine,Powder for Injection 500 mg,Each pack,178.55,1499(E),30.03.2022,ok,4.2.3 Desferrioxamine Powder for Injection 500 mg Each pack 178.55 1499(E) 30.03.2022
+4.2.4,Dimercaprol,Injection 50 mg/ml,1 ml,222.22,1499(E),30.03.2022,ok,4.2.4 Dimercaprol Injection 50 mg/ml 1 ml 222.22 1499(E) 30.03.2022
+4.2.5,Methylthioninium chloride (Methylene blue),Injection 10 mg/ml,1 ML,24.20,1499(E),30.03.2022,ok,Injection 10 mg/ml 1 ML 24.20 1499(E) 30.03.2022
+4.2.6,N-acetylcysteine,Sachet 200 mg,1 gm,9.99,1499(E),30.03.2022,ok,4.2.6 N-acetylcysteine Sachet 200 mg 1 gm 9.99 1499(E) 30.03.2022
+4.2.6,N-acetylcysteine,Injection 200 mg/ml,1 ml,24.88,1499(E),30.03.2022,ok,Injection 200 mg/ml 1 ml 24.88 1499(E) 30.03.2022
+4.2.7,Naloxone,Injection 0.4 mg/ml,1 ml,96.32,1499(E),30.03.2022,ok,4.2.7 Naloxone Injection 0.4 mg/ml 1 ml 96.32 1499(E) 30.03.2022
+4.2.8,Neostigmine,Injection 0.5 mg/ml,1 ml,4.83,1499(E),30.03.2022,ok,4.2.8 Neostigmine Injection 0.5 mg/ml 1 ml 4.83 1499(E) 30.03.2022
+4.2.8,Neostigmine,Tablet 15 mg,1 Tablet,5.18,1499(E),30.03.2022,ok,Tablet 15 mg 1 Tablet 5.18 1499(E) 30.03.2022
+4.2.9,Penicillamine,Capsule 250 mg,1 Capsule,16.50,1499(E),30.03.2022,ok,4.2.9 Penicillamine Capsule 250 mg 1 Capsule 16.50 1499(E) 30.03.2022
+4.2.10,Pralidoxime chloride (2- PAM),Injection 25 mg/ml,1 ml,4.14,1499(E),30.03.2022,ok,Injection 25 mg/ml 1 ml 4.14 1499(E) 30.03.2022
+4.2.11,Snake venom antiserum a) Soluble/ liquid polyvalent Injection Each Pack (10 ML) 480.46 1499(E) 30.03.2022 b) Lyophilized polyvalent,Powder for Injection 10,ml Pack,618.71,1499(E),30.03.2022,check,b)   Lyophilized polyvalent Powder for Injection 10 ml Pack 618.71 1499(E) 30.03.2022
+4.2.12,Sodium nitrite,Injection 30 mg/ml,1 ml,28.85,1499(E),30.03.2022,ok,4.2.12 Sodium nitrite Injection 30 mg/ml 1 ml 28.85 1499(E) 30.03.2022
+5.1,Carbamazepine,Tablet 100 mg,1 Tablet,1.13,1499(E),30.03.2022,ok,5.1 Carbamazepine Tablet 100 mg 1 Tablet 1.13 1499(E) 30.03.2022
+5.1,Carbamazepine,Tablet 200 mg,1 Tablet,1.55,1499(E),30.03.2022,ok,Tablet 200 mg 1 Tablet 1.55 1499(E) 30.03.2022
+5.1,CR,Tablet 200 mg,1 Tablet,2.59,1499(E),30.03.2022,check,CR Tablet 200 mg 1 Tablet 2.59 1499(E) 30.03.2022
+5.1,CR,Tablet 400 mg,1 Tablet,3.67,1499(E),30.03.2022,check,Tablet 400 mg 1 Tablet 3.67 1499(E) 30.03.2022
+5.1,CR,Tablet 400 mg,1 Tablet,5.11,1499(E),30.03.2022,check,CR Tablet 400 mg 1 Tablet 5.11 1499(E) 30.03.2022
+5.1,CR,Oral liquid 100 mg/5 ml,1 ml,0.32,1499(E),30.03.2022,check,Oral liquid 100 mg/5 ml 1 ml 0.32 1499(E) 30.03.2022
+5.2,Clobazam,Tablet 5 mg,1 Tablet,5.70,1499(E),30.03.2022,ok,5.2 Clobazam Tablet 5 mg 1 Tablet 5.70 1499(E) 30.03.2022
+5.2,Clobazam,Tablet 10 mg,1 Tablet,10.04,1499(E),30.03.2022,ok,Tablet 10 mg 1 Tablet 10.04 1499(E) 30.03.2022
+5.3,Diazepam,Injection 5 mg/ml,1 ml,6.72,1499(E),30.03.2022,ok,5.3 Diazepam Injection 5 mg/ml 1 ml 6.72 1499(E) 30.03.2022
+5.3,Diazepam,Oral Liquid 2 mg/5ml,1 ml,3.03,1499(E),30.03.2022,ok,Oral Liquid 2 mg/5ml 1 ml 3.03 1499(E) 30.03.2022
+5.3,Suppository 5 mg,,1 Suppository,6.63,1499(E),30.03.2022,check,Suppository 5 mg 1 Suppository 6.63 1499(E) 30.03.2022
+5.3,Suppository 5 mg,Tablet 2 mg,1 Tablet,1.67,1499(E),30.03.2022,ok,Tablet 2 mg 1 Tablet 1.67 1499(E) 30.03.2022
+5.3,Suppository 5 mg,Tablet 5 mg,1 Tablet,1.58,1499(E),30.03.2022,ok,Tablet 5 mg 1 Tablet 1.58 1499(E) 30.03.2022
+5.4,Levetiracetam,Tablet 250 mg,1 Tablet,6.49,1499(E),30.03.2022,ok,5.4 Levetiracetam Tablet 250 mg 1 Tablet 6.49 1499(E) 30.03.2022
+5.4,Levetiracetam,Tablet 500 mg,1 Tablet,13.13,1499(E),30.03.2022,ok,Tablet 500 mg 1 Tablet 13.13 1499(E) 30.03.2022
+5.4,Levetiracetam,Tablet 750 mg,1 Tablet,20.19,1499(E),30.03.2022,ok,Tablet 750 mg 1 Tablet 20.19 1499(E) 30.03.2022
+5.4,ER,Tablet 750 mg,1 Tablet,19.31,1499(E),30.03.2022,check,ER Tablet 750 mg 1 Tablet 19.31 1499(E) 30.03.2022
+5.4,ER,Oral liquid 100 mg/ml,1 ml,4.05,1499(E),30.03.2022,check,Oral liquid 100 mg/ml 1 ml 4.05 1499(E) 30.03.2022
+5.4,ER,Injection 100 mg/ml,1 ml,24.22,1499(E),30.03.2022,check,Injection 100 mg/ml 1 ml 24.22 1499(E) 30.03.2022
+5.5,Lorazepam,Tablet 1 mg,1 Tablet,2.29,1499(E),30.03.2022,ok,5.5 Lorazepam Tablet 1 mg 1 Tablet 2.29 1499(E) 30.03.2022
+5.5,Lorazepam,Tablet 2 mg,1 Tablet,2.79,1499(E),30.03.2022,ok,Tablet 2 mg 1 Tablet 2.79 1499(E) 30.03.2022
+5.5,Lorazepam,Injection 2 mg/ml,1 ml,8.63,1499(E),30.03.2022,ok,Injection 2 mg/ml 1 ml 8.63 1499(E) 30.03.2022
+5.6,Magnesium sulphate,Injection 500 mg/ml,1 ml,5.31,1499(E),30.03.2022,ok,5.6 Magnesium sulphate Injection 500 mg/ml 1 ml 5.31 1499(E) 30.03.2022
+5.7,Phenobarbitone,Tablet 30 mg,1 Tablet,1.36,1499(E),30.03.2022,ok,5.7 Phenobarbitone Tablet 30 mg 1 Tablet 1.36 1499(E) 30.03.2022
+5.7,Phenobarbitone,Tablet 60 mg,1 Tablet,1.96,1499(E),30.03.2022,ok,Tablet 60 mg 1 Tablet 1.96 1499(E) 30.03.2022
+5.7,Phenobarbitone,Oral liquid 20 mg/5 ml,1 ml,0.49,1499(E),30.03.2022,ok,Oral liquid 20 mg/5 ml 1 ml 0.49 1499(E) 30.03.2022
+5.7,Phenobarbitone,Injection 200 mg/ml,1 ml,21.28,1499(E),30.03.2022,ok,Injection 200 mg/ml 1 ml 21.28 1499(E) 30.03.2022
+5.8,Phenytoin,Capsule 100 mg,1 Capsule,1.69,1499(E),30.03.2022,ok,5.8 Phenytoin Capsule 100 mg 1 Capsule 1.69 1499(E) 30.03.2022
+5.8,Phenytoin,Capsule 300 mg,1 Capsule,4.23,1499(E),30.03.2022,ok,Capsule 300 mg 1 Capsule 4.23 1499(E) 30.03.2022
+5.8,4.2–Specific Section 5–Anticonvulsants/ Antiepileptics Note : ER,Capsule 300 mg,1 Capsule,4.23,1499(E),30.03.2022,ok,ER Capsule 300 mg 1 Capsule 4.23 1499(E) 30.03.2022
+5.8,4.2–Specific Section 5–Anticonvulsants/ Antiepileptics Note : ER,Injection 25 mg/ml,1 ml,2.79,1499(E),30.03.2022,ok,Injection 25 mg/ml 1 ml 2.79 1499(E) 30.03.2022
+5.8,4.2–Specific Section 5–Anticonvulsants/ Antiepileptics Note : ER,Injection 50 mg/ml,1 ml,5.97,1499(E),30.03.2022,ok,Injection 50 mg/ml 1 ml 5.97 1499(E) 30.03.2022
+5.8,4.2–Specific Section 5–Anticonvulsants/ Antiepileptics Note : ER,Oral Liquid 125 mg/5ml,1 ml,1.00,1499(E),30.03.2022,ok,Oral Liquid 125 mg/5ml 1 ml 1.00 1499(E) 30.03.2022
+5.8,4.2–Specific Section 5–Anticonvulsants/ Antiepileptics Note : ER,Oral Liquid 30 mg/5ml,1 ml,0.34,1499(E),30.03.2022,ok,Oral Liquid 30 mg/5ml 1 ml 0.34 1499(E) 30.03.2022
+5.8,ER,Tablet 300 mg,1 Tablet,6.45,1499(E),30.03.2022,check,ER Tablet 300 mg 1 Tablet 6.45 1499(E) 30.03.2022
+5.8,ER,Tablet 100 mg,1 Tablet,1.73,1499(E),30.03.2022,check,Tablet 100 mg 1 Tablet 1.73 1499(E) 30.03.2022
+5.8,ER,Tablet 300 mg,1 Tablet,5.27,1499(E),30.03.2022,check,Tablet 300 mg 1 Tablet 5.27 1499(E) 30.03.2022
+5.8,ER,Tablet 50 mg,1 Tablet,0.82,1499(E),30.03.2022,check,Tablet 50 mg 1 Tablet 0.82 1499(E) 30.03.2022
+5.9,Sodium valproate,Tablet 200 mg,1 Tablet,3.44,1499(E),30.03.2022,ok,5.9 Sodium valproate Tablet 200 mg 1 Tablet 3.44 1499(E) 30.03.2022
+5.9,Sodium valproate,Tablet 300 mg,1 Tablet,4.41,1499(E),30.03.2022,ok,Tablet 300 mg 1 Tablet 4.41 1499(E) 30.03.2022
+5.9,CR,Tablet 300 mg,1 Tablet,6.99,1499(E),30.03.2022,check,CR Tablet 300 mg 1 Tablet 6.99 1499(E) 30.03.2022
+5.9,CR,Tablet 500 mg,1 Tablet,7.71,1499(E),30.03.2022,check,Tablet 500 mg 1 Tablet 7.71 1499(E) 30.03.2022
+5.9,CR,Tablet 500 mg,1 Tablet,10.82,1499(E),30.03.2022,check,CR Tablet 500 mg 1 Tablet 10.82 1499(E) 30.03.2022
+5.9,CR,Oral liquid 200 mg/5ml,1 ml,0.64,1499(E),30.03.2022,check,Oral liquid 200 mg/5ml 1 ml 0.64 1499(E) 30.03.2022
+5.9,CR,Injection 100 mg/ml,1 ml,6.40,1499(E),30.03.2022,check,Injection 100 mg/ml 1 ml 6.40 1499(E) 30.03.2022
+6.1.1.1,Albendazole,Tablet 400 mg,1 Tablet,8.55,1499(E),30.03.2022,ok,6.1.1.1 Albendazole Tablet 400 mg 1 Tablet 8.55 1499(E) 30.03.2022
+6.1.1.1,Albendazole,Oral liquid 200 mg/5 ml,1 ml,1.77,1499(E),30.03.2022,ok,Oral liquid 200 mg/5 ml 1 ml 1.77 1499(E) 30.03.2022
+6.1.1.2,Mebendazole,Tablet 100 mg,1 Tablet,3.26,1499(E),30.03.2022,ok,6.1.1.2 Mebendazole Tablet 100 mg 1 Tablet 3.26 1499(E) 30.03.2022
+6.1.1.2,Mebendazole,Oral liquid 100 mg/5 ml,1 ml,0.85,1499(E),30.03.2022,ok,Oral liquid 100 mg/5 ml 1 ml 0.85 1499(E) 30.03.2022
+6.1.2.1,Diethylcarbamazine,Tablet 50 mg,1 Tablet,0.62,1499(E),30.03.2022,ok,6.1.2.1 Diethylcarbamazine Tablet 50 mg 1 Tablet 0.62 1499(E) 30.03.2022
+6.1.2.1,Diethylcarbamazine,Tablet 100 mg,1 Tablet,1.57,1499(E),30.03.2022,ok,Tablet 100 mg 1 Tablet 1.57 1499(E) 30.03.2022
+6.1.2.1,Diethylcarbamazine,Oral liquid 120 mg/5 ml,1 ml,0.54,1499(E),30.03.2022,ok,Oral liquid 120 mg/5 ml 1 ml 0.54 1499(E) 30.03.2022
+6.1.3.1,Praziquantel,Tablet 600 mg,1 tablet,38.57,1499(E),30.03.2022,ok,6.1.3.1 Praziquantel Tablet 600 mg 1 tablet 38.57 1499(E) 30.03.2022
+6.2.1.1,Amoxicillin,Capsule 250 mg,1 Capsule,2.45,1499(E),30.03.2022,ok,6.2.1.1 Amoxicillin Capsule 250 mg 1 Capsule 2.45 1499(E) 30.03.2022
+6.2.1.1,Amoxicillin,Capsule 500 mg,1 Capsule,7.17,1499(E),30.03.2022,ok,Capsule 500 mg 1 Capsule 7.17 1499(E) 30.03.2022
+6.2.1.1,Amoxicillin,Oral liquid 250 mg/5 ml,1 ml,1.50,1499(E),30.03.2022,ok,Oral liquid 250 mg/5 ml 1 ml 1.50 1499(E) 30.03.2022
+6.2.1.2,Amoxicillin (A) + Clavulanic acid (B) Tablet 500 mg (A) + 125 mg (B) 1,,Tablet,19.95,1499(E),30.03.2022,check,1 Tablet 19.95 1499(E) 30.03.2022
+6.2.1.2,Oral liquid 200 mg (A) + 28.5 mg (B)/5 ml 1,,ml,2.00,1499(E),30.03.2022,check,1 ml 2.00 1499(E) 30.03.2022
+6.2.1.2,Dry Syrup 125 mg (A) + 31.25 (B)/5 ml 1,,ml,2.40,1499(E),30.03.2022,check,1 ml 2.40 1499(E) 30.03.2022
+6.2.1.2,Powder for Injection 500 mg (A) + 100 mg (B) Each,,Pack,99.96,1499(E),30.03.2022,check,Each Pack 99.96 1499(E) 30.03.2022
+6.2.1.2,Powder for Injection 1 g (A) + 200 mg (B) Each,,Pack,139.44,1499(E),30.03.2022,check,Each Pack 139.44 1499(E) 30.03.2022
+6.2.1.3,Ampicillin,Powder for Injection 500 mg,Each Pack,14.60,1499(E),30.03.2022,ok,6.2.1.3 Ampicillin Powder for Injection 500 mg Each Pack 14.60 1499(E) 30.03.2022
+6.2.1.3,Ampicillin,Powder for Injection 1 g,Each Pack,23.69,1499(E),30.03.2022,ok,Powder for Injection 1 g Each Pack 23.69 1499(E) 30.03.2022
+6.2.1.4,Benzathine benzylpenicillin Powder for Injection 6 lac units Each,,Pack,13.39,1499(E),30.03.2022,check,Each Pack 13.39 1499(E) 30.03.2022
+6.2.1.4,Powder for Injection 12 lac units Each,,Pack,20.25,1499(E),30.03.2022,check,Each Pack 20.25 1499(E) 30.03.2022
+6.2.1.5,Benzyl penicillin Powder for Injection 10 lac units Each,,Pack,8.66,1499(E),30.03.2022,check,Each Pack 8.66 1499(E) 30.03.2022
+6.2.1.6,Cefadroxil,Tablet 500 mg,1 Tablet,4.47,1499(E),30.03.2022,ok,6.2.1.6 Cefadroxil Tablet 500 mg 1 Tablet 4.47 1499(E) 30.03.2022
+6.2.1.6,Cefadroxil,Tablet 1 g,1 Tablet,6.98,1499(E),30.03.2022,ok,Tablet 1 g 1 Tablet 6.98 1499(E) 30.03.2022
+6.2.1.6,Cefadroxil,Oral liquid 125 mg/5 ml,1 ml,0.70,1499(E),30.03.2022,ok,Oral liquid 125 mg/5 ml 1 ml 0.70 1499(E) 30.03.2022
+6.2.1.6,Cefadroxil,Capsule 500 mg,1 Capsule,7.94,1499(E),30.03.2022,ok,Capsule 500 mg 1 Capsule 7.94 1499(E) 30.03.2022
+6.2.1.7,Cefazolin,Powder for Injection 500 mg,Each Pack,17.28,1499(E),30.03.2022,ok,6.2.1.7 Cefazolin Powder for Injection 500 mg Each Pack 17.28 1499(E) 30.03.2022
+6.2.1.7,Cefazolin,Powder for Injection 1 g,Each Pack,27.26,1499(E),30.03.2022,ok,Powder for Injection 1 g Each Pack 27.26 1499(E) 30.03.2022
+6.2.1.8,Cefixime,Capsule 200 mg,1 Capsule,16.03,1499(E),30.03.2022,ok,6.2.1.8 Cefixime Capsule 200 mg 1 Capsule 16.03 1499(E) 30.03.2022
+6.2.1.8,Cefixime,Capsule 400 mg,1 Capsule,32.47,1499(E),30.03.2022,ok,Capsule 400 mg 1 Capsule 32.47 1499(E) 30.03.2022
+6.2.1.8,Cefixime,Oral Liquid 100 mg/5ml,1 ml,2.39,1499(E),30.03.2022,ok,Oral Liquid 100 mg/5ml 1 ml 2.39 1499(E) 30.03.2022
+6.2.1.8,Cefixime,Oral Liquid 50 mg/5ml,1 ml,1.62,1499(E),30.03.2022,ok,Oral Liquid 50 mg/5ml 1 ml 1.62 1499(E) 30.03.2022
+6.2.1.8,Cefixime,Tablet 400 mg,1 Tablet,24.50,1499(E),30.03.2022,ok,Tablet 400 mg 1 Tablet 24.50 1499(E) 30.03.2022
+6.2.1.8,Cefixime,Tablet 200mg,1 Tablet,10.66,1499(E),30.03.2022,ok,Tablet 200mg 1 Tablet 10.66 1499(E) 30.03.2022
+6.2.1.9,Cefotaxime,Powder for Injection 250 mg,Each Pack,17.32,1499(E),30.03.2022,ok,6.2.1.9 Cefotaxime Powder for Injection 250 mg Each Pack 17.32 1499(E) 30.03.2022
+6.2.1.9,Cefotaxime,Powder for Injection 500 mg,Each Pack,22.78,1499(E),30.03.2022,ok,Powder for Injection 500 mg Each Pack 22.78 1499(E) 30.03.2022
+6.2.1.9,Cefotaxime,Powder for Injection 1 g,Each Pack,38.10,1499(E),30.03.2022,ok,Powder for Injection 1 g Each Pack 38.10 1499(E) 30.03.2022
+6.2.1.1.0,Ceftazidime,Powder for Injection 250 mg,Each Pack,72.27,1499(E),30.03.2022,ok,6.2.1.1.0 Ceftazidime Powder for Injection 250 mg Each Pack 72.27 1499(E) 30.03.2022
+6.2.1.1.0,Ceftazidime,Powder for Injection 1 g,Each Pack,232.39,1499(E),30.03.2022,ok,Powder for Injection 1 g Each Pack 232.39 1499(E) 30.03.2022
+6.2.1.1.1,Ceftriaxone,Powder for Injection 250 mg,Each Pack,27.40,1499(E),30.03.2022,ok,6.2.1.1.1 Ceftriaxone Powder for Injection 250 mg Each Pack 27.40 1499(E) 30.03.2022
+6.2.1.1.1,Ceftriaxone,Powder for Injection 500 mg,Each Pack,50.06,1499(E),30.03.2022,ok,Powder for Injection 500 mg Each Pack 50.06 1499(E) 30.03.2022
+6.2.1.1.1,Ceftriaxone,Powder for Injection 1 g,Each Pack,59.86,1499(E),30.03.2022,ok,Powder for Injection 1 g Each Pack 59.86 1499(E) 30.03.2022
+6.2.1.1.1,Ceftriaxone,Powder for Injection 2 g,Each Pack,142.29,1499(E),30.03.2022,ok,Powder for Injection 2 g Each Pack 142.29 1499(E) 30.03.2022
+6.2.1.1.2,Cloxacillin,Capsule 250mg,1 Capsule,1.26,1499(E),30.03.2022,ok,6.2.1.1.2 Cloxacillin Capsule 250mg 1 Capsule 1.26 1499(E) 30.03.2022
+6.2.1.1.2,Cloxacillin,Capsule 500mg,1 Capsule,2.12,1499(E),30.03.2022,ok,Capsule 500mg 1 Capsule 2.12 1499(E) 30.03.2022
+6.2.1.1.2,Cloxacillin,Tablet 250mg,1 Tablet,1.92,1499(E),30.03.2022,ok,Tablet 250mg 1 Tablet 1.92 1499(E) 30.03.2022
+6.2.1.1.2,Cloxacillin,Powder for Injection250mg,Each Pack,4.93,1499(E),30.03.2022,ok,Powder for Injection250mg Each Pack 4.93 1499(E) 30.03.2022
+6.2.1.1.3,Piperacillin (A) + Tazobactam (B) Powder for Injection 1 g (A) + 125 mg(B) Each,,Pack,98.15,1499(E),30.03.2022,check,Each Pack 98.15 1499(E) 30.03.2022
+6.2.1.1.3,Powder for Injection 2 g (A) + 250 mg(B) Each,,Pack,232.20,1499(E),30.03.2022,check,Each Pack 232.20 1499(E) 30.03.2022
+6.2.1.1.3,Powder for Injection 4 g (A) + 500 mg(B) Each,,Pack,487.76,1499(E),30.03.2022,check,Each Pack 487.76 1499(E) 30.03.2022
+6.2.2.1,Azithromycin,Capsule 250 mg,1 Capsule,11.66,1499(E),30.03.2022,ok,6.2.2.1 Azithromycin Capsule 250 mg 1 Capsule 11.66 1499(E) 30.03.2022
+6.2.2.1,Azithromycin,Capsule 500 mg,1 Capsule,18.41,1499(E),30.03.2022,ok,Capsule 500 mg 1 Capsule 18.41 1499(E) 30.03.2022
+6.2.2.1,Azithromycin,Oral Liquid 200 mg/5ml,1 ml,3.42,1499(E),30.03.2022,ok,Oral Liquid 200 mg/5ml 1 ml 3.42 1499(E) 30.03.2022
+6.2.2.1,Azithromycin,Tablet 250mg,1 Tablet,11.72,1499(E),30.03.2022,ok,Tablet 250mg 1 Tablet 11.72 1499(E) 30.03.2022
+6.2.2.1,Azithromycin,Tablet 500mg,1 Tablet,23.64,1499(E),30.03.2022,ok,Tablet 500mg 1 Tablet 23.64 1499(E) 30.03.2022
+6.2.2.1,Azithromycin,Powder for Injection 500mg,Each Pack,213.48,1499(E),30.03.2022,ok,Powder for Injection 500mg Each Pack 213.48 1499(E) 30.03.2022
+6.2.2.2,Ciprofloxacin,Ointment 0.3%,1 gm,1.26,1499(E),30.03.2022,ok,6.2.2.2 Ciprofloxacin Ointment 0.3% 1 gm 1.26 1499(E) 30.03.2022
+6.2.2.2,Ciprofloxacin,Drops 0.30%,1 ml,1.69,1499(E),30.03.2022,ok,Drops 0.30% 1 ml 1.69 1499(E) 30.03.2022
+6.2.2.2,Ciprofloxacin,Injection 200 mg/100ml,1 ml,0.19,1499(E),30.03.2022,ok,Injection 200 mg/100ml 1 ml 0.19 1499(E) 30.03.2022
+6.2.2.2,Ciprofloxacin,Oral Liquid 250 mg/5ml,1 ml,0.70,1499(E),30.03.2022,ok,Oral Liquid 250 mg/5ml 1 ml 0.70 1499(E) 30.03.2022
+6.2.2.2,Ciprofloxacin,Tablet 250mg,1 Tablet,2.30,1499(E),30.03.2022,ok,Tablet 250mg 1 Tablet 2.30 1499(E) 30.03.2022
+6.2.2.2,Ciprofloxacin,Tablet 500mg,1 Tablet,4.05,1499(E),30.03.2022,ok,Tablet 500mg 1 Tablet 4.05 1499(E) 30.03.2022
+6.2.2.3,Clarithromycin,Tablet 250 mg,1 Tablet,31.09,1499(E),30.03.2022,ok,6.2.2.3 Clarithromycin Tablet 250 mg 1 Tablet 31.09 1499(E) 30.03.2022
+6.2.2.3,Clarithromycin,Tablet 500 mg,1 Tablet,54.80,1499(E),30.03.2022,ok,Tablet 500 mg 1 Tablet 54.80 1499(E) 30.03.2022
+6.2.2.3,Clarithromycin,Oral liquid 125mg/5 ml,1 ml,4.79,1499(E),30.03.2022,ok,Oral liquid 125mg/5 ml 1 ml 4.79 1499(E) 30.03.2022
+6.2.2.4,Co-trimoxazole [Sulphamethoxazol e (A) +Trimethoprim (B)],Tablet 400 mg (A) + 80 mg (B),1 Tablet,0.86,1499(E),30.03.2022,ok,Tablet 400 mg (A) + 80 mg (B) 1 Tablet 0.86 1499(E) 30.03.2022
+6.2.2.4,Tablet 800 mg (A) + 160 mg (B) 1,,Tablet,2.25,1499(E),30.03.2022,check,1 Tablet 2.25 1499(E) 30.03.2022
+6.2.2.4,Oral liquid 200 mg (A) + 40 mg (B)/5 ml 1,,ml,0.37,1499(E),30.03.2022,check,1 ml 0.37 1499(E) 30.03.2022
+6.2.2.5,Doxycycline,Capsule 100 mg,1 Capsule,2.78,1499(E),30.03.2022,ok,6.2.2.5 Doxycycline Capsule 100 mg 1 Capsule 2.78 1499(E) 30.03.2022
+6.2.2.5,6.2.2–Other antibacterials Note :,Tablet 100 mg,1 Tablet,1.09,1499(E),30.03.2022,ok,Tablet 100 mg 1 Tablet 1.09 1499(E) 30.03.2022
+6.2.2.6,Gentamicin,Injection 10 mg/ml,1 ml,3.53,1499(E),30.03.2022,ok,6.2.2.6 Gentamicin Injection 10 mg/ml 1 ml 3.53 1499(E) 30.03.2022
+19.95,1499(E) 30.03.2022,Injection 40 mg/ml Each Pack,(2 ml),9.35,1499(E),30.03.2022,check,Injection 40 mg/ml Each Pack (2 ml) 9.35 1499(E) 30.03.2022
+33.10,1499(E) 30.03.2022,Drops 0.3%,1 ml,1.01,1499(E),30.03.2022,check,Drops 0.3% 1 ml 1.01 1499(E) 30.03.2022
+6.2.2.7,Metronidazole,Tablet 200 mg,1 Tablet,0.76,1499(E),30.03.2022,ok,6.2.2.7 Metronidazole Tablet 200 mg 1 Tablet 0.76 1499(E) 30.03.2022
+6.2.2.7,Metronidazole,Tablet 400 mg,1 Tablet,1.42,1499(E),30.03.2022,ok,Tablet 400 mg 1 Tablet 1.42 1499(E) 30.03.2022
+6.2.2.7,Metronidazole,Oral liquid 200 mg/5 ml,1 ml,0.50,1499(E),30.03.2022,ok,Oral liquid 200 mg/5 ml 1 ml 0.50 1499(E) 30.03.2022
+6.2.2.7,Metronidazole,Injection 500 mg/100 ml,1 ml,0.22,1499(E),30.03.2022,ok,Injection 500 mg/100 ml 1 ml 0.22 1499(E) 30.03.2022
+6.2.2.8,Nitrofurantoin,Oral Liquid 25 mg/5ml,1 ml,0.91,1499(E),30.03.2022,ok,6.2.2.8 Nitrofurantoin Oral Liquid 25 mg/5ml 1 ml 0.91 1499(E) 30.03.2022
+6.2.2.8,Nitrofurantoin,Tablet 100 mg,1 Tablet,8.03,1499(E),30.03.2022,ok,Tablet 100 mg 1 Tablet 8.03 1499(E) 30.03.2022
+6.2.2.8,Nitrofurantoin,Capsule 100mg,1 Capsule,8.72,1499(E),30.03.2022,ok,Capsule 100mg 1 Capsule 8.72 1499(E) 30.03.2022
+6.2.2.9,Vancomycin,Powder for Injection 1 gm,Each Pack,528.43,1499(E),30.03.2022,ok,6.2.2.9 Vancomycin Powder for Injection 1 gm Each Pack 528.43 1499(E) 30.03.2022
+6.2.2.9,Vancomycin,Powder for Injection 250 mg,Each Pack,246.21,1499(E),30.03.2022,ok,Powder for Injection 250 mg Each Pack 246.21 1499(E) 30.03.2022
+6.2.2.9,Vancomycin,Powder for Injection 500 mg,Each Pack,317.83,1499(E),30.03.2022,ok,Powder for Injection 500 mg Each Pack 317.83 1499(E) 30.03.2022
+6.2.3.1,Clofazimine,Capsule 50 mg,1 Capsule,2.41,1499(E),30.03.2022,ok,6.2.3.1 Clofazimine Capsule 50 mg 1 Capsule 2.41 1499(E) 30.03.2022
+6.2.3.1,Clofazimine,Capsule 100 mg,1 Capsule,4.12,1499(E),30.03.2022,ok,Capsule 100 mg 1 Capsule 4.12 1499(E) 30.03.2022
+6.2.3.2,Dapsone Tablet 25 mg Tablet 50 mg,Tablet 100 mg,1 Tablet,0.40,1499(E),30.03.2022,ok,Tablet 100 mg 1 Tablet 0.40 1499(E) 30.03.2022
+6.2.3.3,Rifampicin,Capsule 150 mg,1 Capsule,2.23,1499(E),30.03.2022,ok,6.2.3.3 Rifampicin Capsule 150 mg 1 Capsule 2.23 1499(E) 30.03.2022
+6.2.3.3,Rifampicin,Capsule 300 mg,1 Capsule,4.22,1499(E),30.03.2022,ok,Capsule 300 mg 1 Capsule 4.22 1499(E) 30.03.2022
+6.2.3.3,Rifampicin,Capsule 450 mg,1 Capsule,5.48,1499(E),30.03.2022,ok,Capsule 450 mg 1 Capsule 5.48 1499(E) 30.03.2022
+6.2.3.3,Rifampicin,Capsule 600 mg,1 Capsule,12.87,1499(E),30.03.2022,ok,Capsule 600 mg 1 Capsule 12.87 1499(E) 30.03.2022
+6.2.3.3,Rifampicin,Oral Liquid 100 mg/5ml,1 ml,0.43,1499(E),30.03.2022,ok,Oral Liquid 100 mg/5ml 1 ml 0.43 1499(E) 30.03.2022
+6.2.3.3,Rifampicin,Tablet 150 mg,1 Tablet,1.79,1499(E),30.03.2022,ok,Tablet 150 mg 1 Tablet 1.79 1499(E) 30.03.2022
+6.2.3.3,Rifampicin,Tablet 300 mg,1 Tablet,3.26,1499(E),30.03.2022,ok,Tablet 300 mg 1 Tablet 3.26 1499(E) 30.03.2022
+6.2.4.1,Capreomycin,Powder for Injection 1 g,Each Pack,384.60,1499(E),30.03.2022,ok,6.2.4.1 Capreomycin Powder for Injection 1 g Each Pack 384.60 1499(E) 30.03.2022
+6.2.4.2,Cycloserine,Capsule 250 mg,1 Capsule,60.28,1499(E),30.03.2022,ok,6.2.4.2 Cycloserine Capsule 250 mg 1 Capsule 60.28 1499(E) 30.03.2022
+6.2.4.2,Cycloserine,Tablet 250 mg,1 Tablet,51.83,1499(E),30.03.2022,ok,Tablet 250 mg 1 Tablet 51.83 1499(E) 30.03.2022
+6.2.4.3,Ethambutol,Tablet 200 mg,1 Tablet,1.17,1499(E),30.03.2022,ok,6.2.4.3 Ethambutol Tablet 200 mg 1 Tablet 1.17 1499(E) 30.03.2022
+6.2.4.3,Ethambutol,Tablet 400 mg,1 Tablet,2.66,1499(E),30.03.2022,ok,Tablet 400 mg 1 Tablet 2.66 1499(E) 30.03.2022
+6.2.4.3,Ethambutol,Tablet 600 mg,1 Tablet,3.93,1499(E),30.03.2022,ok,Tablet 600 mg 1 Tablet 3.93 1499(E) 30.03.2022
+6.2.4.3,Ethambutol,Tablet 800 mg,1 Tablet,4.70,1499(E),30.03.2022,ok,Tablet 800 mg 1 Tablet 4.70 1499(E) 30.03.2022
+6.2.4.4,Ethionamide Tablet 125 mg,Tablet 250 mg,1 Tablet,17.52,1499(E),30.03.2022,ok,Tablet 250 mg 1 Tablet 17.52 1499(E) 30.03.2022
+6.2.4.5,Isoniazid Tablet 50 mg,Tablet 100 mg,1 Tablet,0.75,1499(E),30.03.2022,ok,Tablet 100 mg 1 Tablet 0.75 1499(E) 30.03.2022
+6.2.4.5,Isoniazid Tablet 50 mg,Tablet 300 mg,1 Tablet,1.33,1499(E),30.03.2022,ok,Tablet 300 mg 1 Tablet 1.33 1499(E) 30.03.2022
+6.2.4.6,Kanamycin,Powder for Injection 1 gm,Each Pack,43.42,1499(E),30.03.2022,ok,6.2.4.6 Kanamycin Powder for Injection 1 gm Each Pack 43.42 1499(E) 30.03.2022
+6.2.4.6,Kanamycin,Powder for Injection 500 mg,Each Pack,23.68,1499(E),30.03.2022,ok,Powder for Injection 500 mg Each Pack 23.68 1499(E) 30.03.2022
+6.2.4.6,Kanamycin,Powder for Injection 750 mg,Each Pack,40.46,1499(E),30.03.2022,ok,Powder for Injection 750 mg Each Pack 40.46 1499(E) 30.03.2022
+6.2.4.7,Levofloxacin,Tablet 250 mg,1 Tablet,4.90,1499(E),30.03.2022,ok,6.2.4.7 Levofloxacin Tablet 250 mg 1 Tablet 4.90 1499(E) 30.03.2022
+6.2.4.7,Levofloxacin,Tablet 750 mg,1 Tablet,12.14,1499(E),30.03.2022,ok,Tablet 750 mg 1 Tablet 12.14 1499(E) 30.03.2022
+6.2.4.7,Levofloxacin,Tablet 500mg,1 Tablet,8.95,1499(E),30.03.2022,ok,Tablet 500mg 1 Tablet 8.95 1499(E) 30.03.2022
+6.2.4.8,Linezolid,Tablet 600 mg,1 Tablet,36.69,1499(E),30.03.2022,ok,6.2.4.8 Linezolid Tablet 600 mg 1 Tablet 36.69 1499(E) 30.03.2022
+6.2.4.9,Moxifloxacin Tablet 200 mg 6.2.3–Antileprosy medicines 6.2.4–Antituberculosis medicines Note :,Tablet 400 mg,1 Tablet,28.13,1499(E),30.03.2022,ok,Tablet 400 mg 1 Tablet 28.13 1499(E) 30.03.2022
+6.2.4.1.0,Para-aminosalicylic acid Tablet 500 mg Granules (As licensed) 1,,gm,3.16,1499(E),30.03.2022,check,1 gm 3.16 1499(E) 30.03.2022
+6.2.4.1.1,Pyrazinamide,Oral Liquid 250 mg/5ml,1 ml,0.68,1499(E),30.03.2022,ok,6.2.4.1.1 Pyrazinamide Oral Liquid 250 mg/5ml 1 ml 0.68 1499(E) 30.03.2022
+6.2.4.1.1,Pyrazinamide,Tablet 1000 mg,1 Tablet,10.47,1499(E),30.03.2022,ok,Tablet 1000 mg 1 Tablet 10.47 1499(E) 30.03.2022
+6.2.4.1.1,Pyrazinamide,Tablet 1500 mg,1 Tablet,11.60,1499(E),30.03.2022,ok,Tablet 1500 mg 1 Tablet 11.60 1499(E) 30.03.2022
+6.2.4.1.1,Pyrazinamide,Tablet 500 mg,1 Tablet,4.70,1499(E),30.03.2022,ok,Tablet 500 mg 1 Tablet 4.70 1499(E) 30.03.2022
+6.2.4.1.1,Pyrazinamide,Tablet 750 mg,1 Tablet,7.14,1499(E),30.03.2022,ok,Tablet 750 mg 1 Tablet 7.14 1499(E) 30.03.2022
+6.2.4.1.2,Rifabutin,Capsule 150mg,1 Capsule,44.04,1499(E),30.03.2022,ok,6.2.4.1.2 Rifabutin Capsule 150mg 1 Capsule 44.04 1499(E) 30.03.2022
+6.2.4.1.2,Rifabutin,Tablet 150mg,1 Tablet,41.13,1499(E),30.03.2022,ok,Tablet 150mg 1 Tablet 41.13 1499(E) 30.03.2022
+6.2.4.1.3,Rifampicin,Capsule 150 mg,1 Capsule,2.23,1499(E),30.03.2022,ok,6.2.4.1.3 Rifampicin Capsule 150 mg 1 Capsule 2.23 1499(E) 30.03.2022
+6.2.4.1.3,Rifampicin,Capsule 300 mg,1 Capsule,4.22,1499(E),30.03.2022,ok,Capsule 300 mg 1 Capsule 4.22 1499(E) 30.03.2022
+6.2.4.1.3,Rifampicin,Capsule 450 mg,1 Capsule,5.48,1499(E),30.03.2022,ok,Capsule 450 mg 1 Capsule 5.48 1499(E) 30.03.2022
+6.2.4.1.3,Rifampicin,Capsule 600 mg,1 Capsule,12.87,1499(E),30.03.2022,ok,Capsule 600 mg 1 Capsule 12.87 1499(E) 30.03.2022
+6.2.4.1.3,Rifampicin,Oral Liquid 100 mg/5ml,1 ml,0.43,1499(E),30.03.2022,ok,Oral Liquid 100 mg/5ml 1 ml 0.43 1499(E) 30.03.2022
+6.2.4.1.3,Rifampicin,Tablet 150 mg,1 Tablet,1.79,1499(E),30.03.2022,ok,Tablet 150 mg 1 Tablet 1.79 1499(E) 30.03.2022
+6.2.4.1.3,Rifampicin,Tablet 300 mg,1 Tablet,3.26,1499(E),30.03.2022,ok,Tablet 300 mg 1 Tablet 3.26 1499(E) 30.03.2022
+6.2.4.1.4,Streptomycin,Powder for Injection 750 mg,Each Pack,9.75,1499(E),30.03.2022,ok,6.2.4.1.4 Streptomycin Powder for Injection 750 mg Each Pack 9.75 1499(E) 30.03.2022
+6.2.4.1.4,Streptomycin,Powder for Injection 1 g,Each Pack,11.59,1499(E),30.03.2022,ok,Powder for Injection 1 g Each Pack 11.59 1499(E) 30.03.2022
+6.3.1,Amphotericin B a) Amphotericin B (conventional),Powder for Injection 50 mg,Each Pack,343.91,1499(E),30.03.2022,ok,Powder for Injection 50 mg Each Pack 343.91 1499(E) 30.03.2022
+6.3.1,b) Lipid/ Liposomal Amphotericin B Powder for Injection 50 mg(Lipid) Each,,Pack,3558.99,1499(E),30.03.2022,check,Each Pack 3558.99 1499(E) 30.03.2022
+6.3.1,Powder for Injection 50 mg(Liposomal) Each,,Pack,8290.00,1499(E),30.03.2022,check,Each Pack 8290.00 1499(E) 30.03.2022
+6.3.2,Clotrimazole Pessary 100 mg,,1 Pessary,9.65,1499(E),30.03.2022,check,6.3.2 Clotrimazole Pessary 100 mg 1 Pessary 9.65 1499(E) 30.03.2022
+6.3.2,Clotrimazole Pessary 100 mg,Lotion 1%,1 ml,3.98,1499(E),30.03.2022,ok,Lotion 1% 1 ml 3.98 1499(E) 30.03.2022
+6.3.3,Fluconazole,Capsule 100 mg,1 Capsule,28.06,1499(E),30.03.2022,ok,6.3.3 Fluconazole Capsule 100 mg 1 Capsule 28.06 1499(E) 30.03.2022
+6.3.3,Fluconazole,Capsule 150 mg,1 Capsule,20.59,1499(E),30.03.2022,ok,Capsule 150 mg 1 Capsule 20.59 1499(E) 30.03.2022
+6.3.3,Fluconazole,Capsule 200 mg,1 Capsule,40.54,1499(E),30.03.2022,ok,Capsule 200 mg 1 Capsule 40.54 1499(E) 30.03.2022
+6.3.3,Fluconazole,Oral Liquid 50mg/5ml,1 ml,2.90,1499(E),30.03.2022,ok,Oral Liquid 50mg/5ml 1 ml 2.90 1499(E) 30.03.2022
+6.3.3,Fluconazole,Tablet 100 mg,1 Tablet,8.86,1499(E),30.03.2022,ok,Tablet 100 mg 1 Tablet 8.86 1499(E) 30.03.2022
+6.3.3,Fluconazole,Tablet 150 mg,1 Tablet,13.15,1499(E),30.03.2022,ok,Tablet 150 mg 1 Tablet 13.15 1499(E) 30.03.2022
+6.3.3,Fluconazole,Tablet 200 mg,1 Tablet,20.86,1499(E),30.03.2022,ok,Tablet 200 mg 1 Tablet 20.86 1499(E) 30.03.2022
+6.3.3,Fluconazole,Tablet 400 mg,1 Tablet,34.69,1499(E),30.03.2022,ok,Tablet 400 mg 1 Tablet 34.69 1499(E) 30.03.2022
+6.3.3,Fluconazole,Injection 200 mg/100 ml,Each Pack,118.17,1499(E),30.03.2022,ok,Injection 200 mg/100 ml Each Pack 118.17 1499(E) 30.03.2022
+6.3.4,Griseofulvin,Tablet 125 mg,1 Tablet,0.91,1499(E),30.03.2022,ok,6.3.4 Griseofulvin Tablet 125 mg 1 Tablet 0.91 1499(E) 30.03.2022
+6.3.4,Griseofulvin,Tablet 250 mg,1 Tablet,1.77,1499(E),30.03.2022,ok,Tablet 250 mg 1 Tablet 1.77 1499(E) 30.03.2022
+6.3.4,Griseofulvin,Tablet 375 mg,1 Tablet,4.77,1499(E),30.03.2022,ok,Tablet 375 mg 1 Tablet 4.77 1499(E) 30.03.2022
+6.4.1.1,Acyclovir,Ointment 3%,1 gm,11.56,1499(E),30.03.2022,ok,6.4.1.1 Acyclovir Ointment 3% 1 gm 11.56 1499(E) 30.03.2022
+6.4.1.1,Acyclovir,Oral Liquid 400 mg/5ml,1 ml,1.41,1499(E),30.03.2022,ok,Oral Liquid 400 mg/5ml 1 ml 1.41 1499(E) 30.03.2022
+6.4.1.1,Acyclovir,Tablet 200 mg,1 Tablet,7.52,1499(E),30.03.2022,ok,Tablet 200 mg 1 Tablet 7.52 1499(E) 30.03.2022
+6.4.1.1,Acyclovir,Tablet 400 mg,1 Tablet,13.67,1499(E),30.03.2022,ok,Tablet 400 mg 1 Tablet 13.67 1499(E) 30.03.2022
+6.4.1.1,Acyclovir,Powder for Injection 250 mg,Each Pack,394.52,1499(E),30.03.2022,ok,Powder for Injection 250 mg Each Pack 394.52 1499(E) 30.03.2022
+6.4.1.1,Acyclovir,Powder for Injection 500 mg,Each Pack,509.56,1499(E),30.03.2022,ok,Powder for Injection 500 mg Each Pack 509.56 1499(E) 30.03.2022
+6.4.2.1,Ganciclovir,Capsule 250 mg,1 Capsule,133.48,1499(E),30.03.2022,ok,6.4.2.1 Ganciclovir Capsule 250 mg 1 Capsule 133.48 1499(E) 30.03.2022
+6.4.2.1,6.3–Antifungal medicines 6.4–Antiviral medicines 6.4.1–Antiherpes medicines 6.4.2–Anti Cytomegalovirus (CMV) medicines Note :,Powder for Injection 500 mg,Each Pack,1873.81,1499(E),30.03.2022,ok,Powder for Injection 500 mg Each Pack 1873.81 1499(E) 30.03.2022
+6.4.3.1.1,Abacavir Tablet 60 mg,Tablet 300 mg,1 Tablet,52.36,1499(E),30.03.2022,ok,Tablet 300 mg 1 Tablet 52.36 1499(E) 30.03.2022
+6.4.3.1.2,Abacavir (A) + Lamivudine (B),Tablet 60 mg (A) +30 mg (B),1 Tablet,22.30,1499(E),30.03.2022,ok,Tablet 60 mg (A) +30 mg (B) 1 Tablet 22.30 1499(E) 30.03.2022
+6.4.3.1.2,Tablet 600 mg (A)+ 300 mg (B) 1,,Tablet,101.18,1499(E),30.03.2022,check,1 Tablet 101.18 1499(E) 30.03.2022
+6.4.3.1.3,Lamivudine (A) + Nevirapine (B) + Stavudine (C) Dispersible Tablet 30 mg (A) + 50 mg (B) + 6 mg (C) 1,,Tablet,5.49,1499(E),30.03.2022,check,1 Tablet 5.49 1499(E) 30.03.2022
+6.4.3.1.3,Tablet 150 mg (A) + 200 mg (B) + 30 mg (C) 1,,Tablet,17.32,1499(E),30.03.2022,check,1 Tablet 17.32 1499(E) 30.03.2022
+6.4.3.1.4,Lamivudine (A) + Zidovudine (B) Tablet 30 mg (A) + 60 mg (B) Tablet 150 mg (A) + 300 mg (B) 1,,Tablet,22.28,1499(E),30.03.2022,check,1 Tablet 22.28 1499(E) 30.03.2022
+6.4.3.1.5,Stavudine (A) + Lamivudine (B) Dispersible Tablet 6 mg (A) + 30 mg (B),Tablet 30 mg (A) + 150 mg (B),1 Tablet,10.60,1499(E),30.03.2022,ok,Tablet 30 mg (A) + 150 mg (B) 1 Tablet 10.60 1499(E) 30.03.2022
+6.4.3.1.6,Tenofovir (A) + Lamivudine (B) Tablet 300 mg (A) +300 mg (B) 1,,Tablet,49.84,1499(E),30.03.2022,check,1 Tablet 49.84 1499(E) 30.03.2022
+6.4.3.1.7,Tenofovir (A) + Lamivudine (B) + Efavirenz © Tablet 300 mg (A) + 300 mg (B) + 600 mg © 1,,Tablet,114.44,1499(E),30.03.2022,check,1 Tablet 114.44 1499(E) 30.03.2022
+6.4.3.1.8,Zidovudine,Tablet 300 mg,1 Tablet,15.83,1499(E),30.03.2022,ok,6.4.3.1.8 Zidovudine Tablet 300 mg 1 Tablet 15.83 1499(E) 30.03.2022
+6.4.3.1.8,Oral liquid 50 mg/5 ml,Capsule 300 mg,1 Capsule,2.29,1499(E),30.03.2022,check,Capsule 300 mg 1 Capsule 2.29 1499(E) 30.03.2022
+6.4.3.1.9,Zidovudine (A) + Lamivudine (B) + Nevirapine © Tablet 60 mg (A) + 30 mg (B) + 50 mg (C) Tablet 300 mg (A) + 150 mg (B) + 200 mg (C) 1,,Tablet,22.37,1499(E),30.03.2022,check,1 Tablet 22.37 1499(E) 30.03.2022
+6.4.3.2.1,Efavirenz Tablet 50 mg,Capsule 200 mg,1 Capsule,26.73,1499(E),30.03.2022,ok,Capsule 200 mg 1 Capsule 26.73 1499(E) 30.03.2022
+6.4.3.2.1,Efavirenz Tablet 50 mg,Capsule 600 mg,1 Capsule,69.65,1499(E),30.03.2022,ok,Capsule 600 mg 1 Capsule 69.65 1499(E) 30.03.2022
+6.4.3.2.1,Efavirenz Tablet 50 mg,Tablet 200 mg,1 Tablet,25.18,1499(E),30.03.2022,ok,Tablet 200 mg 1 Tablet 25.18 1499(E) 30.03.2022
+6.4.3.2.1,Efavirenz Tablet 50 mg,Tablet 600 mg,1 Tablet,78.85,1499(E),30.03.2022,ok,Tablet 600 mg 1 Tablet 78.85 1499(E) 30.03.2022
+6.4.3.2.2,Nevirapine Dispersible Tablet 50 mg,Tablet 200 mg,1 Tablet,15.89,1499(E),30.03.2022,ok,Tablet 200 mg 1 Tablet 15.89 1499(E) 30.03.2022
+6.4.3.2.2,Nevirapine Dispersible Tablet 50 mg,Oral liquid 50 mg/5 ml,1 ml,0.93,1499(E),30.03.2022,ok,Oral liquid 50 mg/5 ml 1 ml 0.93 1499(E) 30.03.2022
+6.4.3.3.1,Raltegravir,Tablet 400 mg,1 Tablet,173.77,1499(E),30.03.2022,ok,6.4.3.3.1 Raltegravir Tablet 400 mg 1 Tablet 173.77 1499(E) 30.03.2022
+6.4.3.4.1,Atazanavir (A) + Ritonavir (B) Tablet 300 mg (A) + 100 mg (B) 1,,Tablet,109.61,1499(E),30.03.2022,check,1 Tablet 109.61 1499(E) 30.03.2022
+6.4.3.4.2,Darunavir,Tablet 600 mg,1 Tablet,185.33,1499(E),30.03.2022,ok,6.4.3.4.2 Darunavir Tablet 600 mg 1 Tablet 185.33 1499(E) 30.03.2022
+6.4.3.4.3,Lopinavir (A) + Ritonavir (B),Tablet 100 mg (A) + 25 mg (B),1 Tablet,26.11,1499(E),30.03.2022,ok,Tablet 100 mg (A) + 25 mg (B) 1 Tablet 26.11 1499(E) 30.03.2022
+6.4.3.4.3,Lopinavir (A) + Ritonavir (B),Tablet 200 mg (A) + 50 mg (B),1 Tablet,50.59,1499(E),30.03.2022,ok,Tablet 200 mg (A) + 50 mg (B) 1 Tablet 50.59 1499(E) 30.03.2022
+6.4.3.4.4,Ritonavir,Capsule 100 mg,1 Capsule,31.34,1499(E),30.03.2022,ok,6.4.3.4.4 Ritonavir Capsule 100 mg 1 Capsule 31.34 1499(E) 30.03.2022
+6.4.3.4.4,Ritonavir,Tablet 100 mg,1 Tablet,32.23,1499(E),30.03.2022,ok,Tablet 100 mg 1 Tablet 32.23 1499(E) 30.03.2022
+6.4.4.1,Entecavir,Tablet 0.5 mg,1 Tablet,88.59,1499(E),30.03.2022,ok,6.4.4.1 Entecavir Tablet 0.5 mg 1 Tablet 88.59 1499(E) 30.03.2022
+6.4.4.1,Entecavir,Tablet 1 mg,1 Tablet,140.76,1499(E),30.03.2022,ok,Tablet 1 mg 1 Tablet 140.76 1499(E) 30.03.2022
+6.4.4.2,Pegylated interferon alfa 2a,Injection 180 mcg,Each Pack,8786.05,1499(E),30.03.2022,ok,Injection 180 mcg Each Pack 8786.05 1499(E) 30.03.2022
+6.4.4.2,Pegylated interferon alfa 2b,Injection 100 mcg,Each Pack,17371.08,1499(E),30.03.2022,ok,Injection 100 mcg Each Pack 17371.08 1499(E) 30.03.2022
+6.4.4.2,Pegylated interferon alfa 2b,Injection 120 mcg,Each Pack,16177.38,1499(E),30.03.2022,ok,Injection 120 mcg Each Pack 16177.38 1499(E) 30.03.2022
+6.4.4.2,Pegylated interferon,Injection 80 mcg,Each Pack,13887.68,1499(E),30.03.2022,ok,Pegylated interferon Injection 80 mcg Each Pack 13887.68 1499(E) 30.03.2022
+6.4.4.3,Ribavirin,Capsule 200 mg,1 Capsule,92.88,1499(E),30.03.2022,ok,6.4.4.3 Ribavirin Capsule 200 mg 1 Capsule 92.88 1499(E) 30.03.2022
+6.4.4.4,Sofosbuvir,Tablet 400 mg,1 Tablet,741.12,1499(E),30.03.2022,ok,6.4.4.4 Sofosbuvir Tablet 400 mg 1 Tablet 741.12 1499(E) 30.03.2022
+6.4.4.5,Tenofovir,Tablet 300 mg,1 Tablet,52.39,1499(E),30.03.2022,ok,6.4.4.5 Tenofovir Tablet 300 mg 1 Tablet 52.39 1499(E) 30.03.2022
+6.5.1.1,Diloxanide furoate,Tablet 500 mg,1 Tablet,1.17,1499(E),30.03.2022,ok,6.5.1.1 Diloxanide furoate Tablet 500 mg 1 Tablet 1.17 1499(E) 30.03.2022
+6.5.1.2,Metronidazole,Injection 500mg/100ml,1 ml,0.22,1499(E),30.03.2022,ok,6.5.1.2 Metronidazole Injection 500mg/100ml 1 ml 0.22 1499(E) 30.03.2022
+6.5.1.2,Metronidazole,Oral Liquid 200 mg/5ml,1 ml,0.50,1499(E),30.03.2022,ok,Oral Liquid 200 mg/5ml 1 ml 0.50 1499(E) 30.03.2022
+6.5.1.2,Metronidazole,Tablet 200 mg,1 Tablet,0.76,1499(E),30.03.2022,ok,Tablet 200 mg 1 Tablet 0.76 1499(E) 30.03.2022
+6.5.1.2,Metronidazole,Tablet 400 mg,1 Tablet,1.42,1499(E),30.03.2022,ok,Tablet 400 mg 1 Tablet 1.42 1499(E) 30.03.2022
+6.5.2.1,Amphotericin B a) Amphotericin B (conventional),Powder for Injection 50 mg,Each Pack,343.91,1499(E),30.03.2022,ok,Powder for Injection 50 mg Each Pack 343.91 1499(E) 30.03.2022
+6.5.2.1,b) Lipid/ Liposomal Amphotericin B Powder for Injection 50 mg(Lipid) Each Pack 3558.99 1499(E) 30.03.2022 Powder for Injection 50 mg(Liposomal) Each,,Pack,8290.00,1499(E),30.03.2022,check,Each Pack 8290.00 1499(E) 30.03.2022
+6.5.3.1.1,Artemether (A) + Lumefantrine (B),Tablet 20 mg (A) + 120 mg (B),1 Tablet,13.90,1499(E),30.03.2022,ok,Tablet 20 mg (A) + 120 mg (B)  1 Tablet 13.90 1499(E) 30.03.2022
+6.5.3.1.1,Artemether (A) + Lumefantrine (B),Tablet 40 mg (A) + 240 mg (B),1 Tablet,17.92,1499(E),30.03.2022,ok,Tablet 40 mg (A) + 240 mg (B) 1 Tablet 17.92 1499(E) 30.03.2022
+6.5.3.1.1,Artemether (A) + Lumefantrine (B),Tablet 80 mg (A) + 480 mg (B),1 Tablet,25.72,1499(E),30.03.2022,ok,Tablet 80 mg (A) + 480 mg (B) 1 Tablet 25.72 1499(E) 30.03.2022
+6.5.3.1.1,Oral liquid 80 mg (A) + 480 mg (B)/5 ml 1,,ml,4.47,1499(E),30.03.2022,check,1 ml 4.47 1499(E) 30.03.2022
+6.5.3.1.2,Artesunate,Powder for Injection 60 mg,Each Pack,242.69,1499(E),30.03.2022,ok,6.5.3.1.2 Artesunate Powder for Injection 60 mg Each Pack 242.69 1499(E) 30.03.2022
+6.5.3.1.2,Artesunate,Powder for Injection 120 mg,Each Pack,462.04,1499(E),30.03.2022,ok,Powder for Injection 120 mg Each Pack 462.04 1499(E) 30.03.2022
+6.5.3.1.3,Artesunate (A) + Sulphadoxine - Pyrimethamine (B) Combi pack (A+B) 6.4.4–Medicines for hepatitis B and hepatitis C Section 6.5–Antiprotozoal Medicines 6.5.1–Antiamoebic and antigiardiasis medicines 6.5.2–Antileishmaniasis medicines 6.5.3–Antimalarial medicines 6.5.3.1–For curative treatment Note : 1 Tablet 25 mg (A) + 1 Tablet(250 mg + 12.5 mg) (B) Combi,,pack,21.83,1499(E),30.03.2022,check,Combi pack 21.83 1499(E) 30.03.2022
+6.5.3.1.3,1 Tablet 50 mg (A) + 1 Tablet(500 mg + 25 mg) (B) Combi,,Pack,23.56,1499(E),30.03.2022,check,Combi Pack 23.56 1499(E) 30.03.2022
+6.5.3.1.3,1 Tablet 100 mg (A) + 1 Tablet(750 mg + 37.5 mg) (B) Combi,,pack,32.75,1499(E),30.03.2022,check,Combi pack 32.75 1499(E) 30.03.2022
+6.5.3.1.3,1 Tablet 150 mg (A) + 2 Tablet(500 mg + 25 mg) (B) Combi,,pack,44.46,1499(E),30.03.2022,check,Combi pack 44.46 1499(E) 30.03.2022
+6.5.3.1.3,1 Tablet 200 mg (A) + 2 Tablet(750 mg + 37.5 mg) (B) Combi,,pack,40.54,1499(E),30.03.2022,check,Combi pack 40.54 1499(E) 30.03.2022
+6.5.3.1.4,Chloroquine,Tablet 150 mg,1 Tablet,1.32,1499(E),30.03.2022,ok,6.5.3.1.4 Chloroquine Tablet 150 mg 1 Tablet 1.32 1499(E) 30.03.2022
+6.5.3.1.4,Chloroquine,Oral liquid 50 mg/5 ml,1 ml,0.33,1499(E),30.03.2022,ok,Oral liquid 50 mg/5 ml 1 ml 0.33 1499(E) 30.03.2022
+6.5.3.1.5,Clindamycin,Capsule 150 mg,1 Capsule,16.07,1499(E),30.03.2022,ok,6.5.3.1.5 Clindamycin Capsule 150 mg 1 Capsule 16.07 1499(E) 30.03.2022
+6.5.3.1.5,Clindamycin,Capsule 300 mg,1 Capsule,26.24,1499(E),30.03.2022,ok,Capsule 300 mg 1 Capsule 26.24 1499(E) 30.03.2022
+6.5.3.1.5,Clindamycin,Tablet 300 mg,1 Tablet,16.93,1499(E),30.03.2022,ok,Tablet 300 mg 1 Tablet 16.93 1499(E) 30.03.2022
+6.5.3.1.6,Primaquine,Tablet 15 mg,1 Tablet,5.07,1499(E),30.03.2022,ok,6.5.3.1.6 Primaquine Tablet 15 mg 1 Tablet 5.07 1499(E) 30.03.2022
+6.5.3.1.6,Primaquine,Tablet 2.5 mg,1 Tablet,1.73,1499(E),30.03.2022,ok,Tablet 2.5 mg 1 Tablet 1.73 1499(E) 30.03.2022
+6.5.3.1.6,Primaquine,Tablet 7.5 mg,1 Tablet,2.35,1499(E),30.03.2022,ok,Tablet 7.5 mg 1 Tablet 2.35 1499(E) 30.03.2022
+6.5.3.1.7,Quinine,Tablet 300 mg,1 Tablet,6.36,1499(E),30.03.2022,ok,6.5.3.1.7 Quinine Tablet 300 mg 1 Tablet 6.36 1499(E) 30.03.2022
+6.5.3.1.7,Quinine,Injection 300 mg/ml,1 ml,11.29,1499(E),30.03.2022,ok,Injection 300 mg/ml 1 ml 11.29 1499(E) 30.03.2022
+6.5.3.2.1,Mefloquine,Tablet 250 mg,1 Tablet,56.60,1499(E),30.03.2022,ok,6.5.3.2.1 Mefloquine Tablet 250 mg 1 Tablet 56.60 1499(E) 30.03.2022
+6.5.4.1,Co-trimoxazole [Sulphamethoxazol e (A) +Trimethoprim (B)],Tablet 400 mg (A) + 80 mg (B),1 Tablet,0.86,1499(E),30.03.2022,ok,Tablet 400 mg (A) + 80 mg (B)  1 Tablet 0.86 1499(E) 30.03.2022
+6.5.4.1,Tablet 800 mg (A) + 160 mg (B) 1,,Tablet,2.25,1499(E),30.03.2022,check,1 Tablet 2.25 1499(E) 30.03.2022
+6.5.4.1,Oral liquid 200 mg (A) + 40 mg (B)/5 ml 1,,ml,0.37,1499(E),30.03.2022,check,1 ml 0.37 1499(E) 30.03.2022
+7.1.2,Paracetamol,Oral Liquid 100 mg/5ml,1 ml,0.56,1499(E),30.03.2022,ok,7.1.2 Paracetamol Oral Liquid 100 mg/5ml 1 ml 0.56 1499(E) 30.03.2022
+7.1.2,Paracetamol,Oral Liquid 120 mg/5ml,1 ml,0.59,1499(E),30.03.2022,ok,Oral Liquid 120 mg/5ml 1 ml 0.59 1499(E) 30.03.2022
+7.1.2,Paracetamol,Oral Liquid 125 mg/5ml,1 ml,0.38,1499(E),30.03.2022,ok,Oral Liquid 125 mg/5ml 1 ml 0.38 1499(E) 30.03.2022
+7.1.2,Paracetamol,Oral Liquid 150 mg/5ml,1 ml,0.64,1499(E),30.03.2022,ok,Oral Liquid 150 mg/5ml 1 ml 0.64 1499(E) 30.03.2022
+7.1.2,Paracetamol,Oral Liquid 250 mg/5ml,1 ml,0.66,1499(E),30.03.2022,ok,Oral Liquid 250 mg/5ml 1 ml 0.66 1499(E) 30.03.2022
+7.1.2,Paracetamol,Oral Liquid 500 mg/5ml,1 ml,0.71,1499(E),30.03.2022,ok,Oral Liquid 500 mg/5ml 1 ml 0.71 1499(E) 30.03.2022
+7.1.2,Paracetamol,Oral Liquid 650 mg/5ml,1 ml,0.58,1499(E),30.03.2022,ok,Oral Liquid 650 mg/5ml 1 ml 0.58 1499(E) 30.03.2022
+7.1.2,Paracetamol,Tablet 500 mg,1 Tablet,1.01,1499(E),30.03.2022,ok,Tablet 500 mg 1 Tablet 1.01 1499(E) 30.03.2022
+7.1.2,Paracetamol,Tablet 650 mg,1 Tablet,2.04,1499(E),30.03.2022,ok,Tablet 650 mg 1 Tablet 2.04 1499(E) 30.03.2022
+3.41,1499(E) 30.03.2022,Injection 150 mg/ml Each Pack,(1 ml),4.66,1499(E),30.03.2022,check,Injection 150 mg/ml Each Pack (1 ml) 4.66 1499(E) 30.03.2022
+3.41,1499(E) 30.03.2022,Injection 150 mg/ml Each Pack,(2 ml),7.16,1499(E),30.03.2022,check,Injection 150 mg/ml Each Pack (2 ml) 7.16 1499(E) 30.03.2022
+3.41,1499(E) 30.03.2022,Injection 150 mg/ml Each Pack,(3 ml),9.67,1499(E),30.03.2022,check,Injection 150 mg/ml Each Pack (3 ml) 9.67 1499(E) 30.03.2022
+3.41,1499(E) 30.03.2022,Injection 150 mg/ml Each Pack,(4 ml),12.17,1499(E),30.03.2022,check,Injection 150 mg/ml Each Pack (4 ml) 12.17 1499(E) 30.03.2022
+3.41,1499(E) 30.03.2022,Injection 150 mg/ml Each Pack,(5 ml),14.68,1499(E),30.03.2022,check,Injection 150 mg/ml Each Pack (5 ml) 14.68 1499(E) 30.03.2022
+3.41,1499(E) 30.03.2022,Injection 150 mg/ml Each Pack,(7 ml),19.68,1499(E),30.03.2022,check,Injection 150 mg/ml Each Pack (7 ml) 19.68 1499(E) 30.03.2022
+3.41,Suppository 170 mg,,Each Suppository,8.54,1499(E),30.03.2022,check,Suppository 170 mg Each Suppository 8.54 1499(E) 30.03.2022
+3.41,Suppository 80 mg,,Each Suppository,7.22,1499(E),30.03.2022,check,Suppository 80 mg Each Suppository 7.22 1499(E) 30.03.2022
+7.1.3,Sumatriptan,Tablet 25mg,1 Tablet,36.96,1499(E),30.03.2022,ok,7.1.3 Sumatriptan Tablet 25mg 1 Tablet 36.96 1499(E) 30.03.2022
+7.1.3,Sumatriptan,Tablet 50mg,1 Tablet,57.22,1499(E),30.03.2022,ok,Tablet 50mg 1 Tablet 57.22 1499(E) 30.03.2022
+7.2.1,Flunarizine,Tablet 5 mg,1 Tablet,3.06,1499(E),30.03.2022,ok,7.2.1 Flunarizine Tablet 5 mg 1 Tablet 3.06 1499(E) 30.03.2022
+7.2.1,Flunarizine,Tablet 10 mg,1 Tablet,5.26,1499(E),30.03.2022,ok,Tablet 10 mg 1 Tablet 5.26 1499(E) 30.03.2022
+7.2.2,Propranolol,Capsule 40 mg,1 Capsule,4.22,1499(E),30.03.2022,ok,7.2.2 Propranolol Capsule 40 mg 1 Capsule 4.22 1499(E) 30.03.2022
+7.2.2,Propranolol,Capsule 80 mg,1 Capsule,6.41,1499(E),30.03.2022,ok,Capsule 80 mg 1 Capsule 6.41 1499(E) 30.03.2022
+7.2.2,Propranolol,Tablet 10 mg,1 Tablet,1.30,1499(E),30.03.2022,ok,Tablet 10 mg 1 Tablet 1.30 1499(E) 30.03.2022
+7.2.2,Propranolol,Tablet 40 mg,1 Tablet,3.06,1499(E),30.03.2022,ok,Tablet 40 mg 1 Tablet 3.06 1499(E) 30.03.2022
+7.2.2,Propranolol,Tablet 80 mg,1 Tablet,5.55,1499(E),30.03.2022,ok,Tablet 80 mg 1 Tablet 5.55 1499(E) 30.03.2022
+8.1.1,5-Fluorouracil,Injection 250 mg/5 ml,1 ml,2.59,1499(E),30.03.2022,ok,8.1.1 5-Fluorouracil Injection 250 mg/5 ml 1 ml 2.59 1499(E) 30.03.2022
+8.1.2,6-Mercaptopurine,Tablet 50mg,1 Tablet,7.17,1499(E),30.03.2022,ok,8.1.2 6-Mercaptopurine Tablet 50mg 1 Tablet 7.17 1499(E) 30.03.2022
+8.1.3,Actinomycin D,Powder for Injection 0.5 mg,Each Pack,352.13,1499(E),30.03.2022,ok,8.1.3 Actinomycin D Powder for Injection 0.5 mg Each Pack 352.13 1499(E) 30.03.2022
+8.1.4,All-trans retinoic acid,Capsule 10 mg,1 Capsule,90.83,1499(E),30.03.2022,ok,8.1.4 All-trans retinoic acid Capsule 10 mg 1 Capsule 90.83 1499(E) 30.03.2022
+8.1.5,Arsenic trioxide,Injection 1mg/ml,1 ml,60.29,1499(E),30.03.2022,ok,8.1.5 Arsenic trioxide Injection 1mg/ml 1 ml 60.29 1499(E) 30.03.2022
+8.1.6,Bleomycin,Powder for Injection 15 units,Each Pack,689.25,1499(E),30.03.2022,ok,8.1.6 Bleomycin Powder for Injection 15 units Each Pack 689.25 1499(E) 30.03.2022
+8.1.7,Bortezomib,Powder for Injection 2mg,Each Pack,13656.22,1499(E),30.03.2022,ok,8.1.7 Bortezomib Powder for Injection 2mg Each Pack 13656.22 1499(E) 30.03.2022
+8.1.8,Calcium folinate,Tablet 15 mg,1 Tablet,45.29,1499(E),30.03.2022,ok,8.1.8 Calcium folinate Tablet 15 mg 1 Tablet 45.29 1499(E) 30.03.2022
+8.1.9,Capecitabine,Tablet 500 mg,1 Tablet,140.33,1499(E),30.03.2022,ok,8.1.9 Capecitabine Tablet 500 mg 1 Tablet 140.33 1499(E) 30.03.2022
+8.1.10,Carboplatin,Injection 10 mg/ml,1 ml,59.08,1499(E),30.03.2022,ok,8.1.10 Carboplatin Injection 10 mg/ml 1 ml 59.08 1499(E) 30.03.2022
+8.1.11,Chlorambucil,Tablet 2 mg,1 Tablet,40.98,1499(E),30.03.2022,ok,8.1.11 Chlorambucil Tablet 2 mg 1 Tablet 40.98 1499(E) 30.03.2022
+8.1.11,Chlorambucil,Tablet 5 mg,1 Tablet,92.09,1499(E),30.03.2022,ok,Tablet 5 mg 1 Tablet 92.09 1499(E) 30.03.2022
+8.1.12,Cisplatin,Injection 1mg/ml,1 ml,7.65,1499(E),30.03.2022,ok,8.1.12 Cisplatin Injection 1mg/ml 1 ml 7.65 1499(E) 30.03.2022
+8.1.13,Cyclophosphamide,Tablet 50 mg,1 Tablet,4.50,1499(E),30.03.2022,ok,8.1.13 Cyclophosphamide Tablet 50 mg 1 Tablet 4.50 1499(E) 30.03.2022
+8.1.13,Tablet 200 mg,Powder for Injection 500 mg,Each Pack,88.62,1499(E),30.03.2022,check,Powder for Injection 500 mg Each Pack 88.62 1499(E) 30.03.2022
+8.1.14,Cytosine arabinoside,Injection 100 mg/ml,Each Pack,220.59,1499(E),30.03.2022,ok,8.1.14 Cytosine arabinoside Injection 100 mg/ml Each Pack 220.59 1499(E) 30.03.2022
+8.1.14,Cytosine arabinoside,Powder for Injection 1000 mg,Each Pack,1189.78,1499(E),30.03.2022,ok,Powder for Injection 1000 mg Each Pack 1189.78 1499(E) 30.03.2022
+8.1.14,Cytosine arabinoside,Powder for Injection 500 mg,Each Pack,568.66,1499(E),30.03.2022,ok,Powder for Injection 500 mg Each Pack 568.66 1499(E) 30.03.2022
+8.1.15,Dacarbazine,Powder for Injection 200 mg,Each Pack,487.79,1499(E),30.03.2022,ok,8.1.15 Dacarbazine Powder for Injection 200 mg Each Pack 487.79 1499(E) 30.03.2022
+8.1.15,Dacarbazine,Powder for Injection 500 mg,Each Pack,1100.41,1499(E),30.03.2022,ok,Powder for Injection 500 mg Each Pack 1100.41 1499(E) 30.03.2022
+8.1.16,Daunorubicin Injection 5 mg/ml Powder for I.V. Injection 20 mg (5 mg/ml) Each,,pack,270.01,1499(E),30.03.2022,check,Each pack 270.01 1499(E) 30.03.2022
+8.1.17,Docetaxel,Powder for Injection 20 mg,Each Pack,3323.65,1499(E),30.03.2022,ok,8.1.17 Docetaxel Powder for Injection 20 mg Each Pack 3323.65 1499(E) 30.03.2022
+8.1.17,Docetaxel,Powder for Injection 80 mg,Each Pack,12636.74,1499(E),30.03.2022,ok,Powder for Injection 80 mg Each Pack 12636.74 1499(E) 30.03.2022
+8.1.18,Doxorubicin,Injection 2 mg/ml,1 ml,39.86,1499(E),30.03.2022,ok,8.1.18 Doxorubicin Injection 2 mg/ml 1 ml 39.86 1499(E) 30.03.2022
+8.1.19,Etoposide,Capsule 50 mg,1 Capsule,60.37,1499(E),30.03.2022,ok,8.1.19 Etoposide Capsule 50 mg 1 Capsule 60.37 1499(E) 30.03.2022
+8.1.19,Capsule 100 mg,Injection 20 mg/ml,1 ml,39.81,1499(E),30.03.2022,check,Injection 20 mg/ml 1 ml 39.81 1499(E) 30.03.2022
+8.1.20,Gefitinib,Tablet 250 mg,1 Tablet,475.90,1499(E),30.03.2022,ok,8.1.20 Gefitinib Tablet 250 mg 1 Tablet 475.90 1499(E) 30.03.2022
+8.1.21,Gemcitabine,Powder for Injection 1 gm,Each Pack,5890.65,1499(E),30.03.2022,ok,8.1.21 Gemcitabine Powder for Injection 1 gm Each Pack 5890.65 1499(E) 30.03.2022
+8.1.21,Gemcitabine,Powder for Injection 200mg,Each Pack,1300.95,1499(E),30.03.2022,ok,Powder for Injection 200mg Each Pack 1300.95 1499(E) 30.03.2022
+8.1.22,Ifosfamide,Powder for Injection 1g,Each Pack,401.77,1499(E),30.03.2022,ok,8.1.22 Ifosfamide Powder for Injection 1g Each Pack 401.77 1499(E) 30.03.2022
+8.1.22,Ifosfamide,Powder for Injection 2g,Each Pack,1054.59,1499(E),30.03.2022,ok,Powder for Injection 2g Each Pack 1054.59 1499(E) 30.03.2022
+8.1.23,Imatinib,Capsule 100 mg,1 Capsule,86.20,1499(E),30.03.2022,ok,8.1.23 Imatinib Capsule 100 mg 1 Capsule 86.20 1499(E) 30.03.2022
+8.1.23,Imatinib,Capsule 400 mg,1 Capsule,283.61,1499(E),30.03.2022,ok,Capsule 400 mg 1 Capsule 283.61 1499(E) 30.03.2022
+8.1.23,Imatinib,Tablet 100 mg,1 Tablet,88.18,1499(E),30.03.2022,ok,Tablet 100 mg 1 Tablet 88.18 1499(E) 30.03.2022
+8.1.23,Imatinib,Tablet 400 mg,1 Tablet,255.28,1499(E),30.03.2022,ok,Tablet 400 mg 1 Tablet 255.28 1499(E) 30.03.2022
+8.1.24,L-Asparaginase Powder for Injection 10000 KU Each,,Pack,1782.47,1499(E),30.03.2022,check,Each Pack 1782.47 1499(E) 30.03.2022
+8.1.24,L-Asparaginase Powder for Injection 10000 KU Each,Powder for Injection 5000KU,Each Pack,1150.56,1499(E),30.03.2022,ok,Powder for Injection 5000KU Each Pack 1150.56 1499(E) 30.03.2022
+8.1.25,Melphalan,Tablet 2 mg,1 Tablet,108.93,1499(E),30.03.2022,ok,8.1.25 Melphalan Tablet 2 mg 1 Tablet 108.93 1499(E) 30.03.2022
+8.1.25,Melphalan,Tablet 5 mg,1 Tablet,186.83,1499(E),30.03.2022,ok,Tablet 5 mg 1 Tablet 186.83 1499(E) 30.03.2022
+8.1.26,Mesna,Injection 100 mg/ml,1 ml,18.62,1499(E),30.03.2022,ok,8.1.26 Mesna Injection 100 mg/ml 1 ml 18.62 1499(E) 30.03.2022
+8.1.27,Methotrexate,Injection 25 mg/ml,1 ml,53.41,1499(E),30.03.2022,ok,8.1.27 Methotrexate Injection 25 mg/ml 1 ml 53.41 1499(E) 30.03.2022
+8.1.27,Methotrexate,Injection 50 mg/ml,1 ml,44.47,1499(E),30.03.2022,ok,Injection 50 mg/ml 1 ml 44.47 1499(E) 30.03.2022
+8.1.27,Methotrexate,Tablet 10 mg,1 Tablet,13.48,1499(E),30.03.2022,ok,Tablet 10 mg 1 Tablet 13.48 1499(E) 30.03.2022
+8.1.27,Methotrexate,Tablet 2.5 mg,1 Tablet,5.32,1499(E),30.03.2022,ok,Tablet 2.5 mg 1 Tablet 5.32 1499(E) 30.03.2022
+8.1.27,Methotrexate,Tablet 7.5 mg,1 Tablet,12.86,1499(E),30.03.2022,ok,Tablet 7.5 mg 1 Tablet 12.86 1499(E) 30.03.2022
+8.1.27,Methotrexate,Tablet 5 mg,1 Tablet,9.29,1499(E),30.03.2022,ok,Tablet 5 mg 1 Tablet 9.29 1499(E) 30.03.2022
+8.1.28,Oxaliplatin,Injection 100mg(as licensed),Each Pack,4962.10,1499(E),30.03.2022,ok,8.1.28 Oxaliplatin Injection 100mg(as licensed) Each Pack 4962.10 1499(E) 30.03.2022
+8.1.28,Oxaliplatin,Injection 50mg(as licensed),Each Pack,2885.84,1499(E),30.03.2022,ok,Injection 50mg(as licensed) Each Pack 2885.84 1499(E) 30.03.2022
+8.1.29,Paclitaxel,Injection 100 mg/16.7 ml,1 ml,228.33,1499(E),30.03.2022,ok,8.1.29 Paclitaxel Injection 100 mg/16.7 ml 1 ml 228.33 1499(E) 30.03.2022
+8.1.29,Paclitaxel,Injection 30 mg/ 5ml,1 ml,228.33,1499(E),30.03.2022,ok,Injection 30 mg/ 5ml 1 ml 228.33 1499(E) 30.03.2022
+8.1.30,Procarbazine,Capsule 50 mg,1 Capsule,38.38,1499(E),30.03.2022,ok,8.1.30 Procarbazine Capsule 50 mg 1 Capsule 38.38 1499(E) 30.03.2022
+8.1.30,Procarbazine,Tablet 50 mg,1 Tablet,52.30,1499(E),30.03.2022,ok,Tablet 50 mg 1 Tablet 52.30 1499(E) 30.03.2022
+8.1.31,Rituximab,Injection 10 mg/ml,1 ml,842.18,1499(E),30.03.2022,ok,8.1.31 Rituximab Injection 10 mg/ml 1 ml 842.18 1499(E) 30.03.2022
+8.1.32,Temozolomide,Capsule 100 mg,1 Capsule,2313.54,1499(E),30.03.2022,ok,8.1.32 Temozolomide Capsule 100 mg 1 Capsule 2313.54 1499(E) 30.03.2022
+8.1.32,Temozolomide,Capsule 20 mg,1 Capsule,662.24,1499(E),30.03.2022,ok,Capsule 20 mg 1 Capsule 662.24 1499(E) 30.03.2022
+8.1.32,Temozolomide,Capsule 250 mg,1 Capsule,5203.58,1499(E),30.03.2022,ok,Capsule 250 mg 1 Capsule 5203.58 1499(E) 30.03.2022
+8.1.32,Temozolomide,Tablet 100 mg,1 Tablet,1717.31,1499(E),30.03.2022,ok,Tablet 100 mg 1 Tablet 1717.31 1499(E) 30.03.2022
+8.1.32,Temozolomide,Tablet 20 mg,1 Tablet,416.06,1499(E),30.03.2022,ok,Tablet 20 mg 1 Tablet 416.06 1499(E) 30.03.2022
+8.1.32,Temozolomide,Tablet 250 mg,1 Tablet,4250.50,1499(E),30.03.2022,ok,Tablet 250 mg 1 Tablet 4250.50 1499(E) 30.03.2022
+8.1.33,Thalidomide,Capsule 100 mg,1 Capsule,67.84,1499(E),30.03.2022,ok,8.1.33 Thalidomide Capsule 100 mg 1 Capsule 67.84 1499(E) 30.03.2022
+8.1.33,Thalidomide,Capsule 50 mg,1 Capsule,39.19,1499(E),30.03.2022,ok,Capsule 50 mg 1 Capsule 39.19 1499(E) 30.03.2022
+8.1.34,Trastuzumab,Injection 440 mg/50 ml,Each Pack,66790.46,1499(E),30.03.2022,ok,8.1.34 Trastuzumab Injection 440 mg/50 ml Each Pack 66790.46 1499(E) 30.03.2022
+8.1.35,Vinblastine,Injection 1 mg/ml,1 ml,22.78,1499(E),30.03.2022,ok,8.1.35 Vinblastine Injection 1 mg/ml 1 ml 22.78 1499(E) 30.03.2022
+8.1.36,Vincristine,Injection 1 mg/ml,1 ml,57.86,1499(E),30.03.2022,ok,8.1.36 Vincristine Injection 1 mg/ml 1 ml 57.86 1499(E) 30.03.2022
+8.2.1,Bicalutamide,Tablet 50 mg,1 Tablet,76.18,1499(E),30.03.2022,ok,8.2.1 Bicalutamide Tablet 50 mg 1 Tablet 76.18 1499(E) 30.03.2022
+8.2.2,Letrozole,Tablet 2.5 mg,1 Tablet,45.27,1499(E),30.03.2022,ok,8.2.2 Letrozole Tablet 2.5 mg 1 Tablet 45.27 1499(E) 30.03.2022
+8.2.3,Prednisolone,Drops 1%,1 ml,5.58,1499(E),30.03.2022,ok,8.2.3 Prednisolone Drops 1% 1 ml 5.58 1499(E) 30.03.2022
+8.2.3,Prednisolone,Injection 20 mg/2ml,1 ml,3.98,1499(E),30.03.2022,ok,Injection 20 mg/2ml 1 ml 3.98 1499(E) 30.03.2022
+8.2.3,Prednisolone,Oral Liquid 15 mg/ 5ml,1 ml,0.83,1499(E),30.03.2022,ok,Oral Liquid 15 mg/ 5ml 1 ml 0.83 1499(E) 30.03.2022
+8.2.3,Prednisolone,Oral Liquid 5 mg/ 5ml,1 ml,0.48,1499(E),30.03.2022,ok,Oral Liquid 5 mg/ 5ml 1 ml 0.48 1499(E) 30.03.2022
+8.2.3,Prednisolone,Tablet 10 mg,1 Tablet,1.09,1499(E),30.03.2022,ok,Tablet 10 mg 1 Tablet 1.09 1499(E) 30.03.2022
+8.2.3,Prednisolone,Tablet 20 mg,1 Tablet,2.17,1499(E),30.03.2022,ok,Tablet 20 mg 1 Tablet 2.17 1499(E) 30.03.2022
+8.2.3,Prednisolone,Tablet 40 mg,1 Tablet,3.12,1499(E),30.03.2022,ok,Tablet 40 mg 1 Tablet 3.12 1499(E) 30.03.2022
+8.2.3,Prednisolone,Tablet 5 mg,1 Tablet,0.62,1499(E),30.03.2022,ok,Tablet 5 mg 1 Tablet 0.62 1499(E) 30.03.2022
+8.2.4,Tamoxifen,Tablet 10 mg,1 Tablet,2.86,1499(E),30.03.2022,ok,8.2.4 Tamoxifen Tablet 10 mg 1 Tablet 2.86 1499(E) 30.03.2022
+8.2.4,8.2–Hormones and antihormones used in cancer therapy Note :,Tablet 20 mg,1 Tablet,3.23,1499(E),30.03.2022,ok,Tablet 20 mg 1 Tablet 3.23 1499(E) 30.03.2022
+8.3.1,Azathioprine,Tablet 50 mg,1 Tablet,11.26,1499(E),30.03.2022,ok,8.3.1 Azathioprine Tablet 50 mg 1 Tablet 11.26 1499(E) 30.03.2022
+8.3.2,Cyclosporine Capsule10 mg,Capsule 25 mg,1 Capsule,30.55,1499(E),30.03.2022,ok,Capsule 25 mg 1 Capsule 30.55 1499(E) 30.03.2022
+8.3.2,Cyclosporine Capsule10 mg,Capsule 50 mg,1 Capsule,58.45,1499(E),30.03.2022,ok,Capsule 50 mg 1 Capsule 58.45 1499(E) 30.03.2022
+8.3.2,Cyclosporine Capsule10 mg,Capsule 100 mg,1 Capsule,113.81,1499(E),30.03.2022,ok,Capsule 100 mg 1 Capsule 113.81 1499(E) 30.03.2022
+8.3.2,Cyclosporine Capsule10 mg,Injection 50 mg/ml,1 ml,299.48,1499(E),30.03.2022,ok,Injection 50 mg/ml 1 ml 299.48 1499(E) 30.03.2022
+8.3.2,Cyclosporine Capsule10 mg,Oral Liquid 100 mg/ml,1 ml,104.95,1499(E),30.03.2022,ok,Oral Liquid 100 mg/ml 1 ml 104.95 1499(E) 30.03.2022
+8.3.3,Mycophenolate mofetil,Tablet 250 mg,1 Tablet,46.10,1499(E),30.03.2022,ok,8.3.3 Mycophenolate mofetil Tablet 250 mg 1 Tablet 46.10 1499(E) 30.03.2022
+8.3.3,Mycophenolate mofetil,Tablet 500 mg,1 Tablet,91.19,1499(E),30.03.2022,ok,Tablet 500 mg 1 Tablet 91.19 1499(E) 30.03.2022
+8.3.4,Tacrolimus,Capsule 0.5 mg,1 Capsule,24.56,1499(E),30.03.2022,ok,8.3.4 Tacrolimus Capsule 0.5 mg 1 Capsule 24.56 1499(E) 30.03.2022
+8.3.4,Tacrolimus,Capsule 1 mg,1 Capsule,43.38,1499(E),30.03.2022,ok,Capsule 1 mg 1 Capsule 43.38 1499(E) 30.03.2022
+8.3.4,Tacrolimus,Capsule 2 mg,1 Capsule,84.97,1499(E),30.03.2022,ok,Capsule 2 mg 1 Capsule 84.97 1499(E) 30.03.2022
+8.3.4,Tacrolimus,Tablet 0.5 mg,1 Tablet,20.80,1499(E),30.03.2022,ok,Tablet 0.5 mg 1 Tablet 20.80 1499(E) 30.03.2022
+8.3.4,Tacrolimus,Tablet 1 mg,1 Tablet,38.20,1499(E),30.03.2022,ok,Tablet 1 mg 1 Tablet 38.20 1499(E) 30.03.2022
+8.3.4,Tacrolimus,Tablet 2 mg,1 Tablet,75.46,1499(E),30.03.2022,ok,Tablet 2 mg 1 Tablet 75.46 1499(E) 30.03.2022
+8.4.1,Allopurinol,Tablet 100 mg,1 Tablet,2.12,1499(E),30.03.2022,ok,8.4.1 Allopurinol Tablet 100 mg 1 Tablet 2.12 1499(E) 30.03.2022
+8.4.1,Allopurinol,Tablet 300 mg,1 Tablet,8.31,1499(E),30.03.2022,ok,Tablet 300 mg 1 Tablet 8.31 1499(E) 30.03.2022
+8.4.2,Amitriptyline,Tablet 10 mg,1 Tablet,2.54,1499(E),30.03.2022,ok,8.4.2 Amitriptyline Tablet 10 mg 1 Tablet 2.54 1499(E) 30.03.2022
+8.4.2,Amitriptyline,Tablet 25 mg,1 Tablet,2.50,1499(E),30.03.2022,ok,Tablet 25 mg 1 Tablet 2.50 1499(E) 30.03.2022
+8.4.2,Amitriptyline,Tablet 50 mg,1 Tablet,6.45,1499(E),30.03.2022,ok,Tablet 50 mg 1 Tablet 6.45 1499(E) 30.03.2022
+8.4.2,Amitriptyline,Tablet 75 mg,1 Tablet,6.23,1499(E),30.03.2022,ok,Tablet 75 mg 1 Tablet 6.23 1499(E) 30.03.2022
+8.4.3,Dexamethasone,Tablet 0.5 mg,1 Tablet,0.21,1499(E),30.03.2022,ok,8.4.3 Dexamethasone Tablet 0.5 mg 1 Tablet 0.21 1499(E) 30.03.2022
+15.29,1499(E) 30.03.2022,Injection 4 mg/ml Each Pack,(2 ml),10.35,1499(E),30.03.2022,check,Injection 4 mg/ml Each Pack (2 ml) 10.35 1499(E) 30.03.2022
+8.4.4,Diazepam,Injection 5 mg/ml,1 ml,6.72,1499(E),30.03.2022,ok,8.4.4 Diazepam Injection 5 mg/ml 1 ml 6.72 1499(E) 30.03.2022
+8.4.4,Diazepam,Oral Liquid 2 mg/5ml,1 ml,3.03,1499(E),30.03.2022,ok,Oral Liquid 2 mg/5ml 1 ml 3.03 1499(E) 30.03.2022
+8.4.4,Suppository 5 mg,,1 Suppository,6.63,1499(E),30.03.2022,check,Suppository 5 mg 1 Suppository 6.63 1499(E) 30.03.2022
+8.4.4,Suppository 5 mg,Tablet 2 mg,1 Tablet,1.67,1499(E),30.03.2022,ok,Tablet 2 mg 1 Tablet 1.67 1499(E) 30.03.2022
+8.4.4,Suppository 5 mg,Tablet 5 mg,1 Tablet,1.58,1499(E),30.03.2022,ok,Tablet 5 mg 1 Tablet 1.58 1499(E) 30.03.2022
+8.4.5,Filgrastim,Injection 300 mcg,Each pack,1523.73,1499(E),30.03.2022,ok,8.4.5 Filgrastim Injection 300 mcg Each pack 1523.73 1499(E) 30.03.2022
+8.4.6,Fluoxetine,Capsule 10 mg,1 Capsule,3.30,1499(E),30.03.2022,ok,8.4.6 Fluoxetine Capsule 10 mg 1 Capsule 3.30 1499(E) 30.03.2022
+8.4.6,Fluoxetine,Capsule 20 mg,1 Capsule,4.05,1499(E),30.03.2022,ok,Capsule 20 mg 1 Capsule 4.05 1499(E) 30.03.2022
+8.4.6,Fluoxetine,Capsule 40 mg,1 Capsule,6.15,1499(E),30.03.2022,ok,Capsule 40 mg 1 Capsule 6.15 1499(E) 30.03.2022
+8.4.6,Fluoxetine,Capsule 60 mg,1 Capsule,10.87,1499(E),30.03.2022,ok,Capsule 60 mg 1 Capsule 10.87 1499(E) 30.03.2022
+8.4.6,Fluoxetine,Tablet 10 mg,1 Tablet,2.77,1499(E),30.03.2022,ok,Tablet 10 mg 1 Tablet 2.77 1499(E) 30.03.2022
+8.4.6,Fluoxetine,Tablet 20 mg,1 Tablet,4.40,1499(E),30.03.2022,ok,Tablet 20 mg 1 Tablet 4.40 1499(E) 30.03.2022
+8.4.6,Fluoxetine,Tablet 40 mg,1 Tablet,5.93,1499(E),30.03.2022,ok,Tablet 40 mg 1 Tablet 5.93 1499(E) 30.03.2022
+8.4.6,Fluoxetine,Tablet 60 mg,1 Tablet,8.22,1499(E),30.03.2022,ok,Tablet 60 mg 1 Tablet 8.22 1499(E) 30.03.2022
+8.4.7,Haloperidol,Injection 5 mg/ml,1 ml,6.47,1499(E),30.03.2022,ok,8.4.7 Haloperidol Injection 5 mg/ml 1 ml 6.47 1499(E) 30.03.2022
+8.4.7,Haloperidol,Oral Liquid 2 mg/ 5ml,1 ml,2.28,1499(E),30.03.2022,ok,Oral Liquid 2 mg/ 5ml 1 ml 2.28 1499(E) 30.03.2022
+8.4.7,Haloperidol,Tablet 1.5 mg,1 Tablet,1.84,1499(E),30.03.2022,ok,Tablet 1.5 mg 1 Tablet 1.84 1499(E) 30.03.2022
+8.4.7,Haloperidol,Tablet 10 mg,1 Tablet,4.90,1499(E),30.03.2022,ok,Tablet 10 mg 1 Tablet 4.90 1499(E) 30.03.2022
+8.4.7,Haloperidol,Tablet 20 mg,1 Tablet,5.47,1499(E),30.03.2022,ok,Tablet 20 mg 1 Tablet 5.47 1499(E) 30.03.2022
+8.4.7,Haloperidol,Tablet 5 mg,1 Tablet,3.82,1499(E),30.03.2022,ok,Tablet 5 mg 1 Tablet 3.82 1499(E) 30.03.2022
+8.4.8,Lactulose,Oral liquid 10 g/15 ml,1 ml,1.22,1499(E),30.03.2022,ok,8.4.8 Lactulose Oral liquid 10 g/15 ml 1 ml 1.22 1499(E) 30.03.2022
+8.4.9,Loperamide,Capsule 2 mg,1 Capsule,3.98,1499(E),30.03.2022,ok,8.4.9 Loperamide Capsule 2 mg 1 Capsule 3.98 1499(E) 30.03.2022
+8.4.9,Loperamide,Tablet 2 mg,1 Tablet,2.19,1499(E),30.03.2022,ok,Tablet 2 mg 1 Tablet 2.19 1499(E) 30.03.2022
+8.4.10,Metoclopramide Injection 5 mg/ml (10 ml Pack) 1,,ml,1.58,1499(E),30.03.2022,check,1 ml 1.58 1499(E) 30.03.2022
+8.4.10,8.3–Immunosuppressive medicines 8.4–Medicines used in palliative care Note :,Injection 5 mg/ml (2 ml Pack),1 ml,2.59,1499(E),30.03.2022,ok,Injection 5 mg/ml (2 ml Pack) 1 ml 2.59 1499(E) 30.03.2022
+8.4.10,8.3–Immunosuppressive medicines 8.4–Medicines used in palliative care Note :,Oral Liquid 5 mg/5ml,1 ml,0.49,1499(E),30.03.2022,ok,Oral Liquid 5 mg/5ml 1 ml 0.49 1499(E) 30.03.2022
+8.4.10,8.3–Immunosuppressive medicines 8.4–Medicines used in palliative care Note :,Tablet 10 mg,1 Tablet,1.30,1499(E),30.03.2022,ok,Tablet 10 mg 1 Tablet 1.30 1499(E) 30.03.2022
+8.4.11,Midazolam,Injection 1 mg/ml,1 ml,6.56,1499(E),30.03.2022,ok,8.4.11 Midazolam Injection 1 mg/ml 1 ml 6.56 1499(E) 30.03.2022
+8.4.11,Midazolam,Injection 5 mg/ml,1 ml,16.12,1499(E),30.03.2022,ok,Injection 5 mg/ml 1 ml 16.12 1499(E) 30.03.2022
+8.4.11,Midazolam,Tablet 7.5mg,1 Tablet,24.92,1499(E),30.03.2022,ok,Tablet 7.5mg 1 Tablet 24.92 1499(E) 30.03.2022
+8.4.12,Morphine,Injection 10 mg/ml,1 ml,26.37,1499(E),30.03.2022,ok,8.4.12 Morphine Injection 10 mg/ml 1 ml 26.37 1499(E) 30.03.2022
+8.4.12,Morphine,Injection 15 mg/ml,1 ml,32.91,1499(E),30.03.2022,ok,Injection 15 mg/ml 1 ml 32.91 1499(E) 30.03.2022
+8.4.12,SR,Tablet 30 mg,1 Tablet,6.05,1499(E),30.03.2022,check,SR Tablet 30 mg 1 Tablet 6.05 1499(E) 30.03.2022
+8.4.12,SR,Tablet 10 mg,1 Tablet,5.91,1499(E),30.03.2022,check,Tablet 10 mg 1 Tablet 5.91 1499(E) 30.03.2022
+8.4.13,Ondansetron,Injection 2 mg/ml,1 ml,6.49,1499(E),30.03.2022,ok,8.4.13 Ondansetron Injection 2 mg/ml 1 ml 6.49 1499(E) 30.03.2022
+8.4.13,Ondansetron,Oral Liquid 2 mg/5ml,1 ml,1.26,1499(E),30.03.2022,ok,Oral Liquid 2 mg/5ml 1 ml 1.26 1499(E) 30.03.2022
+8.4.13,Ondansetron,Tablet 4 mg,1 Tablet,5.23,1499(E),30.03.2022,ok,Tablet 4 mg 1 Tablet 5.23 1499(E) 30.03.2022
+8.4.13,Ondansetron,Tablet 8 mg,1 Tablet,10.83,1499(E),30.03.2022,ok,Tablet 8 mg 1 Tablet 10.83 1499(E) 30.03.2022
+8.4.14,Tramadol,Capsule 50 mg,1 Capsule,5.01,1499(E),30.03.2022,ok,8.4.14 Tramadol Capsule 50 mg 1 Capsule 5.01 1499(E) 30.03.2022
+8.4.14,Injection 50 mg/ml (20 ml Pack) 1,,ml,1.38,1499(E),30.03.2022,check,1 ml 1.38 1499(E) 30.03.2022
+8.4.14,Injection 50 mg/ml (upto 2 ml Pack) 1,,ml,11.63,1499(E),30.03.2022,check,1 ml 11.63 1499(E) 30.03.2022
+8.4.14,Injection 50 mg/ml (upto 2 ml Pack) 1,Tablet 100 mg,1 Tablet,21.84,1499(E),30.03.2022,check,Tablet 100 mg 1 Tablet 21.84 1499(E) 30.03.2022
+8.4.14,Injection 50 mg/ml (upto 2 ml Pack) 1,Tablet 50 mg,1 Tablet,8.95,1499(E),30.03.2022,check,Tablet 50 mg 1 Tablet 8.95 1499(E) 30.03.2022
+8.4.14,Injection 50 mg/ml (upto 2 ml Pack) 1,Capsule 100 mg,1 Capsule,10.66,1499(E),30.03.2022,check,Capsule 100 mg 1 Capsule 10.66 1499(E) 30.03.2022
+8.4.15,Zoledronic acid,Powder for Injection 4 mg,Each Pack,4664.74,1499(E),30.03.2022,ok,8.4.15 Zoledronic acid Powder for Injection 4 mg Each Pack 4664.74 1499(E) 30.03.2022
+9.1,Levodopa (A) + Carbidopa (B) CR Tablet 100 mg(A) + 25 mg(B) 1,,Tablet,3.70,1499(E),30.03.2022,check,1 Tablet 3.70 1499(E) 30.03.2022
+9.1,Levodopa (A) + Carbidopa (B) CR Tablet 100 mg(A) + 25 mg(B) 1,Tablet 100 mg(A) + 10 mg(B),1 Tablet,1.73,1499(E),30.03.2022,ok,Tablet 100 mg(A) + 10 mg(B) 1 Tablet 1.73 1499(E) 30.03.2022
+9.1,Levodopa (A) + Carbidopa (B) CR Tablet 100 mg(A) + 25 mg(B) 1,Tablet 100 mg(A) + 25 mg(B),1 Tablet,2.50,1499(E),30.03.2022,ok,Tablet 100 mg(A) + 25 mg(B) 1 Tablet 2.50 1499(E) 30.03.2022
+9.1,Levodopa (A) + Carbidopa (B) CR Tablet 100 mg(A) + 25 mg(B) 1,Tablet 250 mg(A) + 25 mg(B),1 Tablet,4.15,1499(E),30.03.2022,ok,Tablet 250 mg(A) + 25 mg(B) 1 Tablet 4.15 1499(E) 30.03.2022
+9.1,CR Tablet 200 mg(A) + 50 mg(B) 1,,Tablet,4.56,1499(E),30.03.2022,check,1 Tablet 4.56 1499(E) 30.03.2022
+9.2,Trihexyphenidyl,Tablet 2 mg,1 Tablet,1.35,1499(E),30.03.2022,ok,9.2 Trihexyphenidyl Tablet 2 mg 1 Tablet 1.35 1499(E) 30.03.2022
+10.1.1,Erythropoietin,Injection 10000 IU/ml,Each pack,2888.54,1499(E),30.03.2022,ok,10.1.1 Erythropoietin Injection 10000 IU/ml Each pack 2888.54 1499(E) 30.03.2022
+10.1.1,Erythropoietin,Injection 2000 IU/ml,Each pack,684.16,1499(E),30.03.2022,ok,Injection 2000 IU/ml Each pack 684.16 1499(E) 30.03.2022
+10.1.3,Ferrous salt (A) + Folic acid (B) Tablet 45mg elemental iron (A) + 400 mcg (B) Tablet 100 mg elemental iron (A)+ 500 mcg (B) 1,,Tablet,0.25,1499(E),30.03.2022,check,1 Tablet 0.25 1499(E) 30.03.2022
+10.1.4,Folic acid,Capsule 5 mg,1 Capsule,6.26,1499(E),30.03.2022,ok,10.1.4 Folic acid Capsule 5 mg 1 Capsule 6.26 1499(E) 30.03.2022
+10.1.4,Folic acid,Tablet 5 mg,1 Tablet,1.55,1499(E),30.03.2022,ok,Tablet 5 mg 1 Tablet 1.55 1499(E) 30.03.2022
+10.1.5,Hydroxocobalamin,Injection 1 mg/ml,1 ML,10.98,1499(E),30.03.2022,ok,10.1.5 Hydroxocobalamin Injection 1 mg/ml 1 ML 10.98 1499(E) 30.03.2022
+10.1.6,Hydroxyurea,Capsule 500 mg,1 Capsule,14.23,1499(E),30.03.2022,ok,10.1.6 Hydroxyurea Capsule 500 mg 1 Capsule 14.23 1499(E) 30.03.2022
+10.1.7,Iron sucrose,Injection 20 mg/ml,1 ml,59.68,1499(E),30.03.2022,ok,10.1.7 Iron sucrose Injection 20 mg/ml 1 ml 59.68 1499(E) 30.03.2022
+10.2.1,Enoxaparin,Injection 40 mg/0.4ml,0.1 ml,112.86,1499(E),30.03.2022,ok,10.2.1 Enoxaparin Injection 40 mg/0.4ml 0.1 ml 112.86 1499(E) 30.03.2022
+10.2.1,Enoxaparin,Injection 60 mg/0.6ml,0.1 ml,112.86,1499(E),30.03.2022,ok,Injection 60 mg/0.6ml 0.1 ml 112.86 1499(E) 30.03.2022
+10.2.2,Heparin,Injection 1000 IU/ml,1 ml,18.11,1499(E),30.03.2022,ok,10.2.2 Heparin Injection 1000 IU/ml 1 ml 18.11 1499(E) 30.03.2022
+10.2.2,Heparin,Injection 5000 IU/ml,1 ml,44.95,1499(E),30.03.2022,ok,Injection 5000 IU/ml 1 ml 44.95 1499(E) 30.03.2022
+10.2.3,Phytomenadione (Vitamin K1),Tablet 10mg,1 Tablet,16.13,1499(E),30.03.2022,ok,Tablet 10mg 1 Tablet 16.13 1499(E) 30.03.2022
+10.2.3,Phytomenadione (Vitamin K1),Injection 10 mg/ml,1 ml,53.17,1499(E),30.03.2022,ok,Injection 10 mg/ml 1 ml 53.17 1499(E) 30.03.2022
+10.2.4,Protamine,Injection 10 mg/ml,1 ml,10.27,1499(E),30.03.2022,ok,10.2.4 Protamine Injection 10 mg/ml 1 ml 10.27 1499(E) 30.03.2022
+10.2.5,Tranexamic acid,Injection 100 mg/ml,1 ml,16.59,1499(E),30.03.2022,ok,10.2.5 Tranexamic acid Injection 100 mg/ml 1 ml 16.59 1499(E) 30.03.2022
+10.2.5,Tranexamic acid,Tablet 500 mg,1 Tablet,19.28,1499(E),30.03.2022,ok,Tablet 500 mg 1 Tablet 19.28 1499(E) 30.03.2022
+10.2.6,Warfarin,Tablet 1 mg,1 Tablet,2.68,1499(E),30.03.2022,ok,10.2.6 Warfarin Tablet 1 mg 1 Tablet 2.68 1499(E) 30.03.2022
+10.2.6,Warfarin,Tablet 2 mg,1 Tablet,2.96,1499(E),30.03.2022,ok,Tablet 2 mg 1 Tablet 2.96 1499(E) 30.03.2022
+10.2.6,Warfarin,Tablet 3 mg,1 Tablet,3.47,1499(E),30.03.2022,ok,Tablet 3 mg 1 Tablet 3.47 1499(E) 30.03.2022
+10.2.6,Warfarin,Tablet 5 mg,1 Tablet,2.61,1499(E),30.03.2022,ok,Tablet 5 mg 1 Tablet 2.61 1499(E) 30.03.2022
+11.2.1,Dextran-40,Injection 10%,1 ml,0.94,1499(E),30.03.2022,ok,11.2.1 Dextran-40 Injection 10% 1 ml 0.94 1499(E) 30.03.2022
+11.3.1,Coagulation factor IX,Powder for Injection 600 IU,Each Pack,13680.58,1499(E),30.03.2022,ok,11.3.1 Coagulation factor IX Powder for Injection 600 IU Each Pack 13680.58 1499(E) 30.03.2022
+11.3.2,Coagulation factor VIII,Powder for Injection 250 IU,Each pack,4147.18,1499(E),30.03.2022,ok,11.3.2 Coagulation factor VIII Powder for Injection 250 IU Each pack 4147.18 1499(E) 30.03.2022
+11.3.2,Coagulation factor VIII,Powder for Injection 500 IU,Each Pack,10176.88,1499(E),30.03.2022,ok,Powder for Injection 500 IU Each Pack 10176.88 1499(E) 30.03.2022
+12.1.1,Acetylsalicylic acid Effervescent/ Dispersible/ Enteric coated Tablet 100 mg 1,,Tablet,0.20,1499(E),30.03.2022,check,1 Tablet 0.20 1499(E) 30.03.2022
+12.1.1,Effervescent/ Dispersible/ Enteric coated Tablet 150 mg 1,,Tablet,1.34,1499(E),30.03.2022,check,1 Tablet 1.34 1499(E) 30.03.2022
+12.1.1,Effervescent/ Dispersible/Enteric coated Tablet 75 mg 1,,Tablet,1.36,1499(E),30.03.2022,check,1 Tablet 1.36 1499(E) 30.03.2022
+12.1.1,Effervescent/ Dispersible/Enteric coated Tablet 75 mg 1,Tablet 100 mg,1 Tablet,0.19,1499(E),30.03.2022,ok,Tablet 100 mg 1 Tablet 0.19 1499(E) 30.03.2022
+12.1.1,Effervescent/ Dispersible/Enteric coated Tablet 75 mg 1,Tablet 150 mg,1 Tablet,0.45,1499(E),30.03.2022,ok,Tablet 150 mg 1 Tablet 0.45 1499(E) 30.03.2022
+12.1.1,Effervescent/ Dispersible/Enteric coated Tablet 75 mg 1,Tablet 325mg,1 Tablet,0.61,1499(E),30.03.2022,ok,Tablet 325mg 1 Tablet 0.61 1499(E) 30.03.2022
+12.1.1,Effervescent/ Dispersible/Enteric coated Tablet 75 mg 1,Tablet 350mg,1 Tablet,0.34,1499(E),30.03.2022,ok,Tablet 350mg 1 Tablet 0.34 1499(E) 30.03.2022
+12.1.1,Effervescent/ Dispersible/Enteric coated Tablet 75 mg 1,Tablet 75 mg,1 Tablet,0.34,1499(E),30.03.2022,ok,Tablet 75 mg 1 Tablet 0.34 1499(E) 30.03.2022
+12.1.2,Clopidogrel,Tablet 75 mg,1 Tablet,7.72,1499(E),30.03.2022,ok,12.1.2 Clopidogrel Tablet 75 mg 1 Tablet 7.72 1499(E) 30.03.2022
+12.1.3,Diltiazem,Capsule 90 mg,1 Capsule,10.67,1499(E),30.03.2022,ok,12.1.3 Diltiazem Capsule 90 mg 1 Capsule 10.67 1499(E) 30.03.2022
+12.1.3,"All forms of the following as approved by licensing authority are considered as included in NLEM. However, considering the process, technology and other relevant aspects, they should be considered differently for purposes such as procurement policy, pricing etc. Section 11–Blood products and Plasma substitutes 11.1–Blood and Blood components 11.3–Plasma fractions for specific use 11.2–Plasma substitutes Section 12–Cardiovascular medicines 12.1–Medicines used in angina In case of coagulation factors and other blood products, irrespective of variation in source, all forms of these products as approved by licensing authority are considered as included in NLEM. However, considering the source, process, technology and other relevant aspects, they should be considered differently for purposes such as procurement policy, pricing etc. per ml for Injection 1000IU/ml and Rs. 60.54 per ml for Injection 5000IU/ml and are further extended upto 30.09.2022 or until further order, whichever is earlier. Note :",Injection 5 mg/ml,1 ml,3.51,1499(E),30.03.2022,check,Injection 5 mg/ml 1 ml 3.51 1499(E) 30.03.2022
+12.1.3,SR,Tablet 90 mg,1 Tablet,10.36,1499(E),30.03.2022,check,SR Tablet 90 mg 1 Tablet 10.36 1499(E) 30.03.2022
+12.1.3,SR,Tablet 30 mg,1 Tablet,2.66,1499(E),30.03.2022,check,Tablet 30 mg 1 Tablet 2.66 1499(E) 30.03.2022
+12.1.3,SR,Tablet 60 mg,1 Tablet,5.43,1499(E),30.03.2022,check,Tablet 60 mg 1 Tablet 5.43 1499(E) 30.03.2022
+12.1.4,Glyceryl trinitrate Sublingual,tablet 0.5 mg,1 Tablet,2.00,1499(E),30.03.2022,ok,12.1.4 Glyceryl trinitrate Sublingual tablet 0.5 mg 1 Tablet 2.00 1499(E) 30.03.2022
+12.1.4,Glyceryl trinitrate Sublingual,Injection 5 mg/ml,1 ml,7.29,1499(E),30.03.2022,ok,Injection 5 mg/ml 1 ml 7.29 1499(E) 30.03.2022
+12.1.5,Isosorbide-5-mononitrate SR,Capsule 30 mg,1 Capsule,3.89,1499(E),30.03.2022,ok,12.1.5 Isosorbide-5-mononitrate SR Capsule 30 mg 1 Capsule 3.89 1499(E) 30.03.2022
+12.1.5,SR,Capsule 60 mg,1 Capsule,3.87,1499(E),30.03.2022,check,SR Capsule 60 mg 1 Capsule 3.87 1499(E) 30.03.2022
+12.1.5,SR,Tablet 30 mg,1 Tablet,5.44,1499(E),30.03.2022,check,SR Tablet 30 mg 1 Tablet 5.44 1499(E) 30.03.2022
+12.1.5,SR,Tablet 60 mg,1 Tablet,7.09,1499(E),30.03.2022,check,SR Tablet 60 mg 1 Tablet 7.09 1499(E) 30.03.2022
+12.1.5,SR,Tablet 10 mg,1 Tablet,2.18,1499(E),30.03.2022,check,Tablet 10 mg 1 Tablet 2.18 1499(E) 30.03.2022
+12.1.5,SR,Tablet 20 mg,1 Tablet,3.64,1499(E),30.03.2022,check,Tablet 20 mg 1 Tablet 3.64 1499(E) 30.03.2022
+12.1.6,Isosorbide dinitrate,Tablet 10 mg,1 Tablet,0.81,1499(E),30.03.2022,ok,12.1.6 Isosorbide dinitrate Tablet 10 mg 1 Tablet 0.81 1499(E) 30.03.2022
+12.1.6,Isosorbide dinitrate,Tablet 5 mg,1 Tablet,0.83,1499(E),30.03.2022,ok,Tablet 5 mg 1 Tablet 0.83 1499(E) 30.03.2022
+12.1.7,Metoprolol,Capsule 25 mg,1 Capsule,4.70,1499(E),30.03.2022,ok,12.1.7 Metoprolol Capsule 25 mg 1 Capsule 4.70 1499(E) 30.03.2022
+12.1.7,Metoprolol,Capsule 50 mg,1 Capsule,7.16,1499(E),30.03.2022,ok,Capsule 50 mg 1 Capsule 7.16 1499(E) 30.03.2022
+12.1.7,SR,Tablet 25 mg,1 Tablet,4.47,1499(E),30.03.2022,check,SR Tablet 25 mg 1 Tablet 4.47 1499(E) 30.03.2022
+12.1.7,SR,Tablet 50 mg,1 Tablet,6.41,1499(E),30.03.2022,check,SR Tablet 50 mg 1 Tablet 6.41 1499(E) 30.03.2022
+12.1.7,SR,Tablet 25 mg,1 Tablet,3.46,1499(E),30.03.2022,check,Tablet 25 mg 1 Tablet 3.46 1499(E) 30.03.2022
+12.1.7,SR,Tablet 50 mg,1 Tablet,5.24,1499(E),30.03.2022,check,Tablet 50 mg 1 Tablet 5.24 1499(E) 30.03.2022
+12.2.1,Adenosine,Injection 3 mg/ml,1 ml,109.33,1499(E),30.03.2022,ok,12.2.1 Adenosine Injection 3 mg/ml 1 ml 109.33 1499(E) 30.03.2022
+12.2.2,Amiodarone,Injection 50 mg/ml,1 ml,24.77,1499(E),30.03.2022,ok,12.2.2 Amiodarone Injection 50 mg/ml 1 ml 24.77 1499(E) 30.03.2022
+12.2.2,Amiodarone,Tablet 100 mg,1 Tablet,6.35,1499(E),30.03.2022,ok,Tablet 100 mg 1 Tablet 6.35 1499(E) 30.03.2022
+12.2.2,Amiodarone,Tablet 200 mg,1 Tablet,12.57,1499(E),30.03.2022,ok,Tablet 200 mg 1 Tablet 12.57 1499(E) 30.03.2022
+12.2.3,Esmolol,Injection 10 mg/ml,1 ml,24.06,1499(E),30.03.2022,ok,12.2.3 Esmolol Injection 10 mg/ml 1 ml 24.06 1499(E) 30.03.2022
+12.2.4,Lignocaine,Injection 2%,1 ml,1.10,1499(E),30.03.2022,ok,12.2.4 Lignocaine Injection 2% 1 ml 1.10 1499(E) 30.03.2022
+12.2.4,Injection 2%(Preservative free for IV use) 1,,ml,1.09,1499(E),30.03.2022,check,1 ml 1.09 1499(E) 30.03.2022
+12.2.4,Injection 2%(Preservative free for IV use) 1,Injection 1%,Each Pack,8.82,1499(E),30.03.2022,check,Injection 1% Each Pack 8.82 1499(E) 30.03.2022
+12.2.4,Topical Forms 2-5% 1 gm or,,1 ml,1.20,1499(E),30.03.2022,check,Topical Forms 2-5% 1 gm or 1 ml 1.20 1499(E) 30.03.2022
+12.2.4,Injection 5% with 7.5% Glucose 1,,ml,4.09,1499(E),30.03.2022,check,1 ml 4.09 1499(E) 30.03.2022
+12.2.5,Verapamil,Injection 2.5 mg/ml,1 ml,1.30,1499(E),30.03.2022,ok,12.2.5 Verapamil Injection 2.5 mg/ml 1 ml 1.30 1499(E) 30.03.2022
+12.2.5,Verapamil,Tablet 40 mg,1 Tablet,0.82,1499(E),30.03.2022,ok,Tablet 40 mg 1 Tablet 0.82 1499(E) 30.03.2022
+12.2.5,Verapamil,Tablet 80 mg,1 Tablet,1.55,1499(E),30.03.2022,ok,Tablet 80 mg 1 Tablet 1.55 1499(E) 30.03.2022
+12.3.1,Amlodipine,Tablet 10 mg,1 Tablet,5.63,1499(E),30.03.2022,ok,12.3.1 Amlodipine Tablet 10 mg 1 Tablet 5.63 1499(E) 30.03.2022
+12.3.1,Amlodipine,Tablet 2.5 mg,1 Tablet,1.84,1499(E),30.03.2022,ok,Tablet 2.5 mg 1 Tablet 1.84 1499(E) 30.03.2022
+12.3.1,Amlodipine,Tablet 5mg,1 Tablet,2.89,1499(E),30.03.2022,ok,Tablet 5mg 1 Tablet 2.89 1499(E) 30.03.2022
+12.3.2,Atenolol,Tablet 100 mg,1 Tablet,3.87,1499(E),30.03.2022,ok,12.3.2 Atenolol Tablet 100 mg 1 Tablet 3.87 1499(E) 30.03.2022
+12.3.2,Atenolol,Tablet 50 mg,1 Tablet,1.98,1499(E),30.03.2022,ok,Tablet 50 mg 1 Tablet 1.98 1499(E) 30.03.2022
+12.3.3,Enalapril,Tablet 2.5 mg,1 Tablet,2.15,1499(E),30.03.2022,ok,12.3.3 Enalapril Tablet 2.5 mg 1 Tablet 2.15 1499(E) 30.03.2022
+12.3.3,Enalapril,Tablet 5 mg,1 Tablet,3.57,1499(E),30.03.2022,ok,Tablet 5 mg 1 Tablet 3.57 1499(E) 30.03.2022
+12.3.4,Hydrochlorothiazide,Tablet 12.5 mg,1 Tablet,1.10,1499(E),30.03.2022,ok,12.3.4 Hydrochlorothiazide Tablet 12.5 mg 1 Tablet 1.10 1499(E) 30.03.2022
+12.3.4,Hydrochlorothiazide,Tablet 25 mg,1 Tablet,1.87,1499(E),30.03.2022,ok,Tablet 25 mg 1 Tablet 1.87 1499(E) 30.03.2022
+12.3.4,Hydrochlorothiazide,Tablet 50 mg,1 Tablet,0.09,1499(E),30.03.2022,ok,Tablet 50 mg 1 Tablet 0.09 1499(E) 30.03.2022
+12.3.5,Labetalol,Injection 5 mg/ml,1 ml,56.28,1499(E),30.03.2022,ok,12.3.5 Labetalol Injection 5 mg/ml 1 ml 56.28 1499(E) 30.03.2022
+12.3.6,Methyldopa,Tablet 250 mg,1 Tablet,2.71,1499(E),30.03.2022,ok,12.3.6 Methyldopa Tablet 250 mg 1 Tablet 2.71 1499(E) 30.03.2022
+12.3.6,Methyldopa,Tablet 500 mg,1 Tablet,5.21,1499(E),30.03.2022,ok,Tablet 500 mg 1 Tablet 5.21 1499(E) 30.03.2022
+12.3.7,Ramipril,Capsule 2.5 mg,1 Capsule,5.26,1499(E),30.03.2022,ok,12.3.7 Ramipril Capsule 2.5 mg 1 Capsule 5.26 1499(E) 30.03.2022
+12.3.7,Ramipril,Capsule 5 mg,1 Capsule,8.21,1499(E),30.03.2022,ok,Capsule 5 mg 1 Capsule 8.21 1499(E) 30.03.2022
+12.3.7,Ramipril,Tablet 2.5 mg,1 Tablet,5.53,1499(E),30.03.2022,ok,Tablet 2.5 mg 1 Tablet 5.53 1499(E) 30.03.2022
+12.3.7,Ramipril,Tablet 5 mg,1 Tablet,8.70,1499(E),30.03.2022,ok,Tablet 5 mg 1 Tablet 8.70 1499(E) 30.03.2022
+12.3.8,Sodium nitroprusside,Injection 10 mg/ml,1 ml,28.67,1499(E),30.03.2022,ok,12.3.8 Sodium nitroprusside Injection 10 mg/ml 1 ml 28.67 1499(E) 30.03.2022
+12.3.9,Telmisartan,Tablet 20 mg,1 Tablet,4.05,1499(E),30.03.2022,ok,12.3.9 Telmisartan Tablet 20 mg 1 Tablet 4.05 1499(E) 30.03.2022
+12.3.9,Telmisartan,Tablet 40 mg,1 Tablet,7.32,1499(E),30.03.2022,ok,Tablet 40 mg 1 Tablet 7.32 1499(E) 30.03.2022
+12.3.9,Telmisartan,Tablet 80 mg,1 Tablet,11.15,1499(E),30.03.2022,ok,Tablet 80 mg 1 Tablet 11.15 1499(E) 30.03.2022
+12.4.1,Digoxin,Injection 0.25 mg/ml,1 ml,3.70,1499(E),30.03.2022,ok,12.4.1 Digoxin Injection 0.25 mg/ml 1 ml 3.70 1499(E) 30.03.2022
+12.4.1,Digoxin,Oral liquid 0.05 mg/ml,1 ml,1.41,1499(E),30.03.2022,ok,Oral liquid 0.05 mg/ml 1 ml 1.41 1499(E) 30.03.2022
+12.4.1,Digoxin,Tablet 0.25 mg,1 Tablet,1.33,1499(E),30.03.2022,ok,Tablet 0.25 mg 1 Tablet 1.33 1499(E) 30.03.2022
+12.4.2,Dobutamine,Injection 50 mg/ml,Each Pack,41.64,1499(E),30.03.2022,ok,12.4.2 Dobutamine Injection 50 mg/ml Each Pack 41.64 1499(E) 30.03.2022
+12.4.3,Dopamine,Injection 40 mg/ml,1 ml,6.27,1499(E),30.03.2022,ok,12.4.3 Dopamine Injection 40 mg/ml 1 ml 6.27 1499(E) 30.03.2022
+12.4.4,Noradrenaline,Injection 2 mg/ml,1 ml,28.61,1499(E),30.03.2022,ok,12.4.4 Noradrenaline Injection 2 mg/ml 1 ml 28.61 1499(E) 30.03.2022
+12.5.1,Acetylsalicylic acid,Tablet 75 mg,1 Tablet,0.34,1499(E),30.03.2022,ok,12.5.1 Acetylsalicylic acid Tablet 75 mg 1 Tablet 0.34 1499(E) 30.03.2022
+12.5.1,Effervescent/ Dispersible/ Enteric coated Tablet 75 mg 1,,Tablet,1.36,1499(E),30.03.2022,check,1 Tablet 1.36 1499(E) 30.03.2022
+12.5.1,Effervescent/ Dispersible/ Enteric coated Tablet 75 mg 1,Tablet 100 mg,1 Tablet,0.19,1499(E),30.03.2022,ok,Tablet 100 mg 1 Tablet 0.19 1499(E) 30.03.2022
+12.5.1,Effervescent/ Dispersible/ Enteric coated Tablet 100 mg 1,,Tablet,0.20,1499(E),30.03.2022,check,1 Tablet 0.20 1499(E) 30.03.2022
+12.5.1,Effervescent/ Dispersible/ Enteric coated Tablet 100 mg 1,Tablet 150 mg,1 Tablet,0.45,1499(E),30.03.2022,ok,Tablet 150 mg 1 Tablet 0.45 1499(E) 30.03.2022
+12.5.1,Effervescent/ Dispersible/ Enteric coated Tablet 150 mg 1,,Tablet,1.34,1499(E),30.03.2022,check,1 Tablet 1.34 1499(E) 30.03.2022
+12.5.2,Alteplase,Powder for Injection 20 mg,Each Pack,21089.89,1499(E),30.03.2022,ok,12.5.2 Alteplase Powder for Injection 20 mg Each Pack 21089.89 1499(E) 30.03.2022
+12.5.2,Alteplase,Powder for Injection 50 mg,Each Pack,44033.63,1499(E),30.03.2022,ok,Powder for Injection 50 mg Each Pack 44033.63 1499(E) 30.03.2022
+12.5.3,Heparin,Injection 1000 IU/ml,1 ml,18.11,1499(E),30.03.2022,ok,12.5.3 Heparin Injection 1000 IU/ml 1 ml 18.11 1499(E) 30.03.2022
+12.5.3,Heparin,Injection 5000 IU/ml,1 ml,44.95,1499(E),30.03.2022,ok,Injection 5000 IU/ml 1 ml 44.95 1499(E) 30.03.2022
+12.5.4,Streptokinase,"Injection 750,000 IU",Each Pack,1397.88,1499(E),30.03.2022,ok,"12.5.4 Streptokinase Injection 750,000 IU Each Pack 1397.88 1499(E) 30.03.2022"
+12.5.4,Streptokinase,"Injection 15,00,000 IU",Each Pack,1987.53,1499(E),30.03.2022,ok,"Injection 15,00,000 IU Each Pack 1987.53 1499(E) 30.03.2022"
+12.6.1,Atorvastatin,Tablet 10 mg,1 Tablet,6.09,1499(E),30.03.2022,ok,12.6.1 Atorvastatin Tablet 10 mg 1 Tablet 6.09 1499(E) 30.03.2022
+12.6.1,Atorvastatin,Tablet 20 mg,1 Tablet,14.75,1499(E),30.03.2022,ok,Tablet 20 mg 1 Tablet 14.75 1499(E) 30.03.2022
+12.6.1,Atorvastatin,Tablet 40 mg,1 Tablet,21.42,1499(E),30.03.2022,ok,Tablet 40 mg 1 Tablet 21.42 1499(E) 30.03.2022
+13.1,Donepezil,Tablet 5 mg,1 Tablet,12.48,1499(E),30.03.2022,ok,13.1 Donepezil Tablet 5 mg 1 Tablet 12.48 1499(E) 30.03.2022
+13.1,Donepezil,Tablet 10 mg,1 Tablet,17.82,1499(E),30.03.2022,ok,Tablet 10 mg 1 Tablet 17.82 1499(E) 30.03.2022
+14.1.1,Clotrimazole,Cream 1%,1 gm,3.23,1499(E),30.03.2022,ok,14.1.1 Clotrimazole Cream 1% 1 gm 3.23 1499(E) 30.03.2022
+14.2.1,Framycetin,Cream 0.5%,1 gm,1.19,1834(E),18.04.2022,ok,14.2.1 Framycetin Cream 0.5% 1 gm 1.19 1834(E) 18.04.2022
+14.2.2,Fusidic acid,Cream 2%,1 gm,10.14,1499(E),30.03.2022,ok,14.2.2 Fusidic acid Cream 2% 1 gm 10.14 1499(E) 30.03.2022
+14.2.3,Methylrosaniliniu m chloride (Gentian Violet),Paint 1%,1 ml,0.09,1499(E),30.03.2022,ok,Paint 1% 1 ml 0.09 1499(E) 30.03.2022
+14.2.4,Povidone iodine Solution 4% to 10% Scrub 7.5%,,1 ml,1.78,1499(E),31.03.2021,check,Scrub 7.5% 1 ml 1.78 1499(E) 31.03.2021
+14.2.4,Povidone iodine Solution 4% to 10% Scrub 7.5%,Ointment 10%,1 gm,5.78,1499(E),30.03.2022,ok,Ointment 10% 1 gm 5.78 1499(E) 30.03.2022
+14.2.4,Povidone iodine Solution 4% to 10% Scrub 7.5%,Solution 4%,1 ml,1.93,1499(E),30.03.2022,ok,Solution 4% 1 ml 1.93 1499(E) 30.03.2022
+14.2.4,Povidone iodine Solution 4% to 10% Scrub 7.5%,Solution 7.5%,1 ml,0.85,1499(E),30.03.2022,ok,Solution 7.5% 1 ml 0.85 1499(E) 30.03.2022
+14.2.4,Povidone iodine Solution 4% to 10% Scrub 7.5%,Solution 10%,1 ml,1.03,1499(E),30.03.2022,ok,Solution 10% 1 ml 1.03 1499(E) 30.03.2022
+14.2.4,Povidone iodine Solution 4% to 10% Scrub 7.5%,Solution 5%,1 ml,0.43,1499(E),30.03.2022,ok,Solution 5% 1 ml 0.43 1499(E) 30.03.2022
+14.2.5,Silver sulphadiazine,Cream 1%,1 gm,0.56,1499(E),30.03.2022,ok,14.2.5 Silver sulphadiazine Cream 1% 1 gm 0.56 1499(E) 30.03.2022
+14.3.1,Betamethasone,Cream 0.05%,1 gm,0.64,1499(E),30.03.2022,ok,14.3.1 Betamethasone Cream 0.05% 1 gm 0.64 1499(E) 30.03.2022
+14.3.1,Betamethasone,Cream 0.1%,1 gm,0.93,1499(E),30.03.2022,ok,Cream 0.1% 1 gm 0.93 1499(E) 30.03.2022
+14.3.1,Betamethasone,Gel 0.05%,1 gm,0.59,1499(E),30.03.2022,ok,Gel 0.05% 1 gm 0.59 1499(E) 30.03.2022
+14.3.1,Betamethasone,Lotion 0.1%,1 ml,0.91,1499(E),30.03.2022,ok,Lotion 0.1% 1 ml 0.91 1499(E) 30.03.2022
+14.3.1,Betamethasone,Lotion 0.5%,1 ml,0.59,1499(E),30.03.2022,ok,Lotion 0.5% 1 ml 0.59 1499(E) 30.03.2022
+14.3.2,Calamine,Lotion (As per IP),1 ml,0.94,1499(E),30.03.2022,ok,14.3.2 Calamine Lotion (As per IP) 1 ml 0.94 1499(E) 30.03.2022
+14.4.1,Benzoyl peroxide,Gel 2.5%,1 gm,4.16,1499(E),30.03.2022,ok,14.4.1 Benzoyl peroxide Gel 2.5% 1 gm 4.16 1499(E) 30.03.2022
+14.4.1,Benzoyl peroxide,Cream 2.5%,1 gm,2.59,1499(E),30.03.2022,ok,Cream 2.5% 1 gm 2.59 1499(E) 30.03.2022
+14.4.4,Salicylic acid,Ointment 6%,1 gm,1.99,1499(E),30.03.2022,ok,14.4.4 Salicylic acid Ointment 6% 1 gm 1.99 1499(E) 30.03.2022
+14.5.1,Permethrin,Lotion 1%,1 gm,1.01,1499(E),30.03.2022,ok,14.5.1 Permethrin Lotion 1% 1 gm 1.01 1499(E) 30.03.2022
+14.5.1,Permethrin,Cream 5%,1 gm,1.93,1499(E),30.03.2022,ok,Cream 5% 1 gm 1.93 1499(E) 30.03.2022
+14.5.1,Permethrin,Cream 1%,1 gm,1.78,1499(E),30.03.2022,ok,Cream 1% 1 gm 1.78 1499(E) 30.03.2022
+14.5.1,Permethrin,Gel 5%,1 gm,1.63,1499(E),30.03.2022,ok,Gel 5% 1 gm 1.63 1499(E) 30.03.2022
+14.5.1,Permethrin,Lotion 5%,1 ml,1.09,1499(E),30.03.2022,ok,Lotion 5% 1 ml 1.09 1499(E) 30.03.2022
+14.6.1,Glycerin,Oral Liquid,1 ml,0.17,1499(E),30.03.2022,ok,14.6.1 Glycerin Oral Liquid 1 ml 0.17 1499(E) 30.03.2022
+14.6.2,White Petrolatum Jelly 100%,,1 gm,0.10,1499(E),30.03.2022,check,14.6.2 White Petrolatum Jelly 100% 1 gm 0.10 1499(E) 30.03.2022
+15.1.2,Lignocaine,Eye drop 4% 1 gm or,1 ml,1.20,1499(E),30.03.2022,ok,15.1.2 Lignocaine Eye drop 4% 1 gm or 1 ml 1.20 1499(E) 30.03.2022
+15.1.3,Tropicamide,Eye drop 1%,1 ml,11.17,1499(E),30.03.2022,ok,15.1.3 Tropicamide Eye drop 1% 1 ml 11.17 1499(E) 30.03.2022
+15.2.2,Gadobenate,Injection 529 mg/ml,1 ml,121.01,1499(E),30.03.2022,ok,15.2.2 Gadobenate Injection 529 mg/ml 1 ml 121.01 1499(E) 30.03.2022
+15.2.3,Iohexol Injection 140 to 350 mg iodine/ml,Injection 300mgiodine/ml,1 ml,18.46,1499(E),30.03.2022,ok,Injection 300mgiodine/ml 1 ml 18.46 1499(E) 30.03.2022
+15.2.4,Meglumine diatrizoate,Injection 60% w/v,1 ml,9.17,1499(E),30.03.2022,ok,15.2.4 Meglumine diatrizoate Injection 60% w/v 1 ml 9.17 1499(E) 30.03.2022
+15.2.4,Meglumine diatrizoate,Injection 76% w/v,1 ml,10.60,1499(E),30.03.2022,ok,Injection 76% w/v 1 ml 10.60 1499(E) 30.03.2022
+16.1,Haemodialysis fluid As licensed,,1 ml,0.04,1499(E),30.03.2022,check,16.1 Haemodialysis fluid As licensed 1 ml 0.04 1499(E) 30.03.2022
+17.1.1,Cetrimide Solution 20% (Concentrate for dilution) 1,,ml,0.35,1499(E),30.03.2022,check,1 ml 0.35 1499(E) 30.03.2022
+17.1.2,Chlorhexidine Solution 5% (Concentrate for dilution) 1,,ml,0.17,1499(E),30.03.2022,check,1 ml 0.17 1499(E) 30.03.2022
+17.1.3,Ethyl alcohol (Denatured),Solution 70%,1 ml,0.47,1499(E),30.03.2022,ok,17.1.3 Ethyl alcohol (Denatured) Solution 70% 1 ml 0.47 1499(E) 30.03.2022
+17.1.4,Hydrogen peroxide,Solution 6%,1 ml,0.04,1499(E),30.03.2022,ok,17.1.4 Hydrogen peroxide Solution 6% 1 ml 0.04 1499(E) 30.03.2022
+17.1.6,Povidone iodine Solution 4% to 10%,Solution 4%,1 ml,1.93,1499(E),30.03.2022,ok,Solution 4% 1 ml 1.93 1499(E) 30.03.2022
+17.1.6,Povidone iodine Solution 4% to 10%,Solution 7.5%,1 ml,0.85,1499(E),30.03.2022,ok,Solution 7.5% 1 ml 0.85 1499(E) 30.03.2022
+17.1.6,Povidone iodine Solution 4% to 10%,Solution 10%,1 ml,1.03,1499(E),30.03.2022,ok,Solution 10% 1 ml 1.03 1499(E) 30.03.2022
+17.1.6,14.5–Scabicides and pediculicides 14.6–Miscellaneous 14.4–Medicines affecting skin differentiation and proliferation Section 15 –Diagnostic agents 15.1–Ophthalmic medicines 15.2–Radiocontrast media Section 16–Dialysis solutions Section 17–Disinfectants and antiseptics 17.1–Antiseptics Note :,Solution 5%,1 ml,0.43,1499(E),30.03.2022,ok,Solution 5% 1 ml 0.43 1499(E) 30.03.2022
+17.2.2,Glutaraldehyde,Solution 2%,1 ml,0.07,1499(E),30.03.2022,ok,17.2.2 Glutaraldehyde Solution 2% 1 ml 0.07 1499(E) 30.03.2022
+17.2.3,Potassium permanganate Crystals for topical,solution,1 gm,0.49,1499(E),30.03.2022,ok,17.2.3 Potassium permanganate Crystals for topical solution 1 gm 0.49 1499(E) 30.03.2022
+18.1,Furosemide,Tablet 40 mg,1 Tablet,0.83,1499(E),30.03.2022,ok,18.1 Furosemide Tablet 40 mg 1 Tablet 0.83 1499(E) 30.03.2022
+18.1,Furosemide,Oral liquid 10 mg/ml,1 ml,3.07,1499(E),30.03.2022,ok,Oral liquid 10 mg/ml 1 ml 3.07 1499(E) 30.03.2022
+18.1,Furosemide,Injection 10 mg/ ml,1 ml,2.76,1499(E),30.03.2022,ok,Injection 10 mg/ ml 1 ml 2.76 1499(E) 30.03.2022
+18.2,Hydrochlorothiazide,Tablet 25 mg,1 Tablet,1.87,1499(E),30.03.2022,ok,18.2 Hydrochlorothiazide Tablet 25 mg 1 Tablet 1.87 1499(E) 30.03.2022
+18.2,Hydrochlorothiazide,Tablet 50 mg,1 Tablet,0.09,1499(E),30.03.2022,ok,Tablet 50 mg 1 Tablet 0.09 1499(E) 30.03.2022
+18.2,Hydrochlorothiazide,Tablet 12.5 mg,1 Tablet,1.10,1499(E),30.03.2022,ok,Tablet 12.5 mg 1 Tablet 1.10 1499(E) 30.03.2022
+18.3,Mannitol,Injection 10%,1 ml,0.18,1499(E),30.03.2022,ok,18.3 Mannitol Injection 10% 1 ml 0.18 1499(E) 30.03.2022
+18.3,Mannitol,Injection 20%,1 ml,0.33,1499(E),30.03.2022,ok,Injection 20% 1 ml 0.33 1499(E) 30.03.2022
+18.4,Spironolactone,Tablet 25 mg,1 Tablet,2.13,1499(E),30.03.2022,ok,18.4 Spironolactone Tablet 25 mg 1 Tablet 2.13 1499(E) 30.03.2022
+18.4,Spironolactone,Tablet 50 mg,1 Tablet,4.22,1499(E),30.03.2022,ok,Tablet 50 mg 1 Tablet 4.22 1499(E) 30.03.2022
+19.1,Budesonide Nasal,Spray 50 mcg/dose,1 Dose,1.13,1499(E),30.03.2022,ok,19.1 Budesonide Nasal Spray 50 mcg/dose 1 Dose 1.13 1499(E) 30.03.2022
+19.1,Nasal,Spray 100 mcg/dose,1 Dose,1.01,1499(E),30.03.2022,ok,Nasal Spray 100 mcg/dose 1 Dose 1.01 1499(E) 30.03.2022
+19.2,Ciprofloxacin,Drops 0.3 %,1 ml,1.69,1499(E),30.03.2022,ok,19.2 Ciprofloxacin Drops 0.3 % 1 ml 1.69 1499(E) 30.03.2022
+19.3,Clotrimazole,Drops 1%,1 ml,3.37,1499(E),30.03.2022,ok,19.3 Clotrimazole Drops 1% 1 ml 3.37 1499(E) 30.03.2022
+19.4,Xylometazoline,Nasal drops 0.05 %,1 ml,4.36,1499(E),30.03.2022,ok,19.4 Xylometazoline Nasal drops 0.05 % 1 ml 4.36 1499(E) 30.03.2022
+19.4,Xylometazoline,Nasal drops 0.1 %,1 ml,5.78,1499(E),30.03.2022,ok,Nasal drops 0.1 % 1 ml 5.78 1499(E) 30.03.2022
+20.1.1,Omeprazole,Capsule 10 mg,1 Capsule,2.35,1499(E),30.03.2022,ok,20.1.1 Omeprazole Capsule 10 mg 1 Capsule 2.35 1499(E) 30.03.2022
+20.1.1,Omeprazole,Capsule 20 mg,1 Capsule,2.77,1499(E),30.03.2022,ok,Capsule 20 mg 1 Capsule 2.77 1499(E) 30.03.2022
+20.1.1,Omeprazole,Capsule 40 mg,1 Capsule,5.48,1499(E),30.03.2022,ok,Capsule 40 mg 1 Capsule 5.48 1499(E) 30.03.2022
+20.1.1,Omeprazole,Powder for oral Liquid 20 mg,1 gm,1.36,1499(E),30.03.2022,ok,Powder for oral Liquid 20 mg 1 gm 1.36 1499(E) 30.03.2022
+20.1.1,Omeprazole,Tablet 10 mg,1 Tablet,4.92,1499(E),30.03.2022,ok,Tablet 10 mg 1 Tablet 4.92 1499(E) 30.03.2022
+20.1.1,Omeprazole,Tablet 20 mg,1 Tablet,5.47,1499(E),30.03.2022,ok,Tablet 20 mg 1 Tablet 5.47 1499(E) 30.03.2022
+20.1.1,Omeprazole,Tablet 40 mg,1 Tablet,9.25,1499(E),30.03.2022,ok,Tablet 40 mg 1 Tablet 9.25 1499(E) 30.03.2022
+20.1.2,Pantoprazole,Injection 40 mg,Each Pack,49.43,1499(E),30.03.2022,ok,20.1.2 Pantoprazole Injection 40 mg Each Pack 49.43 1499(E) 30.03.2022
+20.1.3,Ranitidine,Tablet 150 mg,1 Tablet,1.22,1499(E),30.03.2022,ok,20.1.3 Ranitidine Tablet 150 mg 1 Tablet 1.22 1499(E) 30.03.2022
+20.1.3,Ranitidine,Oral liquid 75 mg/5 ml,1 ml,1.20,1499(E),30.03.2022,ok,Oral liquid 75 mg/5 ml 1 ml 1.20 1499(E) 30.03.2022
+20.1.3,Ranitidine,Injection 25 mg/ml,1 ml,2.69,1499(E),30.03.2022,ok,Injection 25 mg/ml 1 ml 2.69 1499(E) 30.03.2022
+20.1.4,Sucralfate,Oral liquid 1 g,1 ml,0.78,1499(E),30.03.2022,ok,20.1.4 Sucralfate Oral liquid 1 g 1 ml 0.78 1499(E) 30.03.2022
+20.2.1,Domperidone,Tablet 10 mg,1 Tablet,2.68,1499(E),30.03.2022,ok,20.2.1 Domperidone Tablet 10 mg 1 Tablet 2.68 1499(E) 30.03.2022
+20.2.1,Domperidone,Oral liquid 1 mg/ml,1 ml,1.20,1499(E),30.03.2022,ok,Oral liquid 1 mg/ml 1 ml 1.20 1499(E) 30.03.2022
+20.2.2,Metoclopramide Injection 5 mg/ml Injection 5 mg/ml (10 ml Pack) 1,,ml,1.58,1499(E),30.03.2022,check,1 ml 1.58 1499(E) 30.03.2022
+20.2.2,Metoclopramide Injection 5 mg/ml Injection 5 mg/ml (10 ml Pack) 1,Injection 5 mg/ml (2 ml Pack),1 ml,2.59,1499(E),30.03.2022,ok,Injection 5 mg/ml (2 ml Pack) 1 ml 2.59 1499(E) 30.03.2022
+20.2.3,Ondansetron,Oral liquid 2 mg/5 ml,1 ml,1.26,1499(E),30.03.2022,ok,20.2.3 Ondansetron Oral liquid 2 mg/5 ml 1 ml 1.26 1499(E) 30.03.2022
+20.2.3,Ondansetron,Injection 2 mg/ml,1 ml,6.49,1499(E),30.03.2022,ok,Injection 2 mg/ml 1 ml 6.49 1499(E) 30.03.2022
+20.3.1,5-aminosalicylic acid,Tablet 400 mg,1 Tablet,8.30,1499(E),30.03.2022,ok,20.3.1 5-aminosalicylic acid Tablet 400 mg 1 Tablet 8.30 1499(E) 30.03.2022
+20.3.1,"17.2–Disinfectants Section 18–Diuretics Section 19–Ear, nose and throat medicines Section 20–Gastrointestinal medicines 20.1–Antiulcer medicines 20.2–Antiemetics 20.3–Anti inflammatory medicines Note : Suppository 500 mg Retention Enema 1",,Suppository,18.77,1499(E),30.03.2022,check,1 Suppository 18.77 1499(E) 30.03.2022
+20.4.1,Dicyclomine,Tablet 10 mg,1 Tablet,0.12,1499(E),30.03.2022,ok,20.4.1 Dicyclomine Tablet 10 mg 1 Tablet 0.12 1499(E) 30.03.2022
+20.4.1,Oral,Solution 10mg/5ml,1 ml,0.18,1499(E),30.03.2022,ok,Oral Solution 10mg/5ml 1 ml 0.18 1499(E) 30.03.2022
+20.4.1,Injection 10 mg/ml Injection 10 mg/ml (10ml & 30ml Pack) 1,,ml,2.28,1499(E),30.03.2022,check,1 ml 2.28 1499(E) 30.03.2022
+20.4.1,Injection 10 mg/ml (1ml & 2ml Pack) 1,,ml,3.54,1499(E),30.03.2022,check,1 ml 3.54 1499(E) 30.03.2022
+20.4.2,Hyoscine butylbromide,Tablet 10 mg,1 Tablet,3.30,1499(E),30.03.2022,ok,20.4.2 Hyoscine butylbromide Tablet 10 mg 1 Tablet 3.30 1499(E) 30.03.2022
+20.4.2,Hyoscine butylbromide,Injection 20 mg/ml,1 ml,11.59,1499(E),30.03.2022,ok,Injection 20 mg/ml 1 ml 11.59 1499(E) 30.03.2022
+20.5.1,Bisacodyl,Tablet 5 mg,1 Tablet,1.12,1499(E),30.03.2022,ok,20.5.1 Bisacodyl Tablet 5 mg 1 Tablet 1.12 1499(E) 30.03.2022
+20.5.1,Suppository 5 mg,,1 Suppository,9.37,1499(E),30.03.2022,check,Suppository 5 mg 1 Suppository 9.37 1499(E) 30.03.2022
+20.5.2,Ispaghula,Granules/ Husk/ Powder,1 gm,0.85,1499(E),30.03.2022,ok,20.5.2 Ispaghula Granules/ Husk/ Powder 1 gm 0.85 1499(E) 30.03.2022
+20.5.3,Lactulose,Oral liquid 10 g/15 ml,1 ml,1.22,1499(E),30.03.2022,ok,20.5.3 Lactulose Oral liquid 10 g/15 ml 1 ml 1.22 1499(E) 30.03.2022
+20.6.1,Oral rehydration salts As licensed,,1 gm,0.99,1499(E),30.03.2022,check,20.6.1 Oral rehydration salts As licensed 1 gm 0.99 1499(E) 30.03.2022
+20.6.1,1,,ml,0.16,1499(E),30.03.2022,check,1 ml 0.16 1499(E) 30.03.2022
+20.6.2,Zinc sulphate Dispersible,Tablet 20 mg,1 Tablet,3.49,1499(E),30.03.2022,ok,20.6.2 Zinc sulphate Dispersible Tablet 20 mg 1 Tablet 3.49 1499(E) 30.03.2022
+20.7.1,Somatostatin,Powder for Injection 3 mg,Each pack,1759.69,1499(E),30.03.2022,ok,20.7.1 Somatostatin Powder for Injection 3 mg Each pack 1759.69 1499(E) 30.03.2022
+21.1.1,Dexamethasone,Tablet 0.5 mg,1 Tablet,0.21,1499(E),30.03.2022,ok,21.1.1 Dexamethasone Tablet 0.5 mg 1 Tablet 0.21 1499(E) 30.03.2022
+15.29,1499(E) 30.03.2022,Injection 4 mg/ml Each Pack,(2 ml),10.35,1499(E),30.03.2022,check,Injection 4 mg/ml Each Pack (2 ml) 10.35 1499(E) 30.03.2022
+21.1.2,Human chorionic gonadotropin,Injection 1000 IU,Each Pack,235.98,1499(E),30.03.2022,ok,Injection 1000 IU Each Pack 235.98 1499(E) 30.03.2022
+21.1.2,Human chorionic gonadotropin,Injection 5000 IU,Each Pack,463.41,1499(E),30.03.2022,ok,Injection 5000 IU Each Pack 463.41 1499(E) 30.03.2022
+21.1.3,Hydrocortisone,Tablet 10 mg,1 Tablet,6.54,1499(E),30.03.2022,ok,21.1.3 Hydrocortisone Tablet 10 mg 1 Tablet 6.54 1499(E) 30.03.2022
+21.1.3,Hydrocortisone,Tablet 5 mg,1 Tablet,3.37,1499(E),30.03.2022,ok,Tablet 5 mg 1 Tablet 3.37 1499(E) 30.03.2022
+21.1.3,Hydrocortisone,Injection 100 mg,Each Pack,43.21,1499(E),30.03.2022,ok,Injection 100 mg Each Pack 43.21 1499(E) 30.03.2022
+21.1.3,Hydrocortisone,Injection 200 mg,Each Pack,66.61,1499(E),30.03.2022,ok,Injection 200 mg Each Pack 66.61 1499(E) 30.03.2022
+21.1.3,Hydrocortisone,Powder for Injection 100 mg,Each Pack,43.21,1499(E),30.03.2022,ok,Powder for Injection 100 mg Each Pack 43.21 1499(E) 30.03.2022
+21.1.4,Methylprednisolone,Tablet 8 mg,1 Tablet,5.66,1499(E),30.03.2022,ok,21.1.4 Methylprednisolone Tablet 8 mg 1 Tablet 5.66 1499(E) 30.03.2022
+21.1.4,Methylprednisolone,Tablet 16 mg,1 Tablet,9.90,1499(E),30.03.2022,ok,Tablet 16 mg 1 Tablet 9.90 1499(E) 30.03.2022
+21.1.4,Tablet 32 mg,Injection 40 mg/ml,1 ml,59.92,1499(E),30.03.2022,check,Injection 40 mg/ml 1 ml 59.92 1499(E) 30.03.2022
+21.1.5,Prednisolone,Drops 1%,1 ml,5.58,1499(E),30.03.2022,ok,21.1.5 Prednisolone Drops 1% 1 ml 5.58 1499(E) 30.03.2022
+21.1.5,Prednisolone,Injection 20 mg/2ml,1 ml,3.98,1499(E),30.03.2022,ok,Injection 20 mg/2ml 1 ml 3.98 1499(E) 30.03.2022
+21.1.5,Prednisolone,Oral Liquid 15 mg/ 5ml,1 ml,0.83,1499(E),30.03.2022,ok,Oral Liquid 15 mg/ 5ml 1 ml 0.83 1499(E) 30.03.2022
+21.1.5,Prednisolone,Oral Liquid 5 mg/ 5ml,1 ml,0.48,1499(E),30.03.2022,ok,Oral Liquid 5 mg/ 5ml 1 ml 0.48 1499(E) 30.03.2022
+21.1.5,Prednisolone,Tablet 10 mg,1 Tablet,1.09,1499(E),30.03.2022,ok,Tablet 10 mg 1 Tablet 1.09 1499(E) 30.03.2022
+21.1.5,Prednisolone,Tablet 20 mg,1 Tablet,2.17,1499(E),30.03.2022,ok,Tablet 20 mg 1 Tablet 2.17 1499(E) 30.03.2022
+21.1.5,Prednisolone,Tablet 40 mg,1 Tablet,3.12,1499(E),30.03.2022,ok,Tablet 40 mg 1 Tablet 3.12 1499(E) 30.03.2022
+21.1.5,Prednisolone,Tablet 5 mg,1 Tablet,0.62,1499(E),30.03.2022,ok,Tablet 5 mg 1 Tablet 0.62 1499(E) 30.03.2022
+21.2.1.1,Ethinylestradiol(A) + Levonorgestrel Tablet 0.03 mg (A) + 0.15 mg (B) 1,,Tablet,3.83,1499(E),30.03.2022,check,1 Tablet 3.83 1499(E) 30.03.2022
+21.2.2.1,Hormone releasing IUD Contains 52 mg of Levonorgestrel 1,,IUD,4295.01,1499(E),30.03.2022,check,1 IUD 4295.01 1499(E) 30.03.2022
+21.2.2.2,IUD containing Copper As licensed,,1 IUD,319.22,1499(E),30.03.2022,check,21.2.2.2 IUD containing Copper As licensed 1 IUD 319.22 1499(E) 30.03.2022
+21.3.1,Ethinylestradiol,Tablet 0.01 mg,1 Tablet,2.60,1499(E),30.03.2022,ok,21.3.1 Ethinylestradiol Tablet 0.01 mg 1 Tablet 2.60 1499(E) 30.03.2022
+21.3.1,Ethinylestradiol,Tablet 0.05 mg,1 Tablet,4.16,1499(E),30.03.2022,ok,Tablet 0.05 mg 1 Tablet 4.16 1499(E) 30.03.2022
+21.3.2,Levonorgestrel,Tablet 0.75 mg,1 Tablet,25.55,1499(E),30.03.2022,ok,21.3.2 Levonorgestrel Tablet 0.75 mg 1 Tablet 25.55 1499(E) 30.03.2022
+21.4.1.1,Glimepiride,Tablet 1 mg,1 Tablet,3.99,1499(E),30.03.2022,ok,21.4.1.1 Glimepiride Tablet 1 mg 1 Tablet 3.99 1499(E) 30.03.2022
+21.4.1.1,Glimepiride,Tablet 2 mg,1 Tablet,6.34,1499(E),30.03.2022,ok,Tablet 2 mg 1 Tablet 6.34 1499(E) 30.03.2022
+21.4.1.2,Insulin (Soluble),Injection 40 IU/ml,1 ml,16.71,1499(E),30.03.2022,ok,21.4.1.2 Insulin (Soluble) Injection 40 IU/ml 1 ml 16.71 1499(E) 30.03.2022
+21.4.1.3,Intermediate Acting (NPH) Insulin,Injection 40 IU/ml,1 ml,16.71,1499(E),30.03.2022,ok,Injection 40 IU/ml 1 ml 16.71 1499(E) 30.03.2022
+21.4.1.4,Metformin Tablet 500 mg(Controlled release) 1,,Tablet,2.13,1499(E),30.03.2022,check,1 Tablet 2.13 1499(E) 30.03.2022
+21.4.1.4,Tablet 500 mg(Immediate release) 1,,Tablet,1.67,1499(E),30.03.2022,check,1 Tablet 1.67 1499(E) 30.03.2022
+21.4.1.4,Tablet 750 mg(Controlled release) 1,,Tablet,2.66,1499(E),30.03.2022,check,1 Tablet 2.66 1499(E) 30.03.2022
+21.4.1.4,Tablet 750 mg(Immediate release) 1,,Tablet,3.38,1499(E),30.03.2022,check,1 Tablet 3.38 1499(E) 30.03.2022
+21.4.1.4,Tablet 1000 mg(Immediate and ) 1,,Tablet,4.00,1499(E),30.03.2022,check,1 Tablet 4.00 1499(E) 30.03.2022
+21.4.1.4,Tablet 1000 mg(Controlled release 1,,Tablet,4.05,1499(E),30.03.2022,check,1 Tablet 4.05 1499(E) 30.03.2022
+21.4.1.5,Premix Insulin 30:70 Injection (Regular:NPH),Injection 40 IU/ml,1 ml,16.71,1499(E),30.03.2022,ok,Injection 40 IU/ml 1 ml 16.71 1499(E) 30.03.2022
+21.4.2.1,Glucose,Injection 25 %,1 ml,0.19,1499(E),30.03.2022,ok,21.4.2.1 Glucose Injection 25 % 1 ml 0.19 1499(E) 30.03.2022
+21.5.1,Clomiphene,Tablet 50 mg,1 Tablet,9.24,1499(E),30.03.2022,ok,21.5.1 Clomiphene Tablet 50 mg 1 Tablet 9.24 1499(E) 30.03.2022
+21.5.1,Clomiphene,Tablet 100 mg,1 Tablet,13.57,1499(E),30.03.2022,ok,Tablet 100 mg 1 Tablet 13.57 1499(E) 30.03.2022
+21.5.1,Clomiphene,Capsule 100 mg,1 Capsule,61.81,1499(E),30.03.2022,ok,Capsule 100 mg 1 Capsule 61.81 1499(E) 30.03.2022
+21.5.1,Clomiphene,Capsule 50 mg,1 Capsule,33.99,1499(E),30.03.2022,ok,Capsule 50 mg 1 Capsule 33.99 1499(E) 30.03.2022
+21.6.1,Medroxyprogesterone acetate Tablet 5 mg,Tablet 10 mg,1 Tablet,5.98,1499(E),30.03.2022,ok,Tablet 10 mg 1 Tablet 5.98 1499(E) 30.03.2022
+21.6.2,Norethisterone,Tablet 5 mg,1 Tablet,5.67,1499(E),30.03.2022,ok,21.6.2 Norethisterone Tablet 5 mg 1 Tablet 5.67 1499(E) 30.03.2022
+21.7.1,Carbimazole,Tablet 5 mg,1 Tablet,2.12,1499(E),30.03.2022,ok,21.7.1 Carbimazole Tablet 5 mg 1 Tablet 2.12 1499(E) 30.03.2022
+21.7.1,Carbimazole,Tablet 10 mg,1 Tablet,4.11,1499(E),30.03.2022,ok,Tablet 10 mg 1 Tablet 4.11 1499(E) 30.03.2022
+21.7.2,"Levothyroxine Tablet 12.5 mcg to 150 mcg* (Several strengths are available in market such as 12.5, 25, 50, 62.5,75, 88, 100, 112 mcg. Therefore it was considered to give a range of available strengths)",Tablet 12.5 mcg,1 Tablet,1.50,1499(E),30.03.2022,ok,Tablet 12.5 mcg 1 Tablet 1.50 1499(E) 30.03.2022
+21.7.2,"Levothyroxine Tablet 12.5 mcg to 150 mcg* (Several strengths are available in market such as 12.5, 25, 50, 62.5,75, 88, 100, 112 mcg. Therefore it was considered to give a range of available strengths)",Tablet 25 mcg,1 Tablet,1.45,1499(E),30.03.2022,ok,Tablet 25 mcg 1 Tablet 1.45 1499(E) 30.03.2022
+21.7.2,"Levothyroxine Tablet 12.5 mcg to 150 mcg* (Several strengths are available in market such as 12.5, 25, 50, 62.5,75, 88, 100, 112 mcg. Therefore it was considered to give a range of available strengths)",Tablet 37.50 mcg,1 Tablet,1.31,1499(E),30.03.2022,ok,Tablet 37.50 mcg 1 Tablet 1.31 1499(E) 30.03.2022
+21.7.2,"Levothyroxine Tablet 12.5 mcg to 150 mcg* (Several strengths are available in market such as 12.5, 25, 50, 62.5,75, 88, 100, 112 mcg. Therefore it was considered to give a range of available strengths)",Tablet 50 mcg,1 Tablet,1.10,1499(E),30.03.2022,ok,Tablet 50 mcg 1 Tablet 1.10 1499(E) 30.03.2022
+21.7.2,"Levothyroxine Tablet 12.5 mcg to 150 mcg* (Several strengths are available in market such as 12.5, 25, 50, 62.5,75, 88, 100, 112 mcg. Therefore it was considered to give a range of available strengths)",Tablet 62.5mcg,1 Tablet,1.56,1499(E),30.03.2022,ok,Tablet 62.5mcg 1 Tablet 1.56 1499(E) 30.03.2022
+21.7.2,"Levothyroxine Tablet 12.5 mcg to 150 mcg* (Several strengths are available in market such as 12.5, 25, 50, 62.5,75, 88, 100, 112 mcg. Therefore it was considered to give a range of available strengths)",Tablet 75 mcg,1 Tablet,1.44,1499(E),30.03.2022,ok,Tablet 75 mcg 1 Tablet 1.44 1499(E) 30.03.2022
+21.7.2,"Levothyroxine Tablet 12.5 mcg to 150 mcg* (Several strengths are available in market such as 12.5, 25, 50, 62.5,75, 88, 100, 112 mcg. Therefore it was considered to give a range of available strengths)",Tablet 88 mcg,1 Tablet,1.71,1499(E),30.03.2022,ok,Tablet 88 mcg 1 Tablet 1.71 1499(E) 30.03.2022
+21.7.2,"Levothyroxine Tablet 12.5 mcg to 150 mcg* (Several strengths are available in market such as 12.5, 25, 50, 62.5,75, 88, 100, 112 mcg. Therefore it was considered to give a range of available strengths)",Tablet 100 mcg,1 Tablet,1.33,1499(E),30.03.2022,ok,Tablet 100 mcg 1 Tablet 1.33 1499(E) 30.03.2022
+21.7.2,"Levothyroxine Tablet 12.5 mcg to 150 mcg* (Several strengths are available in market such as 12.5, 25, 50, 62.5,75, 88, 100, 112 mcg. Therefore it was considered to give a range of available strengths)",Tablet 112mcg,1 Tablet,1.60,1499(E),30.03.2022,ok,Tablet 112mcg 1 Tablet 1.60 1499(E) 30.03.2022
+21.7.2,"Levothyroxine Tablet 12.5 mcg to 150 mcg* (Several strengths are available in market such as 12.5, 25, 50, 62.5,75, 88, 100, 112 mcg. Therefore it was considered to give a range of available strengths)",Tablet 125 mcg,1 Tablet,1.71,1499(E),30.03.2022,ok,Tablet 125 mcg 1 Tablet 1.71 1499(E) 30.03.2022
+21.7.2,"Levothyroxine Tablet 12.5 mcg to 150 mcg* (Several strengths are available in market such as 12.5, 25, 50, 62.5,75, 88, 100, 112 mcg. Therefore it was considered to give a range of available strengths)",Tablet 150 mcg,1 Tablet,1.72,1499(E),30.03.2022,ok,Tablet 150 mcg 1 Tablet 1.72 1499(E) 30.03.2022
+22.2.1,Anti-rabies immunoglobulin,Injection 150 IU/ml,1 ml,3080.46,1499(E),30.03.2022,ok,Injection 150 IU/ml 1 ml 3080.46 1499(E) 30.03.2022
+22.2.1,Anti-rabies immunoglobulin,Injection 300 IU/ml,1 ml,108.60,1499(E),30.03.2022,ok,Injection 300 IU/ml 1 ml 108.60 1499(E) 30.03.2022
+22.2.2,Anti-tetanus immunoglobulin 250IU,,Each Pack,1233.92,1499(E),30.03.2022,check,250IU Each Pack 1233.92 1499(E) 30.03.2022
+22.2.3,Anti-D immunoglobulin,Injection 300mcg,Each Pack,2370.03,1499(E),30.03.2022,ok,22.2.3 Anti-D immunoglobulin Injection 300mcg Each Pack 2370.03 1499(E) 30.03.2022
+22.2.3,Anti-D immunoglobulin,Injection 150mcg,Each Vial,1847.36,1499(E),30.03.2022,ok,Injection 150mcg Each Vial 1847.36 1499(E) 30.03.2022
+22.2.4,Diphtheria antitoxin 10000 IU,,Each Pack,1455.21,1499(E),30.03.2022,check,22.2.4 Diphtheria antitoxin 10000 IU Each Pack 1455.21 1499(E) 30.03.2022
+22.2.5,Hepatitis B immunoglobulin Each,,Pack,6116.13,1499(E),30.03.2022,check,Each Pack 6116.13 1499(E) 30.03.2022
+22.2.6,Human normal immunoglobulin,Solution for infusion 5%,1 ml,171.30,1499(E),30.03.2022,ok,Solution for infusion 5% 1 ml 171.30 1499(E) 30.03.2022
+22.2.6,Human normal immunoglobulin,Solution for infusion 10%,1 ml,231.92,1499(E),30.03.2022,ok,Solution for infusion 10% 1 ml 231.92 1499(E) 30.03.2022
+22.2.6,Human normal immunoglobulin,Solution for infusion 16.5%,1 ml,441.03,1499(E),31.03.2021,ok,Solution for infusion 16.5% 1 ml 441.03 1499(E) 31.03.2021
+22.2.7,Snake venom antiserum a) Soluble/ liquid polyvalent Injection Each Pack (10 ML) 480.46 1499(E) 30.03.2022 b) Lyophilized polyvalent,Powder for Injection 10,ml Pack,618.71,1499(E),30.03.2022,check,b)  Lyophilized polyvalent Powder for Injection 10 ml Pack 618.71 1499(E) 30.03.2022
+22.3.1.1,BCG vaccine,,Each Dose,9.92,1499(E),30.03.2022,check,22.3.1.1 BCG vaccine Each Dose 9.92 1499(E) 30.03.2022
+22.3.1.2,DPT + Hib + Hep B vaccine Per,,0.1 ml,89.18,1499(E),30.03.2022,check,22.3.1.2 DPT + Hib + Hep B vaccine Per 0.1 ml 89.18 1499(E) 30.03.2022
+22.3.1.3,DPT vaccine Per,,0.5 ml,15.73,1499(E),30.03.2022,check,22.3.1.3 DPT vaccine Per 0.5 ml 15.73 1499(E) 30.03.2022
+22.3.1.4,Hepatitis B vaccine,,1 ml,86.95,1499(E),30.03.2022,check,22.3.1.4 Hepatitis B vaccine 1 ml 86.95 1499(E) 30.03.2022
+22.3.1.5,Japanese encephalitis vaccine 4mcg to 6mcg,,Each Pack,774.52,1499(E),30.03.2022,check,4mcg to 6mcg Each Pack 774.52 1499(E) 30.03.2022
+22.3.1.5,up to 3mcg,,Each Pack,590.07,1499(E),30.03.2022,check,up to 3mcg Each Pack 590.07 1499(E) 30.03.2022
+22.3.1.6,Measles vaccine Vaccine,,Each Pack,56.61,1499(E),30.03.2022,check,22.3.1.6 Measles vaccine Vaccine Each Pack 56.61 1499(E) 30.03.2022
+22.3.1.7,Oral poliomyelitis vaccine,,1 ml,113.86,1499(E),30.03.2022,check,22.3.1.7 Oral poliomyelitis vaccine 1 ml 113.86 1499(E) 30.03.2022
+12.04,1499(E) 30.03.2022,Injection Each Pack,(5 ml),26.03,1499(E),30.03.2022,check,Injection Each Pack (5 ml) 26.03 1499(E) 30.03.2022
+22.3.2.1,Rabies vaccine,,Each Pack,379.43,1499(E),30.03.2022,check,22.3.2.1 Rabies vaccine Each Pack 379.43 1499(E) 30.03.2022
+23.1,Atracurium,Injection 10 mg/ml,Each Pack,58.21,1499(E),30.03.2022,ok,23.1 Atracurium Injection 10 mg/ml Each Pack 58.21 1499(E) 30.03.2022
+23.2,Baclofen,Tablet 5 mg,1 Tablet,6.15,1499(E),30.03.2022,ok,23.2 Baclofen Tablet 5 mg 1 Tablet 6.15 1499(E) 30.03.2022
+23.2,Baclofen,Tablet 10 mg,1 Tablet,11.94,1499(E),30.03.2022,ok,Tablet 10 mg 1 Tablet 11.94 1499(E) 30.03.2022
+23.2,Baclofen,Tablet 20 mg,1 Tablet,16.43,1499(E),30.03.2022,ok,Tablet 20 mg 1 Tablet 16.43 1499(E) 30.03.2022
+23.3,Neostigmine,Tablet 15 mg,1 Tablet,5.18,1499(E),30.03.2022,ok,23.3 Neostigmine Tablet 15 mg 1 Tablet 5.18 1499(E) 30.03.2022
+23.3,Neostigmine,Injection 0.5 mg/ml,1 ml,4.83,1499(E),30.03.2022,ok,Injection 0.5 mg/ml 1 ml 4.83 1499(E) 30.03.2022
+23.4,Succinylcholine,Injection 50 mg/ml,1 ml,5.37,1499(E),30.03.2022,ok,23.4 Succinylcholine Injection 50 mg/ml 1 ml 5.37 1499(E) 30.03.2022
+23.5,Vecuronium,Powder for Injection 4 mg,Each Pack,101.32,1499(E),30.03.2022,ok,23.5 Vecuronium Powder for Injection 4 mg Each Pack 101.32 1499(E) 30.03.2022
+23.5,Vecuronium,Powder for Injection 10 mg,Each Pack,209.93,1499(E),30.03.2022,ok,Powder for Injection 10 mg Each Pack 209.93 1499(E) 30.03.2022
+24.1,Alprostadil,Injection 0.5 mg/ml,1 ml,6288.11,1499(E),30.03.2022,ok,24.1 Alprostadil Injection 0.5 mg/ml 1 ml 6288.11 1499(E) 30.03.2022
+24.2,Caffeine,Oral liquid 20 mg/ml,1 ml,236.71,1499(E),30.03.2022,ok,24.2 Caffeine Oral liquid 20 mg/ml 1 ml 236.71 1499(E) 30.03.2022
+24.2,Caffeine,Injection 20 mg/ml,1 ml,278.70,1499(E),30.03.2022,ok,Injection 20 mg/ml 1 ml 278.70 1499(E) 30.03.2022
+25.1.1,Acyclovir,Ointment 3%,1 gm,11.56,1499(E),30.03.2022,ok,25.1.1 Acyclovir Ointment 3% 1 gm 11.56 1499(E) 30.03.2022
+25.1.2,Ciprofloxacin,Drops 0.3 %,1 ml,1.69,1499(E),30.03.2022,ok,25.1.2 Ciprofloxacin Drops 0.3 % 1 ml 1.69 1499(E) 30.03.2022
+25.1.2,Ciprofloxacin,Ointment 0.3%,1 gm,1.26,1499(E),30.03.2022,ok,Ointment 0.3% 1 gm 1.26 1499(E) 30.03.2022
+25.1.4,Gentamicin,Drops 0.3%,1 ml,1.01,1499(E),30.03.2022,ok,25.1.4 Gentamicin Drops 0.3% 1 ml 1.01 1499(E) 30.03.2022
+25.1.5,Natamycin,Drops 5%,1 ml,25.32,1499(E),30.03.2022,ok,25.1.5 Natamycin Drops 5% 1 ml 25.32 1499(E) 30.03.2022
+25.2.1,Prednisolone,Drops 1%,1 ml,5.58,1499(E),30.03.2022,ok,25.2.1 Prednisolone Drops 1% 1 ml 5.58 1499(E) 30.03.2022
+25.3.1,Proparacaine,Drops 0.5%,1 ml,11.07,1499(E),30.03.2022,ok,25.3.1 Proparacaine Drops 0.5% 1 ml 11.07 1499(E) 30.03.2022
+25.4.1,Acetazolamide,Tablet 250 mg,1 Tablet,4.07,1499(E),30.03.2022,ok,25.4.1 Acetazolamide Tablet 250 mg 1 Tablet 4.07 1499(E) 30.03.2022
+25.4.1,Acetazolamide,Capsule 250 mg,1 Capsule,5.02,1499(E),30.03.2022,ok,Capsule 250 mg 1 Capsule 5.02 1499(E) 30.03.2022
+25.4.2,Pilocarpine,Drops 2%,1 ml,11.22,1499(E),30.03.2022,ok,25.4.2 Pilocarpine Drops 2% 1 ml 11.22 1499(E) 30.03.2022
+25.4.2,Pilocarpine,Drops 4%,1 ml,12.97,1499(E),30.03.2022,ok,Drops 4% 1 ml 12.97 1499(E) 30.03.2022
+25.4.3,Timolol,Drops 0.25%,1 ml,5.74,1499(E),30.03.2022,ok,25.4.3 Timolol Drops 0.25% 1 ml 5.74 1499(E) 30.03.2022
+25.4.3,22.3.1–For universal immunisation 22.3.2–For Specific Group of Individuals Section 23–Muscle relaxants and cholinesterase inhibitors Section 24–Medicines for neonatal care Section 25–Ophthalmological Medicines 25.1–Anti-infective medicine 25.2–Antiinflammatory medicine 25.3–Local anaesthetics 25.4–Miotics and antiglaucoma medicines Note :,Drops 0.5%,1 ml,13.24,1499(E),30.03.2022,ok,Drops 0.5% 1 ml 13.24 1499(E) 30.03.2022
+25.5.1,Atropine,Drops 1%,1 ml,3.81,1499(E),30.03.2022,ok,25.5.1 Atropine Drops 1% 1 ml 3.81 1499(E) 30.03.2022
+25.5.1,Atropine,Ointment 1%,1 gm,4.20,1499(E),30.03.2022,ok,Ointment 1% 1 gm 4.20 1499(E) 30.03.2022
+25.5.2,Homatropine,Drops 2%,1 ml,6.89,1499(E),30.03.2022,ok,25.5.2 Homatropine Drops 2% 1 ml 6.89 1499(E) 30.03.2022
+25.5.3,Phenylephrine,Drops 5%,1 ml,4.14,1499(E),30.03.2022,ok,25.5.3 Phenylephrine Drops 5% 1 ml 4.14 1499(E) 30.03.2022
+25.5.3,Phenylephrine,Drops 10 %,1 ml,8.97,1499(E),30.03.2022,ok,Drops 10 % 1 ml 8.97 1499(E) 30.03.2022
+25.5.4,Tropicamide,Drops 1%,1 ml,11.17,1499(E),30.03.2022,ok,25.5.4 Tropicamide Drops 1% 1 ml 11.17 1499(E) 30.03.2022
+25.6.1,Hydroxypropyl methylcellulose,Injection 2%,1 ml,41.64,1499(E),30.03.2022,ok,Injection 2% 1 ml 41.64 1499(E) 30.03.2022
+25.7.1,Carboxymethylcell ulose,Drops 0.5%,1 ml,14.19,1499(E),30.03.2022,ok,25.7.1 Carboxymethylcell ulose Drops 0.5% 1 ml 14.19 1499(E) 30.03.2022
+25.7.1,Carboxymethylcell ulose,Drops 1 %,1 ml,19.66,1499(E),30.03.2022,ok,Drops 1 % 1 ml 19.66 1499(E) 30.03.2022
+26.1.1,Dinoprostone,Tablet 0.5 mg,1 Tablet,55.57,1499(E),30.03.2022,ok,26.1.1 Dinoprostone Tablet 0.5 mg 1 Tablet 55.57 1499(E) 30.03.2022
+26.1.1,Dinoprostone,Gel 0.5 mg,1 gm,90.01,1499(E),30.03.2022,ok,Gel 0.5 mg 1 gm 90.01 1499(E) 30.03.2022
+26.1.2,Methylergometrine,Tablet 0.125 mg,1 Tablet,8.79,1499(E),30.03.2022,ok,26.1.2 Methylergometrine Tablet 0.125 mg 1 Tablet 8.79 1499(E) 30.03.2022
+26.1.2,Methylergometrine,Injection 0.2 mg/ml,1 ml,15.85,1499(E),30.03.2022,ok,Injection 0.2 mg/ml 1 ml 15.85 1499(E) 30.03.2022
+26.1.3,Mifepristone,Tablet 200 mg,1 Tablet,357.21,1499(E),30.03.2022,ok,26.1.3 Mifepristone Tablet 200 mg 1 Tablet 357.21 1499(E) 30.03.2022
+26.1.4,Misoprostol,Tablet 100 mcg,1 Tablet,9.67,1499(E),30.03.2022,ok,26.1.4 Misoprostol Tablet 100 mcg 1 Tablet 9.67 1499(E) 30.03.2022
+26.1.4,Misoprostol,Tablet 200 mcg,1 Tablet,18.54,1499(E),30.03.2022,ok,Tablet 200 mcg 1 Tablet 18.54 1499(E) 30.03.2022
+26.1.5,Oxytocin,Injection 5 IU/ml,1 ml,19.59,1499(E),30.03.2022,ok,26.1.5 Oxytocin Injection 5 IU/ml 1 ml 19.59 1499(E) 30.03.2022
+26.1.5,Oxytocin,Injection 10 IU/ml,1 ml,43.74,1499(E),30.03.2022,ok,Injection 10 IU/ml 1 ml 43.74 1499(E) 30.03.2022
+26.2.1,Betamethasone,Injection 4 mg/ml,1 ml,4.66,1499(E),30.03.2022,ok,26.2.1 Betamethasone Injection 4 mg/ml 1 ml 4.66 1499(E) 30.03.2022
+26.2.2,Nifedipine,Tablet 10 mg,1 Tablet,1.37,1499(E),30.03.2022,ok,26.2.2 Nifedipine Tablet 10 mg 1 Tablet 1.37 1499(E) 30.03.2022
+26.2.2,Nifedipine,Capsule 10 mg,1 Capsule,0.95,1499(E),30.03.2022,ok,Capsule 10 mg 1 Capsule 0.95 1499(E) 30.03.2022
+27.1.1,Clozapine,Tablet 25 mg,1 Tablet,2.79,1499(E),30.03.2022,ok,27.1.1 Clozapine Tablet 25 mg 1 Tablet 2.79 1499(E) 30.03.2022
+27.1.1,Clozapine,Tablet 50 mg,1 Tablet,5.34,1499(E),30.03.2022,ok,Tablet 50 mg 1 Tablet 5.34 1499(E) 30.03.2022
+27.1.1,Clozapine,Tablet 100 mg,1 Tablet,8.60,1499(E),30.03.2022,ok,Tablet 100 mg 1 Tablet 8.60 1499(E) 30.03.2022
+27.1.2,Fluphenazine Depot,Injection 25 mg/ml,1 ml,55.55,1499(E),30.03.2022,ok,27.1.2 Fluphenazine Depot Injection 25 mg/ml 1 ml 55.55 1499(E) 30.03.2022
+27.1.3,Haloperidol,Tablet 5 mg,1 Tablet,3.82,1499(E),30.03.2022,ok,27.1.3 Haloperidol Tablet 5 mg 1 Tablet 3.82 1499(E) 30.03.2022
+27.1.3,Haloperidol,Tablet 10 mg,1 Tablet,4.90,1499(E),30.03.2022,ok,Tablet 10 mg 1 Tablet 4.90 1499(E) 30.03.2022
+27.1.3,Haloperidol,Tablet 20 mg,1 Tablet,5.47,1499(E),30.03.2022,ok,Tablet 20 mg 1 Tablet 5.47 1499(E) 30.03.2022
+27.1.3,Haloperidol,Oral liquid 2 mg/ 5ml,1 ml,2.28,1499(E),30.03.2022,ok,Oral liquid 2 mg/ 5ml 1 ml 2.28 1499(E) 30.03.2022
+27.1.4,Risperidone,Tablet 1 mg,1 Tablet,3.42,1499(E),30.03.2022,ok,27.1.4 Risperidone Tablet 1 mg 1 Tablet 3.42 1499(E) 30.03.2022
+27.1.4,Risperidone,Tablet 2 mg,1 Tablet,5.47,1499(E),30.03.2022,ok,Tablet 2 mg 1 Tablet 5.47 1499(E) 30.03.2022
+27.1.4,Risperidone,Tablet 4 mg,1 Tablet,11.10,1499(E),30.03.2022,ok,Tablet 4 mg 1 Tablet 11.10 1499(E) 30.03.2022
+27.1.4,Risperidone,Oral liquid 1 mg/ml,1 ml,2.15,1499(E),30.03.2022,ok,Oral liquid 1 mg/ml 1 ml 2.15 1499(E) 30.03.2022
+27.2.1.1,Amitriptyline,Tablet 10 mg,1 Tablet,2.54,1499(E),30.03.2022,ok,27.2.1.1 Amitriptyline Tablet 10 mg 1 Tablet 2.54 1499(E) 30.03.2022
+27.2.1.1,Amitriptyline,Tablet 25 mg,1 Tablet,2.50,1499(E),30.03.2022,ok,Tablet 25 mg 1 Tablet 2.50 1499(E) 30.03.2022
+27.2.1.1,Amitriptyline,Tablet 50 mg,1 Tablet,6.45,1499(E),30.03.2022,ok,Tablet 50 mg 1 Tablet 6.45 1499(E) 30.03.2022
+27.2.1.1,Amitriptyline,Tablet 75 mg,1 Tablet,6.23,1499(E),30.03.2022,ok,Tablet 75 mg 1 Tablet 6.23 1499(E) 30.03.2022
+27.2.1.2,Escitalopram,Tablet 5 mg,1 Tablet,5.06,1499(E),30.03.2022,ok,27.2.1.2 Escitalopram Tablet 5 mg 1 Tablet 5.06 1499(E) 30.03.2022
+27.2.1.2,Escitalopram,Tablet 10 mg,1 Tablet,8.99,1499(E),30.03.2022,ok,Tablet 10 mg 1 Tablet 8.99 1499(E) 30.03.2022
+27.2.1.2,Escitalopram,Tablet 20 mg,1 Tablet,14.21,1499(E),30.03.2022,ok,Tablet 20 mg 1 Tablet 14.21 1499(E) 30.03.2022
+27.2.1.3,Fluoxetine,Capsule 10 mg,1 Capsule,3.30,1499(E),30.03.2022,ok,27.2.1.3 Fluoxetine Capsule 10 mg 1 Capsule 3.30 1499(E) 30.03.2022
+27.2.1.3,Fluoxetine,Capsule 20 mg,1 Capsule,4.05,1499(E),30.03.2022,ok,Capsule 20 mg 1 Capsule 4.05 1499(E) 30.03.2022
+27.2.1.3,Fluoxetine,Capsule 40 mg,1 Capsule,6.15,1499(E),30.03.2022,ok,Capsule 40 mg 1 Capsule 6.15 1499(E) 30.03.2022
+27.2.1.3,25.6–Ophthalmic surgical aids 25.5–Mydriatics 27.2.1–Medicines used in depressive disorders 27.2–Medicines used in mood disorders 27.1–Medicines used in psychotic disorders Section 27–Psychotherapeutic medicines 26.2–Medicines used in pre term labour 26.1–Oxytocics and abortifacient Section 26–Oxytocics and Antioxytocics 25.7–Miscellaneous Note :,Capsule 60 mg,1 Capsule,10.87,1499(E),30.03.2022,ok,Capsule 60 mg 1 Capsule 10.87 1499(E) 30.03.2022
+27.2.1.3,25.6–Ophthalmic surgical aids 25.5–Mydriatics 27.2.1–Medicines used in depressive disorders 27.2–Medicines used in mood disorders 27.1–Medicines used in psychotic disorders Section 27–Psychotherapeutic medicines 26.2–Medicines used in pre term labour 26.1–Oxytocics and abortifacient Section 26–Oxytocics and Antioxytocics 25.7–Miscellaneous Note :,Tablet 10 mg,1 Tablet,2.77,1499(E),30.03.2022,ok,Tablet 10 mg 1 Tablet 2.77 1499(E) 30.03.2022
+27.2.1.3,25.6–Ophthalmic surgical aids 25.5–Mydriatics 27.2.1–Medicines used in depressive disorders 27.2–Medicines used in mood disorders 27.1–Medicines used in psychotic disorders Section 27–Psychotherapeutic medicines 26.2–Medicines used in pre term labour 26.1–Oxytocics and abortifacient Section 26–Oxytocics and Antioxytocics 25.7–Miscellaneous Note :,Tablet 20 mg,1 Tablet,4.40,1499(E),30.03.2022,ok,Tablet 20 mg 1 Tablet 4.40 1499(E) 30.03.2022
+27.2.1.3,25.6–Ophthalmic surgical aids 25.5–Mydriatics 27.2.1–Medicines used in depressive disorders 27.2–Medicines used in mood disorders 27.1–Medicines used in psychotic disorders Section 27–Psychotherapeutic medicines 26.2–Medicines used in pre term labour 26.1–Oxytocics and abortifacient Section 26–Oxytocics and Antioxytocics 25.7–Miscellaneous Note :,Tablet 40 mg,1 Tablet,5.93,1499(E),30.03.2022,ok,Tablet 40 mg 1 Tablet 5.93 1499(E) 30.03.2022
+27.2.1.3,25.6–Ophthalmic surgical aids 25.5–Mydriatics 27.2.1–Medicines used in depressive disorders 27.2–Medicines used in mood disorders 27.1–Medicines used in psychotic disorders Section 27–Psychotherapeutic medicines 26.2–Medicines used in pre term labour 26.1–Oxytocics and abortifacient Section 26–Oxytocics and Antioxytocics 25.7–Miscellaneous Note :,Tablet 60 mg,1 Tablet,8.22,1499(E),30.03.2022,ok,Tablet 60 mg 1 Tablet 8.22 1499(E) 30.03.2022
+27.2.2.1,Lithium,Tablet 300 mg,1 Tablet,1.63,1499(E),30.03.2022,ok,27.2.2.1 Lithium Tablet 300 mg 1 Tablet 1.63 1499(E) 30.03.2022
+27.2.2.2,Sodium valproate,Tablet 200 mg,1 Tablet,3.44,1499(E),30.03.2022,ok,27.2.2.2 Sodium valproate Tablet 200 mg 1 Tablet 3.44 1499(E) 30.03.2022
+27.2.2.2,Sodium valproate,Tablet 500 mg,1 Tablet,7.71,1499(E),30.03.2022,ok,Tablet 500 mg 1 Tablet 7.71 1499(E) 30.03.2022
+27.3.1,Clonazepam,Tablet 0.25 mg,1 Tablet,2.03,1499(E),30.03.2022,ok,27.3.1 Clonazepam Tablet 0.25 mg 1 Tablet 2.03 1499(E) 30.03.2022
+27.3.1,Clonazepam,Tablet 0.5 mg,1 Tablet,3.46,1499(E),30.03.2022,ok,Tablet 0.5 mg 1 Tablet 3.46 1499(E) 30.03.2022
+27.3.1,Clonazepam,Tablet 1 mg,1 Tablet,4.70,1499(E),30.03.2022,ok,Tablet 1 mg 1 Tablet 4.70 1499(E) 30.03.2022
+27.3.2,Zolpidem,Tablet 5 mg,1 Tablet,5.98,1499(E),30.03.2022,ok,27.3.2 Zolpidem Tablet 5 mg 1 Tablet 5.98 1499(E) 30.03.2022
+27.3.2,Zolpidem,Tablet 10 mg,1 Tablet,9.38,1499(E),30.03.2022,ok,Tablet 10 mg 1 Tablet 9.38 1499(E) 30.03.2022
+27.3.2,Zolpidem,Capsule 5 mg,1 Capsule,8.16,1499(E),30.03.2022,ok,Capsule 5 mg 1 Capsule 8.16 1499(E) 30.03.2022
+27.4.1,Clomipramine,Tablet 10 mg,1 Tablet,2.79,1499(E),30.03.2022,ok,27.4.1 Clomipramine Tablet 10 mg 1 Tablet 2.79 1499(E) 30.03.2022
+27.4.1,Clomipramine,Tablet 25 mg,1 Tablet,6.16,1499(E),30.03.2022,ok,Tablet 25 mg 1 Tablet 6.16 1499(E) 30.03.2022
+27.4.1,Clomipramine,Tablet 75 mg,1 Tablet,15.93,1499(E),30.03.2022,ok,Tablet 75 mg 1 Tablet 15.93 1499(E) 30.03.2022
+27.4.2,Fluoxetine,Capsule 10 mg,1 Capsule,3.30,1499(E),30.03.2022,ok,27.4.2 Fluoxetine Capsule 10 mg 1 Capsule 3.30 1499(E) 30.03.2022
+27.4.2,Fluoxetine,Capsule 20 mg,1 Capsule,4.05,1499(E),30.03.2022,ok,Capsule 20 mg 1 Capsule 4.05 1499(E) 30.03.2022
+27.4.2,Fluoxetine,Capsule 40 mg,1 Capsule,6.15,1499(E),30.03.2022,ok,Capsule 40 mg 1 Capsule 6.15 1499(E) 30.03.2022
+27.4.2,Fluoxetine,Capsule 60 mg,1 Capsule,10.87,1499(E),30.03.2022,ok,Capsule 60 mg 1 Capsule 10.87 1499(E) 30.03.2022
+27.4.2,Fluoxetine,Tablet 10 mg,1 Tablet,2.77,1499(E),30.03.2022,ok,Tablet 10 mg 1 Tablet 2.77 1499(E) 30.03.2022
+27.4.2,Fluoxetine,Tablet 20 mg,1 Tablet,4.40,1499(E),30.03.2022,ok,Tablet 20 mg 1 Tablet 4.40 1499(E) 30.03.2022
+27.4.2,Fluoxetine,Tablet 40 mg,1 Tablet,5.93,1499(E),30.03.2022,ok,Tablet 40 mg 1 Tablet 5.93 1499(E) 30.03.2022
+27.4.2,Fluoxetine,Tablet 60 mg,1 Tablet,8.22,1499(E),30.03.2022,ok,Tablet 60 mg 1 Tablet 8.22 1499(E) 30.03.2022
+1.41,1499(E) 30.03.2022 Per,,Dose,2.22,1499(E),30.03.2022,check,Per Dose 2.22 1499(E) 30.03.2022
+1.96,1499(E) 30.03.2022 Per,,Dose,3.21,1499(E),30.03.2022,check,Per Dose 3.21 1499(E) 30.03.2022
+1.96,Respirator solution for use in nebulizer 0.5 mg/ml 1,,ml,11.90,1499(E),30.03.2022,check,1 ml 11.90 1499(E) 30.03.2022
+1.96,Respirator solution for use in nebulizer 1 mg/ml 1,,ml,14.34,1499(E),30.03.2022,check,1 ml 14.34 1499(E) 30.03.2022
+2.09,1499(E) 30.03.2022 Per,,Dose,4.21,1499(E),30.03.2022,check,Per Dose 4.21 1499(E) 30.03.2022
+2.97,1499(E) 30.03.2022 Per,,Dose,5.59,1499(E),30.03.2022,check,Per Dose 5.59 1499(E) 30.03.2022
+3.39,1499(E) 30.03.2022 Per,,Dose,7.14,1499(E),30.03.2022,check,Per Dose 7.14 1499(E) 30.03.2022
+28.1.3,Hydrocortisone,Injection 100 mg,Each Pack,43.21,1499(E),30.03.2022,ok,28.1.3 Hydrocortisone Injection 100 mg Each Pack 43.21 1499(E) 30.03.2022
+28.1.3,Hydrocortisone,Injection 200 mg,Each Pack,66.61,1499(E),30.03.2022,ok,Injection 200 mg Each Pack 66.61 1499(E) 30.03.2022
+28.1.4,Ipratropium Inhalation (MDI/DPI) 20 mcg/dose 1,,Dose,0.68,1499(E),30.03.2022,check,1 Dose 0.68 1499(E) 30.03.2022
+28.1.4,Respirator solution for use in nebulizer 250 mcg/ml 1,,ml,2.81,1499(E),30.03.2022,check,1 ml 2.81 1499(E) 30.03.2022
+28.1.5,Salbutamol,Tablet 2 mg,1 Tablet,0.18,1499(E),30.03.2022,ok,28.1.5 Salbutamol Tablet 2 mg 1 Tablet 0.18 1499(E) 30.03.2022
+28.1.5,27.2.2–Medicines used in Bipolar disorders Section 28–Medicines acting on the respiratory tract 28.1–Antiasthmatic medicines 27.4–Medicines used for obsessive compulsive disorders and panic attacks 27.3–Medicines used for Generalized Anxiety and Sleep Disorders Note :,Tablet 4 mg,1 Tablet,0.20,1499(E),30.03.2022,ok,Tablet 4 mg 1 Tablet 0.20 1499(E) 30.03.2022
+28.1.5,27.2.2–Medicines used in Bipolar disorders Section 28–Medicines acting on the respiratory tract 28.1–Antiasthmatic medicines 27.4–Medicines used for obsessive compulsive disorders and panic attacks 27.3–Medicines used for Generalized Anxiety and Sleep Disorders Note :,Oral liquid 2 mg/5 ml,1 ml,0.17,1499(E),30.03.2022,ok,Oral liquid 2 mg/5 ml 1 ml 0.17 1499(E) 30.03.2022
+28.1.5,Inhalation (MDI/DPI) 100 mcg/dose 1,,Dose,0.44,1499(E),30.03.2022,check,1 Dose 0.44 1499(E) 30.03.2022
+28.1.5,Respirator solution for use in nebulizer 5mg/ml 1,,ml,0.78,1499(E),30.03.2022,check,1 ml 0.78 1499(E) 30.03.2022
+28.1.5,Respirator solution for use in nebulizer 5mg/ml 1,Capsule 4 mg,1 Capsule,0.66,1499(E),30.03.2022,ok,Capsule 4 mg 1 Capsule 0.66 1499(E) 30.03.2022
+2.67,1499(E) 30.03.2022,Inhalation (DPI) 18 mcg/dose,Per Dose,10.31,1499(E),30.03.2022,check,Inhalation (DPI) 18 mcg/dose Per Dose 10.31 1499(E) 30.03.2022
+29.1,Glucose,Injection 5%,1000ml Glass,71.31,1499(E),30.03.2022,ok,29.1 Glucose Injection 5% 1000ml Glass 71.31 1499(E) 30.03.2022
+57.57,1499(E) 30.03.2022,Injection 5%,100ml Glass,20.02,1499(E),30.03.2022,check,Injection 5% 100ml Glass 20.02 1499(E) 30.03.2022
+18.12,1499(E) 30.03.2022,Injection 5%,250ml Glass,27.66,1499(E),30.03.2022,check,Injection 5% 250ml Glass 27.66 1499(E) 30.03.2022
+24.99,1499(E) 30.03.2022,Injection 5%,500ml Glass,39.26,1499(E),30.03.2022,check,Injection 5% 500ml Glass 39.26 1499(E) 30.03.2022
+31.19,1499(E) 30.03.2022,Injection 25%,1 ml,0.19,1499(E),30.03.2022,check,Injection 25% 1 ml 0.19 1499(E) 30.03.2022
+31.19,1499(E) 30.03.2022,Injection 50%,1 ml,0.54,1499(E),30.03.2022,check,Injection 50% 1 ml 0.54 1499(E) 30.03.2022
+29.2,Glucose (A) + Sodium chloride (B),Injection 5% (A) + 0.9% (B),1000ml Glass,71.78,1499(E),30.03.2022,ok,Injection 5% (A) + 0.9% (B) 1000ml Glass 71.78 1499(E) 30.03.2022
+58.00,1499(E) 30.03.2022,Injection 5% (A) + 0.9% (B),100ml Glass,20.07,1499(E),30.03.2022,check,Injection 5% (A) + 0.9% (B) 100ml Glass 20.07 1499(E) 30.03.2022
+18.14,1499(E) 30.03.2022,Injection 5% (A) + 0.9% (B),250ml Glass,27.77,1499(E),30.03.2022,check,Injection 5% (A) + 0.9% (B) 250ml Glass 27.77 1499(E) 30.03.2022
+25.08,1499(E) 30.03.2022,Injection 5% (A) + 0.9% (B),500ml Glass,39.45,1499(E),30.03.2022,check,Injection 5% (A) + 0.9% (B) 500ml Glass 39.45 1499(E) 30.03.2022
+29.3,Oral rehydration salts As licensed,,1 gm,0.99,1499(E),30.03.2022,check,29.3 Oral rehydration salts As licensed 1 gm 0.99 1499(E) 30.03.2022
+29.3,1,,ml,0.16,1499(E),30.03.2022,check,1 ml 0.16 1499(E) 30.03.2022
+29.4,Potassium chloride,Injection 150 mg/ml,1 ml,2.69,1499(E),30.03.2022,ok,29.4 Potassium chloride Injection 150 mg/ml 1 ml 2.69 1499(E) 30.03.2022
+29.4,Potassium chloride,Oral liquid 500 mg/5 ml,1 ml,0.32,1499(E),30.03.2022,ok,Oral liquid 500 mg/5 ml 1 ml 0.32 1499(E) 30.03.2022
+29.5,Ringer lactate Injection (as per IP),Injection 1000ml,Each Pack,88.57,1499(E),30.03.2022,ok,Injection 1000ml Each Pack 88.57 1499(E) 30.03.2022
+29.5,Ringer lactate Injection (as per IP),Injection 100ml,Each Pack,23.19,1499(E),30.03.2022,ok,Injection 100ml Each Pack 23.19 1499(E) 30.03.2022
+29.5,Ringer lactate Injection (as per IP),Injection 250ml,Each Pack,39.54,1499(E),30.03.2022,ok,Injection 250ml Each Pack 39.54 1499(E) 30.03.2022
+29.5,Ringer lactate Injection (as per IP),Injection 500ml,Each Pack,50.39,1499(E),30.03.2022,ok,Injection 500ml Each Pack 50.39 1499(E) 30.03.2022
+29.6,Sodium bicarbonate Injection (as per IP),Injection 7.5%,1 ml,1.56,1499(E),30.03.2022,ok,Injection 7.5% 1 ml 1.56 1499(E) 30.03.2022
+29.6,"Section 29–Solutions correcting water, electrolyte disturbances and acid-base disturbances Note :",Injection 8.4%,1 ml,1.43,1499(E),30.03.2022,ok,Injection 8.4% 1 ml 1.43 1499(E) 30.03.2022
+29.7,Sodium chloride,Injection 0.9%,1000ml Glass,65.89,1499(E),30.03.2022,ok,29.7 Sodium chloride Injection 0.9% 1000ml Glass 65.89 1499(E) 30.03.2022
+51.97,1499(E) 30.03.2022,Injection 0.9%,100ml Glass,19.48,1499(E),30.03.2022,check,Injection 0.9% 100ml Glass 19.48 1499(E) 30.03.2022
+17.55,1499(E) 30.03.2022,Injection 0.9%,250ml Glass,26.28,1499(E),30.03.2022,check,Injection 0.9% 250ml Glass 26.28 1499(E) 30.03.2022
+23.59,1499(E) 30.03.2022,Injection 0.9%,500ml Glass,36.54,1499(E),30.03.2022,check,Injection 0.9% 500ml Glass 36.54 1499(E) 30.03.2022
+2.58,1499(E) 30.03.2022,Injection Each Pack,(5 ml),2.49,1499(E),30.03.2022,check,Injection Each Pack (5 ml) 2.49 1499(E) 30.03.2022
+2.58,1499(E) 30.03.2022,Injection Per 500,ml Pack,51.19,1499(E),30.03.2022,check,Injection Per 500 ml Pack 51.19 1499(E) 30.03.2022
+30.1,Ascorbic acid (Vitamin C),Tablet 100 mg,1 Tablet,0.21,1499(E),30.03.2022,ok,30.1 Ascorbic acid (Vitamin C) Tablet 100 mg 1 Tablet 0.21 1499(E) 30.03.2022
+30.1,Ascorbic acid (Vitamin C),Tablet 500 mg,1 Tablet,1.53,1499(E),30.03.2022,ok,Tablet 500 mg 1 Tablet 1.53 1499(E) 30.03.2022
+30.2,Calcium carbonate Tablet 250 mg,Tablet 500 mg,1 Tablet,1.92,1499(E),30.03.2022,ok,Tablet 500 mg 1 Tablet 1.92 1499(E) 30.03.2022
+30.3,Calcium gluconate,Injection 100 mg/ml,1 ml,0.61,1499(E),30.03.2022,ok,30.3 Calcium gluconate Injection 100 mg/ml 1 ml 0.61 1499(E) 30.03.2022
+30.4,Cholecalciferol,"Tablet 1000 IU,",1 Tablet,4.16,1499(E),30.03.2022,ok,"30.4 Cholecalciferol Tablet 1000 IU, 1 Tablet 4.16 1499(E) 30.03.2022"
+30.4,Cholecalciferol,Tablet 60000 IU,1 Tablet,26.93,1499(E),30.03.2022,ok,Tablet 60000 IU 1 Tablet 26.93 1499(E) 30.03.2022
+30.4,Cholecalciferol,Capsule 1000 IU,1 Capsule,5.31,1499(E),30.03.2022,ok,Capsule 1000 IU 1 Capsule 5.31 1499(E) 30.03.2022
+30.4,Cholecalciferol,Capsule 60000 IU,1 Capsule,32.79,1499(E),30.03.2022,ok,Capsule 60000 IU 1 Capsule 32.79 1499(E) 30.03.2022
+30.4,Cholecalciferol,Oral liquid 400 IU/ml,1 ml,2.60,1499(E),30.03.2022,ok,Oral liquid 400 IU/ml 1 ml 2.60 1499(E) 30.03.2022
+30.6,Pyridoxine,Tablet 10 mg,1 Tablet,0.12,1499(E),30.03.2022,ok,30.6 Pyridoxine Tablet 10 mg 1 Tablet 0.12 1499(E) 30.03.2022
+30.6,Tablet 50 mg,Tablet 100 mg,1 Tablet,6.20,1499(E),30.03.2022,check,Tablet 100 mg 1 Tablet 6.20 1499(E) 30.03.2022
+30.8,Thiamine,Tablet 100 mg,1 Tablet,4.16,1499(E),30.03.2022,ok,30.8 Thiamine Tablet 100 mg 1 Tablet 4.16 1499(E) 30.03.2022
+30.8,Thiamine,Injection 100 mg/ml,1 ml,27.54,1499(E),30.03.2022,ok,Injection 100 mg/ml 1 ml 27.54 1499(E) 30.03.2022
+30.9,Vitamin A Capsule 5000 IU,Capsule 50000 IU,1 Capsule,0.61,1499(E),30.03.2022,ok,Capsule 50000 IU 1 Capsule 0.61 1499(E) 30.03.2022
+30.9,Capsule 100000 IU Oral liquid 100000 IU/ml,Injection 50000 IU/ml,1 ml,2.13,1499(E),30.03.2022,check,Injection 50000 IU/ml 1 ml 2.13 1499(E) 30.03.2022
+30.9,Capsule 100000 IU Oral liquid 100000 IU/ml,Tablet 50000 IU,1 Tablet,0.78,1499(E),30.03.2022,check,Tablet 50000 IU 1 Tablet 0.78 1499(E) 30.03.2022
+31.1,Bare Metal Stents,,(BMS) 1,9373.03,1502(E),30.03.2022,check,31.1 Bare Metal Stents (BMS) 1 9373.03 1502(E) 30.03.2022

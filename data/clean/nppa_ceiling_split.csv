@@ -1,0 +1,268 @@
+category,sno,raw_text,components,n_components,base_names,dosage_form,release_type,pack,parse_status,pack_qty,pack_unit,ceiling_price_inr
+anti-cancer,1,5-Fluorouracil Injection 250 mg/5 ml,5-Fluorouracil:50:mg/ml,1,5-fluorouracil,injection,IR,,ok,1,ml,2.09
+anti-cancer,2,6-Mercaptopurine Tablet 50mg,6-Mercaptopurine:50:mg,1,6-mercaptopurine,tablet,IR,,ok,1,Tablet,5.38
+anti-cancer,3,Actinomycin D Powder for Injection 0.5mg,Actinomycin D:0.5:mg,1,actinomycin d,injection,IR,,ok,1,Vial,338.98
+anti-cancer,4,Allopurinol Tablet 100mg,Allopurinol:100:mg,1,allopurinol,tablet,IR,,ok,1,Tablet,1.93
+anti-cancer,5,Amitriptyline Tablet 25mg,Amitriptyline:25:mg,1,amitriptyline,tablet,IR,,ok,1,Tablet,2.55
+anti-cancer,6,Amitriptyline Tablet 10mg,Amitriptyline:10:mg,1,amitriptyline,tablet,IR,,ok,1,Tablet,2.45
+anti-cancer,7,Arsenic Trioxide Injection 1mg/ml,Arsenic Trioxide:1:mg/ml,1,arsenic trioxide,injection,IR,,ok,1,ml,31.27
+anti-cancer,8,Azathioprine Tablet 50mg,Azathioprine:50:mg,1,azathioprine,tablet,IR,,ok,1,Tablet,11.53
+anti-cancer,9,Bendamustine hydrochloride Injection 100 mg/vial,Bendamustine hydrochloride:100:mg,1,bendamustine,injection,IR,,ok,1,Vial,5065.58
+anti-cancer,10,Bicalutamide Tablet 50mg,Bicalutamide:50:mg,1,bicalutamide,tablet,IR,,ok,1,Tablet,44.34
+anti-cancer,11,Bleomycin Powder for Injection 15units,Bleomycin:15:IU,1,bleomycin,injection,IR,,ok,1,Vial,693.68
+anti-cancer,12,Bortezomib Powder for Injection 2mg,Bortezomib:2:mg,1,bortezomib,injection,IR,,ok,1,Vial,5386.81
+anti-cancer,13,Calcium folinate Tablet 15mg,Calcium folinate:15:mg,1,folinate,tablet,IR,,ok,1,Tablet,48.68
+anti-cancer,14,Capecitabine Tablet 500mg,Capecitabine:500:mg,1,capecitabine,tablet,IR,,ok,1,Tablet,115.43
+anti-cancer,15,Carboplatin Injection 10mg/mL,Carboplatin:10:mg/ml,1,carboplatin,injection,IR,,ok,1,ML,60.49
+anti-cancer,16,Chlorambucil Tablet 2 mg,Chlorambucil:2:mg,1,chlorambucil,tablet,IR,,ok,1,Tablet,31.91
+anti-cancer,17,Chlorambucil Tablet 5 mg,Chlorambucil:5:mg,1,chlorambucil,tablet,IR,,ok,1,Tablet,79.06
+anti-cancer,18,Cisplatin Injection 1mg/mL,Cisplatin:1:mg/ml,1,cisplatin,injection,IR,,ok,1,ML,7.26
+anti-cancer,19,Cyclophosphamide Tablet 50mg,Cyclophosphamide:50:mg,1,cyclophosphamide,tablet,IR,,ok,1,Tablet,3.81
+anti-cancer,20,Cyclophosphamide Powder for Injection 500mg,Cyclophosphamide:500:mg,1,cyclophosphamide,injection,IR,,ok,1,Vial,75.25
+anti-cancer,21,Cyclosporine Capsule 50 mg,Cyclosporine:50:mg,1,cyclosporine,capsule,IR,,ok,1,Capsule,56.43
+anti-cancer,22,Cyclosporine Capsule 25 mg,Cyclosporine:25:mg,1,cyclosporine,capsule,IR,,ok,1,Capsule,28.72
+anti-cancer,23,Cyclosporine Capsule 100mg,Cyclosporine:100:mg,1,cyclosporine,capsule,IR,,ok,1,Capsule,105.59
+anti-cancer,24,Cyclosporine Oral liquid 100mg/mL(p),Cyclosporine:100:mg/ml,1,cyclosporine,syrup,IR,,ok,1,ML,82.51
+anti-cancer,25,Cytosine arabinoside Injection 1000mg/vial,Cytosine arabinoside:1000:mg,1,cytosine arabinoside,injection,IR,,ok,1,Vial,1157.47
+anti-cancer,26,Cytosine arabinoside Injection 500mg/vial,Cytosine arabinoside:500:mg,1,cytosine arabinoside,injection,IR,,ok,1,Vial,549.20
+anti-cancer,27,Cytosine arabinoside Injection 100mg/vial,Cytosine arabinoside:100:mg,1,cytosine arabinoside,injection,IR,,ok,1,Vial,142.94
+anti-cancer,28,Dacarbazine Powder for Injection 200mg,Dacarbazine:200:mg,1,dacarbazine,injection,IR,,ok,1,Vial,390.91
+anti-cancer,29,Dacarbazine Powder for Injection 500mg,Dacarbazine:500:mg,1,dacarbazine,injection,IR,,ok,1,Vial,531.29
+anti-cancer,30,Dexamethasone Injection 4mg/mL (5 ML),Dexamethasone:4:mg/ml,1,dexamethasone,injection,IR,,ok,1,ML,2.63
+anti-cancer,31,Dexamethasone Tablet 0.5mg,Dexamethasone:0.5:mg,1,dexamethasone,tablet,IR,,ok,1,Tablet,0.22
+anti-cancer,32,Dexamethasone Injection 4mg/mL (2 ML),Dexamethasone:4:mg/ml,1,dexamethasone,injection,IR,,ok,1,ML,5.21
+anti-cancer,33,Dexamethasone Tablet 4 mg,Dexamethasone:4:mg,1,dexamethasone,tablet,IR,,ok,1,Tablet,4.73
+anti-cancer,34,Dexamethasone Injection 4mg/mL (Pack of 10ML),Dexamethasone:4:mg/ml,1,dexamethasone,injection,IR,,ok,1,ML,1.61
+anti-cancer,35,Dexamethasone Injection 4mg/mL (Pack of 20 ML),Dexamethasone:4:mg/ml,1,dexamethasone,injection,IR,,ok,1,ML,1.38
+anti-cancer,36,Dexamethasone Injection 4mg/mL (Pack of 30ML),Dexamethasone:4:mg/ml,1,dexamethasone,injection,IR,,ok,1,ML,0.93
+anti-cancer,37,Diazepam Tablet 5 mg,Diazepam:5:mg,1,diazepam,tablet,IR,,ok,1,Tablet,1.67
+anti-cancer,38,Diazepam Tablet 2 mg,Diazepam:2:mg,1,diazepam,tablet,IR,,ok,1,Tablet,1.48
+anti-cancer,39,Diazepam Injection 5mg/mL,Diazepam:5:mg/ml,1,diazepam,injection,IR,,ok,1,ML,5.68
+anti-cancer,40,Docetaxel Powder for Injection 20mg,Docetaxel:20:mg,1,docetaxel,injection,IR,,ok,1,Vial,2937.27
+anti-cancer,41,Docetaxel Powder for Injection 80mg,Docetaxel:80:mg,1,docetaxel,injection,IR,,ok,1,Vial,10581.82
+anti-cancer,42,Doxorubicin Injection2mg/mL,Doxorubicin Injection:2:mg/ml,1,doxorubicin injection,,IR,,no_form,1,ML,32.51
+anti-cancer,43,Etoposide Capsule 50mg,Etoposide:50:mg,1,etoposide,capsule,IR,,ok,1,Capsule,57.99
+anti-cancer,44,Etoposide Injection 20mg/mL,Etoposide:20:mg/ml,1,etoposide,injection,IR,,ok,1,ML,35.34
+anti-cancer,45,Filgrastim Injection 300mcg,Filgrastim:300:mcg,1,filgrastim,injection,IR,,ok,1,Vial,1187.83
+anti-cancer,46,Fluoxetine Capsule 20 mg,Fluoxetine:20:mg,1,fluoxetine,capsule,IR,,ok,1,Capsule,4.09
+anti-cancer,47,Fluoxetine Tablet 20 mg,Fluoxetine:20:mg,1,fluoxetine,tablet,IR,,ok,1,Tablet,4.25
+anti-cancer,48,Gefitinib Tablet 250mg,Gefitinib:250:mg,1,gefitinib,tablet,IR,,ok,1,Tablet,242.84
+anti-cancer,49,Gemcitabine Powder for Injection 200 mg,Gemcitabine:200:mg,1,gemcitabine,injection,IR,,ok,1,Vial,1331.01
+anti-cancer,50,Gemcitabine Powder for Injection 1000mg,Gemcitabine:1000:mg,1,gemcitabine,injection,IR,,ok,1,Vial,5726.84
+anti-cancer,51,Haloperidol Injection 5mg/mL,Haloperidol:5:mg/ml,1,haloperidol,injection,IR,,ok,1,ML,6.66
+anti-cancer,52,Haloperidol Tablet 5mg,Haloperidol:5:mg,1,haloperidol,tablet,IR,,ok,1,Tablet,3.65
+anti-cancer,53,Haloperidol Tablet 1.5mg,Haloperidol:1.5:mg,1,haloperidol,tablet,IR,,ok,1,Tablet,1.62
+anti-cancer,54,Hydroxyurea Capsule 500mg,Hydroxyurea:500:mg,1,hydroxyurea,capsule,IR,,ok,1,Capsule,12.41
+anti-cancer,55,Ifosfamide Powder for Injection 1000mg,Ifosfamide:1000:mg,1,ifosfamide,injection,IR,,ok,1,Vial,326.62
+anti-cancer,56,Ifosfamide Powder for Injection 2000mg,Ifosfamide:2000:mg,1,ifosfamide,injection,IR,,ok,1,Vial,658.60
+anti-cancer,57,Imatinib Capsule 100mg,Imatinib:100:mg,1,imatinib,capsule,IR,,ok,1,Capsule,75.25
+anti-cancer,58,Imatinib Tablet 100mg,Imatinib:100:mg,1,imatinib,tablet,IR,,ok,1,Tablet,71.42
+anti-cancer,59,Imatinib Tablet 400mg,Imatinib:400:mg,1,imatinib,tablet,IR,,ok,1,Tablet,204.41
+anti-cancer,60,Irinotecan HCltrihydrate Solution for injection 20mg/mL,Irinotecan HCltrihydrate:20:mg/ml,1,irinotecan hcltrihydrate,syrup,IR,,ok,1,ML,988.06
+anti-cancer,61,Lactulose Oral liquid 10 g/15mL,Lactulose:0.6667:g/ml,1,lactulose,syrup,IR,,ok,1,ML,1.26
+anti-cancer,62,L-Asparaginase Powder for Injection 10000KU,L-Asparaginase::,1,l-asparaginase,injection,IR,,missing_strength,1,Vial,1748.75
+anti-cancer,63,L-Asparaginase Powder for Injection 5000 KU,L-Asparaginase::,1,l-asparaginase,injection,IR,,missing_strength,1,Vial,1059.73
+anti-cancer,64,Lenalidomide Capsule 5mg,Lenalidomide:5:mg,1,lenalidomide,capsule,IR,,ok,1,Capsule,68.86
+anti-cancer,65,Lenalidomide Capsule 25 mg,Lenalidomide:25:mg,1,lenalidomide,capsule,IR,,ok,1,Capsule,299.30
+anti-cancer,66,Letrozole Tablet 2.5mg,Letrozole:2.5:mg,1,letrozole,tablet,IR,,ok,1,Tablet,30.02
+anti-cancer,67,Leuprolide acetate Powder for injection 11.25mg,Leuprolide acetate:11.25:mg,1,leuprolide,injection,IR,,ok,1,Vial,9517.65
+anti-cancer,68,Leuprolide acetate Powder for injection 22.5 mg,Leuprolide acetate:22.5:mg,1,leuprolide,injection,IR,,ok,1,Vial,17491.66
+anti-cancer,69,Leuprolide acetate Powder for injection 3.75 mg,Leuprolide acetate:3.75:mg,1,leuprolide,injection,IR,,ok,1,Vial,3187.41
+anti-cancer,70,Loperamide Tablet 2mg,Loperamide:2:mg,1,loperamide,tablet,IR,,ok,1,Tablet,2.34
+anti-cancer,71,Loperamide Capsule 2mg,Loperamide:2:mg,1,loperamide,capsule,IR,,ok,1,Capsule,3.89
+anti-cancer,72,Melphalan Tablet 2 mg,Melphalan:2:mg,1,melphalan,tablet,IR,,ok,1,Tablet,93.53
+anti-cancer,73,Melphalan Tablet 5 mg,Melphalan:5:mg,1,melphalan,tablet,IR,,ok,1,Tablet,88.11
+anti-cancer,74,Mesna Injection 100mg/mL,Mesna:100:mg/ml,1,mesna,injection,IR,,ok,1,ML,15.88
+anti-cancer,75,Methotrexate Tablet 5mg,Methotrexate:5:mg,1,methotrexate,tablet,IR,,ok,1,Tablet,9.65
+anti-cancer,76,Methotrexate Tablet 2.5mg,Methotrexate:2.5:mg,1,methotrexate,tablet,IR,,ok,1,tablet,5.44
+anti-cancer,77,Methotrexate Tablet 10mg,Methotrexate:10:mg,1,methotrexate,tablet,IR,,ok,1,tablet,13.61
+anti-cancer,78,Metoclopramide Tablet 10mg,Metoclopramide:10:mg,1,metoclopramide,tablet,IR,,ok,1,Tablet,1.38
+anti-cancer,79,Metoclopramide Injection 5mg/mL (Less than 10ML Pack),Metoclopramide:5:mg/ml,1,metoclopramide,injection,IR,,ok,1,ML,2.74
+anti-cancer,80,Metoclopramide Oral liquid 5mg/5mL(p),Metoclopramide:1:mg/ml,1,metoclopramide,syrup,IR,,ok,1,ML,0.51
+anti-cancer,81,Metoclopramide Injection 5mg/mL (10 ML & More Pack),Metoclopramide:5:mg/ml,1,metoclopramide,injection,IR,,ok,1,ML,1.67
+anti-cancer,82,Midazolam Injection 1mg/mL,Midazolam:1:mg/ml,1,midazolam,injection,IR,,ok,1,ML,6.06
+anti-cancer,83,Mycophenolate mofetil Tablet 250mg,Mycophenolate mofetil:250:mg,1,mycophenolate mofetil,tablet,IR,,ok,1,Tablet,50.79
+anti-cancer,84,Mycophenolate mofetil Tablet 500mg,Mycophenolate mofetil:500:mg,1,mycophenolate mofetil,tablet,IR,,ok,1,Tablet,76.38
+anti-cancer,85,Ondansetron Oral liquid 2mg/5mL(p),Ondansetron:0.4:mg/ml,1,ondansetron,syrup,IR,,ok,1,ML,1.29
+anti-cancer,86,Ondansetron Tablet 4 mg,Ondansetron:4:mg,1,ondansetron,tablet,IR,,ok,1,Tablet,5.26
+anti-cancer,87,Ondansetron Injection 2mg/mL,Ondansetron:2:mg/ml,1,ondansetron,injection,IR,,ok,1,ML,6.10
+anti-cancer,88,Ondansetron Tablet 8 mg,Ondansetron:8:mg,1,ondansetron,tablet,IR,,ok,1,Tablet,9.28
+anti-cancer,89,Oxaliplatin Injection 5 mg/mL in 10 mL vial,Oxaliplatin:5:mg/ml,1,oxaliplatin,injection,IR,,ok,1,Vial,2287.59
+anti-cancer,90,Oxaliplatin Injection 100mg(as licensed),Oxaliplatin:100:mg,1,oxaliplatin,injection,IR,,ok,1,Each Vial,5099.25
+anti-cancer,91,"Paclitaxel Injection 30 mg/5 mL, injection 100 mg/16.7 ml",Paclitaxel:6:mg/ml,1,paclitaxel,injection,IR,,ok,1,ML,220.61
+anti-cancer,92,Prednisolone Tablet 20mg,Prednisolone:20:mg,1,prednisolone,tablet,IR,,ok,1,Tablet,2.46
+anti-cancer,93,Prednisolone Tablet 10mg,Prednisolone:10:mg,1,prednisolone,tablet,IR,,ok,1,Tablet,1.23
+anti-cancer,94,Prednisolone Tablet 40mg,Prednisolone:40:mg,1,prednisolone,tablet,IR,,ok,1,Tablet,3.49
+anti-cancer,95,Prednisolone Oral liquid 15mg/5mL(p),Prednisolone:3:mg/ml,1,prednisolone,syrup,IR,,ok,1,ML,0.88
+anti-cancer,96,Prednisolone Oral liquid 5mg/5mL(p),Prednisolone:1:mg/ml,1,prednisolone,syrup,IR,,ok,1,ML,0.50
+anti-cancer,97,Rituximab Injection 10mg/mL,Rituximab:10:mg/ml,1,rituximab,injection,IR,,ok,1,ML,780.10
+anti-cancer,98,Tacrolimus Tablet 1 mg,Tacrolimus:1:mg,1,tacrolimus,tablet,IR,,ok,1,Tablet,40.94
+anti-cancer,99,Tacrolimus Tablet 2 mg,Tacrolimus:2:mg,1,tacrolimus,tablet,IR,,ok,1,Tablet,79.55
+anti-cancer,100,Tacrolimus Tablet 0.5 mg,Tacrolimus:0.5:mg,1,tacrolimus,tablet,IR,,ok,1,Tablet,21.47
+anti-cancer,101,Tacrolimus Capsule 2mg,Tacrolimus:2:mg,1,tacrolimus,capsule,IR,,ok,1,Capsule,86.37
+anti-cancer,102,Tacrolimus Capsule 0.5mg,Tacrolimus:0.5:mg,1,tacrolimus,capsule,IR,,ok,1,Capsule,21.16
+anti-cancer,103,Tacrolimus Capsule 1mg,Tacrolimus:1:mg,1,tacrolimus,capsule,IR,,ok,1,Capsule,41.60
+anti-cancer,104,Tamoxifen Tablet 20mg,Tamoxifen:20:mg,1,tamoxifen,tablet,IR,,ok,1,Tablet,3.02
+anti-cancer,105,Tamoxifen Tablet 10mg,Tamoxifen:10:mg,1,tamoxifen,tablet,IR,,ok,1,Tablet,2.26
+anti-cancer,106,Temozolomide Tablet 250 mg,Temozolomide:250:mg,1,temozolomide,tablet,IR,,ok,1,Tablet,3848.39
+anti-cancer,107,Temozolomide Capsule 250mg,Temozolomide:250:mg,1,temozolomide,capsule,IR,,ok,1,Capsule,4407.35
+anti-cancer,108,Temozolomide Tablet 20 mg,Temozolomide:20:mg,1,temozolomide,tablet,IR,,ok,1,Tablet,344.73
+anti-cancer,109,Temozolomide Capsule 20 mg,Temozolomide:20:mg,1,temozolomide,capsule,IR,,ok,1,Capsule,451.93
+anti-cancer,110,Temozolomide Capsule 100mg,Temozolomide:100:mg,1,temozolomide,capsule,IR,,ok,1,Capsule,1544.93
+anti-cancer,111,Thalidomide Capsule 100mg,Thalidomide:100:mg,1,thalidomide,capsule,IR,,ok,1,Capsule,63.50
+anti-cancer,112,Thalidomide Capsule 50 mg,Thalidomide:50:mg,1,thalidomide,capsule,IR,,ok,1,Capsule,31.91
+anti-cancer,113,Tramadol Tablet 100 mg,Tramadol:100:mg,1,tramadol,tablet,IR,,ok,1,Tablet,25.07
+anti-cancer,114,Tramadol Tablet 50 mg,Tramadol:50:mg,1,tramadol,tablet,IR,,ok,1,Tablet,9.93
+anti-cancer,115,Tramadol Injection 50mg/mL (upto 2ml pack),Tramadol:50:mg/ml,1,tramadol,injection,IR,,ok,1,ML,12.07
+anti-cancer,116,Tramadol Capsule 50mg,Tramadol:50:mg,1,tramadol,capsule,IR,,ok,1,Capsule,4.93
+anti-cancer,117,Tramadol Capsule 100mg,Tramadol:100:mg,1,tramadol,capsule,IR,,ok,1,Capsule,9.26
+anti-cancer,118,Trastuzumab Injection 440mg/50mL,Trastuzumab:8.8:mg/ml,1,trastuzumab,injection,IR,,ok,1,Vial,56039.24
+anti-cancer,119,Vincristine Injection 1mg/mL,Vincristine:1:mg/ml,1,vincristine,injection,IR,,ok,1,ML,58.90
+anti-cancer,120,Zoledronic acid Powder for Injection 4mg,Zoledronic acid:4:mg,1,zoledronic acid,injection,IR,,ok,1,Vial,2449.49
+anti-cancer,121,All-trans Retinoic Acid Capsule 10 mg,All-trans Retinoic Acid:10:mg,1,all-trans retinoic acid,capsule,IR,,ok,1,Capsule,104.29
+anti-cancer,122,Cyclosporine Injection 50 mg/ml,Cyclosporine:50:mg/ml,1,cyclosporine,injection,IR,,ok,1,ml,343.86
+anti-cancer,123,Daunarubicin Powder for I.V. Injection 20 mg (5 mg/ml),Daunarubicin:5:mg/ml,1,daunarubicin,injection,IR,,ok,1,Each pack,310.03
+anti-cancer,124,Imatinib Capsule 400 mg,Imatinib:400:mg,1,imatinib,capsule,IR,,ok,1,Capsule,325.64
+anti-cancer,125,Methotrexate Injection 50 mg/ml,Methotrexate:50:mg/ml,1,methotrexate,injection,IR,,ok,1,ml,51.06
+anti-cancer,126,Morphine Tablet 10 mg,Morphine:10:mg,1,morphine,tablet,IR,,ok,1,Tablet,6.79
+anti-cancer,127,Morphine SR Tablet 30 mg,Morphine SR:30:mg,1,morphine sr,tablet,SR,,ok,1,Tablet,6.94
+anti-cancer,128,Prednisolone Injection 20 mg/2ml,Prednisolone:10:mg/ml,1,prednisolone,injection,IR,,ok,1,ml,4.57
+anti-cancer,129,Temozolomide Tablet 100 mg,Temozolomide:100:mg,1,temozolomide,tablet,IR,,ok,1,Tablet,1971.83
+anti-cancer,130,Tramadol Injection 50 mg/ml (20 ml Pack),Tramadol:50:mg/ml,1,tramadol,injection,IR,,ok,1,ml,1.59
+anti-cancer,131,Vinblastine Injection 1mg/ml,Vinblastine:1:mg/ml,1,vinblastine,injection,IR,,ok,1,ml,26.15
+anti-diabetes,1,Glimepiride Tablet 2mg,Glimepiride:2:mg,1,glimepiride,tablet,IR,,ok,1,Tablet,5.94
+anti-diabetes,2,Glimepiride Tablet 1mg,Glimepiride:1:mg,1,glimepiride,tablet,IR,,ok,1,Tablet,3.78
+anti-diabetes,3,Insulin Intermediate Acting (NPH) Injection 40IU/mL,Insulin Intermediate Acting NPH:40:IU/ml,1,insulin intermediate acting nph,injection,IR,,ok,1,ML,17.4
+anti-diabetes,4,Insulin PremixInjection 30:70(Regular:NPH) Injection 40IU/mL,Insulin PremixInjection 30:70 Regular:NPH:40:IU/ml,1,insulin premixinjection 30 70 regular nph,injection,IR,,ok,1,ML,17.4
+anti-diabetes,5,Insulin(Soluble) Injection 40IU/mL,Insulin Soluble:40:IU/ml,1,insulin soluble,injection,IR,,ok,1,ML,17.4
+anti-diabetes,6,InsulinGlargine Injection 100IU/mL,InsulinGlargine:100:IU/ml,1,insulinglargine,injection,IR,,ok,1,ML,208.34
+anti-diabetes,7,Disposable Pen containing Insulin Glargine Injection 100IU/mL,Disposable Pen containing Insulin Glargine:100:IU/ml,1,disposable pen containing insulin glargine,injection,IR,,ok,1,ML,250
+anti-diabetes,8,Metformin Tablet 1000mg,Metformin:1000:mg,1,metformin,tablet,IR,,ok,1,Tablet,3.57
+anti-diabetes,9,Metformin Tablet 500mg,Metformin:500:mg,1,metformin,tablet,IR,,ok,1,Tablet,2.07
+anti-diabetes,10,Metformin Modified release Tablet 1000mg,Metformin:1000:mg,1,metformin,tablet,MR,,ok,1,Tablet,4.15
+anti-diabetes,11,Teneligliptin Tablet 20mg,Teneligliptin:20:mg,1,teneligliptin,tablet,IR,,ok,1,Tablet,11.35
+anti-hiv,1,Azithromycin Tablet 1000mg,Azithromycin:1000:mg,1,azithromycin,tablet,IR,,ok,1,Tablet,59.17
+anti-hiv,2,Efavirenz Tablet 200 mg (p),Efavirenz:200:mg,1,efavirenz,tablet,IR,,ok,1,Tablet,23.08
+anti-hiv,3,Efavirenz Capsule 200 mg,Efavirenz:200:mg,1,efavirenz,capsule,IR,,ok,1,Capsule,22.51
+anti-hiv,4,Abacavir Tablet 300 mg,Abacavir:300:mg,1,abacavir,tablet,IR,,ok,1,Tablet,49.76
+anti-hiv,5,Abacavir (A) +Lamivudine(B) Tablet 600mg(A)+300mg(B),Abacavir A:: + Lamivudine B::,2,abacavir a + lamivudine b,tablet,IR,,missing_strength,1,Tablet,74.06
+anti-hiv,6,Darunavir Tablet 600mg,Darunavir:600:mg,1,darunavir,tablet,IR,,ok,1,Tablet,158.15
+anti-hiv,7,Dolutegravir Tablet 50mg,Dolutegravir:50:mg,1,dolutegravir,tablet,IR,,ok,1,Tablet,115.5
+anti-hiv,8,Lamivudine Tablet 100mg,Lamivudine:100:mg,1,lamivudine,tablet,IR,,ok,1,Tablet,11.33
+anti-hiv,9,Lamivudine Tablet 150mg,Lamivudine:150:mg,1,lamivudine,tablet,IR,,ok,1,Tablet,11.12
+anti-hiv,10,Nevirapine Tablet 200 mg,Nevirapine:200:mg,1,nevirapine,tablet,IR,,ok,1,Tablet,16.17
+anti-hiv,11,Raltegravir Tablet 400mg,Raltegravir:400:mg,1,raltegravir,tablet,IR,,ok,1,Tablet,151.35
+anti-hiv,12,Atazanavir (A) +Ritonavir(B) Tablet 300mg(A)+Tablet 100mg(B),Atazanavir A:: + Ritonavir B::,2,atazanavir a + ritonavir b,tablet,IR,,missing_strength,1,Tablet,102.23
+anti-hiv,13,Zidovudine (A) +Lamivudine(B) Tablet 300mg(A)+150mg(B),Zidovudine A:: + Lamivudine B::,2,lamivudine b + zidovudine a,tablet,IR,,missing_strength,1,Tablet,21.6
+anti-hiv,14,Clindamycin Tablet 300mg,Clindamycin:300:mg,1,clindamycin,tablet,IR,,ok,1,Tablet,19.43
+anti-hiv,15,Efavirenz Tablet 600mg,Efavirenz:600:mg,1,efavirenz,tablet,IR,,ok,1,Tablet,72.29
+anti-hiv,16,Lopinavir (A) +Ritonavir(B) Tablet 200 mg(A)+50mg(B),Lopinavir A:: + Ritonavir B::,2,lopinavir a + ritonavir b,tablet,IR,,missing_strength,1,Tablet,49.12
+anti-hiv,17,TenofovirDisproxilFum arate (A) +Lamivudine(B)+Efavir enz(C) Tablet 300mg(A)+ 300mg(B)+600mg(C),TenofovirDisproxilFum arate A:: + Lamivudine B:: + Efavir enz C::,3,efavir enz c + lamivudine b + tenofovirdisproxilfum arate a,tablet,IR,,missing_strength,1,Tablet,105.32
+anti-hiv,18,TenofovirDisproxilFum arate (A)+Lamivudine(B) Tablet 300mg(A)+300mg(B),TenofovirDisproxilFum arate A:: + Lamivudine B::,2,lamivudine b + tenofovirdisproxilfum arate a,tablet,IR,,missing_strength,1,Tablet,46.67
+anti-hiv,19,Ritonavir Tablet 100mg,Ritonavir:100:mg,1,ritonavir,tablet,IR,,ok,1,Tablet,29.91
+anti-hiv,20,Zidovudine (A) +Lamivudine (B) +Nevirapine(C) Tablet 300mg(A)+150mg(B)+200mg (c),Zidovudine A:: + Lamivudine B:: + Nevirapine C::,3,lamivudine b + nevirapine c + zidovudine a,tablet,IR,,missing_strength,1,Tablet,21.64
+anti-hiv,21,Darunavir (A) +Ritonavir(B) Tablet 600mg(A)+Tablet 100mg(B),Darunavir A:: + Ritonavir B::,2,darunavir a + ritonavir b,tablet,IR,,missing_strength,1,Tablet,149.98
+anti-hiv,22,TenofovirDisproxilFum arate (A) +Lamivudine(B)+Dolut egravir (C) Tablet 300mg(A)+300mg(B)+50 mg (C),TenofovirDisproxilFum arate A:: + Lamivudine B:: + Dolut egravir C::,3,dolut egravir c + lamivudine b + tenofovirdisproxilfum arate a,tablet,IR,,missing_strength,1,Tablet,117.75
+anti-hiv,23,Zidovudine Tablet 300 mg,Zidovudine:300:mg,1,zidovudine,tablet,IR,,ok,1,Tablet,13.92
+anti-hiv,24,Efavirenz Capsule 600 mg,Efavirenz:600:mg,1,efavirenz,capsule,IR,,ok,1,Capsule,57.03
+anti-hiv,25,Abacavir (A) +Lamivudine(B) Tablet 60 mg (A) + 30 mg (B)(p),Abacavir A:: + Lamivudine B::,2,abacavir a + lamivudine b,tablet,IR,,missing_strength,1,Tablet,25.61
+anti-hiv,26,Lopinavir (A) +Ritonavir(B) Tablet 100 mg (A) + 25 mg (B),Lopinavir A:: + Ritonavir B::,2,lopinavir a + ritonavir b,tablet,IR,,missing_strength,1,Tablet,29.98
+anti-hiv,27,Nevirapine Oral liquid 50mg/5mL(p),Nevirapine:10:mg/ml,1,nevirapine,syrup,IR,,ok,1,ML,1.07
+anti-hiv,28,Ritonavir Capsule 100 mg,Ritonavir:100:mg,1,ritonavir,capsule,IR,,ok,1,Capsule,35.98
+anti-hiv,29,Zidovudine Capsule 300 mg,Zidovudine:300:mg,1,zidovudine,capsule,IR,,ok,1,Capsule,2.63
+anti-tb,1,Pyrazinamide Tablet1500mg,Pyrazinamide Tablet:1500:mg,1,pyrazinamide tablet,,IR,,no_form,1,Tablet,12.10
+anti-tb,2,Rifampicin Oral liquid 100mg/5mL(p),Rifampicin:20:mg/ml,1,rifampicin,syrup,IR,,ok,1,ML,0.48
+anti-tb,3,Amikacin Injection 250mg/mL,Amikacin:250:mg/ml,1,amikacin,injection,IR,,ok,1,ML,55.47
+anti-tb,4,Cycloserine Tablet 250mg,Cycloserine:250:mg,1,cycloserine,tablet,IR,,ok,1,Tablet,47.11
+anti-tb,5,Ethambutol Tablet 200mg,Ethambutol:200:mg,1,ethambutol,tablet,IR,,ok,1,Tablet,1.17
+anti-tb,6,Linezolid Tablet 300mg,Linezolid:300:mg,1,linezolid,tablet,IR,,ok,1,Tablet,23.19
+anti-tb,7,Isoniazid Tablet 300mg,Isoniazid:300:mg,1,isoniazid,tablet,IR,,ok,1,Tablet,1.32
+anti-tb,8,Isoniazid Tablet 100mg,Isoniazid:100:mg,1,isoniazid,tablet,IR,,ok,1,Tablet,0.74
+anti-tb,9,Cycloserine Capsule250mg,Cycloserine Capsule:250:mg,1,cycloserine capsule,,IR,,no_form,1,Capsule,60.61
+anti-tb,10,Ethionamide Tablet 250mg,Ethionamide:250:mg,1,ethionamide,tablet,IR,,ok,1,Tablet,15.17
+anti-tb,11,Levofloxacin Tablet 250mg,Levofloxacin:250:mg,1,levofloxacin,tablet,IR,,ok,1,Tablet,4.93
+anti-tb,12,Levofloxacin Tablet 500mg,Levofloxacin:500:mg,1,levofloxacin,tablet,IR,,ok,1,Tablet,9.21
+anti-tb,13,Levofloxacin Tablet 750mg,Levofloxacin:750:mg,1,levofloxacin,tablet,IR,,ok,1,Tablet,12.75
+anti-tb,14,Linezolid Tablet 600mg,Linezolid:600:mg,1,linezolid,tablet,IR,,ok,1,Tablet,36.53
+anti-tb,15,Moxifloxacin Tablet 400mg,Moxifloxacin:400:mg,1,moxifloxacin,tablet,IR,,ok,1,Tablet,26.44
+anti-tb,16,Rifampicin Capsule600mg,Rifampicin Capsule:600:mg,1,rifampicin capsule,,IR,,no_form,1,Capsule,11.64
+anti-tb,17,Ethambutol Tablet 800mg,Ethambutol:800:mg,1,ethambutol,tablet,IR,,ok,1,Tablet,5.08
+anti-tb,18,Ethambutol Tablet 400mg,Ethambutol:400:mg,1,ethambutol,tablet,IR,,ok,1,Tablet,2.68
+anti-tb,19,Ethambutol Tablet 600mg,Ethambutol:600:mg,1,ethambutol,tablet,IR,,ok,1,Tablet,4.18
+anti-tb,20,Pyrazinamide Tablet 1000mg,Pyrazinamide:1000:mg,1,pyrazinamide,tablet,IR,,ok,1,Tablet,10.78
+anti-tb,21,Pyrazinamide Tablet 500mg,Pyrazinamide:500:mg,1,pyrazinamide,tablet,IR,,ok,1,Tablet,5.01
+anti-tb,22,Pyrazinamide Tablet 750mg,Pyrazinamide:750:mg,1,pyrazinamide,tablet,IR,,ok,1,Tablet,7.39
+anti-tb,23,Rifampicin Capsule450mg,Rifampicin Capsule:450:mg,1,rifampicin capsule,,IR,,no_form,1,Capsule,5.81
+anti-tb,24,Streptomycin Powder for Injection 750 mg,Streptomycin:750:mg,1,streptomycin,injection,IR,,ok,1,Vial,15.51
+anti-tb,25,Streptomycin PowderforInjection 1000mg,Streptomycin PowderforInjection:1000:mg,1,streptomycin powderforinjection,,IR,,no_form,1,Vial,16.68
+anti-tb,26,Rifampicin Tablet 300mg,Rifampicin:300:mg,1,rifampicin,tablet,IR,,ok,1,Tablet,3.72
+anti-tb,27,Para - amino salicylic acid Granules (As licensed),Para - amino salicylic acid::,1,para - amino salicylic acid,tablet,IR,,missing_strength,1,gm,3.62
+anti-tb,28,Pyrazinamide Oral liquid 250mg/5mL(p),Pyrazinamide:50:mg/ml,1,pyrazinamide,syrup,IR,,ok,1,ML,0.78
+anti-tb,29,Rifampicin Tablet 150mg,Rifampicin:150:mg,1,rifampicin,tablet,IR,,ok,1,Tablet,2.05
+anti-tb,30,Rifampicin Tablet 450mg,Rifampicin:450:mg,1,rifampicin,tablet,IR,,ok,1,Tablet,5.66
+cardio,1,Acetylsalicylic acid Enteric coated Tablet 75 mg,Acetylsalicylic acid:75:mg,1,acetylsalicylic acid,tablet,DR,,ok,1,Tablet,0.36
+cardio,2,Acetylsalicylic acid Enteric coated Tablet 100mg,Acetylsalicylic acid:100:mg,1,acetylsalicylic acid,tablet,DR,,ok,1,Tablet,0.22
+cardio,3,Acetylsalicylic acid Conventional/Effervescent/Dispersible/ Enteric coatedTablet 150 mg,Acetylsalicylic acid Conventional/Effervescent/Dispersible/ Enteric coatedTablet:150:mg,1,acetylsalicylic acid conventional effervescent dispersible enteric coatedtablet,tablet,DR,,ok,1,Tablet,0.72
+cardio,4,Acetylsalicylic acid Conventional / Effervescent/ Dispersible/ Enteric coated Tablet 325 mg,Acetylsalicylic acid Conventional / Effervescent/ Dispersible/:325:mg,1,acetylsalicylic acid conventional effervescent dispersible,tablet,DR,,ok,1,Tablet,0.68
+cardio,5,Adenosine Injection 3mg/mL,Adenosine:3:mg/ml,1,adenosine,injection,IR,,ok,1,ML,95.09
+cardio,6,Amiodarone Tablet 200mg,Amiodarone:200:mg,1,amiodarone,tablet,IR,,ok,1,Tablet,11.79
+cardio,7,Amiodarone Tablet 100mg,Amiodarone:100:mg,1,amiodarone,tablet,IR,,ok,1,Tablet,6.29
+cardio,8,Amiodarone Injection 50mg/mL,Amiodarone:50:mg/ml,1,amiodarone,injection,IR,,ok,1,ML,21.64
+cardio,9,Amlodipine Tablet 2.5mg,Amlodipine:2.5:mg,1,amlodipine,tablet,IR,,ok,1,Tablet,1.83
+cardio,10,Amlodipine Tablet 5mg,Amlodipine:5:mg,1,amlodipine,tablet,IR,,ok,1,Tablet,2.56
+cardio,11,Amlodipine Tablet 10mg,Amlodipine:10:mg,1,amlodipine,tablet,IR,,ok,1,Tablet,5.58
+cardio,12,Atorvastatin Tablet 80mg,Atorvastatin:80:mg,1,atorvastatin,tablet,IR,,ok,1,Tablet,41.56
+cardio,13,Atorvastatin Tablet 40mg,Atorvastatin:40:mg,1,atorvastatin,tablet,IR,,ok,1,Tablet,19.77
+cardio,14,Atorvastatin Tablet 20mg,Atorvastatin:20:mg,1,atorvastatin,tablet,IR,,ok,1,Tablet,12.86
+cardio,15,Atorvastatin Tablet 10mg,Atorvastatin:10:mg,1,atorvastatin,tablet,IR,,ok,1,Tablet,5.09
+cardio,16,Clopidogrel Tablet 75mg,Clopidogrel:75:mg,1,clopidogrel,tablet,IR,,ok,1,Tablet,6.82
+cardio,17,Clopidogrel Tablet 150 mg,Clopidogrel:150:mg,1,clopidogrel,tablet,IR,,ok,1,Tablet,20.98
+cardio,18,Dabigatran Capsule 110mg,Dabigatran:110:mg,1,dabigatran,capsule,IR,,ok,1,Capsule,32.57
+cardio,19,Dabigatran Capsule 150mg,Dabigatran:150:mg,1,dabigatran,capsule,IR,,ok,1,Capsule,36.45
+cardio,20,Digoxin Tablet 0.25mg,Digoxin:0.25:mg,1,digoxin,tablet,IR,,ok,1,Tablet,1.36
+cardio,21,Digoxin Oral liquid 0.05mg/mL,Digoxin:0.05:mg/ml,1,digoxin,syrup,IR,,ok,1,ML,1.51
+cardio,22,Digoxin Injection 0.25mg/mL,Digoxin:0.25:mg/ml,1,digoxin,injection,IR,,ok,1,ML,3.97
+cardio,23,Diltiazem Tablet 60mg,Diltiazem:60:mg,1,diltiazem,tablet,IR,,ok,1,Tablet,5.6
+cardio,24,Diltiazem Tablet 30mg,Diltiazem:30:mg,1,diltiazem,tablet,IR,,ok,1,Tablet,2.75
+cardio,25,Diltiazem Injection 5mg/mL,Diltiazem:5:mg/ml,1,diltiazem,injection,IR,,ok,1,ML,3.58
+cardio,26,Diltiazem Modified Release Capsule 180mg,Diltiazem:180:mg,1,diltiazem,capsule,MR,,ok,1,Capsule,26.89
+cardio,27,Dobutamine Injection 50mg/mL,Dobutamine:50:mg/ml,1,dobutamine,injection,IR,,ok,1,ML,9.25
+cardio,28,Dopamine Injection 40mg/mL,Dopamine:40:mg/ml,1,dopamine,injection,IR,,ok,1,ML,4.88
+cardio,29,Enalapril Tablet 5mg,Enalapril:5:mg,1,enalapril,tablet,IR,,ok,1,Tablet,3.78
+cardio,30,Enalapril Tablet 2.5mg,Enalapril:2.5:mg,1,enalapril,tablet,IR,,ok,1,Tablet,2.24
+cardio,31,Esmolol Injection 10 mg/mL,Esmolol:10:mg/ml,1,esmolol,injection,IR,,ok,1,ML,27.01
+cardio,32,Glyceryl trinitrate Injection 5mg/mL,Glyceryl trinitrate:5:mg/ml,1,glyceryl trinitrate,injection,IR,,ok,1,ML,6.34
+cardio,33,Glyceryl trinitrate Sublingual Tablet 0.5mg,Glyceryl trinitrate Sublingual:0.5:mg,1,glyceryl trinitrate sublingual,tablet,IR,,ok,1,Tablet,1.3
+cardio,34,Heparin Injection 1000IU/mL,Heparin:1000:IU/ml,1,heparin,injection,IR,,ok,1,ML,21.72
+cardio,35,Heparin Injection 5000IU/mL,Heparin:5000:IU/ml,1,heparin,injection,IR,,ok,1,ML,61.4
+cardio,36,Hydrochlorothiazide Tablet 25 mg,Hydrochlorothiazide:25:mg,1,hydrochlorothiazide,tablet,IR,,ok,1,Tablet,1.79
+cardio,37,Hydrochlorothiazide Tablet 12.5mg,Hydrochlorothiazide:12.5:mg,1,hydrochlorothiazide,tablet,IR,,ok,1,Tablet,1.07
+cardio,38,Isosorbide dinitrate Tablet 5mg,Isosorbide dinitrate:5:mg,1,isosorbide dinitrate,tablet,IR,,ok,1,Tablet,0.84
+cardio,39,Isosorbide dinitrate Tablet 10mg,Isosorbide dinitrate:10:mg,1,isosorbide dinitrate,tablet,IR,,ok,1,Tablet,0.83
+cardio,40,Labetalol Tablet 100 mg,Labetalol:100:mg,1,labetalol,tablet,IR,,ok,1,Tablet,15.52
+cardio,41,Labetalol Injection 5mg/mL,Labetalol:5:mg/ml,1,labetalol,injection,IR,,ok,1,ML,51.18
+cardio,42,Metoprolol Tablet 25mg,Metoprolol:25:mg,1,metoprolol,tablet,IR,,ok,1,Tablet,4.35
+cardio,43,Metoprolol Tablet 50mg,Metoprolol:50:mg,1,metoprolol,tablet,IR,,ok,1,Tablet,5.98
+cardio,44,Metoprolol Modified Release Tablet 100 mg,Metoprolol:100:mg,1,metoprolol,tablet,MR,,ok,1,Tablet,15.35
+cardio,45,Metoprolol Tablet 100 mg,Metoprolol:100:mg,1,metoprolol,tablet,IR,,ok,1,Tablet,11.39
+cardio,46,Metoprolol Injection 1mg/mL,Metoprolol:1:mg/ml,1,metoprolol,injection,IR,,ok,1,ML,3.48
+cardio,47,Metoprolol Capsule 25mg,Metoprolol:25:mg,1,metoprolol,capsule,IR,,ok,1,Capsule,4.24
+cardio,48,Metoprolol Capsule 50mg,Metoprolol:50:mg,1,metoprolol,capsule,IR,,ok,1,Capsule,5.96
+cardio,49,Noradrenaline Injection 2mg/mL,Noradrenaline:2:mg/ml,1,noradrenaline,injection,IR,,ok,1,ML,20.65
+cardio,50,Ramipril Tablet 2.5 mg,Ramipril:2.5:mg,1,ramipril,tablet,IR,,ok,1,Tablet,5.33
+cardio,51,Ramipril Tablet 5mg,Ramipril:5:mg,1,ramipril,tablet,IR,,ok,1,Tablet,8.37
+cardio,52,Ramipril Capsule 2.5mg,Ramipril:2.5:mg,1,ramipril,capsule,IR,,ok,1,Capsule,4.77
+cardio,53,Ramipril Capsule 5mg,Ramipril:5:mg,1,ramipril,capsule,IR,,ok,1,Capsule,7.37
+cardio,54,Sodiumnitroprusside Injection 10mg/mL,Sodiumnitroprusside:10:mg/ml,1,sodiumnitroprusside,injection,IR,,ok,1,ML,29.18
+cardio,55,Spironolactone Tablet 50mg,Spironolactone:50:mg,1,spironolactone,tablet,IR,,ok,1,Tablet,4.48
+cardio,56,Spironolactone Tablet 25mg,Spironolactone:25:mg,1,spironolactone,tablet,IR,,ok,1,Tablet,2.24
+cardio,57,"Streptokinase Injection 15,00,000IU",Streptokinase:00.000:IU,1,streptokinase,injection,IR,,ok,1,Vial,1922.41
+cardio,58,"Streptokinase Injection 750,000IU",Streptokinase:750.000:IU,1,streptokinase,injection,IR,,ok,1,Each Pack,1605.06
+cardio,59,Telmisartan Tablet 20mg,Telmisartan:20:mg,1,telmisartan,tablet,IR,,ok,1,Tablet,3.98
+cardio,60,Telmisartan Tablet 40mg,Telmisartan:40:mg,1,telmisartan,tablet,IR,,ok,1,Tablet,6.92
+cardio,61,Telmisartan Tablet 80mg,Telmisartan:80:mg,1,telmisartan,tablet,IR,,ok,1,Tablet,10.65
+cardio,62,Tenecteplase Injection 40mg/vial,Tenecteplase:40:mg,1,tenecteplase,injection,IR,,ok,1,Vial,51599.62
+cardio,63,Tenecteplase Injection 30mg/vial,Tenecteplase:30:mg,1,tenecteplase,injection,IR,,ok,1,Vial,37796.29
+cardio,64,Verapamil Injection 2.5mg/mL,Verapamil:2.5:mg/ml,1,verapamil,injection,IR,,ok,1,ML,1.5
+cardio,65,Verapamil Tablet 80 mg,Verapamil:80:mg,1,verapamil,tablet,IR,,ok,1,Tablet,1.63
+cardio,66,Verapamil Tablet 40mg,Verapamil:40:mg,1,verapamil,tablet,IR,,ok,1,Tablet,0.88

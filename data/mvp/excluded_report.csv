@@ -1,0 +1,1852 @@
+source,code,text,reason
+jan_aushadhi,1,Aceclofenac 100mg and Paracetamol 325mg Tablets 10's,unknown molecule: aceclofenac
+jan_aushadhi,2,Aceclofenac Tablets IP 100 mg 10's,unknown molecule: aceclofenac
+jan_aushadhi,3,Pregabalin Capsules IP 75 mg 10's,unknown molecule: pregabalin
+jan_aushadhi,6,"Chlorzoxazone 500mg, Diclofenac 50mg and Paracetamol 325mg T",unknown molecule: chlorzoxazone
+jan_aushadhi,7,Diclofenac Gel IP 1.16%w/w (Diclofenac Diethylamine) 15 g,ambiguous salt (no salt word): Diclofenac
+jan_aushadhi,8,Serratiopeptidase 10mg and Diclofenac Sodium 50mg Tablets 10,unknown molecule: serratiopeptidase
+jan_aushadhi,11,Diclofenac Gastro-Resistant Tablets IP 50 mg 10's,ambiguous salt (no salt word): Diclofenac
+jan_aushadhi,12,Etoricoxib Tablets IP 120 mg 10's,unknown molecule: etoricoxib
+jan_aushadhi,13,Etoricoxib Tablets IP 90 mg 10's,unknown molecule: etoricoxib
+jan_aushadhi,17,Indomethacin Capsules IP 25 mg 10's,unknown molecule: indomethacin
+jan_aushadhi,19,Nimesulide 100mg and Paracetamol 325mg Tablets 10's,unknown molecule: nimesulide
+jan_aushadhi,20,Nimesulide Tablets 100 mg 10's,unknown molecule: nimesulide
+jan_aushadhi,24,Pentazocine Injection IP 30 mg per ml 1 ml,unknown molecule: pentazocine
+jan_aushadhi,25,Serratiopeptidase Tablets IP 10 mg 10's,unknown molecule: serratiopeptidase
+jan_aushadhi,26,Tramadol Hydrochloride Injection 100 mg per 2 ml 2 ml,unknown molecule: tramadol
+jan_aushadhi,27,Tramadol HCl Injection 50mg 1 ml 1 ml,unknown molecule: tramadol
+jan_aushadhi,28,Tramadol Tablets 50mg 10's,unknown molecule: tramadol
+jan_aushadhi,29,Aciclovir Tablets IP 400 mg 10's,unknown molecule: aciclovir
+jan_aushadhi,30,Amikacin Injection IP 100 mg per 2 ml 2 ml Vial,unknown molecule: amikacin
+jan_aushadhi,31,Amikacin Injection IP 250 mg per 2 ml 2 ml Vial,unknown molecule: amikacin
+jan_aushadhi,32,Amikacin Injection IP 500 mg per 2 ml 2 ml Vial,unknown molecule: amikacin
+jan_aushadhi,40,Amoxycillin 250mg and Cloxacillin 250mg Capsules 10's,unknown molecule: cloxacillin
+jan_aushadhi,42,Amoxycillin Trihydrate Dispersible Tablets IP 125 mg 10's,unknown molecule: amoxycillin dispersible
+jan_aushadhi,46,Ampicillin Injection IP 500 mg Vial,unknown molecule: ampicillin
+jan_aushadhi,48,Azithromycin Dispersible Tablets 100mg 10's,unknown molecule: azithromycin dispersible
+jan_aushadhi,51,Cefadroxil Dispersible Tablets 250mg 10's,unknown molecule: cefadroxil dispersible
+jan_aushadhi,52,Cefadroxil Tablets IP 500 mg 10's,unknown molecule: cefadroxil
+jan_aushadhi,56,Cefoperazone 1g and Sulbactam 1g Injection Vial & Wfi,unknown molecule: cefoperazone
+jan_aushadhi,57,Cefoperazone 500mg and Sulbactam 500mg Injection Vial & Wfi,unknown molecule: cefoperazone
+jan_aushadhi,58,Cefoperazone Injection IP 1 g Vial & Wfi,unknown molecule: cefoperazone
+jan_aushadhi,59,Cefotaxime Sodium 1g and Sulbactam Sodium 500mg Injection Vi,unknown molecule: cefotaxime
+jan_aushadhi,60,Cefotaxime Sodium 250mg and Sulbactam Sodium 125mg Injection,unknown molecule: cefotaxime
+jan_aushadhi,61,Cefotaxime Sodium 500mg and Sulbactam Sodium 250mg Injection,unknown molecule: cefotaxime
+jan_aushadhi,62,Cefotaxime Sodium Injection IP 1g Vial & Wfi,unknown molecule: cefotaxime
+jan_aushadhi,63,Cefotaxime Sodium Injection IP 250 mg Vial & Wfi,unknown molecule: cefotaxime
+jan_aushadhi,64,Cefotaxime Sodium Injection IP 500 mg Vial & Wfi,unknown molecule: cefotaxime
+jan_aushadhi,65,Cefpodoxime Proxetil Dispersible Tablets 100 mg 10's,unknown molecule: cefpodoxime proxetil dispersible
+jan_aushadhi,66,Cefpodoxime Tablets IP 200 mg 10's,unknown molecule: cefpodoxime
+jan_aushadhi,67,Ceftazidime Injection IP 1g Vial & Wfi,unknown molecule: ceftazidime
+jan_aushadhi,68,Ceftazidime Injection IP 250mg Vial & Wfi,unknown molecule: ceftazidime
+jan_aushadhi,69,Ceftazidime Injection IP 500mg Vial & Wfi,unknown molecule: ceftazidime
+jan_aushadhi,70,Ceftriaxone 1g and Sulbactam 500mg Injection Vial & Wfi,unknown molecule: ceftriaxone
+jan_aushadhi,71,Ceftriaxone 1g and Tazobactam 125mg Injection Vial & Wfi,unknown molecule: ceftriaxone
+jan_aushadhi,73,Ceftriaxone 250 mg and Sulbactam 125 mg Injection Vial & Wfi,unknown molecule: ceftriaxone
+jan_aushadhi,74,Ceftriaxone 500mg and Sulbactam 250mg Injection Vial & Wfi,unknown molecule: ceftriaxone
+jan_aushadhi,75,Ceftriaxone Injection IP  1 g Vial & Wfi,unknown molecule: ceftriaxone
+jan_aushadhi,76,Ceftriaxone Injection IP 250 mg Vial & Wfi,unknown molecule: ceftriaxone
+jan_aushadhi,77,Ceftriaxone injection IP 500 mg Vial & Wfi,unknown molecule: ceftriaxone
+jan_aushadhi,78,Cefuroxime Axetil Tablets IP 250 mg 10's,unknown molecule: cefuroxime axetil
+jan_aushadhi,79,Cefuroxime Axetil Tablets IP 500 mg 10's,unknown molecule: cefuroxime axetil
+jan_aushadhi,80,Cephalexin Tablets IP 125mg (Dispersible) 10's,unknown molecule: cephalexin
+jan_aushadhi,81,Cephalexin  Capsules IP 250mg 10's,unknown molecule: cephalexin
+jan_aushadhi,82,Cephalexin Capsules IP 500mg 10's,unknown molecule: cephalexin
+jan_aushadhi,83,Ciprofloxacin 250mg and Tinidazole 300mg Tablets 10's,unknown molecule: tinidazole
+jan_aushadhi,84,Ciprofloxacin 500mg and Tinidazole 600mg Tablets 10's,unknown molecule: tinidazole
+jan_aushadhi,87,Clotrimazole Cream IP 1% w/w 15 g tubes,unknown molecule: clotrimazole
+jan_aushadhi,88,Co-trimoxazole (Sulphamethoxazole 200mg and Trimethoprim 40m,unknown molecule: co-trimoxazole sulphamethoxazole
+jan_aushadhi,89,Co-trimoxazole (Sulphamethoxazole 800mg and Trimethoprim 160,unknown molecule: co-trimoxazole sulphamethoxazole
+jan_aushadhi,90,Co-trimoxazole (Sulphamethoxazole 100mg and Trimethoprim 20m,unknown molecule: co-trimoxazole sulphamethoxazole
+jan_aushadhi,93,Erythromycin Stearate Tablets IP  250mg 10's,unknown molecule: erythromycin stearate
+jan_aushadhi,94,Gentamicin Sulphate Injection IP 80 mg per 2ml 2 ml,unknown molecule: gentamicin
+jan_aushadhi,97,Meropenem Injection IP 1 g Vial & Wfi,unknown molecule: meropenem
+jan_aushadhi,98,Norfloxacin 400mg and Tinidazole 600mg Tablets 10's,unknown molecule: norfloxacin
+jan_aushadhi,99,Norfloxacin Tablets IP 400 mg 10's,unknown molecule: norfloxacin
+jan_aushadhi,100,Ofloxacin 200mg and Ornidazole 500mg Tablets IP 10's,unknown molecule: ofloxacin
+jan_aushadhi,101,Ofloxacin Tablets IP 200mg 10's,unknown molecule: ofloxacin
+jan_aushadhi,102,Ofloxacin Tablets IP 400mg 10's,unknown molecule: ofloxacin
+jan_aushadhi,103,Piperacillin 4000mg and Tazobactum 500mg Injection IP Vial &,unknown molecule: piperacillin
+jan_aushadhi,105,Roxithromycin Tablets IP 150 mg 10's,unknown molecule: roxithromycin
+jan_aushadhi,106,Roxithromycin Tablets IP 300 mg 10's,unknown molecule: roxithromycin
+jan_aushadhi,107,Tinidazole Tablets IP 300 mg 10's,unknown molecule: tinidazole
+jan_aushadhi,108,Tinidazole Tablets IP 500 mg 10's,unknown molecule: tinidazole
+jan_aushadhi,109,Vancomycin Hydrochloride for Intravenous Infusion IP 500 mg ,unknown molecule: vancomycin for intravenous
+jan_aushadhi,110,Adapalene Gel 0.1%w/w 15 gm tubes,unknown molecule: adapalene
+jan_aushadhi,112,"Beclomethasone Dipropionate 0.025%w/w, Clotrimazole 1%w/w an",unknown molecule: beclomethasone
+jan_aushadhi,113,Beclomethasone 0.025%w/w and Neomycin 0.5%w/w Cream 15g tube,unknown molecule: beclomethasone
+jan_aushadhi,115,Calamine Lotion IP 100 ml,unknown molecule: calamine
+jan_aushadhi,117,Chlorhexidine Mouthwash IP 0.2 % w/v 100 ml,unknown molecule: chlorhexidine
+jan_aushadhi,118,Clobetasol Propionate Cream IP 0.05 % w/w 15 gm Tube,unknown molecule: clobetasol
+jan_aushadhi,120,Fusidic Acid Cream IP 2% w/w 5 gm Tube,unknown molecule: fusidic acid
+jan_aushadhi,122,Ketoconazole Lotion 2% w/v 100 ml Bottle,unknown molecule: ketoconazole
+jan_aushadhi,124,Povidone Iodine Ointment 5% w/w 250 gm tubes/Jar,unknown molecule: povidone iodine
+jan_aushadhi,125,Povidone Iodine Ointment 5% w/w 15 gm tubes,unknown molecule: povidone iodine
+jan_aushadhi,126,Povidone-Iodine Solution IP 10 % w/v 500 ml,unknown molecule: povidone-iodine
+jan_aushadhi,127,Povidone-Iodine Solution IP 5 % w/v 100 ml,unknown molecule: povidone-iodine
+jan_aushadhi,129,Povidone Iodine Solution 7.5% w/v 500 ml,unknown molecule: povidone iodine
+jan_aushadhi,131,"Silver Sulphadiazine 1% w/w, Chlorhexidine Gluconate 0.2% w/",unknown molecule: silver sulphadiazine
+jan_aushadhi,132,"Silver Sulphadiazine 1% w/w, Chlorhexidine Gluconate 0.2% w/",unknown molecule: silver sulphadiazine
+jan_aushadhi,133,Glibenclamide Tablets IP 2.5 mg 10's,unknown molecule: glibenclamide
+jan_aushadhi,134,Glibenclamide Tablets IP 5 mg 10's,unknown molecule: glibenclamide
+jan_aushadhi,142,Soluble Insulin Injection IP 40 IU per ml (R-DNA Origin) 10 ,unknown molecule: soluble insulin
+jan_aushadhi,143,Insulin Injection IP 40 IU per ml (Insulin Human Soluble 30%,unknown molecule: insulin
+jan_aushadhi,152,Bleomycin Injection IP 15 IU Vial,unknown molecule: bleomycin
+jan_aushadhi,153,Cisplatin Injection IP 10 mg per10ml Vial,unknown molecule: cisplatin
+jan_aushadhi,154,Cisplatin Injection 50mg per 50ml Vial,unknown molecule: cisplatin
+jan_aushadhi,156,Doxorubicin Injection IP 50mg (2mg per ml) Vial,unknown molecule: doxorubicin
+jan_aushadhi,158,Etoposide Injection IP 100 mg per 5 ml Vial,unknown molecule: etoposide
+jan_aushadhi,159,Gemcitabine Injection IP 1000mg Vial,unknown molecule: gemcitabine
+jan_aushadhi,160,Gemcitabine Injection IP 200mg Vial,unknown molecule: gemcitabine
+jan_aushadhi,163,Tamoxifen Citrate Tablets IP 10 mg 10's,unknown molecule: tamoxifen
+jan_aushadhi,164,Tamoxifen Citrate Tablets IP 20 mg 10's,unknown molecule: tamoxifen
+jan_aushadhi,170,Mannitol Injection IP 20% w/v 100 ml,unknown molecule: mannitol
+jan_aushadhi,171,Mannitol Intravenous Infusion IP 20% w/v 350 ml,unknown molecule: mannitol intravenous
+jan_aushadhi,172,Metronidazole  Infusion IP 500 mg 100 ml,unknown molecule: metronidazole
+jan_aushadhi,177,Albendazole Oral Suspension IP 200 mg per 5ml 10 ml,unknown molecule: albendazole
+jan_aushadhi,178,Albendazole 400mg and Ivermectin 6mg Tablets 1's,unknown molecule: albendazole
+jan_aushadhi,180,Bisacodyl Tablets IP 5mg 10's,unknown molecule: bisacodyl
+jan_aushadhi,181,Tricholine Citrate 275mg and Cyproheptadine Hydrochloride 2m,unknown molecule: tricholine
+jan_aushadhi,183,Dicyclomine Tablets IP 10mg 10's,unknown molecule: dicyclomine
+jan_aushadhi,184,Paracetamol 325mg and Dicyclomine Hydrochloride 20mg Tablets,unknown molecule: dicyclomine
+jan_aushadhi,188,"Dried Aluminium Hydroxide 250mg, Magnesium Hydroxide 250mg a",unknown molecule: dried aluminium hydroxide
+jan_aushadhi,191,Famotidine Tablets IP 20 mg 14's,unknown molecule: famotidine
+jan_aushadhi,192,Famotidine Tablets IP 40 mg 14's,unknown molecule: famotidine
+jan_aushadhi,193,Furazolidone Tablets IP 100 mg 10's,unknown molecule: furazolidone
+jan_aushadhi,194,Hyoscine Butylbromide Tablets IP 10 mg 10's,unknown molecule: hyoscine butylbromide
+jan_aushadhi,196,Lactic Acid Bacillus Tablets 60 Million spores 10's,parse_status=missing_strength
+jan_aushadhi,197,Lactulose Solution IP 10g per 15ml 100 ml,unknown molecule: lactulose
+jan_aushadhi,198,"Dried Aluminium Hydroxide 250mg, Magnesium Hydroxide 250mg a",unknown molecule: dried aluminium hydroxide
+jan_aushadhi,199,Metoclopramide Tablets IP 10 mg 10's,unknown molecule: metoclopramide
+jan_aushadhi,200,Metoclopramide Injection IP 5mg per ml 2ml Ampoule,unknown molecule: metoclopramide
+jan_aushadhi,201,Metronidazole  Tablets IP 200mg 10's,unknown molecule: metronidazole
+jan_aushadhi,202,Metronidazole  Tablets IP 400mg 10's,unknown molecule: metronidazole
+jan_aushadhi,203,Misoprostol Tablets IP 200 mcg 4's,unknown molecule: misoprostol
+jan_aushadhi,208,Ondansetron Injection IP 2mg per ml 2 ml,unknown molecule: ondansetron
+jan_aushadhi,209,Ondansetron Tablets IP 4 mg 10's,unknown molecule: ondansetron
+jan_aushadhi,210,Ornidazole Tablets IP 500mg 10's,unknown molecule: ornidazole
+jan_aushadhi,220,Calcium 500mg and Vitamin D3 250IU Tablets IP 10's,unknown molecule: 
+jan_aushadhi,223,"Pyridoxine Hydrochloride 10mg, Doxylamine 10mg and Folic Aci",unknown molecule: pyridoxine
+jan_aushadhi,225,Syrup of Iron and Folic Acid in a flavoured Base 200 ml,parse_status=no_components
+jan_aushadhi,227,Polyvitamin Tablets NFI (Prophylactic) 10's,parse_status=missing_strength
+jan_aushadhi,230,Vitamin B-Complex fort Zinc Capsule 10's,parse_status=missing_strength
+jan_aushadhi,231,"Vitamin B-Complex Tablets (B1 10mg, B2 10mg, B3 45mg, B5 50m",unknown molecule: vitamin b-complex
+jan_aushadhi,232,Vitamin B-Complex Syrup 200 ml,unknown molecule: vitamin b-complex
+jan_aushadhi,235,Budesonide Nebuliser Suspension 1mg per 2ml 2 ml,unknown molecule: budesonide nebuliser
+jan_aushadhi,236,Budesonide Inhalation IP 100mcg 200 MDI,unknown molecule: budesonide
+jan_aushadhi,238,Budesonide Inhalation IP 200mcg 200 md,unknown molecule: budesonide
+jan_aushadhi,239,Cetirizine Syrup IP 5 mg per 5 ml 60 ml,unknown molecule: cetirizine
+jan_aushadhi,240,Cetrizine Hydrochloride Tablets IP 10mg 10's,unknown molecule: cetrizine
+jan_aushadhi,245,Etophyllin 77mg and Theophylline 23mg Tablets 10's,unknown molecule: etophyllin
+jan_aushadhi,246,Fexofenadine Hydrochloride Tablets IP 120mg 10's,unknown molecule: fexofenadine
+jan_aushadhi,247,Fexofenadine Tablets IP 180 mg 10's,unknown molecule: fexofenadine
+jan_aushadhi,253,Pheniramine Maleate Tablets IP 25 mg 15's,unknown molecule: pheniramine
+jan_aushadhi,254,Promethazine Syrup IP 5mg per 5ml 100 ml,unknown molecule: promethazine
+jan_aushadhi,255,Salbutamol Inhalation IP 100mcg 200 md,unknown molecule: salbutamol
+jan_aushadhi,256,Salbutamol Tablets IP 2mg 10's,unknown molecule: salbutamol
+jan_aushadhi,259,Salbutamol Syrup IP 2mg per 5ml 100 ml,unknown molecule: salbutamol
+jan_aushadhi,260,Salbutamol Tablets IP 4 mg 10's,unknown molecule: salbutamol
+jan_aushadhi,261,Adenosine Injection IP 6 mg per 2ml 2 ml,unknown molecule: adenosine
+jan_aushadhi,268,Clonidine Tablets IP 100 mcg 10's,unknown molecule: clonidine
+jan_aushadhi,271,Diltiazem Tablets IP 30 mg 10's,unknown molecule: diltiazem
+jan_aushadhi,272,Diltiazem Tablets IP 60 mg 10's,unknown molecule: diltiazem
+jan_aushadhi,273,Dobutamine Injection IP 250mg per 20ml (for Intravenous Infu,unknown molecule: dobutamine
+jan_aushadhi,274,Dopamine Hydrochloride Injection IP 200 mg per 5ml 5 ml,unknown molecule: dopamine
+jan_aushadhi,276,Enoxaparin Injection IP 40 mg per 0.4 ml 0.4 ml,unknown molecule: enoxaparin
+jan_aushadhi,277,Enoxaparin Injection IP 60 mg per 0.6 ml 0.6 ml,unknown molecule: enoxaparin
+jan_aushadhi,280,Heparin Sodium Injection IP 5000 IU 5 ml,unknown molecule: heparin
+jan_aushadhi,281,Heparin Sodium Injection IP 25000 IU 5 ml,unknown molecule: heparin
+jan_aushadhi,283,Isosorbide Dinitrate Tablets IP 10mg 50's,unknown molecule: isosorbide dinitrate
+jan_aushadhi,285,Amlodipine 5mg and Lisinopril 5mg Tablets IP 15's,unknown molecule: lisinopril
+jan_aushadhi,286,Lisinopril Tablets IP 5mg 10's,unknown molecule: lisinopril
+jan_aushadhi,287,Losartan Potassium 50mg and Hydrochlorothiazide 12.5mg Tabel,parse_status=no_form
+jan_aushadhi,290,Metoprolol Tablets IP 25 mg 10's,ambiguous salt (no salt word): Metoprolol
+jan_aushadhi,291,Metoprolol Extended release Tablets IP 50mg 10's,ambiguous salt (no salt word): Metoprolol
+jan_aushadhi,301,Tranexamic Acid Tablets IP  500 mg 10's,unknown molecule: tranexamic acid
+jan_aushadhi,302,Tranexamic Acid Injection IP 500 mg (100mg per ml) 5 ml Amp.,unknown molecule: tranexamic acid
+jan_aushadhi,304,a-ß Arteether Injection 150 mg 2 ml Ampoule,unknown molecule: a-ß arteether
+jan_aushadhi,305,Chloroquine Phosphate Tablets IP 250 mg 10's,unknown molecule: chloroquine
+jan_aushadhi,311,Disodium Hydrogen Citrate Syrup (Alkalyser) 1.4 gm per 5 ml ,unknown molecule: hydrogen
+jan_aushadhi,312,Oral Rehydration Salts IP 20.5g Sachet (WHO Formula) 1's,unknown molecule: rehydration salts
+jan_aushadhi,313,Alprazolam Tablets IP 0.25 mg 10's,unknown molecule: alprazolam
+jan_aushadhi,314,Alprazolam Tablets IP 0.5 mg 10's,unknown molecule: alprazolam
+jan_aushadhi,316,Betahistine Tablets IP 8 mg 10's,unknown molecule: betahistine
+jan_aushadhi,319,Clonazepam Tablets IP 0.5 mg 10's,unknown molecule: clonazepam
+jan_aushadhi,320,Diazepam Tablets IP 5 mg 10's,unknown molecule: diazepam
+jan_aushadhi,321,Escitalopram Tablets IP 10 mg 10's,unknown molecule: escitalopram
+jan_aushadhi,322,Escitalopram Tablets IP 20 mg 10's,unknown molecule: escitalopram
+jan_aushadhi,323,Flunarizine Tablets IP 10 mg 10's,unknown molecule: flunarizine
+jan_aushadhi,324,Flunarizine Tablets IP 5 mg 10's,unknown molecule: flunarizine
+jan_aushadhi,325,Fluoxetine Hydrochloride Capsules IP 20mg 10's,unknown molecule: fluoxetine
+jan_aushadhi,326,Methyl Ergometrine Tablets IP 0.125 mg 10's,unknown molecule: methyl ergometrine
+jan_aushadhi,328,Prochlorperazine Tablets IP 5 mg 10's,unknown molecule: prochlorperazine
+jan_aushadhi,329,Prednisolone Tablets IP 5 mg 15's,unknown molecule: prednisolone
+jan_aushadhi,330,Prednisolone Tablets IP 10 mg 10's,unknown molecule: prednisolone
+jan_aushadhi,333,Dexamethasone Tablets IP 0.5 mg 10's,unknown molecule: dexamethasone
+jan_aushadhi,334,Dexamethasone Injection IP 4mg per ml 2 ml,unknown molecule: dexamethasone
+jan_aushadhi,336,Allopurinol Tablets IP 100 mg 10's,unknown molecule: allopurinol
+jan_aushadhi,337,Clomiphene Citrate Tablets IP 50mg 10's,unknown molecule: clomiphene
+jan_aushadhi,338,Atropine Sulphate Injection IP 0.6mg per ml 1 ml,unknown molecule: atropine
+jan_aushadhi,341,Carboxymethylcellulose Sodium Eye Drops IP 0.5% w/v 10 ml,unknown molecule: carboxymethylcellulose
+jan_aushadhi,345,Gentamicin Eye Drops IP 0.3% w/v 10 ml,unknown molecule: gentamicin
+jan_aushadhi,351,Xylometazoline Nasal Drops IP 0.1%w/v 10 ml,unknown molecule: xylometazoline
+jan_aushadhi,352,Bupivacaine Hydrochloride Injection IP 5 mg per ml 20 ml,unknown molecule: bupivacaine
+jan_aushadhi,356,Lignocaine Injection IP 2% w/v 30 ml Vial,unknown molecule: lignocaine
+jan_aushadhi,357,Lignocaine and Adrenaline Injection IP (2%w/v and 1:80000) 3,parse_status=missing_strength
+jan_aushadhi,358,Propofol Injection IP 10 mg per ml 10 ml Vial,unknown molecule: propofol
+jan_aushadhi,359,Tetanus Vaccine IP 0.5 ml Ampoule,unknown molecule: tetanus vaccine
+jan_aushadhi,360,Mifepristone Tablets IP 200 mg 1's,unknown molecule: mifepristone
+jan_aushadhi,362,Biphasic Isophane Insulin Injection IP (50:50) 40 IU per ml ,unknown molecule: biphasic isophane insulin
+jan_aushadhi,363,Insulin Glargine Injection IP 100 IU per ml Cartridge 3 ml,unknown molecule: insulin glargine
+jan_aushadhi,367,Voglibose Tablets IP 0.3 mg 10's,unknown molecule: voglibose
+jan_aushadhi,369,Acarbose Tablets IP 50 mg 10's,unknown molecule: acarbose
+jan_aushadhi,371,Voglibose Tablets IP 0.2 mg 10's,unknown molecule: voglibose
+jan_aushadhi,373,Artesunate Injection IP 60 mg 1 vial,unknown molecule: artesunate
+jan_aushadhi,375,Quinine Sulphate Tablets IP 300 mg 10's,unknown molecule: quinine
+jan_aushadhi,376,Imipenem 500mg and Cilastatin 500mg Injection IP Vial & Wfi,unknown molecule: imipenem
+jan_aushadhi,377,Clindamycin Capsules IP 300 mg 10's,unknown molecule: clindamycin
+jan_aushadhi,380,Clarithromycin Tablets IP 500 mg 4's,unknown molecule: clarithromycin
+jan_aushadhi,381,Cefixime 200mg and Ofloxacin 200mg Tablets 10's,unknown molecule: ofloxacin
+jan_aushadhi,382,Linezolid Tablets IP 600 mg 10's,unknown molecule: linezolid
+jan_aushadhi,383,Cefpodoxime 200mg and Potassium Clavulanate 125mg Tablets 6',unknown molecule: cefpodoxime
+jan_aushadhi,384,Itraconazole Capsules 100 mg 4's,unknown molecule: itraconazole
+jan_aushadhi,386,Diethylcarbamazine Tablets IP 50 mg 30's,unknown molecule: diethylcarbamazine
+jan_aushadhi,387,Terbinafine Tablets IP 250mg 7's,unknown molecule: terbinafine
+jan_aushadhi,391,Moxifloxacin Tablets 400 mg 5's,unknown molecule: moxifloxacin
+jan_aushadhi,392,Griseofulvin Tablets IP 250 mg 10's,unknown molecule: griseofulvin
+jan_aushadhi,393,Aciclovir Dispersible Tablets IP 800 mg 5's,unknown molecule: aciclovir dispersible
+jan_aushadhi,395,Cefuroxime Axetil 500mg and Potassium Clavulanate 125mg Tabl,unknown molecule: cefuroxime axetil
+jan_aushadhi,396,Liposomal Amphotericin B Injection 50 mg per Vial 20 ml,unknown molecule: liposomal amphotericin b
+jan_aushadhi,400,Ketoconazole Tablets IP 200 mg 10's,unknown molecule: ketoconazole
+jan_aushadhi,403,Clindamycin Injection IP 300mg per 2ml 2 ML,unknown molecule: clindamycin
+jan_aushadhi,404,Linezolid Infusion 600mg per 300ml 300 ml,unknown molecule: linezolid
+jan_aushadhi,405,Ofloxacin Infusion IP 200 mg per 100 ml 100 ml,unknown molecule: ofloxacin
+jan_aushadhi,407,Ivermectin Dispersible Tablets 12 mg 10's,unknown molecule: ivermectin dispersible
+jan_aushadhi,410,Trastuzumab Injection 440 mg With Wfi 1's,unknown molecule: trastuzumab
+jan_aushadhi,412,Azathioprine Tablets IP 50 mg 10's,unknown molecule: azathioprine
+jan_aushadhi,413,Methotrexate Tablets IP 7.5 mg 10's,unknown molecule: methotrexate
+jan_aushadhi,414,Tranexamic Acid 500mg and Mefenamic Acid 250mg Tablets 10's,unknown molecule: tranexamic acid
+jan_aushadhi,416,Prazosin Tablets IP 5 mg 15's,unknown molecule: prazosin
+jan_aushadhi,419,Heparin Sodium 50IU and Benzyl Nicotinate 2mg Ointment 20 gm,unknown molecule: heparin
+jan_aushadhi,421,Nebivolol Tablets IP 5 mg 10's,unknown molecule: nebivolol
+jan_aushadhi,422,Torasemide Tablets IP 10mg 15's,unknown molecule: torasemide
+jan_aushadhi,425,Diltiazem Sustained Release Tablets 90 mg 10's,unknown molecule: diltiazem
+jan_aushadhi,426,Acenocoumarol Tablets IP 2 mg 30's,unknown molecule: acenocoumarol
+jan_aushadhi,427,S(-)Amlodipine Tablets IP 2.5 mg 10's,unknown molecule: s - amlodipine
+jan_aushadhi,430,Amiodarone Tablets IP 200 mg 10's,unknown molecule: amiodarone
+jan_aushadhi,433,Isosorbide Mononitrate Sustained Release Tablets 30 mg 30's,unknown molecule: isosorbide mononitrate
+jan_aushadhi,434,Propranolol Tablets IP 40 mg 10's,unknown molecule: propranolol
+jan_aushadhi,437,Nifedipine Prolonged release Tablets IP 20mg 10's,unknown molecule: nifedipine
+jan_aushadhi,438,Indapamide Tablets IP 1.5 mg 10's,unknown molecule: indapamide
+jan_aushadhi,440,Metoprolol 50mg (Prolonged release) and Amlodipine Besilate ,ambiguous salt (no salt word): Metoprolol
+jan_aushadhi,443,Isosorbide Dinitrate Tablets IP 5 mg 50's,unknown molecule: isosorbide dinitrate
+jan_aushadhi,447,Moxonidine Tablets 0.3 mg 10's,unknown molecule: moxonidine
+jan_aushadhi,450,Labetalol Hydrochloride Tablets IP 100mg 10's,unknown molecule: labetalol
+jan_aushadhi,451,"Streptokinase Injection IP 15,00,000 IU 10 ml & wfi",unknown molecule: streptokinase
+jan_aushadhi,454,Valsartan Tablets IP 80 mg 10's,unknown molecule: valsartan
+jan_aushadhi,455,Verapamil Tablets IP 80 mg 10's,unknown molecule: verapamil
+jan_aushadhi,457,Torsemide Tablets IP 20 mg 10's,unknown molecule: torsemide
+jan_aushadhi,458,Labetalol Injection IP 5 mg per ml 4 ml Ampoule,unknown molecule: labetalol
+jan_aushadhi,459,"Hydroquinone 2%w/w, Mometasone 0.1%w/w and Tretinoin 0.025%w",unknown molecule: hydroquinone
+jan_aushadhi,461,Betamethasone Valerate 0.1%w/w and Neomycin Sulfate 0.5%w/w ,unknown molecule: betamethasone valerate
+jan_aushadhi,462,Betamethasone Valerate 0.12%w/w and Clioquinol 3%w/w Cream 3,unknown molecule: betamethasone valerate
+jan_aushadhi,463,Mupirocin Ointment IP 2 % w/w 5 gm,unknown molecule: mupirocin
+jan_aushadhi,466,Ursodeoxycholic Acid Tablets IP 300 mg 10's,unknown molecule: ursodeoxycholic acid
+jan_aushadhi,467,Dicyclomine Hydrochloride 10mg and Mefenamic Acid 250mg Tabl,unknown molecule: dicyclomine
+jan_aushadhi,468,Bacillus Clausii Spores Suspension 2 Billion per 5ml 5 ML,unknown molecule: bacillus clausii spores
+jan_aushadhi,471,"Oxetacaine, Aluminium Hydroxide and Magnesium Hydroxide Susp",parse_status=missing_strength
+jan_aushadhi,473,Pantoprazole 40mg (Enteric Coated) and Levosulpiride 75mg (S,unknown molecule: levosulpiride
+jan_aushadhi,474,Doxylamine Succinate 10mg and Pyridoxine Hydrochloride 10mg ,unknown molecule: doxylamine
+jan_aushadhi,475,Sucralfate Suspension 500mg per 5ml 200 ml,unknown molecule: sucralfate
+jan_aushadhi,476,"Liquid Paraffin 1.25ml, Milk of Magnesia 3.75ml and Sodium P",parse_status=no_components
+jan_aushadhi,477,Chlordiazepoxide 5mg and Clidinium Bromide 2.5mg Tablets 10',unknown molecule: chlordiazepoxide
+jan_aushadhi,478,Sodium Picosulphate Tablets 10 mg 10's,unknown molecule: picosulphate
+jan_aushadhi,479,Sorbitol 7.15g and Tricholine Citrate 550mg per 10ml Solutio,unknown molecule: sorbitol
+jan_aushadhi,480,Esomeprazole 40mg (Enteric-coated) and Levosulpiride 75mg (S,unknown molecule: levosulpiride
+jan_aushadhi,481,Rifaximin Tablets 400 mg 10's,unknown molecule: rifaximin
+jan_aushadhi,482,Rabeprazole 20mg (Enteric Coated) and Levosulpiride 75mg (Su,unknown molecule: levosulpiride
+jan_aushadhi,483,Loperamide Capsules IP 2 mg 10's,unknown molecule: loperamide
+jan_aushadhi,485,Promethazine Tablets IP 25 mg 10's,unknown molecule: promethazine
+jan_aushadhi,486,Pancreatin 170mg and Activated Dimethicone 80mg Tablets 10's,unknown molecule: pancreatin
+jan_aushadhi,487,Dicyclomine Hydrochloride 10mg and Activated Dimethicone 40m,unknown molecule: dicyclomine
+jan_aushadhi,488,Lansoprazole Capsules IP 15 mg 10's,unknown molecule: lansoprazole
+jan_aushadhi,489,Sulfasalazine Gastro-resistant Tablets 1000mg 10's,unknown molecule: sulfasalazine
+jan_aushadhi,491,Itopride Tablets IP 50 mg 10's,unknown molecule: itopride
+jan_aushadhi,492,Sulfasalazine Delayed Release Tablets 500mg 10's,unknown molecule: sulfasalazine
+jan_aushadhi,496,Dydrogesterone Tablets IP 10 mg 10's,unknown molecule: dydrogesterone
+jan_aushadhi,497,Combipack of Mifepristone Tablets IP 200mg  (1 Tablet) & Mis,unknown molecule: combipack of mifepristone
+jan_aushadhi,498,Ferrous Ascorbate 100mg and Folic Acid 1.5mg Tablets 10's,unknown molecule: ferrous ascorbate
+jan_aushadhi,499,Norethisterone Tablets IP 5 mg 10's,unknown molecule: norethisterone
+jan_aushadhi,501,Betamethasone Sodium Phosphate Tablets IP 0.5 mg 20's,unknown molecule: betamethasone
+jan_aushadhi,502,Deflazacort Tablets 6 mg 6's,unknown molecule: deflazacort
+jan_aushadhi,503,Methylprednisolone Sodium Succinate Injection 1000mg Vial & ,unknown molecule: methylprednisolone
+jan_aushadhi,504,Nandrolone Decanoate Injection IP 25 mg per ml 1 ML,unknown molecule: nandrolone decanoate
+jan_aushadhi,505,Carbimazole Tablets IP 10 mg 100's,unknown molecule: carbimazole
+jan_aushadhi,507,Carbimazole Tablets IP 5 mg 10's,unknown molecule: carbimazole
+jan_aushadhi,508,Levetiracetam Tablets IP 500 mg 10's,unknown molecule: levetiracetam
+jan_aushadhi,509,Hydroxychloroquine Tablets IP 200 mg 10's,unknown molecule: hydroxychloroquine
+jan_aushadhi,510,Paracetamol 325mg and Tramadol 37.5mg Tablets 10's,unknown molecule: tramadol
+jan_aushadhi,512,"Aceclofenac 100mg, Paracetamol 325mg and Serratiopeptidase 1",unknown molecule: aceclofenac
+jan_aushadhi,513,Piroxicam Capsules IP 20 mg 10's,unknown molecule: piroxicam
+jan_aushadhi,514,Chymotrypsin and Trypsin (1:6 ) Tablets 100K AU 20's,parse_status=missing_strength
+jan_aushadhi,515,Mefenamic Acid Suspension 100mg per 5ml 60 ml,unknown molecule: mefenamic acid
+jan_aushadhi,516,Aceclofenac Sustained Release Tablets 200mg 10's,unknown molecule: aceclofenac
+jan_aushadhi,517,Thiocolchicoside 4mg and Aceclofenac 100mg Tablets 10's,unknown molecule: thiocolchicoside
+jan_aushadhi,518,Baclofen Tablets IP 10 mg 10's,unknown molecule: baclofen
+jan_aushadhi,519,Ketorolac Tromethamine Tablets IP 10mg 10's,unknown molecule: ketorolac tromethamine
+jan_aushadhi,521,Tramadol Prolonged Release Tablets IP 100 mg 10's,unknown molecule: tramadol
+jan_aushadhi,522,Alfacalcidol Soft Gelatin Capsules 0.25 mcg 10's,unknown molecule: alfacalcidol soft gelatin
+jan_aushadhi,523,Naproxen Tablets IP 500 mg 15's,unknown molecule: naproxen
+jan_aushadhi,525,"Diclofenac 1.16%w/w, Linceed Oil 3%w/w, Methyl Salicylate 10",ambiguous salt (no salt word): Diclofenac
+jan_aushadhi,528,"Paracetamol 325mg, Phenylephrine 10mg and Chlorpheniramine 2",unknown molecule: phenylephrine
+jan_aushadhi,529,Levosalbutamol 1.25mg and Ipratropium 500mcg Respules 3 ml,unknown molecule: levosalbutamol
+jan_aushadhi,530,Formoterol 6mcg and Budesonide 200mcg Rotacaps 30's,unknown molecule: formoterol
+jan_aushadhi,532,Salmeterol 50mcg and Fluticasone 250mcg Rotacaps 30's,unknown molecule: salmeterol
+jan_aushadhi,537,"Ambroxol Hydrochloride 15 mg, Guaifenesin 50 mg and Levosalb",unknown molecule: ambroxol
+jan_aushadhi,539,Acetylcysteine Tablets 600 mg 10's,unknown molecule: acetylcysteine
+jan_aushadhi,540,Levosalbutamol 1.25mg and Budesonide 1mg Respules 2 ML,unknown molecule: levosalbutamol
+jan_aushadhi,541,Acebrophylline Capsules 100 mg 10's,unknown molecule: acebrophylline
+jan_aushadhi,542,Saline Nasal Drops (Sodium Chloride 0.65% w/v) 20 ml,unknown molecule: saline
+jan_aushadhi,543,Menthol (55 mg ± 5.) Cinnamon (12.5 mg ± 2) and Pine Oil (11,unknown molecule: menthol ± 5. cinnamon ± 2
+jan_aushadhi,544,Fluticasone Propionate Respules 0.5mg per 2ml 2 ML,unknown molecule: fluticasone
+jan_aushadhi,555,Doxofylline Tablets IP 400 mg 10's,unknown molecule: doxofylline
+jan_aushadhi,556,Montelukast Sodium 10mg  and Fexofenadine Hydrochloride 120 ,unknown molecule: fexofenadine
+jan_aushadhi,558,Azelastine Hydrochloride 140mcg and Fluticasone Propionate 5,unknown molecule: azelastine
+jan_aushadhi,560,Fluticasone Propionate Nasal Spray IP 50 mcg 100 MD,unknown molecule: fluticasone
+jan_aushadhi,561,Levosalbutamol Syrup 1mg per 5ml 100 ML,unknown molecule: levosalbutamol
+jan_aushadhi,562,Loratadine Tablets IP 10mg 10's,unknown molecule: loratadine
+jan_aushadhi,563,Oxymetazoline Hydrochloride Nasal Drops IP 0.5 mg per ml 10 ,unknown molecule: oxymetazoline
+jan_aushadhi,564,Tiotropium Bromide 18mcg and Formoterol Fumarate Dihydrate 1,unknown molecule: tiotropium
+jan_aushadhi,565,"Tiotropium Bromide 18mcg, Formoterol Fumarate Dihydrate 12mc",unknown molecule: tiotropium
+jan_aushadhi,566,Ipratropium Bromide Respirator Solution 250mcg 15 ML,unknown molecule: ipratropium respirator
+jan_aushadhi,567,Salbutamol 100mcg and Ipratropium 20mcg Inhaler 200 MDI,unknown molecule: salbutamol
+jan_aushadhi,568,Salmeterol 25mcg and Fluticasone Propionate 250mcg Inhaler I,unknown molecule: salmeterol
+jan_aushadhi,569,Sildenafil Tablets IP 50 mg 4's,unknown molecule: sildenafil
+jan_aushadhi,570,Tadalafil Tablets IP 20 mg 4's,unknown molecule: tadalafil
+jan_aushadhi,571,Tamsulosin Hydrochloride (Modified Release) 0.4mg and Dutast,unknown molecule: tamsulosin
+jan_aushadhi,574,"Rabies Vaccine, Human IP 1 ml vial with diluent in Mono pack",parse_status=missing_strength
+jan_aushadhi,580,"Ginseng, Multivitamins and multiminerals Capsules 10's",parse_status=missing_strength
+jan_aushadhi,581,"Calcium Carbonate 500mg, Calcitriol 0.25mcg and Zinc 7.5mg C",unknown molecule: carbonate
+jan_aushadhi,582,"Vitamins A,C,D,E,And B Complex and Minerals Syrup 200 ML",parse_status=missing_strength
+jan_aushadhi,583,Cyproheptadine Tablets IP 4 mg 10's,unknown molecule: cyproheptadine
+jan_aushadhi,586,"Methylcobalamin 1500mcg, L- Carnitine L- Tartrate 500mg and ",unknown molecule: methylcobalamin
+jan_aushadhi,588,Vitamin E Softgel Capsules 400 mg 10's,unknown molecule: vitamin e softgel
+jan_aushadhi,589,Calcium 500mg and Calcitriol 0.25mcg Tablets 15's,unknown molecule: 
+jan_aushadhi,591,Methylcobalamin Injection 500 mcg 1 ML,unknown molecule: methylcobalamin
+jan_aushadhi,592,"L-Lysine + Multivitamins (Vit-B1,B2,B3,B5,B6 ) Syrup 200 ML",parse_status=missing_strength
+jan_aushadhi,593,"Folic Acid 15mg, Cyanocobalamine 500mcg and Nicotinamide 200",unknown molecule: cyanocobalamine
+jan_aushadhi,594,Dextrose Monohydrate IP Powder 75 gm,unknown molecule: dextrose
+jan_aushadhi,595,"Thiamine 100mg, Pyridoxine Hydrochloride 100mg and Cyanocoba",unknown molecule: thiamine
+jan_aushadhi,597,Pyridoxine Tablets IP 50 mg 10's,unknown molecule: pyridoxine
+jan_aushadhi,598,Pregabalin 75mg and Methylcobalamin 750mcg Tablets 10's,unknown molecule: pregabalin
+jan_aushadhi,599,Pregabalin Tablets 75 mg 10's,unknown molecule: pregabalin
+jan_aushadhi,601,Disulfiram Tablets IP 500 mg 4's,unknown molecule: disulfiram
+jan_aushadhi,603,"Cetirizine Dihydrochloride 5mg, Phenylephrine Hydrochloride ",unknown molecule: cetirizine dihydrochloride
+jan_aushadhi,608,Betamethasone Dipropionate 0.05% w/w and Salicylic Acid 3% w,unknown molecule: betamethasone
+jan_aushadhi,609,Silver Nitrate 0.20% w/w and Chlorhexidine Gluconate 0.20% w,unknown molecule: silver
+jan_aushadhi,610,"Paracetamol 125mg, Phenylephrine Hydrochloride 5mg and Cetir",unknown molecule: phenylephrine
+jan_aushadhi,611,Cyproheptadine Hydrochloride Syrup IP 2mg 200 ml,unknown molecule: cyproheptadine
+jan_aushadhi,612,Povidone-Iodine Powder 5% W/W 10 gm Container,unknown molecule: povidone-iodine
+jan_aushadhi,613,"Diclofenac Potassium 50mg, Paracetamol 325mg and Serratiopep",unknown molecule: serratiopeptidase
+jan_aushadhi,614,"Paradichlorobenzene 2%w/v, Benzocaine 2.7%w/v, Chlorbutol 5%",unknown molecule: paradichlorobenzene
+jan_aushadhi,625,Bromhexine Hydrochloride 8mg and Phenylephrine Hydrochloride,unknown molecule: bromhexine
+jan_aushadhi,626,Ketoconazole Shampoo 2% W/V 100 ml Bottle,parse_status=no_form
+jan_aushadhi,627,Etophylline 115mg and Theophylline 35mg Prolonged Release Ta,unknown molecule: etophylline
+jan_aushadhi,628,Etophylline 231mg and Theophylline 69mg Prolonged Release Ta,unknown molecule: etophylline
+jan_aushadhi,629,"Inhalent Softgel Capsules (Camphor 25mg, Chlorothymol 5mg, E",unknown molecule: inhalent softgel
+jan_aushadhi,630,Liquid Paraffin 3.75ml and Milk of Magnesia 11.25ml per 15ml,parse_status=no_components
+jan_aushadhi,631,Etamsylate Tablets 500 mg 10's,unknown molecule: etamsylate
+jan_aushadhi,632,Etamsylate Tablets 250 mg 10's,unknown molecule: etamsylate
+jan_aushadhi,633,Adapalene 0.1%w/w and Clindamycin Phosphate 1%w/w Gel 15 gm ,unknown molecule: adapalene
+jan_aushadhi,634,"Clobetasol Propionate 0.05%w/w, Neomycin 0.50%w/w, Miconazol",unknown molecule: clobetasol
+jan_aushadhi,637,"Aceclofenac 100mg, Paracetamol 325mg and Chlorzoxazone 250mg",unknown molecule: aceclofenac
+jan_aushadhi,639,"Terbutaline Sulphate 1.25mg, Bromhexine 4mg, Guaiphenesin 50",unknown molecule: terbutaline
+jan_aushadhi,640,Nimesulide Gel 1% W/W 20 gm Tube,unknown molecule: nimesulide
+jan_aushadhi,643,"Paracetamol 125mg, Chlorpheniramine 1mg and Sodium Citrate 6",unknown molecule: chlorpheniramine
+jan_aushadhi,644,Phenylephrine Hydrochloride 5mg and Chlorpheniramine Maleate,unknown molecule: phenylephrine
+jan_aushadhi,645,"Nimesulid 100mg, Paracetamol 325mg and Chlorzoxazone 375mg T",unknown molecule: nimesulid
+jan_aushadhi,648,"Diclofenac Dithylamine 1.16%w/w, Linseed Oil 3%w/w, Methyl S",unknown molecule: diclofenac dithylamine
+jan_aushadhi,649,Dicyclomine Hydrochloride 10mg and Simethicone 40mg Oral Dro,unknown molecule: dicyclomine
+jan_aushadhi,650,Mefenamic Acid 500mg and Paracetamol 325mg Tablets 10's,unknown molecule: mefenamic acid
+jan_aushadhi,655,Pepsin 7.5mg and Fungal Diastase Enyme 12.5mg Syrup per 5ml ,unknown molecule: pepsin
+jan_aushadhi,656,Diastase and Pepsin Enzyme Drops 15 ml,parse_status=missing_strength
+jan_aushadhi,658,Chlorhexidine Gluconate 0.3%v/v and Cetrimide 0.6%w/v Antise,unknown molecule: chlorhexidine
+jan_aushadhi,661,Gama Benzene Hexachloride 1%w/v and Cetrimide 0.1%w/v lotion,unknown molecule: gama benzene hexachloride
+jan_aushadhi,664,"Mouth Ulcer Gel (Choline Salicylate Sodium 9% W/V, Benzalkon",unknown molecule: mouth ulcer
+jan_aushadhi,665,Vitamin B Complex and Ascorbic Acid Capsules 10's,parse_status=missing_strength
+jan_aushadhi,666,Pheniramine Maleate Injection IP 22.75 mg 2 ML,unknown molecule: pheniramine
+jan_aushadhi,668,Multivitamin Drops 15 ml,unknown molecule: multivitamin
+jan_aushadhi,669,Cefuroxime Axetil Oral Suspension 125mg per 5ml 30 ML,unknown molecule: cefuroxime axetil
+jan_aushadhi,670,"Glucosamine 750mg , Diacerein 50mg and Methylsulfonylmethane",unknown molecule: glucosamine
+jan_aushadhi,671,Glucosamine 500mg and Diacerein 50mg Tablets 10's,unknown molecule: glucosamine
+jan_aushadhi,672,Mometasone Furoate Cream IP 0.1%w/w 15 gm,unknown molecule: mometasone furoate
+jan_aushadhi,673,Biotin Tablets 10mg 10's,unknown molecule: biotin
+jan_aushadhi,676,Triamcinolone Acetonide Mouth Ulcer Gel 0.1% w/w 10 gm,unknown molecule: triamcinolone acetonide mouth ulcer
+jan_aushadhi,677,Flupentixol Tablets 0.5 mg 10's,unknown molecule: flupentixol
+jan_aushadhi,679,Nalidixic Acid Tablets IP 500 mg 10's,unknown molecule: nalidixic acid
+jan_aushadhi,680,Finasteride Tablets IP 5mg 10's,unknown molecule: finasteride
+jan_aushadhi,683,Rabeprazole Sodium (Gastro-resistant) 20mg and Itopride Hydr,unknown molecule: itopride
+jan_aushadhi,685,Pantoprazole Sodium 40 mg (Enteric Coated) and Itopride Hydr,unknown molecule: itopride
+jan_aushadhi,686,Magaldrate 400mg and Simethicone 20mg Oral Suspension IP per,unknown molecule: magaldrate
+jan_aushadhi,687,Lactulose Solution IP 10g per 15ml 200 ml,unknown molecule: lactulose
+jan_aushadhi,689,Clotrimazole Vaginal Tablets IP 100mg 10's,unknown molecule: clotrimazole vaginal
+jan_aushadhi,690,Timolol Maleate Eye Drops IP 0.5 % 5 ml Vial,unknown molecule: timolol
+jan_aushadhi,691,Ofloxacin Eye Drops IP 0.3% w/v 10 ml,unknown molecule: ofloxacin
+jan_aushadhi,692,Olopatadine Hydrochloride Ophthalmic Solution IP 0.1% w/v 10,unknown molecule: olopatadine
+jan_aushadhi,693,Tropicamide Eye Drops IP 1% W/V 5 ml Vial,unknown molecule: tropicamide
+jan_aushadhi,696,"Polymyxin B Sulphate 5000IU, Chloramphenicol 4mg and Dexamet",unknown molecule: polymyxin b
+jan_aushadhi,697,Sulphacetamide Eye Drop IP 10 % w/v 10 ml,unknown molecule: sulphacetamide
+jan_aushadhi,699,Acyclovir Eye Ointment IP 3% W/W 5 gm,unknown molecule: acyclovir eye
+jan_aushadhi,701,Pilocarpine Eye Drops IP 2% W/V 10 ml Vial,unknown molecule: pilocarpine
+jan_aushadhi,704,Cephalexin Dry Syrup 125mg per 5ml 30 ml,unknown molecule: cephalexin
+jan_aushadhi,707,Piroxicam Dispersible Tablets 10 mg 10's,unknown molecule: piroxicam dispersible
+jan_aushadhi,708,Piroxicam Dispersible Tablets 20 mg 10's,unknown molecule: piroxicam dispersible
+jan_aushadhi,709,Piroxicam with bezyl alcohol Injection 20 mg 1 ml,unknown molecule: piroxicam with bezyl alcohol
+jan_aushadhi,710,Piroxicam with bezyl alcohol Injection 40 mg 2 ml,unknown molecule: piroxicam with bezyl alcohol
+jan_aushadhi,713,Glibenclamide 5mg and Metformin Hydrochloride 500mg Tablets ,unknown molecule: glibenclamide
+jan_aushadhi,715,Glycerin IP 98%W/W 50 GM,parse_status=no_form
+jan_aushadhi,717,Etodolac Tablets IP 300mg 10's,unknown molecule: etodolac
+jan_aushadhi,718,Escitalopram Oxelate 10mg and Clonazepam 0.5mg Tablets IP 10,unknown molecule: escitalopram oxelate
+jan_aushadhi,720,Ringer Lactate Infusion 500 ml in FFS Bottle,unknown molecule: ringer
+jan_aushadhi,722,Water for Injection amp polypack 5 ml 5 ml,unknown molecule: water for
+jan_aushadhi,723,Water for Injection amp polypack 10ml 10 ml,unknown molecule: water for
+jan_aushadhi,725,Dextrose Intravenouse Infusion IP 5% w/v 500 ml,unknown molecule: dextrose intravenouse
+jan_aushadhi,726,Dextrose Injection IP 10% w/v 500 ml,unknown molecule: dextrose
+jan_aushadhi,728,Dextrose 5%w/v and Sodium Chloride 0.9%w/v Injection IP 500 ,unknown molecule: dextrose
+jan_aushadhi,732,Sodium Chloride Injection IP 0.9%W/V 100 ml IV Fluid Plastic,unknown molecule: chloride
+jan_aushadhi,733,Progesterone Sustained Release Tablets 200 mg 10's,unknown molecule: progesterone
+jan_aushadhi,734,Dehydroepiandrosterone (Micronized) 25 mg Capsule 10's,unknown molecule: dehydroepiandrosterone micronized
+jan_aushadhi,736,Megestrol Acetate Tablets IP 40mg 10's,unknown molecule: megestrol
+jan_aushadhi,739,Cefuroxime Axetil Tablets IP 125mg 6's,unknown molecule: cefuroxime axetil
+jan_aushadhi,740,Clarithromycin Tablets IP 250 mg 10's,unknown molecule: clarithromycin
+jan_aushadhi,741,Cefpodoxime Proxetil Dispersible Tablets 50 mg 10's,unknown molecule: cefpodoxime proxetil dispersible
+jan_aushadhi,746,Valganciclovir Hydrochloride Tablets USP 450 mg 10's,unknown molecule: valganciclovir
+jan_aushadhi,752,Clotrimazole Powder 1% 100 gm Powder,unknown molecule: clotrimazole
+jan_aushadhi,753,Clotrimazole 1%w/v and Beclometasone Dipropionate 0.025%w/v ,unknown molecule: clotrimazole
+jan_aushadhi,754,Clotrimazole 1%w/w and Beclomethasone Dipropionate 0.025%w/w,unknown molecule: clotrimazole
+jan_aushadhi,757,Cefuroxime Injection IP 1500mg Vial & Wfi,unknown molecule: cefuroxime
+jan_aushadhi,762,Nortriptyline Tablets IP 25mg 10's,unknown molecule: nortriptyline
+jan_aushadhi,764,Etizolam Tablets IP 0.5mg 10's,unknown molecule: etizolam
+jan_aushadhi,766,L-Methylfolate calcium 7.5mg Tablet 10's,unknown molecule: l-methylfolate
+jan_aushadhi,768,Acetazolamide Tablets IP 250mg 10's,unknown molecule: acetazolamide
+jan_aushadhi,769,Acetylsalicylic Acid (Aspirin) Gastro-resistant Tablets IP 3,unknown molecule: acetylsalicylic acid aspirin
+jan_aushadhi,772,Adenosine Injection IP 3mg per ml 2 ml,unknown molecule: adenosine
+jan_aushadhi,779,"Alpha Lipolic Acid 100mg, Vitamin D3 1000IU, Folic Acid 1.5m",unknown molecule: alpha lipolic acid
+jan_aushadhi,781,Alprazolam 0.25mg and Fluoxetine 20mg Tablets 10's,unknown molecule: alprazolam
+jan_aushadhi,784,Amisulpride Tablets IP 50mg 10's,unknown molecule: amisulpride
+jan_aushadhi,785,Amitriptyline Hydrochloride Tablets IP 25mg 15's,unknown molecule: amitriptyline
+jan_aushadhi,786,Amitriptyline Hydrochloride Tablets IP 10mg 10's,unknown molecule: amitriptyline
+jan_aushadhi,788,Anastrozole Tablets IP 1mg 10's,unknown molecule: anastrozole
+jan_aushadhi,797,Atracurium Besylate Injection I.P 25mg per 2.5ml 2.5 ML,unknown molecule: atracurium
+jan_aushadhi,800,"Bacitracin 250 IU, Neomycin 5mg, Sulphacetamide 60mg Dusting",unknown molecule: bacitracin
+jan_aushadhi,804,Betamethasone Injection IP 4 mg per ml 1 ml,unknown molecule: betamethasone
+jan_aushadhi,806,Bicalutamide Tablets IP 50mg 10's,unknown molecule: bicalutamide
+jan_aushadhi,807,Biphasic Isophane Insulin Injection IP 100 IU/ml (30:70 ) (3,unknown molecule: biphasic isophane insulin
+jan_aushadhi,809,Bortezomib Injection IP 3.5 mg Vial,unknown molecule: bortezomib
+jan_aushadhi,811,Bromfenac Sodium Eye Drop 0.09%w/v 5 ml,unknown molecule: bromfenac
+jan_aushadhi,812,Bromocriptine Mesylate Tablets IP 2.5mg 10's,unknown molecule: bromocriptine
+jan_aushadhi,814,Cabergoline Tablets IP 0.5mg 4's,unknown molecule: cabergoline
+jan_aushadhi,815,Calcitriol Capsules IP 0.25mcg 10's,unknown molecule: calcitriol
+jan_aushadhi,816,Calcium Acetate Tablets 667mg 10's,unknown molecule: 
+jan_aushadhi,817,"Calcium Carbonate 1250mg, Vitamin D3 250IU, Magnesium Oxide ",unknown molecule: carbonate
+jan_aushadhi,818,Calcium Gluconate Injection IP 10 % w/v 10 ml,unknown molecule: 
+jan_aushadhi,829,Chloramphenicol Eye Ointment IP 1%w/w 5 gm,unknown molecule: chloramphenicol eye
+jan_aushadhi,830,Chlordiazepoxide 10mg and Trifluoperazine 1mg Tablets 10's,unknown molecule: chlordiazepoxide
+jan_aushadhi,833,Cholecalciferol (Vitamin D3) Drops 800 IU per ml 15 ml,unknown molecule: cholecalciferol vitamin d3
+jan_aushadhi,834,Cholecalciferol (Vitamin D3) Drops 400 IU per ml 15 ml,unknown molecule: cholecalciferol vitamin d3
+jan_aushadhi,835,Glucosamine Sulphate 500mg and Chondroitin 400mg Tablets 10',unknown molecule: glucosamine
+jan_aushadhi,837,Cilnidipine Tablets IP 20mg 10's,unknown molecule: cilnidipine
+jan_aushadhi,838,Cilostazol Tablets IP 50mg 10's,unknown molecule: cilostazol
+jan_aushadhi,840,Citicoline Tablets IP 500mg 10's,unknown molecule: citicoline
+jan_aushadhi,844,Clonazepam Tablets IP 1mg 10's,unknown molecule: clonazepam
+jan_aushadhi,850,Cyclosporin capsules IP 50mg 5's,unknown molecule: cyclosporin
+jan_aushadhi,851,Dacarbazine Injection IP 200mg VIAL,unknown molecule: dacarbazine
+jan_aushadhi,853,Daunorubicin Hydrochloride Injection IP 20mg vial,unknown molecule: daunorubicin
+jan_aushadhi,860,Dextromethorphan Hydrobromide Syrup IP 13.5mg per 5ml 50 ml,unknown molecule: dextromethorphan
+jan_aushadhi,864,Dextrose Injection IP 25%w/v 100 ml,unknown molecule: dextrose
+jan_aushadhi,865,Diacerein Capsules IP 50mg 10's,unknown molecule: diacerein
+jan_aushadhi,866,Diazepam Injection IP 5mg per ml 2 ML,unknown molecule: diazepam
+jan_aushadhi,868,Dicyclomine Hydrochloride (Dicycloverine) Injection IP 10mg ,unknown molecule: dicyclomine dicycloverine
+jan_aushadhi,875,Donepezil Hydrochloride Tablets IP 10mg 10's,unknown molecule: donepezil
+jan_aushadhi,878,Drotaverine Hydrochloride 80mg and Mefenamic Acid 250mg Tabl,unknown molecule: drotaverine
+jan_aushadhi,879,Drotaverine Hydrochloride Tablets IP 40mg 10's,unknown molecule: drotaverine
+jan_aushadhi,881,Ebastine Tablets IP 10mg 10's,unknown molecule: ebastine
+jan_aushadhi,882,Efavirenz Tablets IP 600mg 30's,unknown molecule: efavirenz
+jan_aushadhi,885,Ethinylestradiol 0.05mg and Levonorgestrel 0.25mg Tablets IP,unknown molecule: ethinylestradiol
+jan_aushadhi,888,Febuxostat Tablets 40mg 10's,unknown molecule: febuxostat
+jan_aushadhi,889,Febuxostat Tablets 80mg 10's,unknown molecule: febuxostat
+jan_aushadhi,897,Formoterol 6mcg and Fluticasone Propionate 250mcg Inhaler 12,unknown molecule: formoterol
+jan_aushadhi,900,Gabapentin 100mg and Methylcobalamin 500mcg Tablets 10's,unknown molecule: gabapentin
+jan_aushadhi,901,Gabapentin Capsules IP 300mg 10's,unknown molecule: gabapentin
+jan_aushadhi,906,Glyceryl Trinitrate Controlled Release Tablets 2.6mg (Nitrog,unknown molecule: glyceryl trinitrate
+jan_aushadhi,910,Human Chorionic Gonadotrophin IP 5000 IU (Powder for injecti,unknown molecule: human chorionic gonadotrophin
+jan_aushadhi,913,Hydrocortisone Sodium Succinate Injection IP 100mg Vial,unknown molecule: hydrocortisone
+jan_aushadhi,915,Hydroxyzine Hydrochloride Tablets IP 10mg 10's,unknown molecule: hydroxyzine
+jan_aushadhi,916,Imatinib Mesylate Tablets IP 400mg 10's,unknown molecule: imatinib
+jan_aushadhi,917,Imipramine Hydrochloride Tablets IP 25mg 10's,unknown molecule: imipramine
+jan_aushadhi,920,Soluble Insulin Injection IP 100 IU per ml (R-DNA Origin) 3 ,unknown molecule: soluble insulin
+jan_aushadhi,922,Isopropyl Alcohol IP (70%) (Spirit) 100 ML bottle,parse_status=no_form
+jan_aushadhi,923,Isosorbidemononitrate Tablets IP 20mg 10's,unknown molecule: isosorbidemononitrate
+jan_aushadhi,924,Isoxsuprine Hydrochloride Tablets IP 10mg 50's,unknown molecule: isoxsuprine
+jan_aushadhi,926,Ketoconazole Cream 2% w/w 15 gm Tube,unknown molecule: ketoconazole
+jan_aushadhi,931,Lamotrigine Tablets 100mg 10's,unknown molecule: lamotrigine
+jan_aushadhi,933,Leflunomide Tablets IP 20mg 10's,unknown molecule: leflunomide
+jan_aushadhi,934,Lenalidomide  Capsules 10mg 10's,unknown molecule: lenalidomide
+jan_aushadhi,935,Letrozole Tablets IP 2.5mg 10's,unknown molecule: letrozole
+jan_aushadhi,936,Leuprolide Acetate Injections 3.75mg 1's,parse_status=no_form
+jan_aushadhi,938,Levocarnitine Injections 1gm 5 ml,parse_status=no_form
+jan_aushadhi,939,Levocarnitine Tablets 500mg 10's,unknown molecule: levocarnitine
+jan_aushadhi,944,Levosalbutamol Inhaler 50mcg 200 Mdi,unknown molecule: levosalbutamol
+jan_aushadhi,945,Levosulpiride Tablets 25mg 10's,unknown molecule: levosulpiride
+jan_aushadhi,946,Lignocaine (Lidocaine) Hydrochloride Gel IP 2% W/V 20g,unknown molecule: lignocaine lidocaine
+jan_aushadhi,948,Lorazepam Tablets IP 1mg 10's,unknown molecule: lorazepam
+jan_aushadhi,949,Lorazepam Tablets IP 2mg 10's,unknown molecule: lorazepam
+jan_aushadhi,951,Lycopene with Multivitamins and Multi Minerals Syrup 200 ml,parse_status=missing_strength
+jan_aushadhi,954,Medroxyprogesterone Acetate Tablets IP 10mg 10's,unknown molecule: medroxyprogesterone
+jan_aushadhi,955,Mefenamic Acid 50mg and Paracetamol 125mg Suspension per 5ml,unknown molecule: mefenamic acid
+jan_aushadhi,956,Mefloquine Hydrochloride Tablets IP 250mg 4's,unknown molecule: mefloquine
+jan_aushadhi,957,Memantine Hydrochloride Tablets IP 10mg 10's,unknown molecule: memantine
+jan_aushadhi,965,Miconazole 2%w/w and Fluocinolone Acetonide 0.01%w/w Ointmen,unknown molecule: miconazole
+jan_aushadhi,968,Mirtazapine Tablets IP 15mg 10's,unknown molecule: mirtazapine
+jan_aushadhi,972,Mycophenolate Mofetil Tablets IP 500mg 10's,unknown molecule: mycophenolate mofetil
+jan_aushadhi,974,Natural Micronised Progesterone Capsules 100mg 10's,unknown molecule: natural micronised progesterone
+jan_aushadhi,975,Nebivolol 5mg and Hydrochlorothiazide 12.5mg Tablets 10's,unknown molecule: nebivolol
+jan_aushadhi,976,Nebivolol Tablets IP 2.5mg 10's,unknown molecule: nebivolol
+jan_aushadhi,978,Nepafenac Eye Drop 0.1% W/V 5 ml,unknown molecule: nepafenac
+jan_aushadhi,986,Nitrazepam Tablets I.P 10mg 10's,unknown molecule: nitrazepam
+jan_aushadhi,987,Nitrofurantoin Tablets I.P 100mg 10's,unknown molecule: nitrofurantoin
+jan_aushadhi,990,Olanzapine Tablets IP 10mg 10's,unknown molecule: olanzapine
+jan_aushadhi,991,Olanzapine Tablets IP 5mg 10's,unknown molecule: olanzapine
+jan_aushadhi,993,Ondansetron Oral Solution IP 2 mg per 5ml 30 ml,unknown molecule: ondansetron
+jan_aushadhi,994,Oxaliplatin Injections IP 50mg Vial,unknown molecule: oxaliplatin injections
+jan_aushadhi,997,Paclitaxel Injection IP 100mg  (6mg/ml) Vial,unknown molecule: paclitaxel
+jan_aushadhi,999,Paroxetine Prolonged Release Tablets IP 37.5mg 10's,unknown molecule: paroxetine
+jan_aushadhi,1003,Permethrin Cream 5% w/w 30 gm,unknown molecule: permethrin
+jan_aushadhi,1005,Phenobarbitone Tablets IP 30mg 30's,unknown molecule: phenobarbitone
+jan_aushadhi,1008,Phytomenadione Injection (Vitamin K1) IP 1mg per 0.5ml 0.5 m,unknown molecule: phytomenadione
+jan_aushadhi,1011,Piracetam Syrup 500mg per 5ml 100 ml,unknown molecule: piracetam
+jan_aushadhi,1012,Piracetam Tablets 400mg 10's,unknown molecule: piracetam
+jan_aushadhi,1024,Promethazine Injection IP 25 mg per ml 2 ml,unknown molecule: promethazine
+jan_aushadhi,1026,Propranolol Tablets IP 10mg 10's,unknown molecule: propranolol
+jan_aushadhi,1029,Pyrazinamide Tablets IP 1000mg 10's,unknown molecule: pyrazinamide
+jan_aushadhi,1031,Quetiapine Fumarate Tablets IP 200mg 10's,unknown molecule: quetiapine
+jan_aushadhi,1032,Quetiapine Tablets IP 100mg 10's,unknown molecule: quetiapine
+jan_aushadhi,1037,Erythropoietin Injection IP 4000 IU Pre- filled syringe in m,unknown molecule: erythropoietin
+jan_aushadhi,1038,Erythropoietin Injection IP 2000 IU Pre- filled syringe in m,unknown molecule: erythropoietin
+jan_aushadhi,1041,Risperidone 4mg and Trihexiphenidyl 2mg Tablets 10's,unknown molecule: risperidone
+jan_aushadhi,1042,Risperidone Tablets IP 4mg 10's,unknown molecule: risperidone
+jan_aushadhi,1049,Sertraline Tablets IP 50mg 10's,unknown molecule: sertraline
+jan_aushadhi,1050,Sertraline Tablets IP 100mg 10's,unknown molecule: sertraline
+jan_aushadhi,1051,Sertraline Tablets IP 25mg 10's,unknown molecule: sertraline
+jan_aushadhi,1059,Sodium Valproate Enteric Coated Tablets IP 200mg 10's,unknown molecule: valproate
+jan_aushadhi,1060,Sodium Valproate Gastro-Resistant Tablets IP 300mg 10's,unknown molecule: valproate
+jan_aushadhi,1062,Sofosbuvir Tablets IP 400mg 28's in a bottle,unknown molecule: sofosbuvir
+jan_aushadhi,1068,Sucralfate 1g and Oxetacaine 10mg Suspension per 10ml 100 ml,unknown molecule: sucralfate
+jan_aushadhi,1072,Tamsulosin Hydrochloride Prolonged Release Capsules IP 0.4mg,unknown molecule: tamsulosin
+jan_aushadhi,1073,Telmisartan 40mg and Metoprolol 25mg Tablets 10's,ambiguous salt (no salt word): Metoprolol
+jan_aushadhi,1076,Tenofovir Disoproxil Fumarate Tablets IP 300 mg 30's,unknown molecule: tenofovir disoproxil
+jan_aushadhi,1081,Tizanidine Tablets I.P 2mg 10's,unknown molecule: tizanidine
+jan_aushadhi,1087,Trihexyphenidyl Hydrochloride Tablets IP 2mg (Benzhexol Hydr,unknown molecule: trihexyphenidyl
+jan_aushadhi,1088,Trimetazidine Hydrochloride Modified Release Tablets 35 mg 1,unknown molecule: trimetazidine
+jan_aushadhi,1091,Vecuronium Bromide Injection I.P 4mg Vial,unknown molecule: vecuronium
+jan_aushadhi,1097,Vitamin A Capsule IP 25000 IU 30's,unknown molecule: vitamin a
+jan_aushadhi,1098,Metformin Hydrochloride 500mg (Sustained Release) and Voglib,unknown molecule: voglibose
+jan_aushadhi,1099,Metformin Hydrochloride 500mg and Voglibose 0.3mg Tablets 10,unknown molecule: voglibose
+jan_aushadhi,1104,Zoledronic Acid Injection IP 4mg per Vial Vial,unknown molecule: zoledronic acid
+jan_aushadhi,1105,Zolpidem Tablets IP 10mg 10's,unknown molecule: zolpidem
+jan_aushadhi,1108,Sildenafil Tablets IP 100 mg 4's,unknown molecule: sildenafil
+jan_aushadhi,1110,Clobazam Tablet IP 5mg 10's,unknown molecule: clobazam
+jan_aushadhi,1111,Gabapentin 400mg and Nortriptyline 10mg Tablets 10's,unknown molecule: gabapentin
+jan_aushadhi,1112,Cinnarizine Tablets IP 25mg 10's,unknown molecule: cinnarizine
+jan_aushadhi,1114,Moxifloxacin Hydrochloride Eye Drops IP 0.5% w/v 5 ml,unknown molecule: moxifloxacin
+jan_aushadhi,1123,Clomipramine Hydrochloride Sustained release Tablets 75mg 10,unknown molecule: clomipramine
+jan_aushadhi,1124,Fluvoxamine Maleate Tablets IP 100mg 10's,unknown molecule: fluvoxamine
+jan_aushadhi,1125,Aripiprazole Tablets IP 5mg 10's,unknown molecule: aripiprazole
+jan_aushadhi,1131,Natural Micronised Progesterone Capsules 200mg 10's,unknown molecule: natural micronised progesterone
+jan_aushadhi,1135,Diacerein 50mg and Glucosamine Sulphate 750mg Tablets 10's,unknown molecule: diacerein
+jan_aushadhi,1149,Lisinopril Tablets IP 10mg 15's,unknown molecule: lisinopril
+jan_aushadhi,1154,Diethylcarbamazine Citrate Tablets IP 100mg 30's,unknown molecule: diethylcarbamazine
+jan_aushadhi,1157,Doxylamine Succinate 20mg and Pyridoxine Hydrochloride 20mg ,unknown molecule: doxylamine
+jan_aushadhi,1162,Betamethasone Cream IP 0.1 % w/w 20 gm,unknown molecule: betamethasone
+jan_aushadhi,1164,Nandrolone Decanoate Injection IP 50 mg per ml 2 ml,unknown molecule: nandrolone decanoate
+jan_aushadhi,1166,Mefenamic Acid Tablets 250 mg 10's,unknown molecule: mefenamic acid
+jan_aushadhi,1167,Mefenamic Acid Tablets 500 mg 10's,unknown molecule: mefenamic acid
+jan_aushadhi,1168,Ketorolac Injection IP 30mg per ml 1 ml,unknown molecule: ketorolac
+jan_aushadhi,1170,Acetylcysteine Injection 200 mg per ml 2 ml Ampoules,unknown molecule: acetylcysteine
+jan_aushadhi,1178,5-Flurouracil Injection 500mg 10 ml,unknown molecule: 5-flurouracil
+jan_aushadhi,1181,Carboplatin Injection IP 150mg 15 ml Vial,unknown molecule: carboplatin
+jan_aushadhi,1182,Carboplatin Injection IP 450mg 45 ml Vial,unknown molecule: carboplatin
+jan_aushadhi,1183,Cyclophosphamide Injection IP 500 mg VIAL,unknown molecule: cyclophosphamide
+jan_aushadhi,1186,Cyclosporin Capulses IP 25mg 5's,parse_status=no_form
+jan_aushadhi,1191,Glycopyrrolate Injection IP 0.2mg 1 ml,unknown molecule: glycopyrrolate
+jan_aushadhi,1199,Hydroxyurea Capsules IP 500mg 10's,unknown molecule: hydroxyurea
+jan_aushadhi,1201,Ifosfamide Injection IP 1gm VIAL,unknown molecule: ifosfamide
+jan_aushadhi,1203,Protamine Sulphate Injection IP 10mg per ml 5 ml Vial/Ampoul,unknown molecule: protamine
+jan_aushadhi,1211,Docetaxel Injection IP 80 mg VIAL,unknown molecule: docetaxel
+jan_aushadhi,1212,Docetaxel Injection IP 120 mg VIAL,unknown molecule: docetaxel
+jan_aushadhi,1213,Erlotinib Tablets IP 150 mg 10's Bottle,unknown molecule: erlotinib
+jan_aushadhi,1214,Gefitinib Tablets IP 250 mg 10's,unknown molecule: gefitinib
+jan_aushadhi,1215,Pemetrexed Injection IP 100 mg VIAL,unknown molecule: pemetrexed
+jan_aushadhi,1216,Pemetrexed Injection IP 500 mg VIAL,unknown molecule: pemetrexed
+jan_aushadhi,1217,Temozolomide Capsules IP 100mg 5's in Bottle,unknown molecule: temozolomide
+jan_aushadhi,1218,Temozolomide Capsules IP 250 mg 5's,unknown molecule: temozolomide
+jan_aushadhi,1219,Amino Acid Solution for IV 200 ml Glass Bottle,unknown molecule: amino acid
+jan_aushadhi,1220,Oseltamivir Capsules IP 75mg 10's,unknown molecule: oseltamivir
+jan_aushadhi,1222,Artemether 80mg and Lumefantrine 480mg Tablets 6's,unknown molecule: artemether
+jan_aushadhi,1223,"Carbonyl Iron 50mg, Folic Acid 0.5mg and Zinc 61.8mg Capsule",unknown molecule: carbonyl iron
+jan_aushadhi,1225,Orlistat Capsules 120 mg 10's,unknown molecule: orlistat
+jan_aushadhi,1226,Triamcinolone Acetonide Injection IP 40mg per ml 1 ml Vial,unknown molecule: triamcinolone acetonide
+jan_aushadhi,1227,Triamcinolone Tablets IP 4mg 10's,unknown molecule: triamcinolone
+jan_aushadhi,1228,Gabapentin 300mg and Amitriptyline 10mg Tablets 10's,unknown molecule: gabapentin
+jan_aushadhi,1231,Vitamin E Acetate 200mg and Levocarnitine 150mg Tablets 10's,unknown molecule: vitamin e
+jan_aushadhi,1232,Noscapine Syrup 1.83mg per 5ml 50 ml,unknown molecule: noscapine
+jan_aushadhi,1236,Albendazole Tablets IP 400mg 1's,unknown molecule: albendazole
+jan_aushadhi,1238,Prazosin Hydrochloride Sustained Release Tablets 2.5 mg 30's,unknown molecule: prazosin
+jan_aushadhi,1241,Cefaclor Dispersible Tablets 250 mg 10's,unknown molecule: cefaclor dispersible
+jan_aushadhi,1246,Fluconazole Tablets IP 150 mg 1's,unknown molecule: fluconazole
+jan_aushadhi,1248,"Haematinic Syrup of Iron 32mg ,Folic Acid 0.5mg and Vitamin ",unknown molecule: haematinic
+jan_aushadhi,1251,Vitamin B6 (Pyridoxine Hydrochloride) Tablets IP 100mg 10's,unknown molecule: vitamin b6 pyridoxine
+jan_aushadhi,1252,"Calcium Phosphate 82mg, Vitamin D3 200IU and Vitamin B12 2.5",unknown molecule: 
+jan_aushadhi,1254,"Diphenhydramine 13-15mg, Ammonium Chloride 135-150mg , Sodiu",non-numeric strength: 13-15
+jan_aushadhi,1255,Acebrophylline 200mg (Sustained Release) and Montelukast 10m,unknown molecule: acebrophylline
+jan_aushadhi,1257,Allylestrenol Tablets 5 mg 10's,unknown molecule: allylestrenol
+jan_aushadhi,1261,Amiloride 2.5mg and Hydrochlorothiazide 25mg Tablet IP 10's,unknown molecule: amiloride
+jan_aushadhi,1263,Ampicillin Capsules IP 500 mg 10's,unknown molecule: ampicillin
+jan_aushadhi,1281,Chlordiazepoxide Tablets IP 10 mg 10's,unknown molecule: chlordiazepoxide
+jan_aushadhi,1284,Cilnidipine 10mg and Telmisartan 40mg Tablets 10's,unknown molecule: cilnidipine
+jan_aushadhi,1285,Cinitapride Tablets 1 mg 10's,unknown molecule: cinitapride
+jan_aushadhi,1298,Donepezil Tablets IP 5 mg 10's,unknown molecule: donepezil
+jan_aushadhi,1301,Drotaverine 80mg and Aceclofenac 100mg Tablets 10's,unknown molecule: drotaverine
+jan_aushadhi,1302,Duloxetine Gastro-resistant Tablets IP 20 mg 10's,unknown molecule: duloxetine
+jan_aushadhi,1306,Escitalopram Oxalate 5mg and Clonazepam 0.5mg Tablets IP 10',unknown molecule: escitalopram
+jan_aushadhi,1307,Ethinylestradiol 0.03mg and Desogestrel 0.15mg Tablets 21's,unknown molecule: ethinylestradiol
+jan_aushadhi,1308,Ethinylestradiol 0.03mg and Levonorgestrel 0.15mg Tablets IP,unknown molecule: ethinylestradiol
+jan_aushadhi,1310,Faropenem Tablets 200mg 6's,unknown molecule: faropenem
+jan_aushadhi,1312,Flavoxate Tablets IP 200 mg 15's,unknown molecule: flavoxate
+jan_aushadhi,1315,Fluticasone Furoate Nasal Spray 27.5mcg 120 MDI,unknown molecule: fluticasone furoate
+jan_aushadhi,1319,Gabapentin Tablets IP 100 mg 10's,unknown molecule: gabapentin
+jan_aushadhi,1328,Isoxsuprine Injection IP 5 mg 2 ml Vial,unknown molecule: isoxsuprine
+jan_aushadhi,1341,Mebendazole Tablets IP 100 mg 6's,unknown molecule: mebendazole
+jan_aushadhi,1342,Mebeverine Hydrochloride Tablets IP 200mg 10's,unknown molecule: mebeverine
+jan_aushadhi,1344,Meropenem 1000mg and Sulbactam 500mg Injection Vial & Wfi,unknown molecule: meropenem
+jan_aushadhi,1345,Meropenem Injection IP 500 mg Vial & Wfi,unknown molecule: meropenem
+jan_aushadhi,1348,Methylprednisolone Tablets IP 4mg 10's,unknown molecule: methylprednisolone
+jan_aushadhi,1353,Mirtazapine Tablets IP 7.5mg 10's,unknown molecule: mirtazapine
+jan_aushadhi,1354,Modafinil Tablets IP 200mg 10's,unknown molecule: modafinil
+jan_aushadhi,1359,Naproxen Tablets IP 250 mg 15's,unknown molecule: naproxen
+jan_aushadhi,1375,Phenobarbitone Tablets IP 60 mg 30's,unknown molecule: phenobarbitone
+jan_aushadhi,1382,Prasugrel Tablets IP 10 mg 10's,unknown molecule: prasugrel
+jan_aushadhi,1383,Pregabalin 75mg and Nortriptyline 10mg Tablets 10's,unknown molecule: pregabalin
+jan_aushadhi,1384,Quetiapine Tablets IP 25 mg 10's,unknown molecule: quetiapine
+jan_aushadhi,1396,Sertaconazole Nitrate Cream IP 2%w/w 15 gm,unknown molecule: sertaconazole
+jan_aushadhi,1409,Teicoplanin Injection IP 400mg 1 ml Vial,unknown molecule: teicoplanin
+jan_aushadhi,1414,Terlipressin Injection 1000 mcg (1 mg/10ml) 10 ml Vial,unknown molecule: terlipressin
+jan_aushadhi,1417,Thiocolchicoside Capsules IP 4mg 10's,unknown molecule: thiocolchicoside
+jan_aushadhi,1418,Tigecycline Injection IP 50 mg 5 ml Vial,unknown molecule: tigecycline
+jan_aushadhi,1427,"Trypsin 48mg, Bromelain 90mg and Rutoside Trihydrate 100mg T",unknown molecule: trypsin
+jan_aushadhi,1431,Valethamate Injection 8 mg per ml (For IM/IV use) 1 ml Ampou,unknown molecule: valethamate
+jan_aushadhi,1432,Tobramycin Eye Drops 0.3%w/v 5 ml Vial,unknown molecule: tobramycin
+jan_aushadhi,1435,Capecitabine Tablets IP 500mg 10's,unknown molecule: capecitabine
+jan_aushadhi,1437,Cefpodoxime Proxetil Oral Suspension IP 50mg 30 ml,unknown molecule: cefpodoxime proxetil
+jan_aushadhi,1438,"Metformin Hydrochloride 500mg (Sustained Release), Glimepiri",unknown molecule: voglibose
+jan_aushadhi,1440,Janaushadhi Protein Powder 250g 1's Tin 250g,unknown molecule: janaushadhi protein
+jan_aushadhi,1441,Janaushadhi Nirmal (Nicotine Polacrilex Chewing Gum 2 mg)) 1,parse_status=no_form
+jan_aushadhi,1442,Janaushadhi Urja (Glucose Powder (Orange Flavour) 300 g) 300,unknown molecule: janaushadhi urja glucose
+jan_aushadhi,1443,Janaushadhi Urja (Glucose Powder (Orange Flavour) 100 g) 100,unknown molecule: janaushadhi urja glucose
+jan_aushadhi,1444,Janaushadhi Urja (Glucose Powder (Orange Flavour) 500g) 500g,unknown molecule: janaushadhi urja glucose
+jan_aushadhi,1445,Jan Pudina Soft Gel Capsules 10's,parse_status=missing_strength
+jan_aushadhi,1446,Janushadhi Madhurak (Stevia Natural Sweetener) 100 gm Plasti,parse_status=no_form
+jan_aushadhi,1447,Janaushadhi Janani 250g 1's Tin 250g,parse_status=no_form
+jan_aushadhi,1448,Lamotrigine Dispersible Tablets IP 100mg 10's,unknown molecule: lamotrigine dispersible
+jan_aushadhi,1449,Enzyme syrup mixed fruit flavour 200 ml,unknown molecule: enzyme
+jan_aushadhi,1450,Pyrantel Pamoate Oral Suspension IP 250mg per 5ml 10 ml,unknown molecule: pyrantel pamoate
+jan_aushadhi,1451,Theophylline Prolonged-release Tablets IP 400 mg 10's,unknown molecule: theophylline
+jan_aushadhi,1452,Pyridoxine Hydrochloride Sustained release tablets 100mg 10',unknown molecule: pyridoxine
+jan_aushadhi,1453,Levetiracetam Oral Solution IP 100mg 100 ml,unknown molecule: levetiracetam
+jan_aushadhi,1454,"Terbutaline 1.25mg, Ambroxol 15mg, Guaiphenesin 50mg per 5ml",unknown molecule: terbutaline
+jan_aushadhi,1455,L-Arginine Granules 3g 5 gm,unknown molecule: l-arginine
+jan_aushadhi,1456,Itraconazole Capsules 200 mg 4's,unknown molecule: itraconazole
+jan_aushadhi,1457,Luliconazole Cream IP 1% w/w 10 gms tube,unknown molecule: luliconazole
+jan_aushadhi,1458,Sodium Chloride Injection IP 0.9%w/v 500 ml IV Fluid Plastic,unknown molecule: chloride
+jan_aushadhi,1459,"Janaushadhi Poshan (Malt based food, 500gm) 1's Screw Cap Pl","unknown molecule: janaushadhi poshan malt based food, 1's screw"
+jan_aushadhi,1460,Insulin Pen 1's,parse_status=missing_strength
+jan_aushadhi,1464,Janaushadhi Protein Bar (35 gm) 1's Bar,parse_status=no_form
+jan_aushadhi,1465,Janaushadhi Immunity Bar (10 gm) 1's Bar,parse_status=no_form
+jan_aushadhi,1466,Janaushadhi Protein Powder (Vanilla) 250 gm 1's Tin 250g,unknown molecule: janaushadhi protein
+jan_aushadhi,1467,Janaushadhi Protein Powder (Kesar Pista) 250 gm 1's Tin 250g,unknown molecule: janaushadhi protein
+jan_aushadhi,1471,"Janaushadhi Poshan (Malt based food with Cocoa, 500gm) 1's S","unknown molecule: janaushadhi poshan malt based food with cocoa, 1's screw"
+jan_aushadhi,1472,Janaushadhi Janani (Vanilla) 250 gm 1's Tin 250g,parse_status=no_form
+jan_aushadhi,1473,Hand Sanitizer 100 ml (Each pack contains: Ethanol 70% v/v a,parse_status=no_form
+jan_aushadhi,1474,Hand Sanitizer 500 ml (Each pack contains: Ethanol 70% v/v a,parse_status=no_form
+jan_aushadhi,1475,Hand Sanitizer 250 ml (Each pack contains: Ethanol 70% v/v a,parse_status=no_form
+jan_aushadhi,1476,Hydroxychloroquine Tablet IP 400 mg 10's,unknown molecule: hydroxychloroquine
+jan_aushadhi,1479,Canagliflozin Tablets 100 mg 10's,unknown molecule: canagliflozin
+jan_aushadhi,1485,Mesalazine Prolonged release Tablets IP 1200 mg 10's,unknown molecule: mesalazine
+jan_aushadhi,1487,Selenium Sulphide Shampoo 2.5% w/v 120 ml,parse_status=no_form
+jan_aushadhi,1488,Acarbose Tablets IP 25 mg 10's,unknown molecule: acarbose
+jan_aushadhi,1489,Acebrophylline 100mg and Acetylcysteine 600mg Tablets 10's,unknown molecule: acebrophylline
+jan_aushadhi,1490,Acebrophylline Sustained Release Tablets 200 mg 10's,unknown molecule: acebrophylline
+jan_aushadhi,1492,Aceclofenac 200mg (Sustained release) and Rabeprazole Sodium,unknown molecule: aceclofenac
+jan_aushadhi,1493,"Aceclofenac 100mg, Paracetamol 325mg and Thiocolchicoside 4m",unknown molecule: aceclofenac
+jan_aushadhi,1495,"Aceclofenac 100mg, Paracetamol 325mg and Tizanidine 2mg Tabl",unknown molecule: aceclofenac
+jan_aushadhi,1496,Aciclovir Dispersible Tablets IP 400 mg 5's,unknown molecule: aciclovir dispersible
+jan_aushadhi,1497,Acitretin Capsules IP 25 mg 10's,unknown molecule: acitretin
+jan_aushadhi,1498,Acotiamide Tablets 100mg 10's,unknown molecule: acotiamide
+jan_aushadhi,1501,Amantadine Hydrochloride Capsules IP 100 mg 10's,unknown molecule: amantadine
+jan_aushadhi,1502,Amiodarone Tablets IP 100 mg 10's,unknown molecule: amiodarone
+jan_aushadhi,1504,Amorolfine Cream 0.25% w/w 30 g,unknown molecule: amorolfine
+jan_aushadhi,1507,"Amoxycillin 250mg, Dicloxacillin 250mg and Lactic Acid Bacil",parse_status=missing_strength
+jan_aushadhi,1508,Ampicillin 250mg and Cloxacillin 250mg Capsules 10's,unknown molecule: ampicillin
+jan_aushadhi,1509,Ampicillin 250mg and Di-Cloxacillin 250mg Capsules 10's,unknown molecule: ampicillin
+jan_aushadhi,1510,Anti-D (Rho) Immunoglobulin (Monoclonal) 300 mcg 1 ml Vial,unknown molecule: anti-d rho immunoglobulin monoclonal
+jan_aushadhi,1511,Antioxidant Capsules 30's,parse_status=missing_strength
+jan_aushadhi,1512,Apremilast Tablets IP 10mg 10's,unknown molecule: apremilast
+jan_aushadhi,1513,Apremilast Tablets IP 20mg 10's,unknown molecule: apremilast
+jan_aushadhi,1514,Apremilast Tablets IP 30mg 10's,unknown molecule: apremilast
+jan_aushadhi,1518,Azilsartan 40mg and Chlorthalidone 6.25mg Tablet 10's,unknown molecule: azilsartan
+jan_aushadhi,1519,Azilsartan Medoxomil 40mg and Chlorthalidone 12.5mg Tablets ,unknown molecule: azilsartan medoxomil
+jan_aushadhi,1520,Azilsartan Medoxomil Tablets IP 40mg 10's,unknown molecule: azilsartan medoxomil
+jan_aushadhi,1522,Beclomethasone 0.025%w/w and Clotrimazole 1%w/w Cream 20 g,unknown molecule: beclomethasone
+jan_aushadhi,1523,Beclomethasone 0.025%w/v and Clotrimazole 1%w/v Lotion 30 ml,unknown molecule: beclomethasone
+jan_aushadhi,1524,Bepotastine Besilate  Tablets 10mg 10's,unknown molecule: bepotastine
+jan_aushadhi,1525,Betahistine Tablets IP 16 mg 15's,unknown molecule: betahistine
+jan_aushadhi,1526,Betahistine Tablets IP 24 mg 15's,unknown molecule: betahistine
+jan_aushadhi,1527,"Betamethasone Valerate 0.12%w/w, Gentamicin 0.1%w/w and Mico",unknown molecule: betamethasone valerate
+jan_aushadhi,1528,Bilastine Tablets 20 mg 10's,unknown molecule: bilastine
+jan_aushadhi,1529,Bimatoprost Ophthalmic Solution 0.01% w/v 3 ml,unknown molecule: bimatoprost
+jan_aushadhi,1530,Bimatoprost Ophthalmic Solution 0.03% w/v 3 ml,unknown molecule: bimatoprost
+jan_aushadhi,1533,Brimonidine Tartrate 0.2%w/v and Timolol Maleate 0.5%w/v Oph,unknown molecule: brimonidine
+jan_aushadhi,1534,Brimonidine Tartrate Eye drops IP 0.1% w/v 5 ml,unknown molecule: brimonidine
+jan_aushadhi,1536,Calcitriol 0.25mcg and Calcium 200mg Capsules 15's,unknown molecule: calcitriol
+jan_aushadhi,1537,Calcium and Vitamin D3 Capsules 10's,parse_status=missing_strength
+jan_aushadhi,1538,"Calcium Citrate Malate 250mg, Calcitriol 0.25mcg and Vitamin",unknown molecule: malate
+jan_aushadhi,1540,Calcium (from Coral Grains) 500mg and Vitamin D-3 500IU Tabl,unknown molecule: from coral grains
+jan_aushadhi,1541,"Calcium 1250mg, Calcitriol 0.25mcg and Vitamin K2-7 45mcg Ca",unknown molecule: 
+jan_aushadhi,1542,"Calcium, Magnesium, zinc and Vitamin D-3 Oral Suspension 200",parse_status=missing_strength
+jan_aushadhi,1543,Camylofin Dihydrochloride 25mg and Paracetamol 300mg Tablets,unknown molecule: camylofin dihydrochloride
+jan_aushadhi,1544,"Coenzyme Q10 100mg, Lycopene 4000mcg, Selenium 70mcg and Ome",unknown molecule: coenzyme q10
+jan_aushadhi,1545,Carboxymethlycellulose Eye drops IP 1% w/v 10 ml,unknown molecule: carboxymethlycellulose
+jan_aushadhi,1551,Cefoperazone 1g and Sulbactam 500mg Injection 1 Vial,unknown molecule: cefoperazone
+jan_aushadhi,1552,Cefoperazone 2g and Sulbactam 1g Injection 1 Vial,unknown molecule: cefoperazone
+jan_aushadhi,1553,Cefpodoxime Oral Suspension IP 100mg 30 ml,unknown molecule: cefpodoxime
+jan_aushadhi,1554,Ceftriaxone 250mg and Tazobactam 31.25mg Injection 1 Vial & ,unknown molecule: ceftriaxone
+jan_aushadhi,1555,Ceftriaxone Injection IP 2 g 1 Vial & wfi,unknown molecule: ceftriaxone
+jan_aushadhi,1556,Cephalexin Extended Release Tablets 750mg 10's,unknown molecule: cephalexin
+jan_aushadhi,1557,Cerebroprotein Hydrolysate Injection 30mg 1 vial,unknown molecule: cerebroprotein hydrolysate
+jan_aushadhi,1559,Chloramphenicol Capsules IP 250 mg 10's,unknown molecule: chloramphenicol
+jan_aushadhi,1560,Chloramphenicol Capsules IP 500 mg 10's,unknown molecule: chloramphenicol
+jan_aushadhi,1562,Chlordiazepoxide 5mg and Amitriptyline Hydrochloride 12.5mg ,unknown molecule: chlordiazepoxide
+jan_aushadhi,1564,Cholecalciferol Chewable Tablets 60000 IU 4'S,unknown molecule: cholecalciferol chewable
+jan_aushadhi,1565,Cilnidipine Tablets IP 10 mg 10's,unknown molecule: cilnidipine
+jan_aushadhi,1566,Cilnidipine Tablets IP 5 mg 10's,unknown molecule: cilnidipine
+jan_aushadhi,1567,Pantoprazole Gastro-resistant 40mg and Cinitapride Sustained,unknown molecule: cinitapride
+jan_aushadhi,1568,Cinnarizine Tablets IP 75mg 10's,unknown molecule: cinnarizine
+jan_aushadhi,1569,Ciprofloxacin 0.3% w/v and Dexamethasone 0.1% w/v Eye/Ear Dr,unknown molecule: dexamethasone eye/
+jan_aushadhi,1570,Citicoline 500mg and Piracetam 800mg Tablets 10's,unknown molecule: citicoline
+jan_aushadhi,1571,"Clidinium Bromide 2.5mg, Chlordiazepoxide 5mg and Dicyclomin",unknown molecule: clidinium
+jan_aushadhi,1572,Clindamycin 1%w/w and Nicotinamide 4%w/w Gel 15 g,unknown molecule: clindamycin
+jan_aushadhi,1574,Clobazam Tablets IP 10 mg 15's,unknown molecule: clobazam
+jan_aushadhi,1575,Clobetasol Propionate 0.05%w/w and Gentamicin 0.1%w/w Cream ,unknown molecule: clobetasol
+jan_aushadhi,1576,Clobetasol Propionate 0.05%w/w and Miconazole Nitrate 2%w/w ,unknown molecule: clobetasol
+jan_aushadhi,1577,Clobetasol Propionate 0.05%w/w and Neomycin Sulphate 0.5%w/w,unknown molecule: clobetasol
+jan_aushadhi,1578,Clobetasol Propionate 0.05%w/w and Salicylic Acid 3%w/w Oint,unknown molecule: clobetasol
+jan_aushadhi,1579,Clobetasol Propionate 0.05%w/w and Salicylic Acid 6%w/w Oint,unknown molecule: clobetasol
+jan_aushadhi,1580,"Clobetasol Propionate 0.05%w/w, Gentamicin 0.1%w/w and Micon",unknown molecule: clobetasol
+jan_aushadhi,1582,Clotrimazole 1% w/v and Selenium Sulfide 2.5% w/v Suspension,unknown molecule: clotrimazole
+jan_aushadhi,1583,Clotrimazole Mouth Paint 1% w/v 25 ml,unknown molecule: clotrimazole mouth
+jan_aushadhi,1584,Coenzyme Q10 (Ubidecarenone) and L-Carnitine Tablets 10's,parse_status=missing_strength
+jan_aushadhi,1585,Colistimethate Sodium for Injection IP 1 Million IU Vial (10,unknown molecule: colistimethate for
+jan_aushadhi,1586,Colistimethate Sodium for Injection IP 4.5 Million IU Vial (,unknown molecule: colistimethate for
+jan_aushadhi,1587,Colistin Sulphate Oral Suspension IP 12.5 mg per 5ml 30 ml,unknown molecule: colistin
+jan_aushadhi,1588,"Collagen Peptide(Type I) 40mg, Sodium Hyaluronate 30mg, Chon",unknown molecule: collagen peptide type i
+jan_aushadhi,1590,Dabigatran Etexilate Mesilate Capsules 110 mg 10's,unknown molecule: dabigatran etexilate mesilate
+jan_aushadhi,1591,Dabigatran Etexilate Mesilate Capsules 150 mg 10's,unknown molecule: dabigatran etexilate mesilate
+jan_aushadhi,1592,Dapagliflozin Tablets 10 mg 10's,unknown molecule: dapagliflozin
+jan_aushadhi,1593,Desloratadine 5mg and Montelukast 10mg Tablets 10's,unknown molecule: desloratadine
+jan_aushadhi,1594,"Diclofenac Diethylamine 1.16% w/w, Thiocholchicoside 0.125% ",unknown molecule: diclofenac diethylamine
+jan_aushadhi,1596,Diclofenac Potassium 50mg and Metaxalone 400mg Tablets 10's,unknown molecule: metaxalone
+jan_aushadhi,1597,Diclofenac Prolonged release Tablets IP 75 mg 10's,ambiguous salt (no salt word): Diclofenac
+jan_aushadhi,1598,Pancreatin 170 mg (containing 15000 units of Amylase activit,"unknown molecule: pancreatin containing of amylase activity, of lipase activity, of protease activity"
+jan_aushadhi,1599,Diltiazem Hydrochloride Extended Release Capsules 120 mg 10',unknown molecule: diltiazem
+jan_aushadhi,1601,Diphenoxylate Hydrochloride 2.5mg and Atropine sulphate 0.02,unknown molecule: diphenoxylate
+jan_aushadhi,1602,Divalproex Tablets IP 500 mg 10's,unknown molecule: divalproex
+jan_aushadhi,1603,Dorzolamide 2% w/v and Timolol 0.5% w/v Eye Drops IP 5 ml,unknown molecule: dorzolamide
+jan_aushadhi,1604,Dorzolamide Eye Drops IP 2% w/v 5 ml,unknown molecule: dorzolamide
+jan_aushadhi,1605,Dosulepin (or Dothiepin) Tablets 25 mg 10's,unknown molecule: dosulepin or dothiepin
+jan_aushadhi,1606,Dosulepine (or Dothiepin) Tablets IP 75mg 10's,unknown molecule: dosulepine or dothiepin
+jan_aushadhi,1607,Drotaverine Hydrochloride Tablets IP 80 mg 15's,unknown molecule: drotaverine
+jan_aushadhi,1608,"Efavirenz 600mg, Emtricitabine 200mg and Tenofovir Disoproxi",unknown molecule: efavirenz
+jan_aushadhi,1609,Empagliflozin Tablets 10 mg 10's,unknown molecule: empagliflozin
+jan_aushadhi,1610,Empagliflozin Tablets 25 mg 10's,unknown molecule: empagliflozin
+jan_aushadhi,1611,Emtricitabine 200mg and Tenofovir Disoproxil Fumarate 300mg ,unknown molecule: emtricitabine
+jan_aushadhi,1612,Entecavir Tablets IP 0.5 mg 10's,unknown molecule: entecavir
+jan_aushadhi,1613,Eplerenone Tablets IP 25 mg 10's,unknown molecule: eplerenone
+jan_aushadhi,1615,Erythromycin Stearate Tablets IP 500mg 10's,unknown molecule: erythromycin stearate
+jan_aushadhi,1617,Etoricoxib 60mg and Paracetamol 325mg Tablets 10's,unknown molecule: etoricoxib
+jan_aushadhi,1618,Etoricoxib 60mg and Thiocolchicoside 4mg Tablets 10's,unknown molecule: etoricoxib
+jan_aushadhi,1620,Evening Primrose Oil 1000 mg 15's,parse_status=no_form
+jan_aushadhi,1621,Evening Primrose Oil 500 mg 15's,parse_status=no_form
+jan_aushadhi,1622,"Ferrous Ascorbate 100mg, Folic Acid 1.5mg and Zinc Sulphate ",unknown molecule: ferrous ascorbate
+jan_aushadhi,1623,Fexofenadine Hydrochloride Suspension (30mg/5ml) 100 ml,unknown molecule: fexofenadine
+jan_aushadhi,1624,Flupentixol 0.5mg and Melitracen 10mg Tablets 10's,unknown molecule: flupentixol
+jan_aushadhi,1625,Fluticasone Propionate Cream IP 0.05% 10 g,unknown molecule: fluticasone
+jan_aushadhi,1626,Formoterol Fumarate 6mcg and Budesonide 200mcg Inhaler 120 M,unknown molecule: formoterol
+jan_aushadhi,1627,Formoterol Fumarate 6mcg and Budesonide 400mcg Inhaler 120 M,unknown molecule: formoterol
+jan_aushadhi,1628,Formoterol Fumarate 12mcg and Budesonide 400mcg Powder for I,unknown molecule: formoterol
+jan_aushadhi,1630,Formoterol Fumarate 6mcg and Budesonide 400mcg Powder for In,unknown molecule: formoterol
+jan_aushadhi,1631,Formoterol Fumarate 20mcg and Budesonide 0.5mg Respirator Su,unknown molecule: formoterol
+jan_aushadhi,1632,Formoterol Fumarate 20mcg and Budesonide 1mg Respirator Susp,unknown molecule: formoterol
+jan_aushadhi,1633,Formoterol Fumarate 6mcg and Fluticasone Propionate 250mcg P,unknown molecule: formoterol
+jan_aushadhi,1635,Framycetin Skin Cream 1 % 30 g,unknown molecule: framycetin skin
+jan_aushadhi,1636,Fungal Diastase with Carminatives Syrup 200 ml,unknown molecule: fungal diastase with carminatives
+jan_aushadhi,1637,"Fungal Diastase 180mg, Papain 60mg and Activated Charcoal 75",unknown molecule: fungal diastase
+jan_aushadhi,1638,Fusidic Acid 2% w/w and Betamethasone Valerate 0.1% w/w Crea,unknown molecule: fusidic acid
+jan_aushadhi,1639,Gabapentin 100 mg and Nortryptyline 10 mg Tablet 15's,unknown molecule: gabapentin
+jan_aushadhi,1640,Gabapentin 300mg and Methylcobalamin 500mcg Tablet 10's,unknown molecule: gabapentin
+jan_aushadhi,1643,Glargine 100 IU Pre-filled Disposable Pen 3ml Pre-filled Pen,parse_status=no_form
+jan_aushadhi,1644,"Glibenclamide 5 mg, Metformin 500 mg and Pioglitazone 15 mg ",unknown molecule: glibenclamide
+jan_aushadhi,1650,Glucosamine 750mg and Chondroitin 100mg Tablets 10's,unknown molecule: glucosamine
+jan_aushadhi,1657,"Guaifenesin 50mg, Terbutaline 1.25 mg and Bromhexine 2 mg Ex",parse_status=no_form
+jan_aushadhi,1659,Human Normal Immunoglobulin for Intravenous use IP 5% 100 ml,parse_status=no_form
+jan_aushadhi,1660,Human Normal Immunoglobulin IP 16.5% (For IM use) 2 ml vial,unknown molecule: human normal immunoglobulin
+jan_aushadhi,1661,Hydroxypropylmethylcellulose Eye Drop 0.3% w/v 10 ml,unknown molecule: hydroxypropylmethylcellulose
+jan_aushadhi,1662,Hydroxyzine Tablets IP 25mg 15's,unknown molecule: hydroxyzine
+jan_aushadhi,1663,Hyoscine Butylbromide 10mg and Mefenamic Acid 250mg Tablets ,unknown molecule: hyoscine butylbromide
+jan_aushadhi,1664,Ibuprofen 100mg and Paracetamol/Acetaminophen 162.5mg Oral S,unknown molecule: paracetamol/acetaminophen
+jan_aushadhi,1665,Indacaterol 110mcg and Glycopyrronium 50mcg powder for Inhal,unknown molecule: indacaterol
+jan_aushadhi,1668,"Carbonyl Iron 100mg, Folic Acid 1.5mg and Vitamin B12 15mcg ",unknown molecule: carbonyl iron
+jan_aushadhi,1669,Isosorbide 20mg and Hydralazine 37.5mg Tablets 10's,unknown molecule: isosorbide
+jan_aushadhi,1670,Isotretinoin Capsules IP 20mg 10's,unknown molecule: isotretinoin
+jan_aushadhi,1671,Ivabradine Tablets 5mg 15's,unknown molecule: ivabradine
+jan_aushadhi,1672,Ketoconazole Soap 2% 75 gm Pack,parse_status=no_form
+jan_aushadhi,1673,"L-Methylfolate Calcium 2.8mg, Pyridoxal-5-Phosphate 25mg and",unknown molecule: l-methylfolate
+jan_aushadhi,1674,"L-Methylfolate 1mg, Pyridoxal-5 Phosphate 0.5mg & Methylcoba",unknown molecule: l-methylfolate
+jan_aushadhi,1675,L- Ornithine L-Aspartate Infusion 5gm per 10ml 10 ml,unknown molecule: l- ornithine l-aspartate
+jan_aushadhi,1676,Lactitol 10 gm and Ispaghula 3.5 gm Granules 180 gm,unknown molecule: lactitol
+jan_aushadhi,1678,"L-carnitine 340mg, Ubidecarenone 50mg, Zinc 5mg, Lycopene 2.",unknown molecule: l-carnitine
+jan_aushadhi,1679,Lecithin Capsules 1000mg 10's,unknown molecule: lecithin
+jan_aushadhi,1680,Levetiracetam Tablets IP 1000 mg 10's,unknown molecule: levetiracetam
+jan_aushadhi,1681,Levetiracetam Tablets IP 250 mg 10's,unknown molecule: levetiracetam
+jan_aushadhi,1682,Levetiracetam Tablets IP 750 mg 10's,unknown molecule: levetiracetam
+jan_aushadhi,1683,Levocetirizine Dihydrochloride Tablets IP 10mg 15's,unknown molecule: levocetirizine dihydrochloride
+jan_aushadhi,1684,Levodopa 100mg and Carbidopa 25mg Tablets IP 10's,unknown molecule: levodopa
+jan_aushadhi,1685,Levodropropizine 30mg and Chlorpheniramine Maleate 2mg Syrup,unknown molecule: levodropropizine
+jan_aushadhi,1686,Levosalbutamol 100mcg and Beclomethasone 100mcg Rotacaps 60 ,unknown molecule: levosalbutamol
+jan_aushadhi,1687,Levosalbutamol 100mcg and Beclomethasone 50mcg Rotacaps 200 ,unknown molecule: levosalbutamol
+jan_aushadhi,1688,Levosalbutamol 100mcg and Beclomethasone 200mcg Rotacaps 30',unknown molecule: levosalbutamol
+jan_aushadhi,1689,Levosalbutamol 1.25mg and Budesonide 0.5mg respules 2ml resp,unknown molecule: levosalbutamol
+jan_aushadhi,1690,Levosalbutamol 100mcg and Ipratropium 40mcg Rotacap 60 s in ,unknown molecule: levosalbutamol
+jan_aushadhi,1692,Levosalbutamol Respules 0.63mg per 2.5ml 2.5 ml,unknown molecule: levosalbutamol
+jan_aushadhi,1694,Linagliptin 2.5mg and Metformin 1000mg Tablets 10's,unknown molecule: linagliptin
+jan_aushadhi,1695,Linagliptin 2.5mg and Metformin 500mg Tablets 10's,unknown molecule: linagliptin
+jan_aushadhi,1696,Linagliptin Tablets 5mg 10's,unknown molecule: linagliptin
+jan_aushadhi,1701,"Megaldrate 540mg, Simethicone 50mg and Oxetacaine 10mg Oral ",unknown molecule: megaldrate
+jan_aushadhi,1703,"Metadoxine 500mg, Silymarin 140mg, L- Ornithin L- Aspartate ",unknown molecule: metadoxine
+jan_aushadhi,1704,Methylcobalamin 1500mcg with Alpha Lipoic Acid 100mg and B- ,unknown molecule: methylcobalamin with alpha lipoic acid
+jan_aushadhi,1706,Metoprolol 50mg (Extended Release) and Ramipril 5mg Tablet 1,ambiguous salt (no salt word): Metoprolol
+jan_aushadhi,1709,Minoxidil Solution 5% 60 ml,unknown molecule: minoxidil
+jan_aushadhi,1710,Minoxidil 5% and Finasteride 0.1% Topical Solution 60 ml,unknown molecule: minoxidil
+jan_aushadhi,1712,"Janaushadhi Mosquito Repellent Cream (N, N-Diethyl Benzamide",unknown molecule: janaushadhi mosquito repellent
+jan_aushadhi,1714,Naproxen 250 mg and Domperidone 10 mg Tablet 10's,unknown molecule: naproxen
+jan_aushadhi,1715,Naproxen 500 mg and Domperidone 10 mg Tablet 10's,unknown molecule: naproxen
+jan_aushadhi,1716,Nebivolol 5 mg  and S- Amlodipine 2.5 mg Tablet 10's,unknown molecule: nebivolol
+jan_aushadhi,1717,"Neomycin 3400IU, Polymyxin B Sulfates 5000IU and Bacitracin ",unknown molecule: neomycin
+jan_aushadhi,1718,Nicorandil Tablet IP 10mg 10's,unknown molecule: nicorandil
+jan_aushadhi,1719,Nicorandil Tablet IP 5mg 10's,unknown molecule: nicorandil
+jan_aushadhi,1720,Nicoumalone/Acenocoumarol Tablets IP 1 mg 10's,unknown molecule: nicoumalone/acenocoumarol
+jan_aushadhi,1721,Nicoumalone/Acenocoumarol Tablets IP 3 mg 10's,unknown molecule: nicoumalone/acenocoumarol
+jan_aushadhi,1722,Nicoumalone/Acenocoumarol Tablets IP 4 mg 30's,unknown molecule: nicoumalone/acenocoumarol
+jan_aushadhi,1723,Nifedipine Sustained Release Tablets IP 10mg 15's,unknown molecule: nifedipine
+jan_aushadhi,1725,"Nimesulide 100 mg, Paracetamol 325 mg and Serratiopeptidase ",unknown molecule: nimesulide
+jan_aushadhi,1729,Ofloxaxin 200mg and Flavoxate 200 mg Tablet 10's,unknown molecule: ofloxaxin
+jan_aushadhi,1737,Oxaceprol Capsules 200mg 10's,unknown molecule: oxaceprol
+jan_aushadhi,1738,L-Ornithine L-Aspartate 150mg and Pancreatin 100mg Tablets 1,unknown molecule: l-ornithine l-aspartate
+jan_aushadhi,1739,Pancreatin Capsules 10000 10's,parse_status=missing_strength
+jan_aushadhi,1740,Pancreatin Capsules 25000 10's,parse_status=missing_strength
+jan_aushadhi,1744,"Paracetamol 125 mg, Phenylephrine 2.5 mg and Chlorpheniramin",unknown molecule: phenylephrine
+jan_aushadhi,1745,"Paracetamol 125 mg, Phenylephrine 5 mg and Chlorpheniramine ",unknown molecule: phenylephrine
+jan_aushadhi,1747,Paracetamol 162.5 mg and Tramadol 18.75 mg Tablet 10's,unknown molecule: tramadol
+jan_aushadhi,1749,"Paracetamol 250 mg, Phenylephrine 5 mg and Chlorpheniramine ",unknown molecule: phenylephrine
+jan_aushadhi,1751,Paracetamol 500mg and Caffeine 25mg Tablet IP 10's,unknown molecule: caffeine
+jan_aushadhi,1752,Paracetamol 500mg and Chlorzoxazone 250mg Tablet 10's,unknown molecule: chlorzoxazone
+jan_aushadhi,1753,"Paracetamol 500 mg, Phenylephrine 10 mg and Chlorpheniramine",unknown molecule: phenylephrine
+jan_aushadhi,1758,"Phenylephrine 5 mg,Chlorpheniramine 2 mg and Dextromethorpha",unknown molecule: phenylephrine
+jan_aushadhi,1759,"Phenylephrine 5 mg, Chlorpheniramine 2 mg and Dextromethorph",unknown molecule: phenylephrine
+jan_aushadhi,1760,Piracetam Tablet 800 mg 10's,unknown molecule: piracetam
+jan_aushadhi,1761,Pirfenidone Tablets IP 200mg 10's,unknown molecule: pirfenidone
+jan_aushadhi,1762,Calcium Polystyrene Sulphonate Powder 15g per sachet 15 gm,unknown molecule: polystyrene sulphonate
+jan_aushadhi,1763,Prazosin Extended Release Tablets 5mg 10's,unknown molecule: prazosin
+jan_aushadhi,1764,Pregabalin 75 mg and Methylcobalamin 1500 mcg and Nortriptyl,unknown molecule: pregabalin
+jan_aushadhi,1765,Pregabalin 75mg and Methylcobalamin 750mcg Capsule IP 10's,unknown molecule: pregabalin
+jan_aushadhi,1767,Probiotic Microbes Capsules 5mg 10's,unknown molecule: probiotic microbes
+jan_aushadhi,1769,Prucalopride Tablet 2 mg 10's,unknown molecule: prucalopride
+jan_aushadhi,1770,Prucalopride Tablets 1mg 10's,unknown molecule: prucalopride
+jan_aushadhi,1774,Racecadotril Capsule IP 100 mg 15's,unknown molecule: racecadotril
+jan_aushadhi,1778,Ranolazine Extended Release Tablets 500mg 10's,unknown molecule: ranolazine
+jan_aushadhi,1780,Rivaroxaban Tablets 10mg 30's,unknown molecule: rivaroxaban
+jan_aushadhi,1781,Rivaroxaban Tablets 20mg 14's,unknown molecule: rivaroxaban
+jan_aushadhi,1782,"Rosehip Extract 275mg, Devil's Claw Extract (20%) 100mg and ",unknown molecule: rosehip extract
+jan_aushadhi,1787,S (-) Amlodipine Tablets IP 5mg 15's,unknown molecule: s - amlodipine
+jan_aushadhi,1789,S(-) Amlodipine 2.5mg and Atenolol 50mg Tablets 10's,unknown molecule: s - amlodipine
+jan_aushadhi,1790,Saccharomyces Boulardii Capsule 250mg 5's,unknown molecule: saccharomyces boulardii
+jan_aushadhi,1791,Saccharomyces Boulardii Powder 250mg 1’s Sachet,unknown molecule: saccharomyces boulardii
+jan_aushadhi,1792,Sacubitril 24mg and Valsartan 26mg Tablets 10's,unknown molecule: sacubitril
+jan_aushadhi,1793,Sacubitril 49mg and Valsartan 51mg Tablets 10's,unknown molecule: sacubitril
+jan_aushadhi,1794,Salbutamol Rotacaps 200mcg 60 s in Container,unknown molecule: salbutamol
+jan_aushadhi,1795,"Salicylic acid 1.15%w/w, Dithranol 1.15%w/w and Coal Tar 5.3",unknown molecule: salicylic acid
+jan_aushadhi,1796,Salmeterol 50mcg and Fluticasone Propionate 100mcg Powder fo,unknown molecule: salmeterol
+jan_aushadhi,1797,Saroglitazar Tablets 4mg 10's,unknown molecule: saroglitazar
+jan_aushadhi,1799,Saxagliptin Tablets 5mg 10's,unknown molecule: saxagliptin
+jan_aushadhi,1801,Sitagliptin Phosphate 50mg & Metformin Hydrochloride 1000mg ,unknown molecule: sitagliptin & metformin
+jan_aushadhi,1802,Sitagliptin Phosphate 50mg & Metformin Hydrochloride 500mg T,unknown molecule: sitagliptin & metformin
+jan_aushadhi,1805,Sodium Valproate Oral solution IP 200mg per 5ml 200 ml Plast,unknown molecule: valproate
+jan_aushadhi,1806,Sodium Valproate 200mg and Valproic acid 87mg Controlled Rel,unknown molecule: valproate
+jan_aushadhi,1807,Sodium Valproate 333mg and Valproic acid 145mg Controlled Re,unknown molecule: valproate
+jan_aushadhi,1812,Telmisartan 80mg and Cilnidipine 10mg Tablets 10's,unknown molecule: cilnidipine
+jan_aushadhi,1816,"Telmisartan 40mg, Cilnidipine 10mg and Chlorthalidone 6.25mg",unknown molecule: cilnidipine
+jan_aushadhi,1817,Terbinafine Hydrochloride Cream IP 1% w/w 10 gm,unknown molecule: terbinafine
+jan_aushadhi,1818,Tetrabenazine Tablets 25mg 10's,unknown molecule: tetrabenazine
+jan_aushadhi,1819,Ticagrelor Tablets IP 90 mg 10's,unknown molecule: ticagrelor
+jan_aushadhi,1821,Tiotropium Bromide Inhalation 9mcg per actuation 200 mdi,unknown molecule: tiotropium
+jan_aushadhi,1822,Tiotropium Powder for Inhalation IP 18mcg Rotacaps 15's in M,unknown molecule: tiotropium
+jan_aushadhi,1824,Tolvaptan Tablets 15mg 10's,unknown molecule: tolvaptan
+jan_aushadhi,1825,Torsemide 10mg and Spironolactone 50mg Tablets 15's,unknown molecule: torsemide
+jan_aushadhi,1827,Torsemide Tablets IP 40mg 15's,unknown molecule: torsemide
+jan_aushadhi,1828,Torsemide Tablets IP 5mg 15's,unknown molecule: torsemide
+jan_aushadhi,1829,Travoprost Ophthalmic Solution IP 0.004%w/v 2.5 ml,unknown molecule: travoprost
+jan_aushadhi,1830,Trimetazidine Hydrochloride Controlled Release Capsules 60mg,unknown molecule: trimetazidine
+jan_aushadhi,1831,"Trypsin 48mg, Bromelain 90mg, Rutoside Trihydrate 100mg and ",unknown molecule: trypsin
+jan_aushadhi,1833,Ursodeoxycholic Acid Tablets IP 150mg 15's,unknown molecule: ursodeoxycholic acid
+jan_aushadhi,1834,Valacyclovir Tablets 1000mg 3's,unknown molecule: valacyclovir
+jan_aushadhi,1842,Vitamine B  Complex injection (IM/IV) Use 2 ml,unknown molecule: vitamine b complex
+jan_aushadhi,1843,"Voglibose 0.2mg, Glimepiride 1mg and Metformin Hydrochloride",unknown molecule: voglibose
+jan_aushadhi,1844,"Voglibose 0.2mg, Glimepiride 2mg and Metformin Hydrochloride",unknown molecule: voglibose
+jan_aushadhi,1845,"Voglibose 0.3mg, Glimepiride 2mg and Metformin Hydrochloride",unknown molecule: voglibose
+jan_aushadhi,1846,Zoledronic Acid Injection IP 4 mg per vial 4mg/vial,unknown molecule: zoledronic acid
+jan_aushadhi,1848,Etophyllin 84.7mg and Theophylline 25.3mg Injection per ml 2,unknown molecule: etophyllin
+jan_aushadhi,1849,Vitamin-C Chewable Tablets 500mg 10's,unknown molecule: vitamin-c chewable
+jan_aushadhi,1854,Alfuzosin Prolonged-release Tablets IP 10mg 10's,unknown molecule: alfuzosin
+jan_aushadhi,1855,Alfuzosin 10mg and Dutasteride 0.5mg Tablets 10's,unknown molecule: alfuzosin
+jan_aushadhi,1856,Disodium Hydrogen Citrate Syrup 1.53gm per 5ml 100ml Bottle,unknown molecule: hydrogen
+jan_aushadhi,1857,Citric Acid 334mg and Potassium Citrate 1100mg Syrup per 5ml,unknown molecule: citric acid
+jan_aushadhi,1858,Darifenacin Prolonged Release Tablets IP 7.5mg 10's,unknown molecule: darifenacin
+jan_aushadhi,1859,Disodium Hydrogen Citrate Syrup 1.37gm per 5ml 100ml Bottle,unknown molecule: hydrogen
+jan_aushadhi,1860,Dutasteride Capsule IP 0.5 mg 10's,unknown molecule: dutasteride
+jan_aushadhi,1861,Finasteride Tablets IP 1mg 10's,unknown molecule: finasteride
+jan_aushadhi,1862,Mirabegron Extended-release Tablets 25 mg 10's,unknown molecule: mirabegron
+jan_aushadhi,1863,Mirabegron Extended-release Tablets 50 mg 10's,unknown molecule: mirabegron
+jan_aushadhi,1864,Potassium Citrate 1100mg and Magnesium Citrate 375mg Oral So,unknown molecule: 
+jan_aushadhi,1865,Silodosin Capsules 4 mg 10's,unknown molecule: silodosin
+jan_aushadhi,1866,Silodosin Capsules 8 mg 10's,unknown molecule: silodosin
+jan_aushadhi,1867,Silodosin 4mg and Dutasteride 0.5mg Capsules 10's,unknown molecule: silodosin
+jan_aushadhi,1868,Silodosin 8mg and Dutasteride 0.5mg Capsules 10's,unknown molecule: silodosin
+jan_aushadhi,1869,Solifenacin Succinate Tablets IP 5 mg 10's,unknown molecule: solifenacin
+jan_aushadhi,1870,Solifenacin Succinate Tablets IP 10 mg 10's,unknown molecule: solifenacin
+jan_aushadhi,1871,Tamsulosin Hydrochloride 0.4mg and Tolterodine Tartrate 2mg ,unknown molecule: tamsulosin
+jan_aushadhi,1872,Tamsulosin Hydrochloride 0.4mg and Tolterodine Tartrate 4mg ,unknown molecule: tamsulosin
+jan_aushadhi,1873,Tolterodine Tartrate Extended Release Capsules 2mg 10's,unknown molecule: tolterodine
+jan_aushadhi,1874,Tolterodine Tartrate Extended Release Capsules 4 mg 10's,unknown molecule: tolterodine
+jan_aushadhi,1876,Betaxolol Eye Drops IP 0.5% w/v 5ml Drops,unknown molecule: betaxolol
+jan_aushadhi,1877,Brinzolamide Ophthalmic Suspension IP 1% w/v 5ml Drops,unknown molecule: brinzolamide
+jan_aushadhi,1878,Bromfenac 0.09% w/v and Moxifloxacin 0.5% w/v Eye Drops 5ml ,unknown molecule: bromfenac
+jan_aushadhi,1879,Chloramphenicol 0.5% w/v and Dexamethasone 0.1% w/v Eye/Ear ,unknown molecule: chloramphenicol
+jan_aushadhi,1880,Epalrestat Sustained Release Tablets 150 mg 10's,unknown molecule: epalrestat
+jan_aushadhi,1881,Gatifloxacin 0.3% w/v and Dexamethasone 0.1% w/v Eye Drops 5,unknown molecule: gatifloxacin
+jan_aushadhi,1882,Gatifloxacin 0.3 % w/v and Prednisolone 1% w/v Eye Drops 10m,unknown molecule: gatifloxacin
+jan_aushadhi,1883,Gentamicin 0.3% w/v and Dexamethasone 0.1% w/v Eye Drops 10m,unknown molecule: gentamicin
+jan_aushadhi,1884,Homatropine Hydrobromide Eye Drops IP 2% w/v 5ml Drops,unknown molecule: homatropine
+jan_aushadhi,1887,Moxifloxacin 0.5% w/v and Dexamethasone 0.1% w/v Eye Drops 5,unknown molecule: moxifloxacin
+jan_aushadhi,1888,Natamycin Ophthalmic Suspension IP 5% w/v 5ml Drops,unknown molecule: natamycin
+jan_aushadhi,1889,Artesunate Injection IP 120mg Vial with Diluent,unknown molecule: artesunate
+jan_aushadhi,1890,Arteether Injection 75mg per ml 1ml Ampoule,unknown molecule: arteether
+jan_aushadhi,1892,"Artesunate 200mg Tablets, Sulfadoxine 500mg and Pyrimethamin",unknown molecule: artesunate
+jan_aushadhi,1893,Primaquine Phosphate Tablets IP 7.5 mg 10's,unknown molecule: primaquine
+jan_aushadhi,1894,Primaquine Phosphate Tablets IP 2.5 mg 10's,unknown molecule: primaquine
+jan_aushadhi,1897,Quinine Sulphate Tablets IP 600 mg 10's,unknown molecule: quinine
+jan_aushadhi,1898,Agomelatine Tablets 25 mg 10's,unknown molecule: agomelatine
+jan_aushadhi,1899,Alprazolam 0.25mg and Propranolol Hydrochloride 20mg Tablets,unknown molecule: alprazolam
+jan_aushadhi,1900,Alprazolam 0.25mg and Propranolol Hydrochloride 10mg Tablets,unknown molecule: alprazolam
+jan_aushadhi,1901,Alprazolam 0.5mg and Sertraline Hydrochloride 25mg Tablets 1,unknown molecule: alprazolam
+jan_aushadhi,1902,Alprazolam 0.5mg and Sertraline Hydrochloride 50mg Tablets 1,unknown molecule: alprazolam
+jan_aushadhi,1903,Amisulpride Tablets IP 100 mg 10's,unknown molecule: amisulpride
+jan_aushadhi,1904,Amisulpride Tablets IP 200 mg 10's,unknown molecule: amisulpride
+jan_aushadhi,1905,Amitriptyline Hydrochloride Tablets IP 75 mg 10's,unknown molecule: amitriptyline
+jan_aushadhi,1906,Amitriptyline Hydrochloride Tablets IP 50 mg 10's,unknown molecule: amitriptyline
+jan_aushadhi,1907,Amitriptyline Hydrochloride Tablets IP 5 mg 10's,unknown molecule: amitriptyline
+jan_aushadhi,1908,Amitriptyline Hydrochloride 25mg Chlordiazepoxide 10mg Table,unknown molecule: amitriptyline chlordiazepoxide
+jan_aushadhi,1909,Amoxapine Tablets IP 50mg 10's,unknown molecule: amoxapine
+jan_aushadhi,1910,Amoxapine Tablets IP 100mg 10's,unknown molecule: amoxapine
+jan_aushadhi,1911,Aripiprazole Tablets IP 2.5 mg 10's,unknown molecule: aripiprazole
+jan_aushadhi,1912,Aripiprazole Tablets IP 10 mg 10's,unknown molecule: aripiprazole
+jan_aushadhi,1913,Aripiprazole Tablets IP 15 mg 10's,unknown molecule: aripiprazole
+jan_aushadhi,1914,Aripiprazole Tablets IP 20 mg 10's,unknown molecule: aripiprazole
+jan_aushadhi,1915,Aripiprazole Tablets IP 7.5 mg 10's,unknown molecule: aripiprazole
+jan_aushadhi,1916,Aripiprazole Tablets IP 30 mg 10's,unknown molecule: aripiprazole
+jan_aushadhi,1919,Bromocriptine Mesylate Tablets IP 1.25 mg 10's,unknown molecule: bromocriptine
+jan_aushadhi,1920,Bupropion Prolonged-release Tablets IP 150 mg 10's,unknown molecule: bupropion
+jan_aushadhi,1921,Chlordiazepoxide Tablets IP 25 mg 10's,unknown molecule: chlordiazepoxide
+jan_aushadhi,1922,Chlorpromazine Tablets IP 100 mg 10's,unknown molecule: chlorpromazine
+jan_aushadhi,1923,Chlorpromazine Tablets IP 50 mg 10's,unknown molecule: chlorpromazine
+jan_aushadhi,1924,Chlorpromazine Tablets IP 25 mg 10's,unknown molecule: chlorpromazine
+jan_aushadhi,1927,Cinnarizine 20mg and Dimenhydrinate 40mg Tablets 10's,unknown molecule: cinnarizine
+jan_aushadhi,1928,Citalopram Tablets IP 20mg 10's,unknown molecule: citalopram
+jan_aushadhi,1930,Citicoline Injection IP 250mg per ml 2ml Ampoule,unknown molecule: citicoline
+jan_aushadhi,1931,Clonazepam Mouth Dissolving Tablets 0.25 mg 10's,unknown molecule: clonazepam mouth dissolving
+jan_aushadhi,1932,Clomipramine Hydrochloride Tablets 10mg 10's,unknown molecule: clomipramine
+jan_aushadhi,1933,Clomipramine Hydrochloride Tablets 25mg 10's,unknown molecule: clomipramine
+jan_aushadhi,1934,Clomipramine Hydrochloride Tablets 50mg 10's,unknown molecule: clomipramine
+jan_aushadhi,1935,Clozapine Tablets IP 25 mg 10's,unknown molecule: clozapine
+jan_aushadhi,1936,Clozapine Tablets IP 50 mg 10's,unknown molecule: clozapine
+jan_aushadhi,1937,Clozapine Tablets IP 100 mg 10's,unknown molecule: clozapine
+jan_aushadhi,1938,Diazepam Tablets IP 2 mg 10's,unknown molecule: diazepam
+jan_aushadhi,1939,Diazepam Tablets IP 10 mg 10's,unknown molecule: diazepam
+jan_aushadhi,1940,Doxepin Capsules IP 10mg 10's,unknown molecule: doxepin
+jan_aushadhi,1941,Doxepin Capsules IP 25mg 10's,unknown molecule: doxepin
+jan_aushadhi,1942,Doxepin Capsules IP 75mg 10's,unknown molecule: doxepin
+jan_aushadhi,1943,Duloxetine Gastro Resistant Tablets IP 30mg 10's,unknown molecule: duloxetine
+jan_aushadhi,1944,Escitalopram Tablets IP 5 mg 10's,unknown molecule: escitalopram
+jan_aushadhi,1945,Etizolam Tablets IP 0.25mg 10's,unknown molecule: etizolam
+jan_aushadhi,1946,Lamotrigine Dispersible Tablets IP 25mg 10's,unknown molecule: lamotrigine dispersible
+jan_aushadhi,1947,Lamotrigine Dispersible Tablets IP 50mg 10's,unknown molecule: lamotrigine dispersible
+jan_aushadhi,1948,Levosulpiride Tablets 50 mg 10's,unknown molecule: levosulpiride
+jan_aushadhi,1949,Levosulpiride Tablets 75 mg 10's,unknown molecule: levosulpiride
+jan_aushadhi,1950,Mirtazapine Tablets IP 30 mg 10's,unknown molecule: mirtazapine
+jan_aushadhi,1951,Rifaximin Tablets 200 mg 10's,unknown molecule: rifaximin
+jan_aushadhi,1952,Rifaximin Tablets 550 mg 10's,unknown molecule: rifaximin
+jan_aushadhi,1953,Olanzapine 5mg and Fluoxetine 20mg Tablets IP 10's,unknown molecule: olanzapine
+jan_aushadhi,1955,Paroxetine Extended Release 12.5mg and Clonazepam 0.25mg Tab,unknown molecule: paroxetine
+jan_aushadhi,1957,Risperidone Tablets IP 1mg 10's,unknown molecule: risperidone
+jan_aushadhi,1958,Risperidone Tablets IP 2 mg 10's,unknown molecule: risperidone
+jan_aushadhi,1959,Eicosapentaenoic Acid 180mg and Docosahexaenoic Acid 120mg S,unknown molecule: eicosapentaenoic acid
+jan_aushadhi,1960,Aloe Vera 10% W/W and Vitamin E 1% W/W Moisturising Cream 60,unknown molecule: aloe vera
+jan_aushadhi,1961,Methylcobalamin Tablet 1500mcg 10's,unknown molecule: methylcobalamin
+jan_aushadhi,1962,Methylcobalamin Tablet 500mcg 10's,unknown molecule: methylcobalamin
+jan_aushadhi,1963,N-Acetylcysteine 150Mg And Taurine 500Mg Tablets 10's,unknown molecule: n-acetylcysteine
+jan_aushadhi,1964,Biphasic Insulin Lispro Injection IP 100IU per ml (25:75) 3m,unknown molecule: biphasic insulin lispro
+jan_aushadhi,1965,Insulin Aspart Injection IP 100IU per ml 10ml Vial,unknown molecule: insulin aspart
+jan_aushadhi,1966,Repaglinide Tablet IP 0.5mg 10's,unknown molecule: repaglinide
+jan_aushadhi,1967,Repaglinide Tablet IP 1mg 10's,unknown molecule: repaglinide
+jan_aushadhi,1968,Repaglinide Tablet IP 2mg 10's,unknown molecule: repaglinide
+jan_aushadhi,1969,Repaglinide 1mg and Metformin Hydrochloride (Sustained-relea,unknown molecule: repaglinide
+jan_aushadhi,1970,Repaglinide 2mg and Metformin Hydrochloride (Sustained-relea,unknown molecule: repaglinide
+jan_aushadhi,1971,"Amoxycillin 200Mg , Clavulanic Acid 28.5Mg And Lactic Acid B",parse_status=missing_strength
+jan_aushadhi,1972,"Amoxycillin 500mg, Clavulanic Acid 125mg and Lactic Acid Bac",parse_status=missing_strength
+jan_aushadhi,1973,"Amoxycillin 200Mg , Clavulanic Acid 28.5Mg  And Lactic Acid ",parse_status=missing_strength
+jan_aushadhi,1974,"Amoxycillin 250mg, Cloxacillin 250mg And Lactic Acid Bacillu",parse_status=missing_strength
+jan_aushadhi,1975,"Amoxycillin 125Mg , Cloxacillin 125Mg And  Lactic Acid Bacil",parse_status=missing_strength
+jan_aushadhi,1976,"Amoxycillin 250Mg, Dicloxacillin 250Mg And  Lactic Acid Baci",parse_status=missing_strength
+jan_aushadhi,1978,Cefdinir Capsule IP 300mg 10's,unknown molecule: cefdinir
+jan_aushadhi,1979,Cefdinir Oral Suspension IP 125mg per 5ml 30ml with Water fo,unknown molecule: cefdinir
+jan_aushadhi,1980,Tolperisone Tablet 150mg 10's,unknown molecule: tolperisone
+jan_aushadhi,1984,Cefprozil Oral Suspension 125mg per 5ml 30ml,unknown molecule: cefprozil
+jan_aushadhi,1985,Cefprozil Oral Suspension 250mg per 5ml 30ml,unknown molecule: cefprozil
+jan_aushadhi,1986,Cefprozil Tablet 500 mg 6's,unknown molecule: cefprozil
+jan_aushadhi,1987,Cefprozil Tablet 250 mg 10's,unknown molecule: cefprozil
+jan_aushadhi,1989,Ceftazidime 250mg And  Tazobactum 31.25mg Injection Vial & W,unknown molecule: ceftazidime
+jan_aushadhi,1990,Ceftazidime 1000 mg And Tazobactum 125 mg Injection Vial wit,unknown molecule: ceftazidime
+jan_aushadhi,1991,Moxifloxacin 400mg and Cefixime 400mg Tablet 10's,unknown molecule: moxifloxacin
+jan_aushadhi,1992,"Bacitracin 400 IU, Neomycin 3400 IU and Polymyxin B 5000 IU ",unknown molecule: bacitracin
+jan_aushadhi,1993,Glycolic Acid 1% w/w and Aloe Vera 5% w/w Face Wash 100gm Tu,parse_status=no_form
+jan_aushadhi,1994,"Glycolic Acid 1% w/w, Aloe Vera 5% w/w and Salicylic Acid 2%",parse_status=no_form
+jan_aushadhi,1995,Selenium Sulphide Shampoo 1% w/w 60ml Flip top Jar,parse_status=no_form
+jan_aushadhi,1996,"Aceclofenac 100Mg,  Paracetamol 325Mg  And Trypsin-Chymotryp",unknown molecule: aceclofenac
+jan_aushadhi,1999,Carboprost Injection 125mcg 0.5ml Ampoule,unknown molecule: carboprost
+jan_aushadhi,2000,Dinoprostone Gel 0.5 mg (Pre-filled syringe) 3gm Pre-filled ,unknown molecule: dinoprostone
+jan_aushadhi,2002,Ethinylestradiol 0.035 Mg And Cyproterone 2 Mg Tablet 21's M,unknown molecule: ethinylestradiol
+jan_aushadhi,2003,Calcium 500mg and Vitamin D3 500IU Tablets IP 10's,unknown molecule: 
+jan_aushadhi,2004,Ranolazine Extended Release Tablets 1000mg 10's,unknown molecule: ranolazine
+jan_aushadhi,2005,Potassium Nitrate Toothpaste 5% w/w 100gm,parse_status=no_form
+jan_aushadhi,2006,Sodium Bicarbonate Tablet 500 mg 10's,unknown molecule: bicarbonate
+jan_aushadhi,2007,Sodium Bicarbonate Tablet 1000 mg 10's,unknown molecule: bicarbonate
+jan_aushadhi,2008,"Simethicone 40Mg , Dill Oil 0.005Ml And  Fennel Oil 0.0007Ml",unknown molecule: simethicone
+jan_aushadhi,2009,Silymarin Tablet 140 mg 10's,unknown molecule: silymarin
+jan_aushadhi,2010,Racecadotril Sachet IP 10mg 1gm Sachet,unknown molecule: racecadotril
+jan_aushadhi,2011,Racecadotril Sachet IP 15mg 1gm Sachet,unknown molecule: racecadotril
+jan_aushadhi,2012,Racecadotril Sachet IP 30mg 3gm Sachet,unknown molecule: racecadotril
+jan_aushadhi,2014,Daclatasvir Tablets 60 mg 28's Bottle,unknown molecule: daclatasvir
+jan_aushadhi,2015,Nebivolol 5mg and Telmisartan 40mg Tablets 10's,unknown molecule: nebivolol
+jan_aushadhi,2016,Minoxidil Tablets IP 10mg 10's,unknown molecule: minoxidil
+jan_aushadhi,2017,Ulipristal Acetate Tablets  5mg 10's,unknown molecule: ulipristal
+jan_aushadhi,2018,Mesalazine Prolonged release Tablets IP 500mg 10's,unknown molecule: mesalazine
+jan_aushadhi,2020,Desmopressin Tablets 0.1 mg 15's in bottle,unknown molecule: desmopressin
+jan_aushadhi,2022,Ropinirole Tablets IP 1 mg 10's,unknown molecule: ropinirole
+jan_aushadhi,2023,Ropinirole Tablets IP 2 mg 10's,unknown molecule: ropinirole
+jan_aushadhi,2024,Ropinirole Tablets IP 4 mg 10's,unknown molecule: ropinirole
+jan_aushadhi,2025,Bimatoprost 0.03% w/v and Timolol 0.5% w/v Ophthalmic Soluti,unknown molecule: bimatoprost
+jan_aushadhi,2026,Etoposide Capsules IP 50 mg 8's,unknown molecule: etoposide
+jan_aushadhi,2027,Mesalazine Delayed release Tablets 800 mg 10's,unknown molecule: mesalazine
+jan_aushadhi,2031,Sofosbuvir 400mg and Velpatasvir 100mg Tablets 28's Bottle,unknown molecule: sofosbuvir
+jan_aushadhi,2032,Atazanavir 300mg and Ritonavir 100mg Tablets IP 30's Bottle,unknown molecule: atazanavir
+jan_aushadhi,2033,Sodium Hyaluronate Eye Drops 0.1% w/v 10ml Drops,unknown molecule: hyaluronate
+jan_aushadhi,2034,Voriconazole Tablets IP 200mg 4's,unknown molecule: voriconazole
+jan_aushadhi,2035,Potassium Citrate 1100 mg and Magnesium Citrate 375 mg and P,unknown molecule: 
+jan_aushadhi,2037,Esomeprazole Gastro-Resistance Tablets IP 20mg 10's,unknown molecule: esomeprazole gastro-resistance
+jan_aushadhi,2038,Pantoprazole Gastro-Resistance Tablets IP 20mg 10's,unknown molecule: pantoprazole gastro-resistance
+jan_aushadhi,2040,L-Ornithine L-Aspartate 150mg and Pancreatin 100mg Tablets 1,unknown molecule: l-ornithine l-aspartate
+jan_aushadhi,2041,Tadalafil 10Mg And Dapoxetine 30 Mg Tablets 4's,unknown molecule: tadalafil
+jan_aushadhi,2044,Levonorgestrel Tablet IP 1.5 mg 1's in Monopack,unknown molecule: levonorgestrel
+jan_aushadhi,2045,"Ferrous Asparto Glycinate 100 mg, L-Methylfolate Calcium 300",unknown molecule: ferrous asparto glycinate
+jan_aushadhi,2046,"Riboflavin 10Mg,Folic Acid 1.5Mg, Niacinamide 100Mg & Lactic",unknown molecule: riboflavin
+jan_aushadhi,2047,Cholecalciferol Soft Gelatin Capsule 60000 IU 4's,unknown molecule: cholecalciferol soft gelatin
+jan_aushadhi,2048,Methotrexate Tablets IP 2.5mg 10's,unknown molecule: methotrexate
+jan_aushadhi,2049,Divalproex Prolonged release Tablets IP 500mg 10's,unknown molecule: divalproex
+jan_aushadhi,2051,"L-Carnitine-L-Tartrate 1000Mg, Co-Enzyme Q10 60Mg, Zinc Oxid",unknown molecule: l-carnitine-l-tartrate
+jan_aushadhi,2054,"Mecobalamin 1500 mcg, Alpha Lipoic Acid 100mg, Inositol 100m",unknown molecule: mecobalamin
+jan_aushadhi,2055,Halobetasol Propionate Ointment 0.05% w/w 15gm Lemi Tube,unknown molecule: halobetasol
+jan_aushadhi,2056,"Chlorhexidine Gluconate 1% w/w, Metronidazole 1% w/w and Lid",unknown molecule: chlorhexidine
+jan_aushadhi,2058,"Ofloxacin 0.3% w/v, Dexamethasone 0.1% w/v, Benzalkonium Chl",unknown molecule: ofloxacin
+jan_aushadhi,2059,Povidone Iodine Gargle 2% w/v 100ml Bottle,unknown molecule: povidone iodine gargle bottle
+jan_aushadhi,2061,Ketorolac Tromethamine Dispersible Tablet 10 mg 10's,unknown molecule: ketorolac tromethamine dispersible
+jan_aushadhi,2065,Lopinavir and Ritonavir Tablets IP (200mg + 50mg) 60's in Bo,parse_status=missing_strength
+jan_aushadhi,2066,Lignocaine Hydrochloride Injection IP (20ml) 30 ml Vial,unknown molecule: lignocaine
+jan_aushadhi,2077,Benzoyl Peroxide Gel IP 2.5% w/w 20gm Tube,unknown molecule: benzoyl peroxide
+jan_aushadhi,2078,Bifonazole IP 1% w/w Cream 30gm Lami Tube,unknown molecule: bifonazole
+jan_aushadhi,2079,Bisacodyl Suppositories IP 10mg 5's,parse_status=no_form
+jan_aushadhi,2081,Calcipotriol 0.005% and Clobetasol Propionate 0.05 % Ointmen,unknown molecule: calcipotriol
+jan_aushadhi,2082,Calcium Dobesilate Monohydrate Capsules 500mg 10's,unknown molecule: dobesilate
+jan_aushadhi,2083,"Calcium Citrate Malate 250mg , Vitamin D3 100IU and Folic Ac",unknown molecule: malate
+jan_aushadhi,2085,Carbidopa 10mg and Levodopa 100mg Tablets IP 10's,unknown molecule: carbidopa
+jan_aushadhi,2086,"Carica papaya leaf Extract 1100mg, Goat Milk 250mg and Tinos",unknown molecule: carica papaya leaf extract
+jan_aushadhi,2087,Papaya Leaf Extract 1100mg Tablets 15's,unknown molecule: papaya leaf extract
+jan_aushadhi,2088,Carvedilol Phosphate Extended Release Tablets 10mg 10's,salt form mismatch: Carvedilol Phosphate vs ['Carvedilol']
+jan_aushadhi,2089,Carvedilol Phosphate Extended Release Tablets 20mg 10's,salt form mismatch: Carvedilol Phosphate vs ['Carvedilol']
+jan_aushadhi,2091,Cilnidipine 10mg and Chlorthalidone 12.5mg Tablets 10's,unknown molecule: cilnidipine
+jan_aushadhi,2092,Metoprolol Succinate (extended release) 25mg and Cilnidipine,unknown molecule: cilnidipine
+jan_aushadhi,2093,Metoprolol Succinate (extended release) 50mg and Cilnidipine,unknown molecule: cilnidipine
+jan_aushadhi,2094,Cinnarizine 20mg and Domperidone 15mg Tablet 10's,unknown molecule: cinnarizine
+jan_aushadhi,2095,Clotrimazole 1% w/v and Lignocaine Hydrochloride 2% w/v Ear ,unknown molecule: clotrimazole
+jan_aushadhi,2096,"Cod liver oil 300MG, Evening primrose oil 300MG, Omega-3 fat",unknown molecule: cod liver oil
+jan_aushadhi,2097,"Combipack of Clarithromycin 500mg Tablets IP, Esomeprazole 4",unknown molecule: combipack of clarithromycin
+jan_aushadhi,2098,Dabigatran Etexilate Mesilate Capsules 75 mg 10's,unknown molecule: dabigatran etexilate mesilate
+jan_aushadhi,2099,Dapagliflozin 10mg and Metformin Hydrochloride (Extended Rel,unknown molecule: dapagliflozin
+jan_aushadhi,2100,Dapagliflozin 10mg and Metformin Hydrochloride (Extended Rel,unknown molecule: dapagliflozin
+jan_aushadhi,2101,Dapagliflozin Tablets 5mg 10's,unknown molecule: dapagliflozin
+jan_aushadhi,2102,Desloratadine Tablets 5mg 10's,unknown molecule: desloratadine
+jan_aushadhi,2103,Diclofenac Sodium Suppositories 100mg 5's,parse_status=no_form
+jan_aushadhi,2104,Divalproex Sodium Extended Release Tablets IP 250 mg 10's,unknown molecule: divalproex
+jan_aushadhi,2105,Dosulepin (Dothiepin) Tablets IP 50mg 10's,unknown molecule: dosulepin dothiepin
+jan_aushadhi,2106,Doxofylline (Sustained-release) 400mg and Montelukast 10mg T,unknown molecule: doxofylline
+jan_aushadhi,2107,Etizolam 0.5mg and Propranolol Hydrochloride 20mg Tablets 10,unknown molecule: etizolam
+jan_aushadhi,2109,Glucosamine Tablets USP 500mg 30's in Bottle,unknown molecule: glucosamine
+jan_aushadhi,2110,Isosorbide Mononitrate Sustained release Tablets 50mg 10's,unknown molecule: isosorbide mononitrate
+jan_aushadhi,2111,Isotretinoin Capsules IP 10mg 10's,unknown molecule: isotretinoin
+jan_aushadhi,2112,Ketorolac Tromethamine Ophthalmic Solution 0.4% w/v 5ml Drop,unknown molecule: ketorolac tromethamine
+jan_aushadhi,2113,Lacosamide Tablets 100mg 10's,unknown molecule: lacosamide
+jan_aushadhi,2114,Methotrexate Tablets IP 10mg 10's,unknown molecule: methotrexate
+jan_aushadhi,2115,Methotrexate Tablets IP 5mg 10's,unknown molecule: methotrexate
+jan_aushadhi,2116,Methylprednisolone Tablets IP 16mg 10's,unknown molecule: methylprednisolone
+jan_aushadhi,2117,"Metoprolol Succinate (Extended-relase) 50mg, Telmisartan 40m",unknown molecule: metoprolol extended-relase
+jan_aushadhi,2119,Miconazole Nitrate Cream IP 2% w/w 15gm Tube,unknown molecule: miconazole
+jan_aushadhi,2120,Mometasone Aqueous Nasal Spray IP 0.05%w/v (nasal suspension,unknown molecule: mometasone aqueous
+jan_aushadhi,2122,Mycophenolate Sodium Gastro-resistant Tablets 360mg 10's,unknown molecule: mycophenolate
+jan_aushadhi,2123,Metformin Hydrochloride (sustained-relase) 500mg and Myo-Ino,unknown molecule: myo-inositol
+jan_aushadhi,2124,Nitroglycerin Controlled Release Tablets 6.4 mg 30's in Bott,unknown molecule: nitroglycerin
+jan_aushadhi,2125,Nortriptyline Tablets IP 10mg 10's,unknown molecule: nortriptyline
+jan_aushadhi,2126,Ondansetron Orally disintegrating Tablets IP 8mg 10's,unknown molecule: ondansetron orally disintegrating
+jan_aushadhi,2127,Oxcarbazepine Tablets IP 150mg 10's,unknown molecule: oxcarbazepine
+jan_aushadhi,2128,Paracetamol 650mg and Caffeine 50mg Tablets IP 10's,unknown molecule: caffeine
+jan_aushadhi,2129,Pirfenidone Tablets IP 400mg 10's,unknown molecule: pirfenidone
+jan_aushadhi,2130,"Potassium Magnesium Citrate 978mg, D-Mannose 300mg with Cran",unknown molecule: 
+jan_aushadhi,2131,Prednisolone Sodium Phosphate Eye Drops IP 1%w/v 10ml Drops,unknown molecule: prednisolone
+jan_aushadhi,2132,Pregabalin (Sustained release) 75mg and Methylcobalamin 1500,unknown molecule: pregabalin
+jan_aushadhi,2133,Pregabalin Tablets IP 150mg 10's,unknown molecule: pregabalin
+jan_aushadhi,2134,Ribavirin Capsules USP 200mg 4's,unknown molecule: ribavirin
+jan_aushadhi,2135,Spironolactone 50mg and Torasemide 20mg Tablets 10's,unknown molecule: torasemide
+jan_aushadhi,2136,Sumatriptan 85mg and Naproxen 500mg Tablets 2's,unknown molecule: sumatriptan
+jan_aushadhi,2137,"Telmisartan 40mg, Cilnidipine 10mg and Chlorthalidone 12.5mg",unknown molecule: cilnidipine
+jan_aushadhi,2138,Torsemide Tablets IP 100mg 10's,unknown molecule: torsemide
+jan_aushadhi,2139,Valsartan Tablets IP 40 mg 10's,unknown molecule: valsartan
+jan_aushadhi,2140,Verapamil Tablets IP 40mg 10's,unknown molecule: verapamil
+jan_aushadhi,2143,Zinc Sulphate Dispersible Tablets IP 20mg 10's,unknown molecule: zinc dispersible
+jan_aushadhi,2144,Pyridostigmine Bromide Tablets IP 60mg 10's,unknown molecule: pyridostigmine
+jan_aushadhi,2145,Budesonide Powder for Inhalation IP 400mcg (Rotacaps) 30's,unknown molecule: budesonide
+jan_aushadhi,2146,Combikit of Eplerenone Tablets 25mg and Torsemide Tablets IP,unknown molecule: combikit of eplerenone
+jan_aushadhi,2147,Estradiol Tablets 2mg 28's,unknown molecule: estradiol
+jan_aushadhi,2149,"Pre & Pro-Biotic Capsules (Bacillus Mesentericus - 2M, Clost",parse_status=missing_strength
+jan_aushadhi,2150,Beclomethasone Dipropionate Inhalation IP 200mcg 200 MDI,unknown molecule: beclomethasone
+jan_aushadhi,2151,Beclomethasone Dipropionate Inhalation IP 100mcg 200 MDI,unknown molecule: beclomethasone
+jan_aushadhi,2152,Beclomethasone Dipropionate 100mcg Rotacaps IP 30's in Plast,unknown molecule: beclomethasone
+jan_aushadhi,2153,Beclomethasone Dipropionate Rotacaps 200mcg 30's in Plastic ,unknown molecule: beclomethasone
+jan_aushadhi,2154,Beclomethasone Dipropionate Rotacaps 400mcg 30's in Plastic ,unknown molecule: beclomethasone
+jan_aushadhi,2155,Benidipine Hydrochloride Tablets 4mg 10's,unknown molecule: benidipine
+jan_aushadhi,2156,Bilastine 20mg Montelukast 10mg Tablets 10's,unknown molecule: bilastine montelukast
+jan_aushadhi,2158,Calcium Pantothenate 100mg Tablets IP 10's,unknown molecule: pantothenate
+jan_aushadhi,2159,Cefpodoxime 200mg and Ofloxacin 200mg Tablets 10's,unknown molecule: cefpodoxime
+jan_aushadhi,2160,"Clindamycin 100mg, Clotrimazole 100mg and Tinidazole 100mg S",unknown molecule: clindamycin
+jan_aushadhi,2161,Diethylcarbamazine 150mg Tablets 10's,unknown molecule: diethylcarbamazine
+jan_aushadhi,2162,Eberconazole Cream 1% w/w 30g Lemitube,unknown molecule: eberconazole
+jan_aushadhi,2164,Esomeprazole Magnessium 40mg (Enteric Coated ) and Itopride ,unknown molecule: esomeprazole magnessium
+jan_aushadhi,2165,Evogliptin 5mg and Metformin Hydrochloride Sustained Release,unknown molecule: evogliptin
+jan_aushadhi,2166,Evogliptin 5mg and Metformin Hydrochloride Sustained Release,unknown molecule: evogliptin
+jan_aushadhi,2167,Evogliptin Tartarate 5mg Tablets 10's,unknown molecule: evogliptin tartarate
+jan_aushadhi,2169,Flupirtine Maleate Capsules 100mg 10's,unknown molecule: flupirtine
+jan_aushadhi,2171,Glucosamine Sulphate 1500mg Tablets 10's,unknown molecule: glucosamine
+jan_aushadhi,2172,Di-Hydralazine Hydrochloride 25mg Tablets USP 10's,unknown molecule: di-hydralazine
+jan_aushadhi,2173,Ibandronic Acid Tablets 150mg 1's,unknown molecule: ibandronic acid
+jan_aushadhi,2174,Ilaprazole Tablets 10mg 10's,unknown molecule: ilaprazole
+jan_aushadhi,2175,Iron Sucrose Injection 1's,parse_status=missing_strength
+jan_aushadhi,2176,Labetalol IP 200mg Tablets 10's,unknown molecule: labetalol
+jan_aushadhi,2177,Lornoxicam 8mg and Paracetamol 325mg Tablets 10's,unknown molecule: lornoxicam
+jan_aushadhi,2178,Meloxicam 7.5mg Tablets BP 10's,unknown molecule: meloxicam
+jan_aushadhi,2179,Meloxicam 15mg Tablets BP 10's,unknown molecule: meloxicam
+jan_aushadhi,2180,Mesalamine Delayed Release Tablets 400mg 10's,unknown molecule: mesalamine
+jan_aushadhi,2181,Metformin Hydrchloride 500mg (Sustained-release) and Glimipr,unknown molecule: metformin hydrchloride
+jan_aushadhi,2182,Metformin Hydrchloride 500mg (Sustained-release) and Glimipr,unknown molecule: metformin hydrchloride
+jan_aushadhi,2183,Metolazone 2.5mg Tablets IP 10's,unknown molecule: metolazone
+jan_aushadhi,2184,Moxifloxacin 0.5 %w/v and Prednisolone Acetate 1%w/v Eye Dro,unknown molecule: moxifloxacin
+jan_aushadhi,2185,Moxonidine Tablets 0.2mg 10's,unknown molecule: moxonidine
+jan_aushadhi,2186,Oxcarbazepine Tablets IP 450mg 10's,unknown molecule: oxcarbazepine
+jan_aushadhi,2187,Oxcarbazepine Tablets IP 600 mg 10's,unknown molecule: oxcarbazepine
+jan_aushadhi,2188,Paroxetin Prolonged-release Tablets IP 25mg 10's,unknown molecule: paroxetin
+jan_aushadhi,2189,Paroxetine Prolonged-release Tablets IP 12.5mg 10's,unknown molecule: paroxetine
+jan_aushadhi,2190,Pramipexole Dihydrochloride Tablets 0.25mg 10's,unknown molecule: pramipexole dihydrochloride
+jan_aushadhi,2191,Progesterone 100mg/2ml Injection IP 2ml Ampoule in Mono blis,unknown molecule: progesterone
+jan_aushadhi,2193,Remogliflozin Etabonate 100mg and Vildagliptin 50mg Tablets ,unknown molecule: remogliflozin etabonate
+jan_aushadhi,2194,Remogliflozin Etabonate 100mg and Metformin Hydrochloride 10,unknown molecule: remogliflozin etabonate
+jan_aushadhi,2195,Remogliflozin Etabonate 100mg Tablets 10's,unknown molecule: remogliflozin etabonate
+jan_aushadhi,2196,Remogliflozin Etabonate Tablets 100mg and Metformin Hydrochl,unknown molecule: remogliflozin etabonate
+jan_aushadhi,2197,Risperidone Tablets IP 3 mg 10's,unknown molecule: risperidone
+jan_aushadhi,2198,Ropinirole Tablets IP 0.5mg 10's,unknown molecule: ropinirole
+jan_aushadhi,2199,Ropinirole Tablets 0.25mg 10's,unknown molecule: ropinirole
+jan_aushadhi,2200,Selegiline Hydrochloride 5mg Tablets 10's,unknown molecule: selegiline
+jan_aushadhi,2201,Sevelamer Carbonate Tablets 400mg 10's,unknown molecule: sevelamer carbonate
+jan_aushadhi,2202,Propranolol Hydrochloride 40mg Sustained Release) and Flunar,unknown molecule: propranolol
+jan_aushadhi,2204,Tenofovir Alafenamide Tablets IP 25mg 30's in Bottle,unknown molecule: tenofovir alafenamide
+jan_aushadhi,2205,Verapamil Hydrochloride Prolonged Release 120mg Tablets IP 1,unknown molecule: verapamil
+jan_aushadhi,2206,Vitamin E Capsules 600mg 10's,unknown molecule: vitamin e
+jan_aushadhi,2207,"Metformin Hydrochloride 500mg (Sustained Release), Voglibose",unknown molecule: voglibose
+jan_aushadhi,2208,"Metformin Hydrochloride 500mg (Sustained Release), Voglibose",unknown molecule: voglibose
+jan_aushadhi,2209,Ziprasidone 20mg Capsules 10's,unknown molecule: ziprasidone
+jan_aushadhi,2210,Perindopril Erbumine 8mg Tablets 10's,unknown molecule: perindopril
+jan_aushadhi,2211,Perindopril Erbumine 4mg and Indapamide 1.25mg Tablets 10's,unknown molecule: perindopril
+jan_aushadhi,2212,Micronized Purified flavanoid Fraction Tablets ( MPFF Diosmi,unknown molecule: micronized purified flavanoid fraction
+jan_aushadhi,2213,Ziprasidone 40mg Capsules 10's,unknown molecule: ziprasidone
+jan_aushadhi,2216,"Guaifenesin 50mg, Terbutaline 1.25 mg and Ambroxol 30 mg Syr",unknown molecule: guaifenesin
+jan_aushadhi,2217,"Guaifenesin 100mg, Terbutaline 1.25 mg and Ambroxol 15mg Syr",unknown molecule: guaifenesin
+jan_aushadhi,2218,Sacubitril 97mg and Valsartan 103mg Tablets 7’s,unknown molecule: sacubitril
+jan_aushadhi,2219,Hydroxyprogesterone Injection 250mg 1ml ampoule in Mono blis,unknown molecule: hydroxyprogesterone
+jan_aushadhi,2220,Hydroxyprogesterone Injection IP 500mg 2ml Ampoule in Mono b,unknown molecule: hydroxyprogesterone
+jan_aushadhi,2221,Alpha Ketoanalouge and Essential Amino Acid Tablets 10's,parse_status=missing_strength
+jan_aushadhi,2222,Allopurinol Tablets IP 300 mg 10's,unknown molecule: allopurinol
+jan_aushadhi,2223,Amisulpride Tablets IP 300mg 10's,unknown molecule: amisulpride
+jan_aushadhi,2224,Acarbose 50mg and Metformin Hydrochloride 500mg Tablets 10's,unknown molecule: acarbose
+jan_aushadhi,2225,Acetylcysteine Effervescent Tablets 600mg 10's,unknown molecule: acetylcysteine effervescent
+jan_aushadhi,2226,Alendronate Sodium Tablets USP 70mg 4's,unknown molecule: alendronate
+jan_aushadhi,2227,"Amlodipine 5 mg, Losartan Potassium 50 mg & Hydrochlorothiaz",unknown molecule: losartan & hydrochlorothiazide
+jan_aushadhi,2228,Amlodipine 5mg and Perindopril 4mg Tablets 10's,unknown molecule: perindopril
+jan_aushadhi,2229,Amorphous Hydrogel Wound Dressing with Colloidal Silver 10gm,parse_status=no_form
+jan_aushadhi,2238,Protein Powder (100% Whey Protein) 1 kg (2.2 lbs) Jar 1 kg (,unknown molecule: protein
+jan_aushadhi,2239,Cereal Based Foods Products (for Baby above 6 months) 300g M,parse_status=no_form
+jan_aushadhi,2240,Diabetes Care Protein Powder 400g Jar,unknown molecule: diabetes care protein
+jan_aushadhi,2241,Renal care protein powder (Low Protein) 400g Jar,unknown molecule: renal care protein
+jan_aushadhi,2242,Renal care protein powder for dialysis patients (High Protei,unknown molecule: renal care protein
+jan_aushadhi,2243,Oral Rehydration Salt (Liquid form) 200ml Tetra Pack,unknown molecule: rehydration salt
+jan_aushadhi,2244,Janushadhi Madhurak (Stevia Natural Sweetener (Liquid)) 30ml,unknown molecule: janushadhi madhurak stevia natural sweetener
+jan_aushadhi,2245,Janushadhi Madhurak (Stevia Natural Sweetener (Tablets/Pelle,parse_status=missing_strength
+jan_aushadhi,2246,Janaushadhi Women Protein (Chocolate) 250g 250g Jar,parse_status=no_form
+jan_aushadhi,2247,Janaushadhi Women Protein (Vanilla) 250 gm 250g Jar,parse_status=no_form
+jan_aushadhi,2248,"Janaushadhi Poshan (Malt based food with Cocoa, 30gm) 30g Sa",unknown molecule: janaushadhi poshan malt based food with cocoa
+jan_aushadhi,2249,"Abacavir 600mg, Dolutegravir 50mg and Lamivudine 300mg Table",unknown molecule: abacavir
+jan_aushadhi,2250,Abacavir 600mg and Lamivudine 300mg Tablets 30's Bottle,unknown molecule: abacavir
+jan_aushadhi,2251,Recombinant Human Tissue type Plasminogen Activator Injectio,unknown molecule: recombinant human tissue type plasminogen activator
+jan_aushadhi,2252,Recombinant Human Tissue type Plasminogen Activator Injectio,unknown molecule: recombinant human tissue type plasminogen activator
+jan_aushadhi,2253,Bisacodyl Suppositories IP 5mg 5's,parse_status=no_form
+jan_aushadhi,2254,Caffeine Citrate Injection 20mg/ml 2ml vial,unknown molecule: caffeine
+jan_aushadhi,2255,Colchicine Tablets 0.5mg 10's,unknown molecule: colchicine
+jan_aushadhi,2256,Midazolam Injection 10mg 10ml vial,unknown molecule: midazolam
+jan_aushadhi,2257,Rituximab 100mg/10ml Injection 10ml vial,unknown molecule: rituximab
+jan_aushadhi,2258,Rituximab 500mg/50ml Injection 50ml vial,unknown molecule: rituximab
+jan_aushadhi,2259,Salicylic Acid 1% w/v Foaming Facewash 60ml Lami Tube,parse_status=no_form
+jan_aushadhi,2260,Salicylic Acid 3% powder 150gm bottle,unknown molecule: salicylic acid
+jan_aushadhi,2261,Salicylic Acid 2% w/v Foaming Facewash 60ml Lami Tube,parse_status=no_form
+jan_aushadhi,2262,Somatotropin 4 IU (Recombinant Human Growth Hormone) Powder ,unknown molecule: somatotropin recombinant human growth hormone
+jan_aushadhi,2263,Thiamine Hydrochloride Injection IP 100mg/ml 2ml vial,unknown molecule: thiamine
+jan_aushadhi,2264,"Mecobalamin 1500mcg, Folic Acid 0.7mg and Niacinamide 100mg ",unknown molecule: mecobalamin
+jan_aushadhi,2265,Multivitamin Syrup Chocolate Flavour 200ml Bottle,unknown molecule: multivitamin
+jan_aushadhi,2266,Nicotine 2mg Oral Disintegrating Strips 12's in Mono Carton,parse_status=no_form
+jan_aushadhi,2267,Nicotine Oral Disintegrating Strips 4mg 12's in Mono Carton,parse_status=no_form
+jan_aushadhi,2268,Ondansetron 4mg Oral Disintegrating Strips 12's in Mono Cart,parse_status=no_form
+jan_aushadhi,2269,Ondansetron 8mg Oral Disintegrating Strips 12's in Mono Cart,parse_status=no_form
+jan_aushadhi,2270,Sildenafil 50mg Oral Disintegrating Strips 5's in Mono Carto,parse_status=no_form
+jan_aushadhi,2271,Vitamin D3 60000 IU Oral Disintegrating Strips 10's in Mono ,parse_status=no_form
+jan_aushadhi,2272,Dapagliflozin 5mg and Sitagliptin 50mg Tablets 10's,unknown molecule: dapagliflozin
+jan_aushadhi,2273,Dapagliflozin 10mg and Sitagliptin 100mg Tablets 10's,unknown molecule: dapagliflozin
+jan_aushadhi,2274,Pregabalin 75mg and Duloxetin (Delayed Release) 30mg Capsule,unknown molecule: pregabalin
+jan_aushadhi,2275,Pregabalin 75mg and Duloxetin (Delayed Release) 20mg Capsule,unknown molecule: pregabalin
+jan_aushadhi,2276,Pregabalin 50mg and Duloxetin (Delayed Release) 20mg Capsule,unknown molecule: pregabalin
+jan_aushadhi,2277,Bempedoic Acid Tablets 180mg 10's,unknown molecule: bempedoic acid
+jan_aushadhi,2278,"Vitamin C Effervescent Tablets (Vitamin C 1000mg, Vitamin D3",unknown molecule: vitamin c effervescent
+jan_aushadhi,2279,Nandrolone Decanoate Injection IP 50mg/ml 1ml Ampoule in Mon,unknown molecule: nandrolone decanoate
+jan_aushadhi,2280,Dextromethorphan Hydrobromide Lozenges 5mg 10's,unknown molecule: dextromethorphan
+jan_aushadhi,2281,"Vitamin A 600mcg, Vitamin C 500mg, Vitamin D3 1000 IU and Zi",unknown molecule: vitamin a
+jan_aushadhi,2282,"Para Aminobenzoic Acid100mg, Calcium Pant 100mg, Niacinamide",unknown molecule: para aminobenzoic acid
+jan_aushadhi,2283,Abiraterone Acetate Tablets 250mg 120's bottle,unknown molecule: abiraterone
+jan_aushadhi,2284,Acamprosate Calcium Tablets 333mg 6's,unknown molecule: acamprosate
+jan_aushadhi,2285,"Myo-Inositol 1000mg, L-Methyl Folate 100mcg, Vitamin D3 1000",unknown molecule: myo-inositol
+jan_aushadhi,2286,Adapalene 0.1% w/w and Benzoyl Peroxide 2.5% w/w Gel 15gm La,unknown molecule: adapalene
+jan_aushadhi,2287,Alogliptin 25mg Tablets 10's,unknown molecule: alogliptin
+jan_aushadhi,2288,Armodafinil 50mg Tablets 10's,unknown molecule: armodafinil
+jan_aushadhi,2289,Armodafinil 150mg Tablets 10's,unknown molecule: armodafinil
+jan_aushadhi,2290,Baclofen 20mg Extended Release (Gastric Retentive System) Ta,unknown molecule: baclofen gastric retentive system
+jan_aushadhi,2291,Benazepril 5mg Tablets 10's,unknown molecule: benazepril
+jan_aushadhi,2292,Benidipine 8mg Tablets 10's,unknown molecule: benidipine
+jan_aushadhi,2293,Bosentan 62.5mg Tablets 10's,unknown molecule: bosentan
+jan_aushadhi,2294,Brinzolamide 10mg and Brimonidine 2mg Ophthalmic Suspension ,unknown molecule: brinzolamide
+jan_aushadhi,2295,Brivaracetam Tablets IP 50mg 10's,unknown molecule: brivaracetam
+jan_aushadhi,2296,"Calcitriol 0.25mcg, Calcium Carbonate 500mg, Vitamin K27 45m",unknown molecule: calcitriol
+jan_aushadhi,2297,"Calcium (Calcium Carbonate) 1250mg, Vitamin D3 2000 IU, Meco",unknown molecule: carbonate
+jan_aushadhi,2298,"Calcium Citrate 1000mg, Magnesium 100mg, Zinc 4mg and Vitami",unknown molecule: 
+jan_aushadhi,2299,Nadifloxacin 1% w/w and Clobetasol Propionate 0.05% 10 gm sk,unknown molecule: nadifloxacin
+jan_aushadhi,2301,Dapoxetine Tablets IP 30mg 4's,unknown molecule: dapoxetine
+jan_aushadhi,2302,Dasatinib 50mg Tablets 60's Bottle,unknown molecule: dasatinib
+jan_aushadhi,2303,Deflazacort 30mg and Tamsulosin 0.4mg Tablets 10's,unknown molecule: deflazacort
+jan_aushadhi,2304,Desvenlafaxine Extended Release 50mg and Clonazepam 0.5mg Ta,unknown molecule: desvenlafaxine
+jan_aushadhi,2305,Desvenlafaxine Extended Release 100mg and Clonazepam 0.5mg T,unknown molecule: desvenlafaxine
+jan_aushadhi,2306,Desvenlafaxine Extended Release Tablets 50mg 10's,unknown molecule: desvenlafaxine
+jan_aushadhi,2307,Desvenlafaxine Extended Release Tablets 100mg 10's,unknown molecule: desvenlafaxine
+jan_aushadhi,2308,Dexlansoprazole MR Capsules 60mg 10's,unknown molecule: dexlansoprazole mr
+jan_aushadhi,2309,"Paradichlorobenzene (2% w/v), Chlorbutol (5% w/v), Turpentin",unknown molecule: paradichlorobenzene
+jan_aushadhi,2310,Donepezil 5mg and Memantine 5mg Tablets 10's,unknown molecule: donepezil
+jan_aushadhi,2311,Donepezil 5mg and Memantine 10mg Tablets 10's,unknown molecule: donepezil
+jan_aushadhi,2312,Empagliflozin 10mg and Linagliptin 5mg Tablets 10's,unknown molecule: empagliflozin
+jan_aushadhi,2313,Etizolam 0.5mg and Propranolol Hydrochloride 40mg Tablets 10,unknown molecule: etizolam
+jan_aushadhi,2314,Flurbiprofen 0.03% w/v Eye Drop 5ml 5ml Drop bottle in Mono ,unknown molecule: flurbiprofen
+jan_aushadhi,2316,Flupentixole 0.5mg and Nortriptyline 10mg Tablets 10's,unknown molecule: flupentixole
+jan_aushadhi,2317,Fluromethalone 0.1% w/v Eye Drop 5ml 5ml Drop bottle in Mono,unknown molecule: fluromethalone
+jan_aushadhi,2318,"Tannic Acid Glycerin 27% w/v, Potassium Iodide 0.05% w/v, Io",unknown molecule: tannic acid glycerin
+jan_aushadhi,2319,Ketorolac (0.5% W/V) and Moxifloxacin (0.5% W/V) Eye Drops 5,unknown molecule: ketorolac
+jan_aushadhi,2320,Lactic Acid 1.2% W/V Intimate Hygiene Wash 90ml in Mono Cart,parse_status=no_form
+jan_aushadhi,2321,Lapatinib Tablets IP 250mg 30's Bottle,unknown molecule: lapatinib
+jan_aushadhi,2322,"Lidocaine (3% W/W), Calcium Dobesilate (0.25% W/W), Hydrocor",unknown molecule: lidocaine
+jan_aushadhi,2324,"L-Methylfoate Calcium 0.5mg, Vit K2 10mcg, Vit D 400 IU, Met",unknown molecule: l-methylfoate
+jan_aushadhi,2325,Lorazepam Tablets IP 3mg 10's,unknown molecule: lorazepam
+jan_aushadhi,2326,"Lutein 10mg, Astaxanthin 2mg, Zeaxanthin 2mg, Omega 3 Fatty ",unknown molecule: lutein
+jan_aushadhi,2327,"Omega 3 Fatty Acid 500mg, EPA 150mg, DHA 100mg, Bilberry Ext",unknown molecule: omega 3 fatty acid
+jan_aushadhi,2328,"Methylcobalamin 1500mcg, Vitamin B6 (Pyridoxine) 5mg Benfoti",unknown molecule: methylcobalamin
+jan_aushadhi,2329,Midazolam 0.5mg Nasal Spray 5ml bottle with nasal atomizer i,unknown molecule: midazolam
+jan_aushadhi,2330,Modafinil 100mg Tablets 10's,unknown molecule: modafinil
+jan_aushadhi,2331,Nadifloxacin 1% w/w cream 10gm Lami Tube,unknown molecule: nadifloxacin
+jan_aushadhi,2332,Nicoumalone (Acenocoumarol) 2mg Tablets 10's,unknown molecule: nicoumalone acenocoumarol
+jan_aushadhi,2333,Nintedanib Soft gelatin Capsules 150mg 10's,unknown molecule: nintedanib soft gelatin
+jan_aushadhi,2334,Nitazoxanide 500mg Tablets 10's,unknown molecule: nitazoxanide
+jan_aushadhi,2335,Obeticholic Acid 10mg Tablets 10's,unknown molecule: obeticholic acid
+jan_aushadhi,2336,Obeticholic Acid 5mg Tablets 10's,unknown molecule: obeticholic acid
+jan_aushadhi,2337,Olopatadine Hydrochloride 0.4% w/v and Ketorolac 0.1 % w/v O,unknown molecule: olopatadine
+jan_aushadhi,2338,Oxybutynin Chloride 2.5mg Tablets 10's,unknown molecule: oxybutynin chloride
+jan_aushadhi,2339,Polyethylene Glycol 400- 0.4% w/v and Propylene Glycol 0.3% ,non-numeric strength: 400- 0.4
+jan_aushadhi,2340,Pomalidomide 2mg Capsules 21's in bottle,unknown molecule: pomalidomide
+jan_aushadhi,2341,Pramipexole 0.75mg Tablets 10's,unknown molecule: pramipexole
+jan_aushadhi,2342,Pramipexole 1.5mg Tablets 10's,unknown molecule: pramipexole
+jan_aushadhi,2343,Procyclidine 2.5mg Tablets 10's,unknown molecule: procyclidine
+jan_aushadhi,2344,Procyclidine 5mg Tablets 10's,unknown molecule: procyclidine
+jan_aushadhi,2345,"Pyridoxine-3mg, Niacinamide-50mg, Folic Acid-1.5mg, Lactic A",parse_status=missing_strength
+jan_aushadhi,2347,S-Adenosyl L-Methionine 200mg Tablets 10's,unknown molecule: s-adenosyl l-methionine
+jan_aushadhi,2348,S-Adenosyl L- Methionine 400mg Tablets 10's,unknown molecule: s-adenosyl l- methionine
+jan_aushadhi,2349,Sevelamer 800mg Tablets 10's,unknown molecule: sevelamer
+jan_aushadhi,2350,Tapentadol 100mg Extended Release Tablets 10's,unknown molecule: tapentadol
+jan_aushadhi,2351,Tapentadol 50mg Tablets 10's,unknown molecule: tapentadol
+jan_aushadhi,2353,Topiramate 100mg Tablets 10's,unknown molecule: topiramate
+jan_aushadhi,2354,Topiramate 50mg Tablets 10's,unknown molecule: topiramate
+jan_aushadhi,2355,Trazodone Hydrochloride 50mg Tablets 10's,unknown molecule: trazodone
+jan_aushadhi,2356,Valacyclovir Tablets 500mg 3's in Mono Carton,unknown molecule: valacyclovir
+jan_aushadhi,2357,Venlafaxine Prolonged Release Capsules 37.5mg 10's,unknown molecule: venlafaxine
+jan_aushadhi,2358,Venlafaxine Prolonged Release Capsules 75mg 10's,unknown molecule: venlafaxine
+jan_aushadhi,2359,Venlafaxine Prolonged Release Capsules 150mg 10's,unknown molecule: venlafaxine
+jan_aushadhi,2360,Vildaglipitin 100mg Extended Release Tablets 10's,unknown molecule: vildaglipitin
+jan_aushadhi,2361,Zonisamide 50mg Capsules 10's,unknown molecule: zonisamide
+jan_aushadhi,2362,Zonisamide 100mg Capsules 10's,unknown molecule: zonisamide
+jan_aushadhi,2365,Ketoconazole Shampoo 2 % w/v (30ml Pouch) 30ml Pouch,parse_status=no_form
+jan_aushadhi,2366,Melatonin 5mg Tablets 15's,unknown molecule: melatonin
+jan_aushadhi,2367,Methimazole 10mg Tablets 10's,unknown molecule: methimazole
+jan_aushadhi,2368,Cilnidipine 10mg and Olmesartan Medoxomil 20mg Tablets 10's,unknown molecule: cilnidipine
+jan_aushadhi,2369,Cilnidipine 10mg and Olmesartan Medoxomil 40mg Tablets 10's,unknown molecule: cilnidipine
+jan_aushadhi,2370,Nebivolol 5mg and Cilnidipine 10mg Tablets 10's,unknown molecule: nebivolol
+jan_aushadhi,2371,Nebivolol 2.5mg and Cilnidipine 10mg Tablets 10's,unknown molecule: nebivolol
+jan_aushadhi,2372,Oxcarbazepine Tablets IP 300mg 15's,unknown molecule: oxcarbazepine
+jan_aushadhi,2374,Shilajit Capsule 500 mg 60's in Bottle,unknown molecule: shilajit
+jan_aushadhi,2375,Triphala Tablets 500 mg 60's in Bottle,unknown molecule: triphala
+jan_aushadhi,2376,Ashwagandha Tablets 250 mg 60's in Bottle,unknown molecule: ashwagandha
+jan_aushadhi,2377,Madhu (Makshik) 100g 100g PET Bottle,parse_status=no_form
+jan_aushadhi,2378,Madhu (Makshik) 250g 250g PET Bottle,parse_status=no_form
+jan_aushadhi,2379,Madhu (Makshik) 500g 500g PET Bottle,parse_status=no_form
+jan_aushadhi,2380,Chyawanprash Special 500g Jar 500g Jar,parse_status=no_form
+jan_aushadhi,2381,Chyawanprash Special 1Kg Jar 1kg Jar,parse_status=missing_strength
+jan_aushadhi,2382,Aceclofenac 200mg and Cyclobenzaprine 15mg Sustained Release,unknown molecule: aceclofenac
+jan_aushadhi,2383,Aceclofenac 100mg and Tizanidine 2mg Tablets 10's,unknown molecule: aceclofenac
+jan_aushadhi,2384,Amorolfine Nail Lacquer 5.0% w/w 2.5ml in Bottle,unknown molecule: amorolfine nail
+jan_aushadhi,2385,Apixaban Tablets 2.5mg 10's,unknown molecule: apixaban
+jan_aushadhi,2386,Apixaban Tablets 5mg 10's,unknown molecule: apixaban
+jan_aushadhi,2388,Atorvastatin (10mg) + Fenofibrate (160mg) + Ezetimibe (10mg),unknown molecule: ezetimibe
+jan_aushadhi,2389,Atorvastatin 10mg + Ezetimibe 10mg Tablets 10's,unknown molecule: ezetimibe
+jan_aushadhi,2390,Atorvastatin 20mg + Ezetimibe 10mg Tablets 10's,unknown molecule: ezetimibe
+jan_aushadhi,2391,Azelaic acid 10% w/w and Benzoic acid 0.2% w/w (as preservat,unknown molecule: azelaic acid
+jan_aushadhi,2392,Azelnidipine Tablets IP 16mg 10's,unknown molecule: azelnidipine
+jan_aushadhi,2393,Azelnidipine 8mg + Telmisartan 40mg Tablets 10's,unknown molecule: azelnidipine
+jan_aushadhi,2394,Azelnidipine Tablets IP 8mg 10's,unknown molecule: azelnidipine
+jan_aushadhi,2395,Baricitinib Tablets 4mg 7's,unknown molecule: baricitinib
+jan_aushadhi,2396,Benedipine (4mg) + Telmisartan (40mg) + Chlorthalidone (6.25,unknown molecule: benedipine
+jan_aushadhi,2397,Bethanechol Chloride 25mg Tablets 10's,unknown molecule: bethanechol chloride
+jan_aushadhi,2398,Bortezomib 2mg powder for Injection Vial with WFI,unknown molecule: bortezomib
+jan_aushadhi,2399,Bortezomib 2.5mg powder for Injection Vial with WFI,unknown molecule: bortezomib
+jan_aushadhi,2400,Caffeine (30mg) + Diphenhydramine (25mg) + Paracetamol (500m,unknown molecule: caffeine
+jan_aushadhi,2401,Carbimazole Tablets IP 20mg 100's in Amber Coloured Glass Bo,unknown molecule: carbimazole
+jan_aushadhi,2402,Cefadroxil Oral Suspension IP 125mg per 5ml (dry syrup) 30ml,unknown molecule: cefadroxil
+jan_aushadhi,2403,Ceftazidime 2gm and Avibactam 0.5gm for Concentrate for Solu,unknown molecule: ceftazidime
+jan_aushadhi,2404,Ciclopirox Olamine Cream 1% w/v 50 gm Lami Tube in Mono Cart,unknown molecule: ciclopirox
+jan_aushadhi,2405,Ciclopirox Olamine Nail Lacquer 8% w/v 2.5ml with applicator,unknown molecule: ciclopirox nail
+jan_aushadhi,2407,Conjugated Estrogens 0.625mg Tablets 28's,unknown molecule: conjugated estrogens
+jan_aushadhi,2408,Crizotinib Capsules 250mg 10's Bottle,unknown molecule: crizotinib
+jan_aushadhi,2409,Dapagliflozin 10mg+ Vildagliptin (Sustained release)100mg Ta,unknown molecule: dapagliflozin
+jan_aushadhi,2410,Dapagliflozin 5mg+ Vildagliptin (Sustained release)100mg Tab,unknown molecule: dapagliflozin
+jan_aushadhi,2411,Dasatinib Tablets 20mg 60's Bottle in Monopack,unknown molecule: dasatinib
+jan_aushadhi,2412,Dasatinib Tablets 50mg 60's Bottle in Monopack,unknown molecule: dasatinib
+jan_aushadhi,2413,Dasatinib Tablets 70mg 60's Bottle in Monopack,unknown molecule: dasatinib
+jan_aushadhi,2414,"Diclofenac Diethylamine 1.16% w/w, Sesame Oil 2.50% w/w, Lin",unknown molecule: diclofenac diethylamine
+jan_aushadhi,2415,Dolutegravir Tablets 50mg 30's Bottle,unknown molecule: dolutegravir
+jan_aushadhi,2416,Eltrombopag Tablets 25mg 7's,unknown molecule: eltrombopag
+jan_aushadhi,2417,Eltrombopag Tablets 50mg 7's,unknown molecule: eltrombopag
+jan_aushadhi,2418,Ezetimibe Tablets IP 10mg 10's,unknown molecule: ezetimibe
+jan_aushadhi,2419,Ezetimibe Tablets IP 5mg 10's,unknown molecule: ezetimibe
+jan_aushadhi,2420,Faropenem (200mg) + Clavulanic Acid (125mg) Tablets 6's,unknown molecule: faropenem
+jan_aushadhi,2421,Fusidic Acid 2%w/w and Hydrocortisone Acetate Cream 1% w/w 1,parse_status=missing_strength
+jan_aushadhi,2422,"Glycolic Acid 2% w/v, Salicylic acid 1% w/v, Niacinamide 0.5",parse_status=no_form
+jan_aushadhi,2423,Hydrocortisone Acetate Cream IP 1% w/w 15 g,unknown molecule: hydrocortisone
+jan_aushadhi,2424,Itraconazole (1% w/w) Gel 15 g,unknown molecule: itraconazole
+jan_aushadhi,2425,Ivermectin Cream 1% w/w 15 g,unknown molecule: ivermectin
+jan_aushadhi,2426,Leflunomide 10mg Tablets 10's,unknown molecule: leflunomide
+jan_aushadhi,2427,Lenalidomide Capsules 25mg 30's in PET bottle in Mono Carton,unknown molecule: lenalidomide
+jan_aushadhi,2428,Lenalidomide Capsules 5mg 30's in PET bottle in Mono Carton,unknown molecule: lenalidomide
+jan_aushadhi,2429,Levodopa 200mg and Carbidopa 50mg Prolonged Release Tablets ,unknown molecule: levodopa
+jan_aushadhi,2430,Levosalbutamol 50mcg and Beclomethasone 50mcg Inhaler 200 MD,unknown molecule: levosalbutamol
+jan_aushadhi,2431,Lincomycin 250mg Capsules 10's,unknown molecule: lincomycin
+jan_aushadhi,2432,Lincomycin 500mg Capsules 10's,unknown molecule: lincomycin
+jan_aushadhi,2433,Luliconazole Cream IP 1% w/w 30gm 30gm Lami-Tube in Monopack,unknown molecule: luliconazole
+jan_aushadhi,2434,Macitentan Tablets 10mg 10's,unknown molecule: macitentan
+jan_aushadhi,2435,Mebendazole Oral Suspension 100mg per ml 30ml,unknown molecule: mebendazole
+jan_aushadhi,2436,Mebeverine (135mg) + Chlordiazepoxide (5mg) Tablets 10's,unknown molecule: mebeverine
+jan_aushadhi,2437,Methotrexate Tablets IP 15mg 10's,unknown molecule: methotrexate
+jan_aushadhi,2438,Methotrexate Tablets IP 20mg 10's,unknown molecule: methotrexate
+jan_aushadhi,2439,Metoclopramide Hydrochloride Syrup IP 5mg per 5ml 60ml,unknown molecule: metoclopramide
+jan_aushadhi,2440,Metoprolol Extended Release Tablets IP 100mg 10's,ambiguous salt (no salt word): Metoprolol
+jan_aushadhi,2441,Metronidazole (1% w/w) + Povidone Iodine (5% w/w) Ointment 2,unknown molecule: metronidazole
+jan_aushadhi,2442,Midodrine Hydrochloride Tablets 10mg 10's,unknown molecule: midodrine
+jan_aushadhi,2443,Midodrine Hydrochloride Tablets 2.5mg 10's,unknown molecule: midodrine
+jan_aushadhi,2444,Midodrine Hydrochloride Tablets 5mg 10's,unknown molecule: midodrine
+jan_aushadhi,2445,Nebivolol 2.5mg + Amlodipine 2.5mg Tablets 10's,unknown molecule: nebivolol
+jan_aushadhi,2446,Nebivolol 5mg + Amlodipine 5mg Tablets 10's,unknown molecule: nebivolol
+jan_aushadhi,2447,Nintedanib Soft Gelatin Capsules 100mg 10's,unknown molecule: nintedanib soft gelatin
+jan_aushadhi,2449,Oral Rehydration Salts IP (WHO Formula) Orange Flavour Sache,unknown molecule: rehydration salts who formula orange flavour
+jan_aushadhi,2450,Ozenoxacin Cream 1% w/w 10gm Lami-Tube in Monopack,unknown molecule: ozenoxacin
+jan_aushadhi,2451,Ozenoxacin Lotion 2% w/w 10ml in Monopack,unknown molecule: ozenoxacin
+jan_aushadhi,2452,Pazopanib Tablets 200mg 30's bottle in Monopack,unknown molecule: pazopanib
+jan_aushadhi,2453,Pazopanib Tablets 400mg 30's bottle in Monopack,unknown molecule: pazopanib
+jan_aushadhi,2454,Penicillin G Tablets 400000 IU 10's,unknown molecule: penicillin g
+jan_aushadhi,2455,Penicillin G Tablets 800000 IU 10's,unknown molecule: penicillin g
+jan_aushadhi,2456,Pepsin (12.50g) + Alpha-amylase (18.75mg) Capsules 10's,unknown molecule: pepsin
+jan_aushadhi,2457,Propranolol Tablets IP 20mg 10's,unknown molecule: propranolol
+jan_aushadhi,2458,Quetiapine Tablets IP 50mg 10's,unknown molecule: quetiapine
+jan_aushadhi,2461,Remogliflozin Etabonate 100mg and Teneligliptin 10mg Tablets,unknown molecule: remogliflozin etabonate
+jan_aushadhi,2462,"Remogliflozin Etabonate 100mg, Vildagliptin 50mg and Metform",unknown molecule: remogliflozin etabonate
+jan_aushadhi,2463,Repaglinide 0.5mg and Voglibose 0.2mg Tablets IP 10's,unknown molecule: repaglinide
+jan_aushadhi,2464,Repaglinide 0.5mg and Voglibose 0.3mg Tablets IP 10's,unknown molecule: repaglinide
+jan_aushadhi,2465,Repaglinide 1mg and Voglibose 0.2mg Tablets IP 10's,unknown molecule: repaglinide
+jan_aushadhi,2466,Repaglinide 1mg and Voglibose 0.3mg Tablets IP 10's,unknown molecule: repaglinide
+jan_aushadhi,2467,Salmeterol 50mcg and Fluticasone 500mcg Rotacaps 30's in Mon,unknown molecule: salmeterol
+jan_aushadhi,2468,Sorafenib Tablets 200mg 120's Bottle,unknown molecule: sorafenib
+jan_aushadhi,2469,Sunitinib Capsules 12.5mg 28's Bottle,unknown molecule: sunitinib
+jan_aushadhi,2470,Sunitinib Capsules 25mg 28's Bottle,unknown molecule: sunitinib
+jan_aushadhi,2471,Telmisartan 40mg + Cilnidipine 10mg + Metoprolol ER 25 Table,parse_status=missing_strength
+jan_aushadhi,2472,Telmisartan 40mg + Cilnidipine 10mg + Metoprolol ER 50 Table,parse_status=missing_strength
+jan_aushadhi,2473,Telmisartan 40mg + Metoprolol ER 25mg + Chlorthalidon 12.5mg,unknown molecule: metoprolol er
+jan_aushadhi,2474,Temozolomide Capsules IP 20mg 5's in bottle,unknown molecule: temozolomide
+jan_aushadhi,2475,Teneligliptin 20mg and Dapagliflozin 10mg Tablets 10's,unknown molecule: dapagliflozin
+jan_aushadhi,2476,Teneligliptin 20mg and Dapagliflozin 5mg Tablets 10's,unknown molecule: dapagliflozin
+jan_aushadhi,2477,Thalidomide Capsules 100mg 10's,unknown molecule: thalidomide
+jan_aushadhi,2478,Thalidomide Capsules 200mg 10's,unknown molecule: thalidomide
+jan_aushadhi,2479,Thalidomide Capsules 50mg 10's,unknown molecule: thalidomide
+jan_aushadhi,2481,Ticagrelor Tablets IP 60mg 10's,unknown molecule: ticagrelor
+jan_aushadhi,2482,Topiroxostat Tablets 20mg 10's,unknown molecule: topiroxostat
+jan_aushadhi,2483,Topiroxostat Tablets 40mg 10's,unknown molecule: topiroxostat
+jan_aushadhi,2484,Topiroxostat Tablets 60mg 10's,unknown molecule: topiroxostat
+jan_aushadhi,2485,Torasemide 10mg + Spironolactone 25mg Tablets 10's,unknown molecule: torasemide
+jan_aushadhi,2486,Travoprost 40mcg and Timolol 5mg Eye Drops 2.5ml,unknown molecule: travoprost
+jan_aushadhi,2487,Vortioxetine Tablets 10mg 10's,unknown molecule: vortioxetine
+jan_aushadhi,2488,Vortioxetine Tablets 20mg 10's,unknown molecule: vortioxetine
+jan_aushadhi,2489,Vortioxetine Tablets 5mg 10's,unknown molecule: vortioxetine
+jan_aushadhi,2491,Cetirizine Tablets IP 5mg 10's,unknown molecule: cetirizine
+jan_aushadhi,2493,Povidone- Iodine Solution IP 10 % w/v 100 ml Bottle,unknown molecule: povidone- iodine
+jan_aushadhi,2497,Dapagliflozin 5mg and Metformin Hydrochloride (Extended Rele,unknown molecule: dapagliflozin
+jan_aushadhi,2498,Clozapine tablets IP 200mg 10's,unknown molecule: clozapine
+jan_aushadhi,2499,"Aceclofenac 1.00% w/w, Menthol 5.00% w/w Spray 100ml",unknown molecule: aceclofenac
+jan_aushadhi,2500,"Aceclofenac 1.5% w/w gel, 30g 30g",unknown molecule: aceclofenac
+jan_aushadhi,2501,Ambrisentan Tablets 10mg 10's,unknown molecule: ambrisentan
+jan_aushadhi,2502,Ambrisentan Tablets 5mg 10's,unknown molecule: ambrisentan
+jan_aushadhi,2503,Janaushadhi Antiseptic Bandage Spray (Cetrimide 0.10% w/w wi,unknown molecule: janaushadhi antiseptic bandage
+jan_aushadhi,2504,Azilsartan Medoxomil Tablets 20mg 10's,unknown molecule: azilsartan medoxomil
+jan_aushadhi,2505,Azilsartan Medoxomil Tablets 80mg 10's,unknown molecule: azilsartan medoxomil
+jan_aushadhi,2506,Benzoic acid 6% w/w and Salicylic acid 3% w/w IP Ointment 15,unknown molecule: benzoic acid
+jan_aushadhi,2507,Betamethasone Sodium Phosphate 0.1% w/v and Neomycin Sulphat,unknown molecule: betamethasone
+jan_aushadhi,2508,Betamethasone Sodium Phosphate 0.1% w/v and Ofloxacin 0.3% w,unknown molecule: betamethasone
+jan_aushadhi,2509,Bilastine 10mg and Montelukast 4mg Orodispersible Tablets 10,unknown molecule: bilastine
+jan_aushadhi,2510,Janaushadhi Burn Relief Spray (Lidocaine 3% w/w and Benzetho,unknown molecule: janaushadhi burn relief
+jan_aushadhi,2511,"Calamine 8% w/w, Aloe Vera Gel 10% w/w, Light Liquid Paraffi",parse_status=missing_strength
+jan_aushadhi,2512,"Calcium aspartate (500mg), Calcium Orotate (500mg), Calcitri",parse_status=missing_strength
+jan_aushadhi,2513,Calcium Citrate and Vitamin D3 Chewable Tablets 30's in cont,parse_status=missing_strength
+jan_aushadhi,2514,"Cefixime 200 mg, Cloxacillin 500 mg (ER) and Lactic Acid Bac",parse_status=missing_strength
+jan_aushadhi,2515,"Chlorhexidine Gluconate 0.2% w/v, Sodium Fluoride 0.05% w/v ",unknown molecule: chlorhexidine
+jan_aushadhi,2516,"Chloroxylenol 4.80% w/v, Terpineol 9% v/v, Absolute Alcohol ",unknown molecule: chloroxylenol
+jan_aushadhi,2517,Citicoline Syrup 500mg per 5ml 60 ml Bottle,unknown molecule: citicoline
+jan_aushadhi,2518,Clotrimazole Vaginal Gel 2% w/w 30g in Mono-carton with Appl,unknown molecule: clotrimazole vaginal
+jan_aushadhi,2519,Combi kit of Torasemide 20mg Tablets and Eplerenone 25mg Tab,unknown molecule: combi kit of torasemide
+jan_aushadhi,2520,Combipack of Ambrisentan 5mg and Tadalafil 20mg Tablets 20's,unknown molecule: combipack of ambrisentan
+jan_aushadhi,2521,Dapagliflozin 10mg and Sitagliptin 50mg Tablets 10's,unknown molecule: dapagliflozin
+jan_aushadhi,2522,"Dapagliflozin 10mg, Sitagliptin 100mg and Metformin Hydrochl",unknown molecule: dapagliflozin
+jan_aushadhi,2523,"Dapagliflozin 10mg, Sitagliptin 100mg and Metformin Hydrochl",unknown molecule: dapagliflozin
+jan_aushadhi,2524,Dapagliflozin 5mg and Metformin Hydrochloride (Extended Rele,unknown molecule: dapagliflozin
+jan_aushadhi,2525,Dapagliflozin 5mg and Sitagliptin 100mg Tablets 10's,unknown molecule: dapagliflozin
+jan_aushadhi,2526,Deferasirox Dispersible Tablets 180mg 10's,unknown molecule: deferasirox dispersible
+jan_aushadhi,2527,Deferasirox Dispersible Tablets 250mg 30's,unknown molecule: deferasirox dispersible
+jan_aushadhi,2528,Deferasirox Dispersible Tablets 360mg 10's,unknown molecule: deferasirox dispersible
+jan_aushadhi,2529,Deferasirox Dispersible Tablets 400mg 10's,unknown molecule: deferasirox dispersible
+jan_aushadhi,2530,Deferasirox Dispersible Tablets 500mg 30's,unknown molecule: deferasirox dispersible
+jan_aushadhi,2531,Deferiprone Capsules 250mg 50's,unknown molecule: deferiprone
+jan_aushadhi,2532,Deferiprone Capsules 500mg 50's,unknown molecule: deferiprone
+jan_aushadhi,2533,Deflazacort oral Suspension 6mg per 5ml 30ml in Mono-carton ,unknown molecule: deflazacort
+jan_aushadhi,2534,Denosumab (r-DNA origin) 60mg/ml in Pre-filled Syringe 1ml P,parse_status=no_form
+jan_aushadhi,2535,Diclofenac 200mg Transdermal patch 10's in Mono-carton,ambiguous salt (no salt word): Diclofenac
+jan_aushadhi,2536,"Diclofenac Diethylamine 1.16% w/w, Sesame oil 2.5% w/w, Lins",unknown molecule: diclofenac diethylamine
+jan_aushadhi,2537,"Diclofenac Sodium 2% w/v, Methyl Salicylate 10% w/v, Menthol",unknown molecule: methyl salicylate
+jan_aushadhi,2538,Diclofenac Sodium 50mg and Thiocolchicoside 4mg Tablets 10's,unknown molecule: thiocolchicoside
+jan_aushadhi,2539,Diclofenac Sodium 50mg and Thiocolchicoside 8mg Tablets 10's,unknown molecule: thiocolchicoside
+jan_aushadhi,2540,Drotaverine Hydrochloride Injection 40mg per 2ml 2ml Ampoule,unknown molecule: drotaverine
+jan_aushadhi,2541,Duloxetin Hydrochloride (Delayed Release) 20mg and Mecobalam,unknown molecule: duloxetin
+jan_aushadhi,2542,Duloxetin Hydrochloride (Delayed Release) 30mg and Mecobalam,unknown molecule: duloxetin
+jan_aushadhi,2543,Ebastine 10mg and Phenylephrine 10mg Tablets 10's,unknown molecule: ebastine
+jan_aushadhi,2544,Efonidipine Hydrochloride Ethanolate 20mg Tablets 10's,unknown molecule: efonidipine ethanolate
+jan_aushadhi,2545,Efonidipine Hydrochloride Ethanolate 40mg Tablets 10's,unknown molecule: efonidipine ethanolate
+jan_aushadhi,2546,Empagliflozin 25mg and Linagliptin 5mg Tablets 10's,unknown molecule: empagliflozin
+jan_aushadhi,2547,Entacapone Tablets IP 200mg 10's,unknown molecule: entacapone
+jan_aushadhi,2548,Eplerenone 50mg Tablets 10's,unknown molecule: eplerenone
+jan_aushadhi,2549,Etizolam 0.5mg and Escitalopram Oxalate 10mg Tablets 10's,unknown molecule: etizolam
+jan_aushadhi,2550,Etizolam 0.5mg and Escitalopram Oxalate 5mg Tablets 10's,unknown molecule: etizolam
+jan_aushadhi,2551,Etizolam Controlled release Tablets IP 1.5mg 10's,unknown molecule: etizolam
+jan_aushadhi,2552,Etoricoxib 60mg and Pregabalin 75mg (SR) Tablets 10's,unknown molecule: etoricoxib
+jan_aushadhi,2553,Feracrylum 1% w/w Gel 15g in Mono-carton,unknown molecule: feracrylum
+jan_aushadhi,2554,"Feracrylum 3% w/w, Centbucridine 0.5% w/w Gel 20g in Mono-ca",unknown molecule: feracrylum
+jan_aushadhi,2555,Ferric Carboxymaltose Injection 50mg/ml 10ml Vial,unknown molecule: ferric carboxymaltose
+jan_aushadhi,2556,Fluconazole Dusting Powder 2% w/w 30g,unknown molecule: fluconazole dusting
+jan_aushadhi,2557,"Fluocinolone acetonide 0.01% w/w, Miconazole 2% w/w and Neom",unknown molecule: fluocinolone acetonide
+jan_aushadhi,2558,"Janaushadhi Footcare Cream (Urea 10% w/w, Lactic acid 10% w/",unknown molecule: janaushadhi footcare
+jan_aushadhi,2559,Frusemide 40mg and Amiloride 5mg Tablets 10's,unknown molecule: amiloride
+jan_aushadhi,2560,Frusemide 40mg and Potassium Chloride 600mg (CR) Tablets 10',unknown molecule: chloride cr
+jan_aushadhi,2561,Gabapentin 200mg and Nortriptyline 10mg Tablets 10's,unknown molecule: gabapentin
+jan_aushadhi,2562,"Gabapentin 6% w/w, Lignocaine 5% w/w and Baclofen 2% w/w gel",unknown molecule: gabapentin
+jan_aushadhi,2563,"Hydroquinone 2% w/w, Tretinoin 0.05% w/w and Fluocinolone ac",unknown molecule: hydroquinone
+jan_aushadhi,2564,"Hydroquinone 4% w/w, Tretinoin 0.05% w/w and Fluocinolone ac",unknown molecule: hydroquinone
+jan_aushadhi,2565,Hydroxyzine Hydrochloride Drops 6mg per ml 15ml in Mono-cart,unknown molecule: hydroxyzine
+jan_aushadhi,2566,Hydroxyzine Hydrochloride Syrup 10mg per 5ml 100ml with meas,unknown molecule: hydroxyzine
+jan_aushadhi,2568,Iguratimod Tablets 25mg 10's,unknown molecule: iguratimod
+jan_aushadhi,2569,Ilaprazole (gastro-resistant) 10mg and Domperidone (Prolonge,unknown molecule: ilaprazole
+jan_aushadhi,2570,Imeglimin Hydrochloride Tablets 1000mg 10's,unknown molecule: imeglimin
+jan_aushadhi,2571,Imeglimin Hydrochloride Tablets 500mg 10's,unknown molecule: imeglimin
+jan_aushadhi,2572,Indacaterol 150mcg and Mometasone Furoate 160mcg Powder for ,unknown molecule: indacaterol
+jan_aushadhi,2573,Indacaterol 150mcg and Mometasone Furoate 320mcg Powder for ,unknown molecule: indacaterol
+jan_aushadhi,2574,Indacaterol 150mcg and Mometasone Furoate 80mcg Powder for I,unknown molecule: indacaterol
+jan_aushadhi,2575,Ipratropium Bromide Inhaler 20mcg 200 MDI,unknown molecule: ipratropium
+jan_aushadhi,2576,Itraconazole Dusting Powder 1% w/w 30g,unknown molecule: itraconazole dusting
+jan_aushadhi,2577,Ivermectin 1.5mg and Albendazole 200mg Oral Suspension 10ml ,unknown molecule: ivermectin
+jan_aushadhi,2578,Ketoconazole 2% w/v and Zinc Pyrithione 1% w/v Shampoo 100ml,parse_status=no_form
+jan_aushadhi,2579,Ketoconazole Dusting Powder 2% w/w 30g,unknown molecule: ketoconazole dusting
+jan_aushadhi,2580,Ketoprofen 2.5% Gel 30g in Mono-carton,unknown molecule: ketoprofen
+jan_aushadhi,2581,L-Arginine 3g and Proanthocyanidin 75 mg Granules (Sugar Fre,unknown molecule: l-arginine
+jan_aushadhi,2582,Latanoprost 50mcg and Timolol Maleate 5mg Opthalmic solution,unknown molecule: latanoprost
+jan_aushadhi,2583,Leucovorin Calcium Tablets IP 15mg 10's,unknown molecule: leucovorin
+jan_aushadhi,2584,Levetiracetam Prolonged Release Tablets IP 1000mg 10's,unknown molecule: levetiracetam
+jan_aushadhi,2585,"Levocetirizine Dihydrochloride 5mg, Montelukast 10mg and Amb",unknown molecule: levocetirizine dihydrochloride
+jan_aushadhi,2586,Levocloperastine 20mg and Chlorpheniramine Maleate 4mg per 5,unknown molecule: levocloperastine
+jan_aushadhi,2587,Levocloperastine Oral Suspension 20mg per 5ml 100ml,unknown molecule: levocloperastine
+jan_aushadhi,2588,"Levodopa 100mg , Carbidopa 25mg and Entacapone 200mg Tablets",unknown molecule: levodopa
+jan_aushadhi,2589,"Levodopa 150mg , Carbidopa 37.5mg and Entacapone 200mg Table",unknown molecule: levodopa
+jan_aushadhi,2590,"Levodopa 50mg, Carbidopa 12.5mg and Entacapone 200mg Tablets",unknown molecule: levodopa
+jan_aushadhi,2591,Lignocaine (Lidocaine) Hydrochloride 1.5% w/w and Nifedipine,unknown molecule: lignocaine lidocaine
+jan_aushadhi,2592,Lignocaine (Lidocaine) Hydrochloride 2.5% w/w and Prilocaine,unknown molecule: lignocaine lidocaine
+jan_aushadhi,2594,"Lignocaine 4% w/w, Metronidazole 1% w/w and Sucralfate 7% w/",unknown molecule: lignocaine
+jan_aushadhi,2595,Linagliptin 2.5mg and Dapagliflozin 10mg Tablets 10's,unknown molecule: linagliptin
+jan_aushadhi,2596,Linagliptin 2.5mg and Dapagliflozin 5mg Tablets 10's,unknown molecule: linagliptin
+jan_aushadhi,2597,Linagliptin 2.5mg and Metformin 850mg Tablets 10's,unknown molecule: linagliptin
+jan_aushadhi,2598,Linagliptin 5mg and Dapagliflozin 10mg Tablets 10's,unknown molecule: linagliptin
+jan_aushadhi,2599,Linagliptin 5mg and Dapagliflozin 5mg Tablets 10's,unknown molecule: linagliptin
+jan_aushadhi,2601,Lobeglitazone Sulfate Tablets 0.5mg 10's,unknown molecule: lobeglitazone
+jan_aushadhi,2602,Methotrexate Injection IP 25mg/ml 1ml Ampoule,unknown molecule: methotrexate
+jan_aushadhi,2603,Methotrexate Injection IP 50mg/2ml 2ml Ampoule,unknown molecule: methotrexate
+jan_aushadhi,2604,Metronidazole 2% w/w and Mupirocin 2% w/w Ointment 5g,unknown molecule: metronidazole
+jan_aushadhi,2605,"Miconazole Nitrate 20mg, Mometasone Furoate 1mg and Nadiflox",unknown molecule: miconazole
+jan_aushadhi,2606,Molnupiravir Capsules 200mg 10's,unknown molecule: molnupiravir
+jan_aushadhi,2607,Montelukast Sodium 10mg and Ebastine 10mg Tablets 10's,unknown molecule: ebastine
+jan_aushadhi,2608,"Janaushadhi Mouth Ulcer Gel (Choline Salicylate 8.7% w/w, Li",unknown molecule: janaushadhi mouth ulcer
+jan_aushadhi,2609,Naftifine Hydrochloride Cream 2% w/w 20g in Mono-carton,unknown molecule: naftifine
+jan_aushadhi,2610,"Neomycin Sulphate 3400 Units, Polymyxin B Sulfate 5000 units",unknown molecule: neomycin
+jan_aushadhi,2611,Neostigmine Methylsulphate Injection IP 0.5mg/ml 5ml Ampoule,unknown molecule: neostigmine methylsulphate
+jan_aushadhi,2612,Neostigmine Methylsulphate Injection IP 2.5mg/ml 1ml Ampoule,unknown molecule: neostigmine methylsulphate
+jan_aushadhi,2613,Nitrofurantoin 50mg Tablets 10's,unknown molecule: nitrofurantoin
+jan_aushadhi,2614,Nitrofurantoin Sustained Release Tablets 100mg 15's,unknown molecule: nitrofurantoin
+jan_aushadhi,2615,Norethisterone Acetate Controlled Release Tablets 10mg 10's,unknown molecule: norethisterone
+jan_aushadhi,2616,Ofloxacin 100mg and Metronidazole 200mg per 5ml Oral Suspens,unknown molecule: ofloxacin
+jan_aushadhi,2617,"Janaushadhi Pain Relief Spray (Wintergreen Tel 20% w/w, karp",unknown molecule: janaushadhi pain relief
+jan_aushadhi,2618,Panitumumab 100mg Infusion 5ml Vial,unknown molecule: panitumumab
+jan_aushadhi,2619,Panitumumab 400mg Infusion 20ml Vial,unknown molecule: panitumumab
+jan_aushadhi,2620,"Papain 10mg, Fungal Diastase (Alpha Amylase 1:800) 20mg, Car",unknown molecule: papain
+jan_aushadhi,2621,Papain 60mg and Fungal Diastase (Alpha Amylase 1:800) 75mg S,unknown molecule: papain
+jan_aushadhi,2622,Potassium Nitrate 5% w/w and Sodium Monofluoro Phosphate 0.7,unknown molecule: 
+jan_aushadhi,2623,Povidone Iodine IP 5% w/w Spray 50ml,unknown molecule: povidone iodine
+jan_aushadhi,2624,Quetiapine Prolonged release Tablets IP 300mg 10's,unknown molecule: quetiapine
+jan_aushadhi,2625,Rasagiline Tablets 0.5mg 10's,unknown molecule: rasagiline
+jan_aushadhi,2626,Rasagiline Tablets 1mg 10's,unknown molecule: rasagiline
+jan_aushadhi,2627,Selexipag Tablets 200mcg 10's,unknown molecule: selexipag
+jan_aushadhi,2628,Selexipag Tablets 400mcg 10's,unknown molecule: selexipag
+jan_aushadhi,2629,Sertaconazole Dusting Powder 2% w/w 30g,unknown molecule: sertaconazole dusting
+jan_aushadhi,2630,Sildenafil Tablets IP 20mg 10's,unknown molecule: sildenafil
+jan_aushadhi,2631,Sirolimus Tablets 1mg 10's,unknown molecule: sirolimus
+jan_aushadhi,2633,Strontium chloride hexahydrate 10% w/w Toothpaste 100g,parse_status=no_form
+jan_aushadhi,2634,"Surgical Spirit IP (Methyl Salicylate 0.5% v/v, Diethyl Ptha",parse_status=no_form
+jan_aushadhi,2639,Terbinafine Hydrochloride Dusting Powder 1% w/w 30g,unknown molecule: terbinafine dusting
+jan_aushadhi,2640,"Throat Spray (Chamomile extract, peppermint oil, Sage oil, P",unknown molecule: throat
+jan_aushadhi,2641,Tobramycin 0.3% w/v and Fluoromethalone 0.1% w/v Opthalmic S,unknown molecule: tobramycin
+jan_aushadhi,2642,Tofacitinib 2.0% w/w Ointment 20g,unknown molecule: tofacitinib
+jan_aushadhi,2643,Tofacitinib Extended Release Tablets 11mg 10's,unknown molecule: tofacitinib
+jan_aushadhi,2644,Tofacitinib Extended Release Tablets 22mg 10's,unknown molecule: tofacitinib
+jan_aushadhi,2645,Tofacitinib Tablets 10mg 10's,unknown molecule: tofacitinib
+jan_aushadhi,2646,Tofacitinib Tablets 5mg 10's,unknown molecule: tofacitinib
+jan_aushadhi,2647,Tolperisone Hydrochloride 150mg and Diclofenac Sodium 50mg T,unknown molecule: tolperisone
+jan_aushadhi,2648,Torasemide 10mg and Amiloride 5mg Tablets 10's,unknown molecule: torasemide
+jan_aushadhi,2649,Tramadol Hydrochloride (IR) 50mg and Diclofenac Sodium (SR) ,unknown molecule: tramadol ir
+jan_aushadhi,2650,Tranylcypromine Tablets 10mg 10's,unknown molecule: tranylcypromine
+jan_aushadhi,2651,Triclofos oral Solution IP 30ml in Mono-carton,unknown molecule: triclofos
+jan_aushadhi,2652,Tulobuterol Transdermal patch 0.5mg 14's in Mono-carton,unknown molecule: tulobuterol
+jan_aushadhi,2657,Acyclovir Dispersible Tablets IP 200 mg 5's,unknown molecule: acyclovir dispersible
+jan_aushadhi,2658,Amisulpride Tablets IP 25 mg 10's,unknown molecule: amisulpride
+jan_aushadhi,2659,Amisulpride Sustained Release Tablets 100 mg 10's,unknown molecule: amisulpride
+jan_aushadhi,2660,Amisulpride Sustained Release Tablets 200 mg 10's,unknown molecule: amisulpride
+jan_aushadhi,2661,Amisulpride Sustained Release Tablets 300 mg 10's,unknown molecule: amisulpride
+jan_aushadhi,2662,Amisulpride Sustained Release Tablets 400 mg 10's,unknown molecule: amisulpride
+jan_aushadhi,2663,Budesonide 160 mcg and Formoterol 4.5mcg Inhalation Powder 6,unknown molecule: budesonide
+jan_aushadhi,2664,Cabozantinib Tablets 20 mg 30's bottle,unknown molecule: cabozantinib
+jan_aushadhi,2665,Cabozantinib Tablets 40 mg 30's bottle,unknown molecule: cabozantinib
+jan_aushadhi,2666,Cabozantinib Tablets 60 mg 30's bottle,unknown molecule: cabozantinib
+jan_aushadhi,2667,Cariprazine Capsules 1.5 mg 10's,unknown molecule: cariprazine
+jan_aushadhi,2668,Cariprazine Capsules 3 mg 10's,unknown molecule: cariprazine
+jan_aushadhi,2669,Cariprazine Capsules 4.5 mg 10's,unknown molecule: cariprazine
+jan_aushadhi,2670,Cariprazine Capsules 6 mg 10's,unknown molecule: cariprazine
+jan_aushadhi,2671,Cefazolin Sodium Injection IP 250 mg Vial with WFI,unknown molecule: cefazolin
+jan_aushadhi,2672,Cefazolin Sodium Injection IP 500 mg Vial with WFI,unknown molecule: cefazolin
+jan_aushadhi,2673,Cefazolin Sodium Injection IP 1g Vial with WFI,unknown molecule: cefazolin
+jan_aushadhi,2674,Clindamycin Phosphate Gel 1%w/w 20gm Tube,unknown molecule: clindamycin
+jan_aushadhi,2675,Cyclobenzaprine Extended-release Capsules 15mg 10's,unknown molecule: cyclobenzaprine
+jan_aushadhi,2677,"Dapagliflozin 10mg, Vildagliptin 100mg (SR) and Metformin Hy",unknown molecule: dapagliflozin
+jan_aushadhi,2678,"Dapagliflozin 10mg, Vildagliptin 100mg (SR) and Metformin Hy",unknown molecule: dapagliflozin
+jan_aushadhi,2679,Desloratadine Tablets 10 mg 10's,unknown molecule: desloratadine
+jan_aushadhi,2680,Dexchlorpheniramine Maleate Sustained Release Tablets 6mg 10,unknown molecule: dexchlorpheniramine
+jan_aushadhi,2681,Dexchlorpheniramine Maleate Tablets IP 2mg 10's,unknown molecule: dexchlorpheniramine
+jan_aushadhi,2682,Donepezil Hydrochloride Orally Disintegrating Strips 10 mg 1,unknown molecule: donepezil
+jan_aushadhi,2683,Donepezil Hydrochloride Orally Disintegrating Strips 5 mg 10,unknown molecule: donepezil
+jan_aushadhi,2684,Everolimus Tablets 0.25 mg 10's,unknown molecule: everolimus
+jan_aushadhi,2685,Everolimus Tablets 0.5 mg 10's,unknown molecule: everolimus
+jan_aushadhi,2686,Everolimus Tablets 5 mg 10's,unknown molecule: everolimus
+jan_aushadhi,2687,Everolimus Tablets 10 mg 10's,unknown molecule: everolimus
+jan_aushadhi,2688,Feracrylum mouth wash/Gargle 1% w/v (Mint Flavour) 50ml,unknown molecule: feracrylum
+jan_aushadhi,2689,Feracrylum Sterile Antiseptic Solution 1% w/v 100ml,unknown molecule: feracrylum sterile antiseptic
+jan_aushadhi,2690,Fluocinonide Topical Gel 0.05%w/w 15gm Tube,unknown molecule: fluocinonide topical
+jan_aushadhi,2692,Hydrocortisone Tablets 10mg 10's,unknown molecule: hydrocortisone
+jan_aushadhi,2693,Hydrocortisone Tablets 5mg 10's,unknown molecule: hydrocortisone
+jan_aushadhi,2694,Inosine Pranobex Tablets 500 mg 10's,unknown molecule: inosine pranobex
+jan_aushadhi,2695,Itraconazole Capsules 130mg 10's,unknown molecule: itraconazole
+jan_aushadhi,2696,Itraconazole Capsules 65mg 10's,unknown molecule: itraconazole
+jan_aushadhi,2697,Itraconazole Eye drops 1% w/v 5ml Drops,unknown molecule: itraconazole
+jan_aushadhi,2700,Linagliptin 5mg and Metformin Hydrochloride 1000mg Tablets 1,unknown molecule: linagliptin
+jan_aushadhi,2701,Lurasidone Hydrochloride Tablets 20 mg 10's,unknown molecule: lurasidone
+jan_aushadhi,2702,Lurasidone Hydrochloride Tablets 40 mg 10's,unknown molecule: lurasidone
+jan_aushadhi,2703,Lurasidone Hydrochloride Tablets 80 mg 10's,unknown molecule: lurasidone
+jan_aushadhi,2704,Maraviroc Tablets 150 mg 60's in bottle,unknown molecule: maraviroc
+jan_aushadhi,2705,Mecobalamin Orally Disintegrating Strips 1500 mcg 10's in mo,unknown molecule: mecobalamin
+jan_aushadhi,2708,Montelukast Sodium 4mg and Fexofenadine 60mg per 5ml Suspens,unknown molecule: fexofenadine
+jan_aushadhi,2710,N-Acetylcysteine 600 mg And Pyridoxine Hydrochloride 50 mg T,unknown molecule: n-acetylcysteine
+jan_aushadhi,2711,Naproxen 500 mg Delayed Release and Esomeprazole 20mg Tablet,unknown molecule: naproxen
+jan_aushadhi,2712,Nebivolol Hydrochloride Tablets IP 10 mg 10's,unknown molecule: nebivolol
+jan_aushadhi,2713,Nifedipine Extended Release Tablets IP 30 mg 10's,unknown molecule: nifedipine
+jan_aushadhi,2714,Nifedipine Extended Release Tablets IP 60 mg 10's,unknown molecule: nifedipine
+jan_aushadhi,2715,Octreotide long acting release Injection 20mg (Lyophilised) ,unknown molecule: octreotide long acting
+jan_aushadhi,2716,Octreotide long acting release Injection 30mg (Lyophilised) ,unknown molecule: octreotide long acting
+jan_aushadhi,2717,Octreotide injection 50 mcg 1ml Ampoule,unknown molecule: octreotide
+jan_aushadhi,2718,Octreotide injection 100mcg 1ml Ampoule,unknown molecule: octreotide
+jan_aushadhi,2719,Olaparib Tablet 100 mg 30's in bottle,unknown molecule: olaparib
+jan_aushadhi,2720,Olaparib Tablet 150 mg 30's in bottle,unknown molecule: olaparib
+jan_aushadhi,2722,"Olmesartan Medoxomil 20mg, Cilnidipine 10mg and Chlorthalido",unknown molecule: cilnidipine
+jan_aushadhi,2723,"Olmesartan Medoxomil 20mg, Cilnidipine 10mg and Chlorthalido",unknown molecule: cilnidipine
+jan_aushadhi,2724,"Olmesartan Medoxomil 40mg, Cilnidipine 10mg and Chlorthalido",unknown molecule: cilnidipine
+jan_aushadhi,2725,Oseltamivir Phosphate Capsules IP 30mg 10's,unknown molecule: oseltamivir
+jan_aushadhi,2726,Pancreatin Capsules 40000 10's,parse_status=missing_strength
+jan_aushadhi,2727,Pilocarpine Tablets 5mg 10's,unknown molecule: pilocarpine
+jan_aushadhi,2728,Rebamipide Tablets 100 mg 10's,unknown molecule: rebamipide
+jan_aushadhi,2729,Risperidone 2mg Trihexyphenidyl 2 mg Tablets (mouth Dissolvi,unknown molecule: risperidone trihexyphenidyl
+jan_aushadhi,2730,Risperidone 3mg Trihexyphenidyl 2 mg Tablets 10's,unknown molecule: risperidone trihexyphenidyl
+jan_aushadhi,2731,Rivaroxaban Tablet 15 mg 14's,unknown molecule: rivaroxaban
+jan_aushadhi,2732,Rivaroxaban Tablet 2.5 mg 14's,unknown molecule: rivaroxaban
+jan_aushadhi,2733,Rivastigmine Capsules 1.5mg 10's,unknown molecule: rivastigmine
+jan_aushadhi,2734,Rivastigmine Capsules 3mg 10's,unknown molecule: rivastigmine
+jan_aushadhi,2735,Rivastigmine Capsules 4.5 mg 10's,unknown molecule: rivastigmine
+jan_aushadhi,2736,Rivastigmine Capsules 6 mg 10's,unknown molecule: rivastigmine
+jan_aushadhi,2737,Rivastigmine Transdermal Patch 9mg (4.6mg/24 hour) 30's in m,unknown molecule: rivastigmine
+jan_aushadhi,2738,Rivastigmine Transdermal Patch 18mg (9.5mg/24 hour) 30's in ,unknown molecule: rivastigmine
+jan_aushadhi,2739,Rivastigmine Transdermal Patch 27mg (13.3mg/24 hour) 30's in,unknown molecule: rivastigmine
+jan_aushadhi,2740,Rizatriptan Benzoate Orally Disintegrating Strips 5 mg 5's i,unknown molecule: rizatriptan
+jan_aushadhi,2741,Rizatriptan Benzoate Orally Disintegrating Strips 10 mg 5's ,unknown molecule: rizatriptan
+jan_aushadhi,2742,Romiplostim Powder and Solvent for solution for Injection 25,unknown molecule: romiplostim
+jan_aushadhi,2743,Romiplostim Powder and Solvent for solution for Injection 50,unknown molecule: romiplostim
+jan_aushadhi,2744,Latanoprost Eye Drops IP 0.005% w/v (50mcg per ml) 3ml Drop,unknown molecule: latanoprost
+jan_aushadhi,2745,Sildenafil Orally Disintegrating Strips 100 mg 5's in mono-c,unknown molecule: sildenafil
+jan_aushadhi,2750,Tadalafil Oral Disintegrating Strips 10 mg 1's,parse_status=no_form
+jan_aushadhi,2751,Tadalafil Oral Disintegrating Strips 20 mg 1's,parse_status=no_form
+jan_aushadhi,2752,Tadalafil Tablets IP 2.5 mg 10's,unknown molecule: tadalafil
+jan_aushadhi,2753,Tadalafil Tablets IP 5 mg 10's,unknown molecule: tadalafil
+jan_aushadhi,2754,Tadalafil Tablets IP 10 mg 4's,unknown molecule: tadalafil
+jan_aushadhi,2755,"Teneligliptin 20mg, Dapagliflozin 10mg and Metformin Hydroch",unknown molecule: dapagliflozin
+jan_aushadhi,2756,"Teneligliptin 20mg, Dapagliflozin 10mg and Metformin Hydroch",unknown molecule: dapagliflozin
+jan_aushadhi,2758,Torsemide 20 mg and Spironolactone 25 mg Tablets 15's,unknown molecule: torsemide
+jan_aushadhi,2759,Torsemide 5 mg and Spironolactone 50 mg Tablets 15's,unknown molecule: torsemide
+jan_aushadhi,2760,Trazodone Hydrochloride Tablets IP 100 mg 10's,unknown molecule: trazodone
+jan_aushadhi,2761,Trazodone Hydrochloride Tablets IP 25 mg 10's,unknown molecule: trazodone
+jan_aushadhi,2762,Trientine Hydrochloride Capsules 250 mg 100's in Bottle,unknown molecule: trientine
+jan_aushadhi,2763,Ubidecarenone (Co-enzyme Q10) Capsules 100 mg 10's,unknown molecule: ubidecarenone co-enzyme q10
+jan_aushadhi,2764,Ubidecarenone (Co-enzyme Q10) Capsules 300 mg 10's,unknown molecule: ubidecarenone co-enzyme q10
+jan_aushadhi,2765,Vancomycin Hydrochloride for Intravenous Infusion IP 1000 mg,unknown molecule: vancomycin for intravenous
+jan_aushadhi,2766,Vancomycin Hydrochloride Capsules IP 250mg 10's,unknown molecule: vancomycin
+jan_aushadhi,2767,Vasopressin injection IP 20IU 1ml Ampoule,unknown molecule: vasopressin
+jan_aushadhi,2768,Vildagliptin 50mg and Dapagliflozin 5mg Tablets 15's,unknown molecule: dapagliflozin
+jan_aushadhi,2769,Vincristine Injection 1mg 1ml Vial,unknown molecule: vincristine
+jan_aushadhi,2770,Zolpidem Tablets IP 5mg 10's,unknown molecule: zolpidem
+jan_aushadhi,2771,Fluconazole Tablets IP 50 mg 4's,unknown molecule: fluconazole
+jan_aushadhi,2772,Fluconazole Tablets IP 200 mg 4's,unknown molecule: fluconazole
+jan_aushadhi,2773,Fluconazole Tablets IP 400 mg 1's,unknown molecule: fluconazole
+jan_aushadhi,2774,Fluconazole Injection 2mg per ml 100ml Bottle,unknown molecule: fluconazole
+jan_aushadhi,2775,Janaushadhi Urja (Glucose Powder (Orange Flavour) 1kg) 1kg S,parse_status=missing_strength
+jan_aushadhi,2776,Janaushadhi Urja (Glucose Powder 500g) 500g Screw-Cap jar wi,unknown molecule: janaushadhi urja glucose
+jan_aushadhi,2777,Janaushadhi Urja (Glucose Powder 1kg) 1kg Screw-Cap jar with,parse_status=missing_strength
+jan_aushadhi,2778,Janaushadhi Onco-Care Protein Powder 500g HDPE Container,unknown molecule: janaushadhi onco-care protein
+jan_aushadhi,2779,"Janaushadhi Poshan (Malt based food with Cocoa, 1000gm) 1000",parse_status=no_form
+jan_aushadhi,2780,"Janaushadhi Poshan (Malt based food, 1000gm) 1000g HDPE Cont",parse_status=no_form
+jan_aushadhi,2781,Janaushadhi Ragi Malt based food (500gm) 500g HDPE Container,parse_status=no_form
+jan_aushadhi,2782,Janaushadhi Ragi Malt based food (1000gm) 1000g HDPE Contain,parse_status=no_form
+jan_aushadhi,2783,Janaushadhi Ragi Sticks (Chocolate) Screw-cap plastic contai,parse_status=missing_strength
+jan_aushadhi,2784,Janaushadhi Energy Drink (Orange Flavour) 200ml Tetra Pack,parse_status=no_form
+jan_aushadhi,2785,Abiraterone Acetate Tablets 500mg 60's bottle,unknown molecule: abiraterone
+jan_aushadhi,2787,Amlodipine + Indapamide Tablet (5/1.5 Mg) 10's,unknown molecule: indapamide
+jan_aushadhi,2791,Atenolol + Indapamide Tablet (50/2.5 Mg) 10's,unknown molecule: indapamide
+jan_aushadhi,2793,Atenolol + Nifedipine Tablet (50/20 Mg) 10's,unknown molecule: nifedipine
+jan_aushadhi,2794,Atomoxetine Tablet (10 Mg) 10's,unknown molecule: atomoxetine
+jan_aushadhi,2795,Azelaic Acid 20% Cream 15GM,unknown molecule: azelaic acid
+jan_aushadhi,2796,Benidipine + Telmisartan Tablet (4/40 Mg) 15's,unknown molecule: benidipine
+jan_aushadhi,2797,Benzoyl Peroxide 5% Soap 75GM,parse_status=no_form
+jan_aushadhi,2798,Benzoyl Peroxide Gel 5% 15GM,unknown molecule: benzoyl peroxide
+jan_aushadhi,2799,Buspirone Tablet (10 Mg) 10's,unknown molecule: buspirone
+jan_aushadhi,2800,Buspirone Tablet (5 Mg) 10's,unknown molecule: buspirone
+jan_aushadhi,2801,Carbetocin Injection 100mcg /ml 1ML,unknown molecule: carbetocin
+jan_aushadhi,2802,Clonazepam + Propranolol Tablet (0.25/10 Mg) 10's,unknown molecule: clonazepam
+jan_aushadhi,2803,Clonazepam + Propranolol Tablet (0.25/20 Mg) 10's,unknown molecule: clonazepam
+jan_aushadhi,2804,Clonazepam + Propranolol Tablet (0.5/20 Mg) 10's,unknown molecule: clonazepam
+jan_aushadhi,2805,"Combo pack of Vitamin C Injection IP and Vitamin B12, Folic ",parse_status=missing_strength
+jan_aushadhi,2806,Enzalutamide Tablet 40Mg 28's in Bottle,unknown molecule: enzalutamide
+jan_aushadhi,2807,Filgrastim injection 300mcg 1ML Vial,unknown molecule: filgrastim
+jan_aushadhi,2808,Flecanide Tablets 100Mg 10's,unknown molecule: flecanide
+jan_aushadhi,2809,Flecanide Tablets 50Mg 10's,unknown molecule: flecanide
+jan_aushadhi,2810,Fluoxetine 10 Mg Tablet 10's,unknown molecule: fluoxetine
+jan_aushadhi,2811,Fluoxetine Capsules 60Mg 10's,unknown molecule: fluoxetine
+jan_aushadhi,2814,Glycolic Acid Cream 12% 30GM,unknown molecule: glycolic acid
+jan_aushadhi,2815,Glycolic Acid Cream 6% 30GM,unknown molecule: glycolic acid
+jan_aushadhi,2816,Glycopyrrolate Tablet 1Mg 10's,unknown molecule: glycopyrrolate
+jan_aushadhi,2817,Glycopyrrolate Tablet 2Mg 10's,unknown molecule: glycopyrrolate
+jan_aushadhi,2818,Halobetasol & Fusidic Acid Cream 0.05/2% 10GM,non-numeric strength: 0.05/2
+jan_aushadhi,2819,"Human Papillomavirus Quadrivalent (Types 6, 11, 16, And 18) ",parse_status=missing_strength
+jan_aushadhi,2820,Ibrutinib Capsule 140 Mg 30's in Bottle,unknown molecule: ibrutinib
+jan_aushadhi,2821,Imipramine + Diazepam Tablet (25/2 Mg) 10's,unknown molecule: imipramine
+jan_aushadhi,2822,Imipramine + Diazepam Tablet (25/5 Mg) 10's,unknown molecule: imipramine
+jan_aushadhi,2823,Testosterone Enanthate Injection 250mg per 1 ml 1 ML,unknown molecule: testosterone enanthate
+jan_aushadhi,2824,Lenvatinib Capsules IP 4Mg 10's bottle,unknown molecule: lenvatinib
+jan_aushadhi,2825,Levetiracetam Tablets IP 500 Mg XR 10's,unknown molecule: levetiracetam
+jan_aushadhi,2827,Losartan + S- Amlodipine Tablet (50/2.5 Mg) 10's,unknown molecule: s- amlodipine
+jan_aushadhi,2828,Melatonin + Zolpidem Tablet (3/10 Mg) 10's,unknown molecule: melatonin
+jan_aushadhi,2829,Melatonin + Zolpidem Tablet (3/5 Mg) 10's,unknown molecule: melatonin
+jan_aushadhi,2830,Methylphenidate Tablet 10Mg 10's,unknown molecule: methylphenidate
+jan_aushadhi,2831,Methylphenidate Tablet 18Mg 10's,unknown molecule: methylphenidate
+jan_aushadhi,2832,Methylphenidate Tablet 20Mg 10's,unknown molecule: methylphenidate
+jan_aushadhi,2833,Methylphenidate Tablet 5Mg 10's,unknown molecule: methylphenidate
+jan_aushadhi,2834,Metoprolol + Chlorthalidone Tablet (25/6.25 Mg) 10's,ambiguous salt (no salt word): Metoprolol
+jan_aushadhi,2835,Metoprolol + Chlorthalidone Tablet (50/12.5 Mg) 10's,ambiguous salt (no salt word): Metoprolol
+jan_aushadhi,2836,Metoprolol + Chlorthalidone Tablet (50/6.25 Mg) 10's,ambiguous salt (no salt word): Metoprolol
+jan_aushadhi,2837,Minoxidil 5Mg Tablet 10's,unknown molecule: minoxidil
+jan_aushadhi,2838,Naltrexone 50Mg Tablets 10's,unknown molecule: naltrexone
+jan_aushadhi,2839,Nimodipine Tablet (30 Mg) 10's,unknown molecule: nimodipine
+jan_aushadhi,2841,Olmesartan + Metoprolol Tablet (20/25 Mg) 10's,ambiguous salt (no salt word): Metoprolol
+jan_aushadhi,2842,Olmesartan + Metoprolol Tablet (20/50 Mg) 10's,ambiguous salt (no salt word): Metoprolol
+jan_aushadhi,2843,Opipramol Dihydrochloride Tablets (50 Mg) 10's,unknown molecule: opipramol dihydrochloride
+jan_aushadhi,2844,Opipramol Tablet (50 Mg) 10's,unknown molecule: opipramol
+jan_aushadhi,2845,Orlistat Capsules 60Mg 10's,unknown molecule: orlistat
+jan_aushadhi,2846,Perampanel Tablet (2 Mg) 10's,unknown molecule: perampanel
+jan_aushadhi,2847,Perampanel Tablet (4 Mg) 10's,unknown molecule: perampanel
+jan_aushadhi,2849,Polmacoxib 2 Mg Capsules 10's,unknown molecule: polmacoxib
+jan_aushadhi,2850,Rosuvastatin + Cholecalciferol Tablet (10 Mg/1000 IU) 10's,parse_status=missing_strength
+jan_aushadhi,2851,Rosuvastatin + Ezetimibe Tablet (10/ 10Mg) 10's,unknown molecule: ezetimibe
+jan_aushadhi,2852,Rosuvastatin + Ezetimibe Tablet (20/ 10Mg) 10's,unknown molecule: ezetimibe
+jan_aushadhi,2854,Safinamide Tablet (50 Mg) 10's,unknown molecule: safinamide
+jan_aushadhi,2855,S-Amlodipine + Hydrochlorothiazide Tablet (2.5/12.5 Mg) 10's,unknown molecule: s-amlodipine
+jan_aushadhi,2857,S-Metoprolol + S-Amlodipine Tablet (25/2.5 Mg) 10's,unknown molecule: s-metoprolol
+jan_aushadhi,2858,S-Metoprolol + S-Amlodipine Tablet (25/5 Mg) 10's,unknown molecule: s-metoprolol
+jan_aushadhi,2859,S-Metoprolol + Telmisartan Tablet (25/ 20Mg) 10's,unknown molecule: s-metoprolol
+jan_aushadhi,2860,Telmisartan + Indapamide Tablet (40/1.5 Mg) 10's,unknown molecule: indapamide
+jan_aushadhi,2862,Telmisartan + S- Amlodipine Tablet (40/2.5 Mg) 15's,unknown molecule: s- amlodipine
+jan_aushadhi,2863,Telmisartan + S- Amlodipine Tablet (40/5 Mg) 15's,unknown molecule: s- amlodipine
+jan_aushadhi,2864,Tianeptine Tablet (12.5 Mg) 10's,unknown molecule: tianeptine
+jan_aushadhi,2865,Tofisopam Tablet (50 Mg) 10's,unknown molecule: tofisopam
+jan_aushadhi,2866,Trifluoperazine + Trihexyphenidyl Tablet (2.5/1 Mg) 10's,unknown molecule: trifluoperazine
+jan_aushadhi,2867,Trifluoperazine + Trihexyphenidyl Tablet (5/2 Mg) 10's,unknown molecule: trifluoperazine
+jan_aushadhi,2868,Voglibose + Metformin + Gliclazide Tablet (0.2/500/80 Mg) 10,unknown molecule: voglibose
+jan_aushadhi,2869,Voglibose + Metformin + Gliclazide Tablet (0.3/500/80 Mg) 15,unknown molecule: voglibose
+jan_aushadhi,2870,Cefepime 250 Mg Inection 1.0 Injection in 1 vial,unknown molecule: cefepime inection 1.0
+jan_aushadhi,2871,Cefepime 1000Mg and Tazobactam 125Mg Injection 1.0 Injection,unknown molecule: cefepime
+jan_aushadhi,2872,Ciclesonide (200Mcg) + Formoterol (6Mcg) + Tiotropium (9Mcg),unknown molecule: ciclesonide
+jan_aushadhi,2873,Dolutegravir (50 Mg) + Emtricitabine (200 Mg) + Tenofovir Al,unknown molecule: dolutegravir
+jan_aushadhi,2874,Dolutegravir (50Mg) + Lamivudine (300Mg) + Tenofovir Disopro,unknown molecule: dolutegravir
+jan_aushadhi,2875,Ketoprofen 30 Mg Patch 7's pack,unknown molecule: ketoprofen
+jan_aushadhi,2876,Lamivudine 100 Mg Tablets 10's,unknown molecule: lamivudine
+jan_aushadhi,2877,Levetiracetam (100Mg) Injection 5.0 ml in 1 vial,unknown molecule: levetiracetam
+jan_aushadhi,2878,Levetiracetam 500 Mg Injection 5.0 ml in 1 vial,unknown molecule: levetiracetam
+jan_aushadhi,2879,Magnesium Sulphate Injection 50% 2 ml/ 1 Vial,unknown molecule: 
+jan_aushadhi,2880,Minocycline (100Mg) Modified Release Capsule 10's,unknown molecule: minocycline
+jan_aushadhi,2881,Minocycline (45Mg) Extended Release Tablet 10's,unknown molecule: minocycline
+jan_aushadhi,2882,Minocycline (50Mg) Tablet 10's,unknown molecule: minocycline
+jan_aushadhi,2883,Minocycline (65Mg) Extended Release Tablet 10's,unknown molecule: minocycline
+jan_aushadhi,2884,Minocycline 100 Mg Tab 10's,unknown molecule: minocycline
+jan_aushadhi,2885,Mosapride (5Mg) + Dimethicone (125Mg) Chewable Tablet 10's,unknown molecule: mosapride
+jan_aushadhi,2886,Mosapride Citrate 5 Mg Tablet 10's,unknown molecule: mosapride
+jan_aushadhi,2887,Nifedipine 5Mg Capsule 10's,unknown molecule: nifedipine
+jan_aushadhi,2888,Olopatadine 5 Mg Tab 10's,unknown molecule: olopatadine
+jan_aushadhi,2889,Pantoprazole (40 Mg) + Mosapride (15 Mg) Tablet 10's,unknown molecule: mosapride
+jan_aushadhi,2890,Phenobarbitone 200mg/1ml Injection 10 ml /vial,unknown molecule: phenobarbitone
+jan_aushadhi,2891,Phenobarbitone Sodium 20mg per 5ml Syrup 100 ml,unknown molecule: phenobarbitone
+jan_aushadhi,2892,Prednisolone (15Mg/5Ml) Syrup 60 ml / 1 Bottle,unknown molecule: prednisolone
+jan_aushadhi,2893,Prednisolone Dispersible Tablet (20Mg) 15's,unknown molecule: prednisolone dispersible
+jan_aushadhi,2894,Prednisolone Tablet (40Mg) 10's,unknown molecule: prednisolone
+jan_aushadhi,2895,Rabeprazole (20 Mg) + Mosapride (15Mg) Tablet 10's,unknown molecule: mosapride
+jan_aushadhi,2896,Rupatadine (10Mg) + Montelukast (10Mg) Tablet 10's,unknown molecule: rupatadine
+jan_aushadhi,2897,Rupatadine 10 Mg Tab 10's,unknown molecule: rupatadine
+jan_aushadhi,2898,Sumatriptan 50 Mg Tablets 10's,unknown molecule: sumatriptan
+jan_aushadhi,2899,Terazosin (1Mg) Tab 10's,unknown molecule: terazosin
+jan_aushadhi,2900,Terazosin (2Mg) Tab 10's,unknown molecule: terazosin
+jan_aushadhi,2911,"Pyridoxine Hydrochloride 10mg, Doxylamine Succinate 10mg and",unknown molecule: pyridoxine
+jan_aushadhi,2912,Vitamin B-Complex Tablets 30's,parse_status=missing_strength
+jan_aushadhi,2913,Clarithromycin Tablets IP 500mg 10's,unknown molecule: clarithromycin
+jan_aushadhi,2914,Itraconazole Capsules IP 100mg 10's,unknown molecule: itraconazole
+jan_aushadhi,2915,Itraconazole Capsules IP 200mg 10's,unknown molecule: itraconazole
+jan_aushadhi,2916,Tolvaptan Tablets 15mg 4's,unknown molecule: tolvaptan
+jan_aushadhi,2917,Ispaghula Husk 50g 50gm Tetra Pack,parse_status=no_form
+jan_aushadhi,2918,Ispaghula Husk 100g 100gm Tetra Pack,parse_status=no_form
+jan_aushadhi,2919,Ispaghula Husk 200g 200gm Tetra Pack,parse_status=no_form
