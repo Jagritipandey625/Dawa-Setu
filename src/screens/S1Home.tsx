@@ -130,7 +130,10 @@ export default function S1Home() {
         ) : null}
 
         <div className="mt-auto flex flex-col gap-3">
-          <BigButton icon="pill" disabled={!bundle} onClick={() => setStep('confirm')}>
+          <BigButton icon="camera" disabled={!bundle} onClick={() => setStep('capture')}>
+            {tr('s1.takePhoto')}
+          </BigButton>
+          <BigButton variant="secondary" icon="pill" disabled={!bundle} onClick={() => setStep('confirm')}>
             {tr('s1.typeName')}
           </BigButton>
         </div>

@@ -56,6 +56,8 @@ export interface SessionState extends SessionData {
   setStockFetchedAt: (iso: string | null) => void
   addRxLine: (rawText: string, candidates?: Product[]) => string
   chooseCandidate: (rxLineId: string, product: Product) => void
+  /** "None of these" / "Remove": drops one prescription line (and its plan line, if any). */
+  removeRxLine: (rxLineId: string) => void
   markGot: (rxLineId: string, tier: Tier) => void
   markNotGot: (rxLineId: string) => void
   undoLast: () => void
@@ -127,6 +129,13 @@ export const useSession = create<SessionState>()(
         set({
           rxLines: get().rxLines.map((l) => (l.id === rxLineId ? { ...l, chosen: product } : l)),
         }),
+
+      removeRxLine: (rxLineId) =>
+        set((state) => ({
+          rxLines: state.rxLines.filter((l) => l.id !== rxLineId),
+          planLines: state.planLines.filter((l) => l.rxLineId !== rxLineId),
+          lastTap: state.lastTap?.rxLineId === rxLineId ? null : state.lastTap,
+        })),
 
       markGot: (rxLineId, tier) => set((state) => setStatus(state, rxLineId, GOT_STATUS[tier])),
       markNotGot: (rxLineId) => set((state) => setStatus(state, rxLineId, 'not_got')),
