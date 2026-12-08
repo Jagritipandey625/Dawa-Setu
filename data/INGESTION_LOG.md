@@ -194,3 +194,22 @@ Known limits (do NOT treat as verified composition):
 - NHSRC AAM-PHC EML has names only: added as a second PHC source on keys NLEM already lists at PHC; never a listing by itself.
 - Known gap: the NLEM levothyroxine row did not parse (strength text garbled in the PDF) -> not listed. Missed, never wrong. NHSRC facility-wise EDL is #29.
 - Demo stock (#14) now uses this file instead of the interim lookup; demo-path states unchanged.
+
+## CDSCO NSQ / spurious batch lists (issue #42) — 2026-12-09
+- The cdsco.gov.in "Latest Alerts" page stops at the June 2025 PDFs. CDSCO's notice "Availability of Not Standard Quality
+  (NSQ) Alert on New Link in CDSCO Website" (28 Aug 2025) moved the monthly lists to the official CDSCO online portal:
+  https://cdscoonline.gov.in/CDSCO/viewPublicNSQDrug (embedded in cdsco.gov.in -> Notifications -> NSQ Alerts). The portal
+  serves the same table as JSON (`/CDSCO/filteredNsqDrugTable?month=Oct-2026&source=All&tab=nsq`, and
+  `filteredSpuriousDrugTable` for the spurious list). So no PDF parsing was needed for the latest months.
+- Months on the portal on 2026-12-09: NSQ Jan–Oct 2026; spurious Jan–May, Jul–Sep 2026. Downloaded the latest three NSQ months
+  (Aug, Sep, Oct 2026; State labs + CDSCO labs) and the spurious lists for Aug and Sep 2026 (no Oct spurious list yet) into
+  `data/raw/cdsco_nsq/*.json` (raw responses, ~460 KB in total). Re-fetch: `python scripts/data/parse_nsq.py --fetch`.
+- `scripts/data/parse_nsq.py` (stdlib) -> `public/data/nsq.json`: **875 real rows** = NSQ Aug 220, Sep 330, Oct 323 (portal
+  states 324; one exact duplicate row dropped) + spurious Aug 1, Sep 1. Every portal count matched the rows received.
+  0 rows unparsed (`data/nsq_unparsed.csv` is written with a header only). Fields copied as published (whitespace collapsed);
+  where the portal gives a brand name it is appended to the product in brackets. The portal mixes UTF-8 with a few
+  Windows-1252 bytes (registered sign); only those bytes are decoded as cp1252.
+- Plus the **2 D6 demo rows** from `data/demo/nsq_demo.json` (`demo: true`, fictional makers Kesarbagh Formulations /
+  Charbagh Healthline Labs; checked: their batch numbers and maker names do not appear in the real rows). `months` and
+  `meta.json.nsqMonths` = 2026-08, 2026-09, 2026-10 (real months only; demo rows do not extend coverage).
+- Spurious rows name the maker as "Under Investigation" (as published); the strip check never counts that as a maker match.

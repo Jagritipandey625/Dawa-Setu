@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "version": "460b3010f6c9",
+ "version": "aa9921aee95c",
  "dataAsOf": "2026-12-08",
  "note": "Bundle index (#8). Every file has a kind: real (public source as published), derived (built by our scripts from public sources), demo (generated; shown with a Demo tag).",
  "files": [
@@ -116,6 +116,21 @@
    ]
   },
   {
+   "name": "nsq.json",
+   "kind": "real",
+   "bytes": 415424,
+   "gzipBytes": 75532,
+   "sha256": "fff763e05ef92cd3",
+   "sources": [
+    {
+     "id": "cdsco_nsq",
+     "name": "CDSCO NSQ / spurious drug alerts (CDSCO online portal; Aug-Oct 2026)",
+     "url": "https://cdscoonline.gov.in/CDSCO/viewPublicNSQDrug",
+     "date": "2026-12-09"
+    }
+   ]
+  },
+  {
    "name": "stock.demo.json",
    "kind": "demo",
    "bytes": 1086630,
@@ -153,5 +168,9 @@
   "dnsProducts": 1190,
   "medIds": 37987
  },
- "nsqMonths": []
+ "nsqMonths": [
+  "2026-08",
+  "2026-09",
+  "2026-10"
+ ]
 }
