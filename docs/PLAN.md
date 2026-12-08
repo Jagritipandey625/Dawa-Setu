@@ -283,7 +283,7 @@ timestamps at load (`lastUpdatedAt = loadTime − ageHours`) so the demo looks r
 | **D1 Govt DDC stock** (per facility × free-list key) | In-stock share by level, informed by CAG 8/2024 (Lucknow PHCs: 7–10 of 20 sampled drugs never available): PHC ≈ 55–65%, CHC ≈ 70%, DH ≈ 80%, MC ≈ 85%. Stock-outs cluster (same key out at several nearby facilities). Updated by "counter_tap", ages mostly 1–10 h during OPD days | `stock.demo.json` |
 | **D2 Jan Aushadhi Kendra stock** | 200-medicine mandate → the top-200 JA products ≈ 90% in stock at each Kendra; the rest ≈ 50%; ages 2–48 h; ~10% of Kendras have no recent update (UNKNOWN) | `stock.demo.json` |
 | **D3 Private store stock** | Common brands ≈ 95% in stock; ages 6–72 h; mostly `patient_report` (stores rarely report) | `stock.demo.json` |
-| **D4 Sample outlet sheets** (3: one JA Kendra, one hospital DDC, one private store) | Look like a real pharmacy inventory export: `medicine_id, medicine_name, strength, form, pack, batch_no, expiry, qty_on_hand, status, updated_at, updated_by_role`. Batch numbers in common Indian formats (e.g. `PCT24117`, `B4M0923`), expiry 18–36 months after manufacture, qty 0–600 in pack multiples, `status` = `in_stock` if qty > 0. 80–150 rows each | `data/demo/sheets/*.csv` → imported into Google Sheets |
+| **D4 Sample outlet sheets** (3: the real on-campus Kendra at Balrampur Hospital, Balrampur's dispensing counter, the nearest real private pharmacy) | The columns of our field kit's stock sheet (`data/field/pharmacy_stock_template.xlsx`) with a leading `medicine_id`: `medicine_id, checked_at, outlet_id, outlet_name, product_name_on_pack, composition_on_pack, dosage_form, release_type, pack_size, pack_unit, mrp_on_pack_inr, selling_price_inr, stock_status (IN_STOCK/LOW/OUT/UNKNOWN), quantity_units, expiry_month_year, checked_how, checked_by_role, notes`. Real product names and MRPs; quantities in pack multiples; expiry 6–30 months ahead; roles only. 85–130 rows each; times written for the demo slot (`--anchor`) | `data/demo/sheets/*.csv` → imported into Google Sheets |
 | **D5 Patient tap history** (radar seed) | ~1,500 anonymous taps over 14 days across the govt facilities; ~60% "Got it", ~40% "Not given" overall (CAG: 60% of OPD patients did not get *all* medicines); OPD hours 08:00–14:00 with a 10:00–12:00 peak; Monday peak, Sunday near zero; 4–6 "hotspots" (a key short at 2–3 facilities for several days) so the radar tells a story | `radar.seed.json` |
 | **D6 Demo NSQ entries** | 2 entries in the exact CDSCO row format, **fictional manufacturer names** (checked not to exist), real product names, batch numbers matching the printed demo strip | added to `nsq.json` with `demo: true` |
 | **D7 Demo prices** | Only for demo medicines missing a price: median ppu of same-key products; `priceSource: 'demo'` → "Demo price" chip | in `products.min.json` |
@@ -299,8 +299,8 @@ timestamps at load (`lastUpdatedAt = loadTime − ageHours`) so the demo looks r
 | `free_lists.json` | §5.2 |
 | `nppa.json` | `key → { ceilingPpu, date, sourceRef }` |
 | `outlets.json` | govt + ja + private with `kind` |
-| `stock.demo.json` | `{ outletId, key, status, ageHours|null, verificationSource, dataSource: 'simulated' }[]` (D1–D3) |
-| `radar.seed.json` | `{ facilityId, key, status, ageHours, source: 'patient_tap' }[]` (D5) |
+| `stock.demo.json` | compact (D1–D3, ~58k rows): `{ kind: 'demo', outlets: string[], keys: string[], sources: VerificationSource[], rows: [outletIdx, keyIdx, inStock 1|0, ageHours|null, sourceIdx][] }`; the loader expands rows to `StockRow` with `dataSource: 'simulated'` |
+| `radar.seed.json` | `{ kind: 'demo', signals: { facilityId, key, status, ageHours, source: 'patient_tap' }[] }` (D5) |
 | `nsq.json` | §5.7 |
 | `safety.json` | DNS salts + reasons |
 
@@ -579,8 +579,9 @@ export interface StripCheckResult { result: 'flagged' | 'no_match' | 'need_more'
 - **Config:** env `STOCK_SHEETS` = JSON `[{ outletId, sheetId, range, dataSource: 'sample_sheet'|'live_sheet' }]`.
   Today all three are `sample_sheet` (D4, sheets we created). A real outlet = one more entry with `live_sheet`.
 - **No name matching on the server:** sheet rows carry a **`medicine_id` from our product list**; the function maps it
-  to a key with `_data/med_ids.json`. Rows with an unknown id, bad status or missing `updated_at` are dropped and
-  counted in the response (`dropped: n`).
+  to a key with `_data/med_ids.json`. `stock_status` IN_STOCK / LOW → `in_stock`, OUT → `out_of_stock`, UNKNOWN →
+  dropped; `checked_at` → `lastUpdatedAt`. Rows with an unknown id, bad status or missing `checked_at` are dropped and
+  counted in the response (`dropped: n`). Several rows for one key at one outlet (different brands) → in stock if any is.
 - **Output:** `{ fetchedAt, rows: StockRow[] (verificationSource 'outlet_sheet'), dropped, sources: [{outletId, dataSource, updatedAt}] }`
   merged with KV counter taps (`verificationSource 'counter_tap'`, `dataSource 'counter_mode'`).
 - 3.5 s upstream timeout per sheet (sheets fetched in parallel), 30 s edge cache, partial results allowed;
@@ -730,14 +731,18 @@ silently drop it. Cut order if time runs out: #45 strip OCR → #29 NHSRC → `/
 | Responsible AI | S8 panel + status table, two human gates, hard stop, "How do we know?", demo labels |
 
 ### 12.2 Demo prescription and strips (synthetic, made by us)
-Pick 4–5 lines whose keys exist in the bundle (verify in #28):
-1. A **metformin 500 SR** brand → shows the SR≠IR catch (only SR alternatives offered).
-2. An **amlodipine 5 mg** brand → listed free at PHC/CHC (NLEM P) → counter slip; facility counter "Available".
-3. A **pantoprazole 40** brand → listed free, facility counter "Reported out"; demo taps **Not given** → re-plan to JA
-   with saving; radar count rises on the second device.
-4. An **atorvastatin 10** brand → JA alternative, Kendra "Possibly available" (ESTIMATED); then a counter tap on
-   phone B → "Refresh stock" → "Available · from the counter, just now".
-5. **Levothyroxine** (Thyronorm-type) → **hard stop** banner, no alternatives.
+Facility: **Balrampur Hospital (DH)**, which has a real Jan Aushadhi Kendra on campus (PMBJK03980). The generated states
+are in `data/demo/demo_cases.json` (`make_demo_data.py`); all keys exist in the bundle (verify again in #28):
+1. **Glycomet 500 SR** → SR≠IR catch: NLEM lists metformin 500 **IR**, not SR → "Not on the free list"; only SR
+   alternatives (JA metformin 500 prolonged release, campus Kendra "Available").
+2. **Amlopres 5** → listed free (NLEM P) → counter slip; facility counter "Available".
+3. **Telma 40** → listed free, counter "Reported out" → **Not given** → campus Kendra with saving; this is also the radar
+   hotspot at Balrampur, so the count rises on the second device.
+4. **Lipvas 10** (atorvastatin 10) → listed free, counter "Mixed reports" (old "out" + patients got it today); campus
+   Kendra out → nearby Kendra "Possibly available"; a counter tap on phone B → "Refresh stock" → "Available · from the
+   counter, just now".
+5. **Thyronorm 50 mcg** → do-not-substitute → **hard stop** banner, no alternatives.
+6. (optional) a pantoprazole 40 **tablet** brand → not on NLEM (only the injection is) → straight to Jan Aushadhi.
 - **Strips:** one mock strip whose batch is a D6 demo NSQ entry (→ amber "pause" card), one that is not on any list
   (→ "not a guarantee" card).
 - **Sheet edit:** change `qty_on_hand` to 0 in the sample Kendra sheet → "Refresh stock" → badge changes.

@@ -351,8 +351,8 @@ How to use:
 
 ### #36 Outlet stock sheet format + 3 sample sheets
 **Owner:** J (Manoj generates the CSVs) · **Labels:** P1, data, demo · **Depends on:** #8 · **Est:** 1 h · **Plan:** §5.4 D4, §7.5
-- `docs/STOCK_SHEET_FORMAT.md`: the one-page format we give an outlet — columns `medicine_id, medicine_name, strength, form, pack, batch_no, expiry, qty_on_hand, status, updated_at, updated_by_role`, an example, and how to share read access ("anyone with the link can view").
-- Manoj: `make_demo_data.py` also writes `data/demo/sheets/{ja_kendra,hospital_ddc,private_store}.csv` (80–150 realistic rows each; `medicine_id` from our product list; no personal names).
+- `docs/STOCK_SHEET_FORMAT.md`: the one-page format we give an outlet — the columns of our field kit's stock sheet (`data/field/pharmacy_stock_template.xlsx`) with a leading `medicine_id` (PLAN §5.4 D4), an example, and how to share read access ("anyone with the link can view").
+- Done by Manoj (#14): `make_demo_data.py` writes `data/demo/sheets/{ja_kendra_balrampur_campus,hospital_ddc_balrampur,private_store_nearest}.csv` (85–130 realistic rows each; `medicine_id` from our product list; roles only). Re-run with `--anchor "<demo date> <time>"` before importing so the rows read "this morning".
 - Jagriti: import the three CSVs into three Google Sheets on a team account, set "anyone with the link can view", and send Manoj the sheet ids (not secret, but keep them out of public chats).
 **Acceptance:**
 - [ ] Three sheets readable by link; ids recorded in the `STOCK_SHEETS` config (#37).
@@ -574,10 +574,10 @@ How to use:
 
 ### #30 Demo prescription + demo data check
 **Owner:** M + J · **Labels:** P0, demo · **Depends on:** #8 · **Est:** 45 min (do early, H2–H3) · **Plan:** §12.2
-- Choose 5 lines (metformin 500 SR brand, amlodipine 5 brand, pantoprazole 40 brand, atorvastatin 10 brand, levothyroxine brand) whose keys exist with a JA product and NLEM listing (except levothyroxine = hard stop).
+- The demo lines are generated in `data/demo/demo_cases.json` (#14; PLAN §12.2): Glycomet 500 SR, Amlopres 5, Telma 40, Lipvas 10, Thyronorm 50 mcg (+ optional pantoprazole 40 tablet) at Balrampur Hospital. Check them in the app and change them here if a line doesn't read well.
 - Write them on a synthetic prescription (paper, our own handwriting, fictional doctor, no real hospital letterhead) and photograph it.
 - Save the photo in `docs/demo/` (synthetic only).
-- List the exact product ids, keys and the intended stock state of each (Available / Reported out / Possibly available) in `docs/DEMO_SCRIPT.md` so #14 generates them.
+- Copy the product ids, keys and intended states from `demo_cases.json` into `docs/DEMO_SCRIPT.md` with the tap-by-tap demo steps.
 **Acceptance:**
 - [ ] Each line resolves through type-ahead.
 - [ ] Each shows the expected tier ① status and stock badge.
