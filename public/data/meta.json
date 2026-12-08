@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "version": "aa9921aee95c",
+ "version": "cd463482560e",
  "dataAsOf": "2026-12-08",
  "note": "Bundle index (#8). Every file has a kind: real (public source as published), derived (built by our scripts from public sources), demo (generated; shown with a Demo tag).",
  "files": [
@@ -118,9 +118,9 @@
   {
    "name": "nsq.json",
    "kind": "real",
-   "bytes": 415424,
-   "gzipBytes": 75532,
-   "sha256": "fff763e05ef92cd3",
+   "bytes": 415423,
+   "gzipBytes": 75529,
+   "sha256": "68631417e84e88e8",
    "sources": [
     {
      "id": "cdsco_nsq",

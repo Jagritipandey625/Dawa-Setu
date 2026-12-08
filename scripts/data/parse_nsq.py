@@ -183,13 +183,13 @@ def main() -> None:
                    "duplicatesDropped": dupes},
         "rows": real + demo_rows,
     }
-    OUT.write_text(json.dumps(out, ensure_ascii=False, separators=(",", ":")) + "\n", encoding="utf-8")
+    OUT.write_text(json.dumps(out, ensure_ascii=False, separators=(",", ":")) + "\n", encoding="utf-8", newline="\n")
 
     buf = io.StringIO()
     w = csv.DictWriter(buf, fieldnames=["file", "why", "raw"], lineterminator="\n")
     w.writeheader()
     w.writerows(unparsed)
-    UNPARSED.write_text(buf.getvalue(), encoding="utf-8")
+    UNPARSED.write_text(buf.getvalue(), encoding="utf-8", newline="\n")
 
     print(f"nsq.json: {len(real)} real rows ({', '.join(months)}) + {len(demo_rows)} demo; "
           f"{len(unparsed)} unparsed, {dupes} duplicates dropped")
