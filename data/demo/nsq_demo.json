@@ -1,0 +1,48 @@
+{
+ "kind": "demo",
+ "note": "Fictional manufacturers only (PLAN §5.0 rule 4). Merged into nsq.json by #42.",
+ "rows": [
+  {
+   "product": "Paracetamol Tablets IP 500 mg",
+   "batchNo": "KFP25B114",
+   "manufacturer": "Kesarbagh Formulations Pvt. Ltd.",
+   "mfgDate": "02/2026",
+   "expDate": "01/2028",
+   "reason": "Dissolution",
+   "lab": null,
+   "category": "NSQ",
+   "alertMonth": "2026-10",
+   "sourceUrl": "demo",
+   "demo": true
+  },
+  {
+   "product": "Amoxycillin Capsules IP 500 mg",
+   "batchNo": "CHL2604A",
+   "manufacturer": "Charbagh Healthline Labs",
+   "mfgDate": "04/2026",
+   "expDate": "03/2028",
+   "reason": "Assay",
+   "lab": null,
+   "category": "NSQ",
+   "alertMonth": "2026-10",
+   "sourceUrl": "demo",
+   "demo": true
+  }
+ ],
+ "strips": [
+  {
+   "strip": "A",
+   "product": "Paracetamol Tablets IP 500 mg",
+   "batchNo": "KFP25B114",
+   "manufacturer": "Kesarbagh Formulations Pvt. Ltd.",
+   "expect": "flagged"
+  },
+  {
+   "strip": "B",
+   "product": "Cetirizine Tablets IP 10 mg",
+   "batchNo": "SRL25K031",
+   "manufacturer": "Saryu Remedies Lucknow",
+   "expect": "no_match"
+  }
+ ]
+}
