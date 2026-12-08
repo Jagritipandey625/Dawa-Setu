@@ -1,5 +1,5 @@
 import { describe, expect, it, vi } from 'vitest'
-import { handleOcr, MAX_IMAGE_BYTES, PROMPTS } from './ocr'
+import { DEFAULT_MODEL, handleOcr, MAX_IMAGE_BYTES, PROMPTS, thinkingFromEnv, timeoutFromEnv } from './ocr'
 
 const KEY = 'test-key-not-real'
 const IMG = 'iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVR42mP8z8BQDwAEhQGAhKmMIQAAAABJRU5ErkJggg=='
@@ -40,7 +40,7 @@ describe('POST /api/ocr (#23, PLAN §7.3)', () => {
     const res = await handleOcr(req({ imageBase64: IMG, mode: 'strip' }), { GEMINI_API_KEY: KEY }, f)
     expect(await res.json()).toEqual({ product: 'Kesarvit 500', batchNo: 'KF2311', manufacturer: null, mfgDate: null, expDate: '10/2027' })
     expect(PROMPTS.strip).toContain('Do not judge quality or authenticity')
-    expect((f.mock.calls[0] as unknown as [string])[0]).toContain('gemini-flash-latest')
+    expect((f.mock.calls[0] as unknown as [string])[0]).toContain(DEFAULT_MODEL)
   })
 
   it('400 for a bad body, a bad mode or non-base64 image; 405 for GET', async () => {
@@ -81,5 +81,27 @@ describe('POST /api/ocr (#23, PLAN §7.3)', () => {
     await handleOcr(req({ imageBase64: IMG, mode: 'rx' }), { GEMINI_API_KEY: KEY }, gemini('{"lines":[]}'))
     for (const s of spies) expect(s).not.toHaveBeenCalled()
     spies.forEach((s) => s.mockRestore())
+  })
+
+  it('reads timeout and thinking from env, with safe bounds', () => {
+    expect(timeoutFromEnv({}, 3500)).toBe(3500)
+    expect(timeoutFromEnv({ GEMINI_TIMEOUT_MS: '2500' }, 3500)).toBe(2500)
+    expect(timeoutFromEnv({ GEMINI_TIMEOUT_MS: '60000' }, 3500)).toBe(3800)
+    expect(timeoutFromEnv({ GEMINI_TIMEOUT_MS: 'abc' }, 3500)).toBe(3500)
+    expect(thinkingFromEnv({})).toBeUndefined()
+    expect(thinkingFromEnv({ GEMINI_THINKING: 'Minimal' })).toEqual({ thinkingLevel: 'minimal' })
+    expect(thinkingFromEnv({ GEMINI_THINKING: '0' })).toEqual({ thinkingBudget: 0 })
+    expect(thinkingFromEnv({ GEMINI_THINKING: 'lots' })).toBeUndefined()
+  })
+
+  it('sends no thinkingConfig by default and reports upstream timing, never the upstream body', async () => {
+    const f = vi.fn(async () => new Response('{"error":{"message":"secret detail"}}', { status: 400 }))
+    const res = await handleOcr(req({ imageBase64: IMG, mode: 'rx' }), { GEMINI_API_KEY: KEY }, f)
+    const sent = JSON.parse((f.mock.calls[0] as unknown as [string, RequestInit])[1].body as string)
+    expect(sent.generationConfig.thinkingConfig).toBeUndefined()
+    expect(res.status).toBe(502)
+    expect(res.headers.get('x-upstream-status')).toBe('400')
+    expect(res.headers.get('server-timing')).toMatch(/^upstream;dur=\d+$/)
+    expect(await res.text()).not.toContain('secret detail')
   })
 })
