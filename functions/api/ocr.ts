@@ -16,13 +16,15 @@ export interface OcrEnv {
   GEMINI_API_KEY?: string
   /** A current Gemini Flash model id; default below. */
   GEMINI_MODEL?: string
-  /** Upstream timeout in ms (wrangler.toml [vars]); clamped to 1000-9000, default UPSTREAM_TIMEOUT_MS. */
+  /** Upstream timeout in ms (wrangler.toml [vars]); clamped to 1000-3800, default UPSTREAM_TIMEOUT_MS. */
   GEMINI_TIMEOUT_MS?: string
-  /** Thinking setting: 'minimal' | 'low' | 'medium' | 'high' -> thinkingLevel; digits -> thinkingBudget; unset -> model default. */
+  /** Optional thinking setting: 'minimal' | 'low' | 'medium' | 'high' -> thinkingLevel; digits -> thinkingBudget; unset -> not
+   *  sent (default). Only set it for a model that accepts it: the flash-lite model rejected both with 400 (2026-12-09). */
   GEMINI_THINKING?: string
 }
 
-export const DEFAULT_MODEL = 'gemini-flash-latest'
+// Measured live 2026-12-09: flash-lite read the demo slip in 1.1-1.8 s; gemini-flash-latest took > 9 s every time.
+export const DEFAULT_MODEL = 'gemini-flash-lite-latest'
 export const UPSTREAM_TIMEOUT_MS = 3500
 /** 2 MB of image = about 2.67 MB of base64 text. */
 export const MAX_IMAGE_BYTES = 2 * 1024 * 1024
@@ -57,10 +59,10 @@ const json = (body: unknown, status = 200, extra: Record<string, string> = {}) =
   new Response(JSON.stringify(body), { status, headers: { 'content-type': 'application/json; charset=utf-8', 'cache-control': 'no-store', ...extra } })
 const fail = (status: number, error: string, extra: Record<string, string> = {}) => json({ error }, status, extra)
 
-/** Timeout from env, clamped so the client (8.5 s, src/data/ocr.ts) always outlasts the server. */
+/** Timeout from env, clamped so the client (4 s, src/data/ocr.ts) always outlasts the server. */
 export function timeoutFromEnv(env: OcrEnv, fallback: number): number {
   const n = Number(env.GEMINI_TIMEOUT_MS)
-  return Number.isFinite(n) && n > 0 ? Math.min(9000, Math.max(1000, Math.round(n))) : fallback
+  return Number.isFinite(n) && n > 0 ? Math.min(3800, Math.max(1000, Math.round(n))) : fallback
 }
 
 /** Gemini thinking config from env; undefined leaves the model default. */
