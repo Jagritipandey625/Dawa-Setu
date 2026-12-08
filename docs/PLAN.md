@@ -434,6 +434,8 @@ export interface RankedOutlet { outlet: Outlet; distanceKm: number|null; stock: 
 - Status = colour **+ icon + word** (never colour alone).
 - Tier headers: ① Government free · ② Government low-cost (HRF / Jan Aushadhi) · ③ Private (always in this order, always numbered).
 - Layout target: 360×740 (cheap Android), test at 320 px too.
+- Desktop (>600 px): patient screens sit in a centred phone-width column (max ~480 px); the department radar uses
+  full width. Check at 1366 px.
 
 ---
 

@@ -53,8 +53,10 @@ How to use:
   - `Card`
   - `Footer` (link to About-AI)
 - A `/#ui` page that shows all components (living style guide).
+- **Desktop layout:** an `AppShell` wrapper. On screens wider than 600 px, patient screens sit in a centred, phone-width column (max ~480 px) on the light background, like WhatsApp Web. The radar (`#radar`) opts out and uses full width (see #27).
 **Acceptance:**
 - [ ] All components render at 360 px.
+- [ ] Checked at 1366 px: patient screens stay in a centred column, nothing stretches edge to edge.
 - [ ] `StockBadge` shows a different icon **and** word for each of the 3 states.
 - [ ] No hard-coded UI text; all text comes from i18n (#4).
 
@@ -357,9 +359,19 @@ How to use:
   - airplane mode;
   - cold start;
   - full type-ahead journey (T13).
+- **Deploy early:** first deploy before **H12** (even a half-built app), so phone-only problems surface early.
+- **Fast first screen:** the home screen renders before the medicine data finishes loading; the data loads in the background with a small "loading medicines…" state.
+- **Fast search on cheap phones:** build the name search index once at load (or precompute it in `npm run data:build`), never per keystroke.
+- **Update hygiene:** after each deploy, open the app on the demo phone and close/reopen it once so the new service worker takes over.
+- Test once on an iPhone (Safari → Share → Add to Home Screen) if one is available; note any differences in the PR.
 **Acceptance:**
 - [ ] A public URL works on 4G.
 - [ ] T13 passes on the phone.
+- [ ] Lighthouse (Chrome DevTools, mobile preset) performance score ≥ 85; PWA installable.
+- [ ] First load < 5 s with DevTools network throttling "Fast 4G".
+- [ ] Type-ahead responds within 100 ms per keystroke with DevTools CPU throttling 4×.
+- [ ] First deploy done before H12.
+- [ ] iPhone result noted (or "no iPhone available").
 - [ ] The URL is in the README.
 
 ### #26 S8 About AI & data sources (Responsible AI panel)
@@ -382,11 +394,14 @@ How to use:
 - Top-10 shortages (facility × medicine, count over the last 7 days, last seen).
 - Facility filter (by level).
 - Simple bar list (no chart library needed; CSS bars are fine).
-- A local signal tapped on the phone appears here after a refresh.
+- A local signal tapped on **this device** appears here after a refresh. Signals are stored per device, so a phone tap does **not** reach a laptop radar; for the demo, use one device, or present the radar as synthetic.
+- **Desktop layout:** full width on screens wider than 600 px (table + bars side by side); still usable at 360 px (stacked).
+- **P2 stretch — cross-device sync:** `functions/api/signal.ts` (Cloudflare KV) stores anonymous `{facilityId, key, ts}` only; the radar polls it every 10 s, so a phone tap shows on the laptop live. Only after all P0/P1 work is done; never blocks the demo.
 **Acceptance:**
 - [ ] The watermark can't be hidden.
 - [ ] Works offline.
 - [ ] A new "Not given" raises its count.
+- [ ] Checked at 1366 px (full-width layout) and 360 px (stacked).
 
 ### #28 Data validator `validate_bundle.py`
 **Owner:** M · **Labels:** P1, data, safety · **Depends on:** #8, #10, #13, #14 · **Est:** 1 h · **Plan:** §5.6
