@@ -60,7 +60,7 @@ def save(out: pathlib.Path, data: dict, query: str, fetched_at: str | None = Non
     data["_fetched_at"] = fetched_at or datetime.datetime.now(datetime.timezone.utc).isoformat(timespec="seconds")
     data["_query"] = query
     data["_source"] = "OpenStreetMap contributors via Overpass API (ODbL)"
-    out.write_text(json.dumps(data, ensure_ascii=False, indent=1), encoding="utf-8")
+    out.write_text(json.dumps(data, ensure_ascii=False, indent=1), encoding="utf-8", newline="\n")
     print(f"wrote {out.relative_to(ROOT)}: {len(data['elements'])} elements")
 
 
