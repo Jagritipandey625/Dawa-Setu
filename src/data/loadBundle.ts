@@ -5,9 +5,11 @@
 
 import type {
   CompositionKey,
+  FacilityLevel,
   Outlet,
   PatientSignal,
   Product,
+  SourceRef,
   StockRow,
   VerificationSource,
 } from '@/core/types'
@@ -57,6 +59,24 @@ export interface OutletsFile {
   outlets: Outlet[]
 }
 
+/** One free-list entry (#10). Keys are exact composition keys, or `saltId|form|release` for `molecule_form`. */
+export interface FreeListEntry {
+  level: FacilityLevel
+  /** 'NLEM_2022' | 'NHSRC_AAM_EML' | later 'NHSRC_EDL' (#29). */
+  source: string
+  sourceRef: SourceRef
+  /** 'exact' = same key; 'molecule_form' = strength not given in the list (label only, never an alternative). */
+  match: 'exact' | 'molecule_form'
+  /** 'release_assumed_dr' = PPI oral solid read as delayed-release (same rule as the product list). */
+  note?: string
+}
+
+export interface FreeListsFile {
+  schemaVersion: number
+  kind: 'derived'
+  lists: Record<string, FreeListEntry[]>
+}
+
 export interface StockDemoFile {
   kind: 'demo'
   outlets: string[]
@@ -93,6 +113,7 @@ export interface BundleFiles {
   compositions: CompositionsFile
   safety: SafetyFile
   outlets: OutletsFile
+  freeLists: FreeListsFile
   stock: StockDemoFile
   radar: RadarSeedFile
 }
@@ -123,6 +144,8 @@ export interface Bundle {
   dnsSalts: Map<string, { saltName: string; reason: string }>
   outlets: Outlet[]
   outletById: Map<string, Outlet>
+  /** Free-list entries by key (exact composition key or `saltId|form|release`). Read via govtFree.ts (#11). */
+  freeLists: Map<string, FreeListEntry[]>
   /** Demo stock (PLAN §5.4 D1-D3), dataSource 'simulated'. Live rows are merged later (#38). */
   stock: StockRow[]
   /** Demo patient taps for the radar (D5), anchored to `loadedAt`. */
@@ -244,6 +267,7 @@ export function parseBundle(files: BundleFiles, now: Date): Bundle {
     dnsSalts,
     outlets,
     outletById,
+    freeLists: new Map(Object.entries(files.freeLists.lists)),
     stock,
     radarSeed,
   }
@@ -256,6 +280,7 @@ export const BUNDLE_FILES = {
   compositions: 'compositions.min.json',
   safety: 'safety.json',
   outlets: 'outlets.json',
+  freeLists: 'free_lists.json',
   stock: 'stock.demo.json',
   radar: 'radar.seed.json',
 } as const satisfies Record<keyof BundleFiles, string>
