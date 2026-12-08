@@ -1,0 +1,1146 @@
+{
+  "schema_version": "0.1-draft",
+  "generated_on": "2026-12-05",
+  "_WARNING": "DRAFT. Salt forms come from general knowledge, not packs. salt_form_confirmed=false everywhere. A pharmacist must confirm each salt against a pack before any row is used by the matcher. Presence counts are computed from data/clean/*_split.csv (single-ingredient rows only; base-name match, salt words stripped).",
+  "salts": [
+    {
+      "id": "metformin_hcl",
+      "display_name": "Metformin Hydrochloride",
+      "base_molecule": "metformin",
+      "synonyms": [],
+      "do_not_substitute": false,
+      "dns_reason": null,
+      "in_nlem_2022": true,
+      "nlem_single_ingredient_forms": 3,
+      "nlem_raw_text_mentions": 3,
+      "jan_aushadhi_single_products": 5,
+      "jan_aushadhi_name_variants": [
+        "Metformin",
+        "Metformin Hydrochloride"
+      ],
+      "nppa_ceiling_single_formulations": 3,
+      "salt_form_confirmed": false,
+      "status": "draft_unverified",
+      "notes": null
+    },
+    {
+      "id": "glimepiride",
+      "display_name": "Glimepiride",
+      "base_molecule": "glimepiride",
+      "synonyms": [],
+      "do_not_substitute": false,
+      "dns_reason": null,
+      "in_nlem_2022": true,
+      "nlem_single_ingredient_forms": 2,
+      "nlem_raw_text_mentions": 3,
+      "jan_aushadhi_single_products": 5,
+      "jan_aushadhi_name_variants": [
+        "Glimepiride"
+      ],
+      "nppa_ceiling_single_formulations": 2,
+      "salt_form_confirmed": false,
+      "status": "draft_unverified",
+      "notes": null
+    },
+    {
+      "id": "glipizide",
+      "display_name": "Glipizide",
+      "base_molecule": "glipizide",
+      "synonyms": [],
+      "do_not_substitute": false,
+      "dns_reason": null,
+      "in_nlem_2022": false,
+      "nlem_single_ingredient_forms": 0,
+      "nlem_raw_text_mentions": 0,
+      "jan_aushadhi_single_products": 1,
+      "jan_aushadhi_name_variants": [
+        "Glipizide"
+      ],
+      "nppa_ceiling_single_formulations": 0,
+      "salt_form_confirmed": false,
+      "status": "draft_unverified",
+      "notes": null
+    },
+    {
+      "id": "gliclazide",
+      "display_name": "Gliclazide",
+      "base_molecule": "gliclazide",
+      "synonyms": [],
+      "do_not_substitute": false,
+      "dns_reason": null,
+      "in_nlem_2022": false,
+      "nlem_single_ingredient_forms": 0,
+      "nlem_raw_text_mentions": 0,
+      "jan_aushadhi_single_products": 3,
+      "jan_aushadhi_name_variants": [
+        "Gliclazide"
+      ],
+      "nppa_ceiling_single_formulations": 0,
+      "salt_form_confirmed": false,
+      "status": "draft_unverified",
+      "notes": null
+    },
+    {
+      "id": "pioglitazone_hcl",
+      "display_name": "Pioglitazone Hydrochloride",
+      "base_molecule": "pioglitazone",
+      "synonyms": [],
+      "do_not_substitute": false,
+      "dns_reason": null,
+      "in_nlem_2022": false,
+      "nlem_single_ingredient_forms": 0,
+      "nlem_raw_text_mentions": 0,
+      "jan_aushadhi_single_products": 2,
+      "jan_aushadhi_name_variants": [
+        "Pioglitazone"
+      ],
+      "nppa_ceiling_single_formulations": 0,
+      "salt_form_confirmed": false,
+      "status": "draft_unverified",
+      "notes": null
+    },
+    {
+      "id": "sitagliptin_phosphate",
+      "display_name": "Sitagliptin Phosphate",
+      "base_molecule": "sitagliptin",
+      "synonyms": [],
+      "do_not_substitute": false,
+      "dns_reason": null,
+      "in_nlem_2022": false,
+      "nlem_single_ingredient_forms": 0,
+      "nlem_raw_text_mentions": 0,
+      "jan_aushadhi_single_products": 2,
+      "jan_aushadhi_name_variants": [
+        "Sitagliptin Phosphate"
+      ],
+      "nppa_ceiling_single_formulations": 0,
+      "salt_form_confirmed": false,
+      "status": "draft_unverified",
+      "notes": null
+    },
+    {
+      "id": "vildagliptin",
+      "display_name": "Vildagliptin",
+      "base_molecule": "vildagliptin",
+      "synonyms": [],
+      "do_not_substitute": false,
+      "dns_reason": null,
+      "in_nlem_2022": false,
+      "nlem_single_ingredient_forms": 0,
+      "nlem_raw_text_mentions": 0,
+      "jan_aushadhi_single_products": 1,
+      "jan_aushadhi_name_variants": [
+        "Vildagliptin"
+      ],
+      "nppa_ceiling_single_formulations": 0,
+      "salt_form_confirmed": false,
+      "status": "draft_unverified",
+      "notes": null
+    },
+    {
+      "id": "teneligliptin_hbr",
+      "display_name": "Teneligliptin Hydrobromide",
+      "base_molecule": "teneligliptin",
+      "synonyms": [],
+      "do_not_substitute": false,
+      "dns_reason": null,
+      "in_nlem_2022": true,
+      "nlem_single_ingredient_forms": 1,
+      "nlem_raw_text_mentions": 5,
+      "jan_aushadhi_single_products": 1,
+      "jan_aushadhi_name_variants": [
+        "Teneligliptin"
+      ],
+      "nppa_ceiling_single_formulations": 1,
+      "salt_form_confirmed": false,
+      "status": "draft_unverified",
+      "notes": null
+    },
+    {
+      "id": "atorvastatin_calcium",
+      "display_name": "Atorvastatin Calcium",
+      "base_molecule": "atorvastatin",
+      "synonyms": [],
+      "do_not_substitute": false,
+      "dns_reason": null,
+      "in_nlem_2022": true,
+      "nlem_single_ingredient_forms": 4,
+      "nlem_raw_text_mentions": 3,
+      "jan_aushadhi_single_products": 5,
+      "jan_aushadhi_name_variants": [
+        "Atorvastatin"
+      ],
+      "nppa_ceiling_single_formulations": 4,
+      "salt_form_confirmed": false,
+      "status": "draft_unverified",
+      "notes": null
+    },
+    {
+      "id": "rosuvastatin_calcium",
+      "display_name": "Rosuvastatin Calcium",
+      "base_molecule": "rosuvastatin",
+      "synonyms": [],
+      "do_not_substitute": false,
+      "dns_reason": null,
+      "in_nlem_2022": false,
+      "nlem_single_ingredient_forms": 0,
+      "nlem_raw_text_mentions": 0,
+      "jan_aushadhi_single_products": 4,
+      "jan_aushadhi_name_variants": [
+        "Rosuvastatin"
+      ],
+      "nppa_ceiling_single_formulations": 0,
+      "salt_form_confirmed": false,
+      "status": "draft_unverified",
+      "notes": null
+    },
+    {
+      "id": "simvastatin",
+      "display_name": "Simvastatin",
+      "base_molecule": "simvastatin",
+      "synonyms": [],
+      "do_not_substitute": false,
+      "dns_reason": null,
+      "in_nlem_2022": false,
+      "nlem_single_ingredient_forms": 0,
+      "nlem_raw_text_mentions": 0,
+      "jan_aushadhi_single_products": 2,
+      "jan_aushadhi_name_variants": [
+        "Simvastatin"
+      ],
+      "nppa_ceiling_single_formulations": 0,
+      "salt_form_confirmed": false,
+      "status": "draft_unverified",
+      "notes": null
+    },
+    {
+      "id": "fenofibrate",
+      "display_name": "Fenofibrate",
+      "base_molecule": "fenofibrate",
+      "synonyms": [],
+      "do_not_substitute": false,
+      "dns_reason": null,
+      "in_nlem_2022": false,
+      "nlem_single_ingredient_forms": 0,
+      "nlem_raw_text_mentions": 0,
+      "jan_aushadhi_single_products": 3,
+      "jan_aushadhi_name_variants": [
+        "Fenofibrate"
+      ],
+      "nppa_ceiling_single_formulations": 0,
+      "salt_form_confirmed": false,
+      "status": "draft_unverified",
+      "notes": null
+    },
+    {
+      "id": "amlodipine_besilate",
+      "display_name": "Amlodipine Besilate",
+      "base_molecule": "amlodipine",
+      "synonyms": [],
+      "do_not_substitute": false,
+      "dns_reason": null,
+      "in_nlem_2022": true,
+      "nlem_single_ingredient_forms": 3,
+      "nlem_raw_text_mentions": 3,
+      "jan_aushadhi_single_products": 3,
+      "jan_aushadhi_name_variants": [
+        "Amlodipine"
+      ],
+      "nppa_ceiling_single_formulations": 3,
+      "salt_form_confirmed": false,
+      "status": "draft_unverified",
+      "notes": "Jan Aushadhi/NLEM list plain \"Amlodipine\"; besilate is assumed."
+    },
+    {
+      "id": "telmisartan",
+      "display_name": "Telmisartan",
+      "base_molecule": "telmisartan",
+      "synonyms": [],
+      "do_not_substitute": false,
+      "dns_reason": null,
+      "in_nlem_2022": true,
+      "nlem_single_ingredient_forms": 3,
+      "nlem_raw_text_mentions": 3,
+      "jan_aushadhi_single_products": 3,
+      "jan_aushadhi_name_variants": [
+        "Telmisartan"
+      ],
+      "nppa_ceiling_single_formulations": 3,
+      "salt_form_confirmed": false,
+      "status": "draft_unverified",
+      "notes": null
+    },
+    {
+      "id": "losartan_potassium",
+      "display_name": "Losartan Potassium",
+      "base_molecule": "losartan",
+      "synonyms": [],
+      "do_not_substitute": false,
+      "dns_reason": null,
+      "in_nlem_2022": false,
+      "nlem_single_ingredient_forms": 0,
+      "nlem_raw_text_mentions": 0,
+      "jan_aushadhi_single_products": 2,
+      "jan_aushadhi_name_variants": [
+        "Losartan"
+      ],
+      "nppa_ceiling_single_formulations": 0,
+      "salt_form_confirmed": false,
+      "status": "draft_unverified",
+      "notes": null
+    },
+    {
+      "id": "olmesartan_medoxomil",
+      "display_name": "Olmesartan Medoxomil",
+      "base_molecule": "olmesartan",
+      "synonyms": [
+        "olmesartan medoxomil"
+      ],
+      "do_not_substitute": false,
+      "dns_reason": null,
+      "in_nlem_2022": false,
+      "nlem_single_ingredient_forms": 0,
+      "nlem_raw_text_mentions": 0,
+      "jan_aushadhi_single_products": 3,
+      "jan_aushadhi_name_variants": [
+        "Olmesartan Medoxomil"
+      ],
+      "nppa_ceiling_single_formulations": 0,
+      "salt_form_confirmed": false,
+      "status": "draft_unverified",
+      "notes": null
+    },
+    {
+      "id": "ramipril",
+      "display_name": "Ramipril",
+      "base_molecule": "ramipril",
+      "synonyms": [],
+      "do_not_substitute": false,
+      "dns_reason": null,
+      "in_nlem_2022": true,
+      "nlem_single_ingredient_forms": 2,
+      "nlem_raw_text_mentions": 3,
+      "jan_aushadhi_single_products": 4,
+      "jan_aushadhi_name_variants": [
+        "Ramipril"
+      ],
+      "nppa_ceiling_single_formulations": 4,
+      "salt_form_confirmed": false,
+      "status": "draft_unverified",
+      "notes": null
+    },
+    {
+      "id": "enalapril_maleate",
+      "display_name": "Enalapril Maleate",
+      "base_molecule": "enalapril",
+      "synonyms": [],
+      "do_not_substitute": false,
+      "dns_reason": null,
+      "in_nlem_2022": true,
+      "nlem_single_ingredient_forms": 2,
+      "nlem_raw_text_mentions": 3,
+      "jan_aushadhi_single_products": 2,
+      "jan_aushadhi_name_variants": [
+        "Enalapril",
+        "Enalapril Maleate"
+      ],
+      "nppa_ceiling_single_formulations": 2,
+      "salt_form_confirmed": false,
+      "status": "draft_unverified",
+      "notes": null
+    },
+    {
+      "id": "atenolol",
+      "display_name": "Atenolol",
+      "base_molecule": "atenolol",
+      "synonyms": [],
+      "do_not_substitute": false,
+      "dns_reason": null,
+      "in_nlem_2022": false,
+      "nlem_single_ingredient_forms": 0,
+      "nlem_raw_text_mentions": 2,
+      "jan_aushadhi_single_products": 2,
+      "jan_aushadhi_name_variants": [
+        "Atenolol"
+      ],
+      "nppa_ceiling_single_formulations": 0,
+      "salt_form_confirmed": false,
+      "status": "draft_unverified",
+      "notes": null
+    },
+    {
+      "id": "metoprolol_succinate",
+      "display_name": "Metoprolol Succinate",
+      "base_molecule": "metoprolol",
+      "synonyms": [],
+      "do_not_substitute": false,
+      "dns_reason": null,
+      "in_nlem_2022": true,
+      "nlem_single_ingredient_forms": 5,
+      "nlem_raw_text_mentions": 3,
+      "jan_aushadhi_single_products": 6,
+      "jan_aushadhi_name_variants": [
+        "Metoprolol",
+        "Metoprolol Succinate"
+      ],
+      "nppa_ceiling_single_formulations": 7,
+      "salt_form_confirmed": false,
+      "status": "draft_unverified",
+      "notes": "NOT interchangeable with metoprolol tartrate: different salt, different key."
+    },
+    {
+      "id": "metoprolol_tartrate",
+      "display_name": "Metoprolol Tartrate",
+      "base_molecule": "metoprolol",
+      "synonyms": [],
+      "do_not_substitute": false,
+      "dns_reason": null,
+      "in_nlem_2022": true,
+      "nlem_single_ingredient_forms": 5,
+      "nlem_raw_text_mentions": 3,
+      "jan_aushadhi_single_products": 6,
+      "jan_aushadhi_name_variants": [
+        "Metoprolol",
+        "Metoprolol Succinate"
+      ],
+      "nppa_ceiling_single_formulations": 7,
+      "salt_form_confirmed": false,
+      "status": "draft_unverified",
+      "notes": "NOT interchangeable with metoprolol succinate."
+    },
+    {
+      "id": "bisoprolol_fumarate",
+      "display_name": "Bisoprolol Fumarate",
+      "base_molecule": "bisoprolol",
+      "synonyms": [],
+      "do_not_substitute": false,
+      "dns_reason": null,
+      "in_nlem_2022": false,
+      "nlem_single_ingredient_forms": 0,
+      "nlem_raw_text_mentions": 0,
+      "jan_aushadhi_single_products": 2,
+      "jan_aushadhi_name_variants": [
+        "Bisoprolol",
+        "Bisoprolol Fumarate"
+      ],
+      "nppa_ceiling_single_formulations": 0,
+      "salt_form_confirmed": false,
+      "status": "draft_unverified",
+      "notes": null
+    },
+    {
+      "id": "carvedilol",
+      "display_name": "Carvedilol",
+      "base_molecule": "carvedilol",
+      "synonyms": [],
+      "do_not_substitute": false,
+      "dns_reason": null,
+      "in_nlem_2022": false,
+      "nlem_single_ingredient_forms": 0,
+      "nlem_raw_text_mentions": 0,
+      "jan_aushadhi_single_products": 5,
+      "jan_aushadhi_name_variants": [
+        "Carvedilol",
+        "Carvedilol Phosphate"
+      ],
+      "nppa_ceiling_single_formulations": 0,
+      "salt_form_confirmed": false,
+      "status": "draft_unverified",
+      "notes": null
+    },
+    {
+      "id": "hydrochlorothiazide",
+      "display_name": "Hydrochlorothiazide",
+      "base_molecule": "hydrochlorothiazide",
+      "synonyms": [
+        "hctz"
+      ],
+      "do_not_substitute": false,
+      "dns_reason": null,
+      "in_nlem_2022": true,
+      "nlem_single_ingredient_forms": 4,
+      "nlem_raw_text_mentions": 6,
+      "jan_aushadhi_single_products": 2,
+      "jan_aushadhi_name_variants": [
+        "Hydrochlorothiazide"
+      ],
+      "nppa_ceiling_single_formulations": 2,
+      "salt_form_confirmed": false,
+      "status": "draft_unverified",
+      "notes": null
+    },
+    {
+      "id": "chlorthalidone",
+      "display_name": "Chlorthalidone",
+      "base_molecule": "chlorthalidone",
+      "synonyms": [],
+      "do_not_substitute": false,
+      "dns_reason": null,
+      "in_nlem_2022": false,
+      "nlem_single_ingredient_forms": 0,
+      "nlem_raw_text_mentions": 0,
+      "jan_aushadhi_single_products": 2,
+      "jan_aushadhi_name_variants": [
+        "Chlorthalidone"
+      ],
+      "nppa_ceiling_single_formulations": 0,
+      "salt_form_confirmed": false,
+      "status": "draft_unverified",
+      "notes": null
+    },
+    {
+      "id": "furosemide",
+      "display_name": "Furosemide",
+      "base_molecule": "furosemide",
+      "synonyms": [
+        "frusemide"
+      ],
+      "do_not_substitute": false,
+      "dns_reason": null,
+      "in_nlem_2022": true,
+      "nlem_single_ingredient_forms": 3,
+      "nlem_raw_text_mentions": 3,
+      "jan_aushadhi_single_products": 2,
+      "jan_aushadhi_name_variants": [
+        "Frusemide"
+      ],
+      "nppa_ceiling_single_formulations": 0,
+      "salt_form_confirmed": false,
+      "status": "draft_unverified",
+      "notes": null
+    },
+    {
+      "id": "spironolactone",
+      "display_name": "Spironolactone",
+      "base_molecule": "spironolactone",
+      "synonyms": [],
+      "do_not_substitute": false,
+      "dns_reason": null,
+      "in_nlem_2022": true,
+      "nlem_single_ingredient_forms": 4,
+      "nlem_raw_text_mentions": 6,
+      "jan_aushadhi_single_products": 3,
+      "jan_aushadhi_name_variants": [
+        "Spironolactone"
+      ],
+      "nppa_ceiling_single_formulations": 2,
+      "salt_form_confirmed": false,
+      "status": "draft_unverified",
+      "notes": null
+    },
+    {
+      "id": "clopidogrel_bisulfate",
+      "display_name": "Clopidogrel Bisulfate",
+      "base_molecule": "clopidogrel",
+      "synonyms": [],
+      "do_not_substitute": false,
+      "dns_reason": null,
+      "in_nlem_2022": true,
+      "nlem_single_ingredient_forms": 2,
+      "nlem_raw_text_mentions": 3,
+      "jan_aushadhi_single_products": 2,
+      "jan_aushadhi_name_variants": [
+        "Clopidogrel"
+      ],
+      "nppa_ceiling_single_formulations": 2,
+      "salt_form_confirmed": false,
+      "status": "draft_unverified",
+      "notes": null
+    },
+    {
+      "id": "acetylsalicylic_acid",
+      "display_name": "Acetylsalicylic Acid (Aspirin)",
+      "base_molecule": "aspirin",
+      "synonyms": [
+        "acetylsalicylic acid"
+      ],
+      "do_not_substitute": false,
+      "dns_reason": null,
+      "in_nlem_2022": true,
+      "nlem_single_ingredient_forms": 6,
+      "nlem_raw_text_mentions": 6,
+      "jan_aushadhi_single_products": 2,
+      "jan_aushadhi_name_variants": [
+        "Aspirin"
+      ],
+      "nppa_ceiling_single_formulations": 2,
+      "salt_form_confirmed": false,
+      "status": "draft_unverified",
+      "notes": "NPPA/NLEM call it \"Acetylsalicylic acid\"; Jan Aushadhi calls it \"Aspirin\"."
+    },
+    {
+      "id": "pantoprazole_sodium",
+      "display_name": "Pantoprazole Sodium",
+      "base_molecule": "pantoprazole",
+      "synonyms": [],
+      "do_not_substitute": false,
+      "dns_reason": null,
+      "in_nlem_2022": true,
+      "nlem_single_ingredient_forms": 1,
+      "nlem_raw_text_mentions": 3,
+      "jan_aushadhi_single_products": 2,
+      "jan_aushadhi_name_variants": [
+        "Pantoprazole"
+      ],
+      "nppa_ceiling_single_formulations": 0,
+      "salt_form_confirmed": false,
+      "status": "draft_unverified",
+      "notes": "Jan Aushadhi lists plain \"Pantoprazole\"; sodium is assumed. Tablet is DR (gastro-resistant)."
+    },
+    {
+      "id": "omeprazole",
+      "display_name": "Omeprazole",
+      "base_molecule": "omeprazole",
+      "synonyms": [],
+      "do_not_substitute": false,
+      "dns_reason": null,
+      "in_nlem_2022": true,
+      "nlem_single_ingredient_forms": 4,
+      "nlem_raw_text_mentions": 3,
+      "jan_aushadhi_single_products": 2,
+      "jan_aushadhi_name_variants": [
+        "Omeprazole"
+      ],
+      "nppa_ceiling_single_formulations": 0,
+      "salt_form_confirmed": false,
+      "status": "draft_unverified",
+      "notes": null
+    },
+    {
+      "id": "rabeprazole_sodium",
+      "display_name": "Rabeprazole Sodium",
+      "base_molecule": "rabeprazole",
+      "synonyms": [],
+      "do_not_substitute": false,
+      "dns_reason": null,
+      "in_nlem_2022": false,
+      "nlem_single_ingredient_forms": 0,
+      "nlem_raw_text_mentions": 0,
+      "jan_aushadhi_single_products": 1,
+      "jan_aushadhi_name_variants": [
+        "Rabeprazole"
+      ],
+      "nppa_ceiling_single_formulations": 0,
+      "salt_form_confirmed": false,
+      "status": "draft_unverified",
+      "notes": null
+    },
+    {
+      "id": "esomeprazole_magnesium",
+      "display_name": "Esomeprazole Magnesium",
+      "base_molecule": "esomeprazole",
+      "synonyms": [],
+      "do_not_substitute": false,
+      "dns_reason": null,
+      "in_nlem_2022": false,
+      "nlem_single_ingredient_forms": 0,
+      "nlem_raw_text_mentions": 0,
+      "jan_aushadhi_single_products": 1,
+      "jan_aushadhi_name_variants": [
+        "Esomeprazole"
+      ],
+      "nppa_ceiling_single_formulations": 0,
+      "salt_form_confirmed": false,
+      "status": "draft_unverified",
+      "notes": null
+    },
+    {
+      "id": "domperidone",
+      "display_name": "Domperidone",
+      "base_molecule": "domperidone",
+      "synonyms": [],
+      "do_not_substitute": false,
+      "dns_reason": null,
+      "in_nlem_2022": true,
+      "nlem_single_ingredient_forms": 3,
+      "nlem_raw_text_mentions": 3,
+      "jan_aushadhi_single_products": 2,
+      "jan_aushadhi_name_variants": [
+        "Domperidone"
+      ],
+      "nppa_ceiling_single_formulations": 0,
+      "salt_form_confirmed": false,
+      "status": "draft_unverified",
+      "notes": null
+    },
+    {
+      "id": "ranitidine_hcl",
+      "display_name": "Ranitidine Hydrochloride",
+      "base_molecule": "ranitidine",
+      "synonyms": [],
+      "do_not_substitute": false,
+      "dns_reason": null,
+      "in_nlem_2022": false,
+      "nlem_single_ingredient_forms": 0,
+      "nlem_raw_text_mentions": 2,
+      "jan_aushadhi_single_products": 4,
+      "jan_aushadhi_name_variants": [
+        "Ranitidine"
+      ],
+      "nppa_ceiling_single_formulations": 0,
+      "salt_form_confirmed": false,
+      "status": "draft_unverified",
+      "notes": null
+    },
+    {
+      "id": "azithromycin",
+      "display_name": "Azithromycin",
+      "base_molecule": "azithromycin",
+      "synonyms": [],
+      "do_not_substitute": false,
+      "dns_reason": null,
+      "in_nlem_2022": true,
+      "nlem_single_ingredient_forms": 5,
+      "nlem_raw_text_mentions": 6,
+      "jan_aushadhi_single_products": 5,
+      "jan_aushadhi_name_variants": [
+        "Azithromycin"
+      ],
+      "nppa_ceiling_single_formulations": 1,
+      "salt_form_confirmed": false,
+      "status": "draft_unverified",
+      "notes": "Often as dihydrate; confirm on pack."
+    },
+    {
+      "id": "amoxicillin_trihydrate",
+      "display_name": "Amoxicillin Trihydrate",
+      "base_molecule": "amoxicillin",
+      "synonyms": [
+        "amoxycillin"
+      ],
+      "do_not_substitute": false,
+      "dns_reason": null,
+      "in_nlem_2022": true,
+      "nlem_single_ingredient_forms": 7,
+      "nlem_raw_text_mentions": 6,
+      "jan_aushadhi_single_products": 3,
+      "jan_aushadhi_name_variants": [
+        "Amoxycillin"
+      ],
+      "nppa_ceiling_single_formulations": 0,
+      "salt_form_confirmed": false,
+      "status": "draft_unverified",
+      "notes": "Docs spell it amoxycillin; both appear in sources."
+    },
+    {
+      "id": "clavulanate_potassium",
+      "display_name": "Potassium Clavulanate",
+      "base_molecule": "clavulanic acid",
+      "synonyms": [
+        "clavulanate",
+        "clavulanic"
+      ],
+      "do_not_substitute": false,
+      "dns_reason": null,
+      "in_nlem_2022": false,
+      "nlem_single_ingredient_forms": 0,
+      "nlem_raw_text_mentions": 6,
+      "jan_aushadhi_single_products": 0,
+      "jan_aushadhi_name_variants": [],
+      "nppa_ceiling_single_formulations": 0,
+      "salt_form_confirmed": false,
+      "status": "draft_unverified",
+      "notes": "Combination partner of amoxicillin."
+    },
+    {
+      "id": "cefixime",
+      "display_name": "Cefixime",
+      "base_molecule": "cefixime",
+      "synonyms": [],
+      "do_not_substitute": false,
+      "dns_reason": null,
+      "in_nlem_2022": true,
+      "nlem_single_ingredient_forms": 4,
+      "nlem_raw_text_mentions": 3,
+      "jan_aushadhi_single_products": 5,
+      "jan_aushadhi_name_variants": [
+        "Cefixime"
+      ],
+      "nppa_ceiling_single_formulations": 0,
+      "salt_form_confirmed": false,
+      "status": "draft_unverified",
+      "notes": null
+    },
+    {
+      "id": "ciprofloxacin_hcl",
+      "display_name": "Ciprofloxacin Hydrochloride",
+      "base_molecule": "ciprofloxacin",
+      "synonyms": [],
+      "do_not_substitute": false,
+      "dns_reason": null,
+      "in_nlem_2022": true,
+      "nlem_single_ingredient_forms": 7,
+      "nlem_raw_text_mentions": 8,
+      "jan_aushadhi_single_products": 4,
+      "jan_aushadhi_name_variants": [
+        "Ciprofloxacin",
+        "Ciprofloxacin Hydrochloride"
+      ],
+      "nppa_ceiling_single_formulations": 0,
+      "salt_form_confirmed": false,
+      "status": "draft_unverified",
+      "notes": null
+    },
+    {
+      "id": "levofloxacin",
+      "display_name": "Levofloxacin",
+      "base_molecule": "levofloxacin",
+      "synonyms": [],
+      "do_not_substitute": false,
+      "dns_reason": null,
+      "in_nlem_2022": true,
+      "nlem_single_ingredient_forms": 3,
+      "nlem_raw_text_mentions": 3,
+      "jan_aushadhi_single_products": 4,
+      "jan_aushadhi_name_variants": [
+        "Levofloxacin"
+      ],
+      "nppa_ceiling_single_formulations": 3,
+      "salt_form_confirmed": false,
+      "status": "draft_unverified",
+      "notes": null
+    },
+    {
+      "id": "doxycycline_hyclate",
+      "display_name": "Doxycycline Hyclate",
+      "base_molecule": "doxycycline",
+      "synonyms": [],
+      "do_not_substitute": false,
+      "dns_reason": null,
+      "in_nlem_2022": true,
+      "nlem_single_ingredient_forms": 4,
+      "nlem_raw_text_mentions": 6,
+      "jan_aushadhi_single_products": 1,
+      "jan_aushadhi_name_variants": [
+        "Doxycycline"
+      ],
+      "nppa_ceiling_single_formulations": 0,
+      "salt_form_confirmed": false,
+      "status": "draft_unverified",
+      "notes": null
+    },
+    {
+      "id": "paracetamol",
+      "display_name": "Paracetamol",
+      "base_molecule": "paracetamol",
+      "synonyms": [
+        "acetaminophen"
+      ],
+      "do_not_substitute": false,
+      "dns_reason": null,
+      "in_nlem_2022": true,
+      "nlem_single_ingredient_forms": 22,
+      "nlem_raw_text_mentions": 8,
+      "jan_aushadhi_single_products": 8,
+      "jan_aushadhi_name_variants": [
+        "Paracetamol"
+      ],
+      "nppa_ceiling_single_formulations": 0,
+      "salt_form_confirmed": false,
+      "status": "draft_unverified",
+      "notes": null
+    },
+    {
+      "id": "diclofenac_sodium",
+      "display_name": "Diclofenac Sodium",
+      "base_molecule": "diclofenac",
+      "synonyms": [],
+      "do_not_substitute": false,
+      "dns_reason": null,
+      "in_nlem_2022": true,
+      "nlem_single_ingredient_forms": 2,
+      "nlem_raw_text_mentions": 3,
+      "jan_aushadhi_single_products": 6,
+      "jan_aushadhi_name_variants": [
+        "Diclofenac",
+        "Diclofenac Sodium"
+      ],
+      "nppa_ceiling_single_formulations": 0,
+      "salt_form_confirmed": false,
+      "status": "draft_unverified",
+      "notes": "NOT interchangeable with diclofenac potassium."
+    },
+    {
+      "id": "diclofenac_potassium",
+      "display_name": "Diclofenac Potassium",
+      "base_molecule": "diclofenac",
+      "synonyms": [],
+      "do_not_substitute": false,
+      "dns_reason": null,
+      "in_nlem_2022": true,
+      "nlem_single_ingredient_forms": 2,
+      "nlem_raw_text_mentions": 3,
+      "jan_aushadhi_single_products": 6,
+      "jan_aushadhi_name_variants": [
+        "Diclofenac",
+        "Diclofenac Sodium"
+      ],
+      "nppa_ceiling_single_formulations": 0,
+      "salt_form_confirmed": false,
+      "status": "draft_unverified",
+      "notes": "NOT interchangeable with diclofenac sodium."
+    },
+    {
+      "id": "ibuprofen",
+      "display_name": "Ibuprofen",
+      "base_molecule": "ibuprofen",
+      "synonyms": [],
+      "do_not_substitute": false,
+      "dns_reason": null,
+      "in_nlem_2022": true,
+      "nlem_single_ingredient_forms": 6,
+      "nlem_raw_text_mentions": 6,
+      "jan_aushadhi_single_products": 3,
+      "jan_aushadhi_name_variants": [
+        "Ibuprofen"
+      ],
+      "nppa_ceiling_single_formulations": 0,
+      "salt_form_confirmed": false,
+      "status": "draft_unverified",
+      "notes": null
+    },
+    {
+      "id": "levocetirizine_dihcl",
+      "display_name": "Levocetirizine Dihydrochloride",
+      "base_molecule": "levocetirizine",
+      "synonyms": [
+        "levocetrizine"
+      ],
+      "do_not_substitute": false,
+      "dns_reason": null,
+      "in_nlem_2022": false,
+      "nlem_single_ingredient_forms": 0,
+      "nlem_raw_text_mentions": 0,
+      "jan_aushadhi_single_products": 3,
+      "jan_aushadhi_name_variants": [
+        "Levocetirizine",
+        "Levocetrizine"
+      ],
+      "nppa_ceiling_single_formulations": 0,
+      "salt_form_confirmed": false,
+      "status": "draft_unverified",
+      "notes": null
+    },
+    {
+      "id": "montelukast_sodium",
+      "display_name": "Montelukast Sodium",
+      "base_molecule": "montelukast",
+      "synonyms": [],
+      "do_not_substitute": false,
+      "dns_reason": null,
+      "in_nlem_2022": true,
+      "nlem_single_ingredient_forms": 3,
+      "nlem_raw_text_mentions": 5,
+      "jan_aushadhi_single_products": 2,
+      "jan_aushadhi_name_variants": [
+        "Montelukast Sodium"
+      ],
+      "nppa_ceiling_single_formulations": 0,
+      "salt_form_confirmed": false,
+      "status": "draft_unverified",
+      "notes": null
+    },
+    {
+      "id": "folic_acid",
+      "display_name": "Folic Acid",
+      "base_molecule": "folic acid",
+      "synonyms": [],
+      "do_not_substitute": false,
+      "dns_reason": null,
+      "in_nlem_2022": true,
+      "nlem_single_ingredient_forms": 2,
+      "nlem_raw_text_mentions": 6,
+      "jan_aushadhi_single_products": 1,
+      "jan_aushadhi_name_variants": [
+        "Folic Acid"
+      ],
+      "nppa_ceiling_single_formulations": 0,
+      "salt_form_confirmed": false,
+      "status": "draft_unverified",
+      "notes": null
+    },
+    {
+      "id": "cholecalciferol",
+      "display_name": "Cholecalciferol (Vitamin D3)",
+      "base_molecule": "cholecalciferol",
+      "synonyms": [
+        "vitamin d3",
+        "colecalciferol"
+      ],
+      "do_not_substitute": false,
+      "dns_reason": null,
+      "in_nlem_2022": true,
+      "nlem_single_ingredient_forms": 1,
+      "nlem_raw_text_mentions": 3,
+      "jan_aushadhi_single_products": 2,
+      "jan_aushadhi_name_variants": [
+        "Cholecalciferol",
+        "Vitamin D3"
+      ],
+      "nppa_ceiling_single_formulations": 0,
+      "salt_form_confirmed": false,
+      "status": "draft_unverified",
+      "notes": null
+    },
+    {
+      "id": "warfarin_sodium",
+      "display_name": "Warfarin Sodium",
+      "base_molecule": "warfarin",
+      "synonyms": [],
+      "do_not_substitute": true,
+      "dns_reason": "Narrow therapeutic index. Starter list, pharmacist must confirm.",
+      "in_nlem_2022": true,
+      "nlem_single_ingredient_forms": 4,
+      "nlem_raw_text_mentions": 3,
+      "jan_aushadhi_single_products": 3,
+      "jan_aushadhi_name_variants": [
+        "Warfarin"
+      ],
+      "nppa_ceiling_single_formulations": 0,
+      "salt_form_confirmed": false,
+      "status": "draft_unverified",
+      "notes": "Narrow therapeutic index."
+    },
+    {
+      "id": "levothyroxine_sodium",
+      "display_name": "Levothyroxine Sodium",
+      "base_molecule": "levothyroxine",
+      "synonyms": [
+        "levo-thyroxine",
+        "thyroxine"
+      ],
+      "do_not_substitute": true,
+      "dns_reason": "Narrow therapeutic index. Starter list, pharmacist must confirm.",
+      "in_nlem_2022": true,
+      "nlem_single_ingredient_forms": 1,
+      "nlem_raw_text_mentions": 3,
+      "jan_aushadhi_single_products": 9,
+      "jan_aushadhi_name_variants": [
+        "Levo-Thyroxine Sodium",
+        "Thyroxine Sodium"
+      ],
+      "nppa_ceiling_single_formulations": 0,
+      "salt_form_confirmed": false,
+      "status": "draft_unverified",
+      "notes": "Narrow therapeutic index."
+    },
+    {
+      "id": "phenytoin_sodium",
+      "display_name": "Phenytoin Sodium",
+      "base_molecule": "phenytoin",
+      "synonyms": [],
+      "do_not_substitute": true,
+      "dns_reason": "Narrow therapeutic index. Starter list, pharmacist must confirm.",
+      "in_nlem_2022": true,
+      "nlem_single_ingredient_forms": 8,
+      "nlem_raw_text_mentions": 3,
+      "jan_aushadhi_single_products": 2,
+      "jan_aushadhi_name_variants": [
+        "Phenytoin"
+      ],
+      "nppa_ceiling_single_formulations": 0,
+      "salt_form_confirmed": false,
+      "status": "draft_unverified",
+      "notes": "Narrow therapeutic index."
+    },
+    {
+      "id": "lithium_carbonate",
+      "display_name": "Lithium Carbonate",
+      "base_molecule": "lithium",
+      "synonyms": [
+        "lithium carbonate"
+      ],
+      "do_not_substitute": true,
+      "dns_reason": "Narrow therapeutic index. Starter list, pharmacist must confirm.",
+      "in_nlem_2022": true,
+      "nlem_single_ingredient_forms": 1,
+      "nlem_raw_text_mentions": 3,
+      "jan_aushadhi_single_products": 2,
+      "jan_aushadhi_name_variants": [
+        "Lithium Carbonate"
+      ],
+      "nppa_ceiling_single_formulations": 0,
+      "salt_form_confirmed": false,
+      "status": "draft_unverified",
+      "notes": "Narrow therapeutic index."
+    },
+    {
+      "id": "digoxin",
+      "display_name": "Digoxin",
+      "base_molecule": "digoxin",
+      "synonyms": [],
+      "do_not_substitute": true,
+      "dns_reason": "Narrow therapeutic index. Starter list, pharmacist must confirm.",
+      "in_nlem_2022": true,
+      "nlem_single_ingredient_forms": 6,
+      "nlem_raw_text_mentions": 6,
+      "jan_aushadhi_single_products": 1,
+      "jan_aushadhi_name_variants": [
+        "Digoxin"
+      ],
+      "nppa_ceiling_single_formulations": 3,
+      "salt_form_confirmed": false,
+      "status": "draft_unverified",
+      "notes": "Narrow therapeutic index."
+    },
+    {
+      "id": "carbamazepine",
+      "display_name": "Carbamazepine",
+      "base_molecule": "carbamazepine",
+      "synonyms": [],
+      "do_not_substitute": true,
+      "dns_reason": "Narrow therapeutic index. Starter list, pharmacist must confirm.",
+      "in_nlem_2022": true,
+      "nlem_single_ingredient_forms": 12,
+      "nlem_raw_text_mentions": 6,
+      "jan_aushadhi_single_products": 3,
+      "jan_aushadhi_name_variants": [
+        "Carbamazepine"
+      ],
+      "nppa_ceiling_single_formulations": 0,
+      "salt_form_confirmed": false,
+      "status": "draft_unverified",
+      "notes": "Narrow therapeutic index (per starter list)."
+    },
+    {
+      "id": "cyclosporine",
+      "display_name": "Cyclosporine",
+      "base_molecule": "cyclosporine",
+      "synonyms": [
+        "ciclosporin"
+      ],
+      "do_not_substitute": true,
+      "dns_reason": "Narrow therapeutic index. Starter list, pharmacist must confirm.",
+      "in_nlem_2022": true,
+      "nlem_single_ingredient_forms": 5,
+      "nlem_raw_text_mentions": 3,
+      "jan_aushadhi_single_products": 1,
+      "jan_aushadhi_name_variants": [
+        "Cyclosporine"
+      ],
+      "nppa_ceiling_single_formulations": 5,
+      "salt_form_confirmed": false,
+      "status": "draft_unverified",
+      "notes": "Narrow therapeutic index."
+    },
+    {
+      "id": "tacrolimus",
+      "display_name": "Tacrolimus",
+      "base_molecule": "tacrolimus",
+      "synonyms": [],
+      "do_not_substitute": true,
+      "dns_reason": "Narrow therapeutic index. Starter list, pharmacist must confirm.",
+      "in_nlem_2022": true,
+      "nlem_single_ingredient_forms": 3,
+      "nlem_raw_text_mentions": 3,
+      "jan_aushadhi_single_products": 4,
+      "jan_aushadhi_name_variants": [
+        "Tacrolimus"
+      ],
+      "nppa_ceiling_single_formulations": 6,
+      "salt_form_confirmed": false,
+      "status": "draft_unverified",
+      "notes": "Narrow therapeutic index."
+    }
+  ]
+}

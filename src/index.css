@@ -1,0 +1,21 @@
+@import "tailwindcss";
+
+/*
+ * Tailwind v4 has no tailwind.config.js: the theme lives in this @theme block.
+ * Design tokens (navy/teal/amber/red/light/grey, sizes) are added here in issue #3 (Jagriti).
+ * See docs/PLAN.md §8. Issue #1 leaves it empty on purpose.
+ */
+@theme {
+}
+
+html {
+  /* Self-hosted Noto Sans Devanagari (imported in main.tsx, bundled by Vite, works offline). */
+  font-family: "Noto Sans Devanagari", system-ui, sans-serif;
+  font-size: 17px; /* body text >= 16 px (CLAUDE.md §7) */
+  -webkit-text-size-adjust: 100%;
+}
+
+body {
+  margin: 0;
+  min-height: 100dvh;
+}

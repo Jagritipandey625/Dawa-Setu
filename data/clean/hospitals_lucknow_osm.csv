@@ -1,0 +1,329 @@
+outlet_id,name,lat,lng,kind,operator,operator_type_osm,address,phone,opening_hours,ownership_guess,ownership_verified,source,fetched_at
+osm_node_1944291982,"Devishiv Hospital, Lucknow",26.8746885,80.9603472,hospital,,,226006,,,unknown,False,osm,2026-12-05
+osm_node_3097212437,Avadh Hospital And Heart Centre,26.8024464,80.8957547,hospital,,,226005,,,unknown,False,osm,2026-12-05
+osm_node_4418798768,Saraswathi Hospital and Research Centre,26.8929536,81.0676311,hospital,,,226016,,,unknown,False,osm,2026-12-05
+osm_node_4427673990,,26.9188249,80.9777199,hospital,,,,,,unknown,False,osm,2026-12-05
+osm_node_4506115297,,26.9044958,80.9745792,hospital,,,Kanchana Bihari Marg,,,unknown,False,osm,2026-12-05
+osm_node_4506418889,Jagrani Hospital,26.8977996,80.9687508,hospital,,,"Ring Road, 226022",,,unknown,False,osm,2026-12-05
+osm_node_4606014490,,26.8176012,80.94033,hospital,,,"Carriappa Road, 226002",,,unknown,False,osm,2026-12-05
+osm_node_6232216094,Ajanta Hospital & IVF Centre,26.8146397,80.9044751,hospital,,,,,,unknown,False,osm,2026-12-05
+osm_node_6621697164,Mansarovar Eye Hospital,26.8418872,80.9399218,hospital,,,226001,,,unknown,False,osm,2026-12-05
+osm_node_7018011404,Vaishali Maternity and Infertility Centre,26.7902712,80.913268,hospital,,,226012,,,unknown,False,osm,2026-12-05
+osm_node_7018026502,Ganga Childrens Hospital,26.7905447,80.898027,hospital,,,226012,,,unknown,False,osm,2026-12-05
+osm_node_7018056667,Saroj Hospital and Research Centre,26.8270831,80.8660483,hospital,,,226001,,,unknown,False,osm,2026-12-05
+osm_node_7018066804,Rida Nursing Home,26.8722807,80.9764923,clinic,,,226020,,,unknown,False,osm,2026-12-05
+osm_node_7018108331,Raj Chandra Hospital And Research Centre,26.799298,80.9056827,hospital,,,226005,,,unknown,False,osm,2026-12-05
+osm_node_7018190225,Sadbhavna Medical and Trauma Centre,26.8507359,80.8767825,hospital,,,226001,,,unknown,False,osm,2026-12-05
+osm_node_7018283874,Metro Hospital and Trauma Centre,26.8595311,80.9898859,hospital,,,226010,,,unknown,False,osm,2026-12-05
+osm_node_7018297573,Chanhan Nursing Home,26.6925744,80.9786341,clinic,,,226025,,,unknown,False,osm,2026-12-05
+osm_node_7018342450,Rida Hospital,26.8896937,80.9622954,hospital,,,226006,,,unknown,False,osm,2026-12-05
+osm_node_7018342631,Shri Hari Kamal Netra Neelaym and Laser Centre,26.8966428,80.9547544,hospital,,,226026,,,unknown,False,osm,2026-12-05
+osm_node_7018342692,Safiya Clinic and Nursing Home,26.8528432,80.9248924,clinic,,,226001,,,unknown,False,osm,2026-12-05
+osm_node_7018343388,Rishi Hospital,26.8663756,81.0220738,hospital,,,226010,,,unknown,False,osm,2026-12-05
+osm_node_7018550817,Ranjana Nursing and Maternity Home,26.8487999,80.9039091,hospital,,,226004,,,unknown,False,osm,2026-12-05
+osm_node_7018564216,Dr.Shyama Prasad Mukherjee (Civil) Hospital,26.8446682,80.9489809,hospital,,,226001,,,government_likely,False,osm,2026-12-05
+osm_node_7018564238,Varshney Clinic and Hospital,26.8907187,80.9353687,clinic,,,226021,,,unknown,False,osm,2026-12-05
+osm_node_7018564257,Nishat Hospital,26.8504049,80.936254,hospital,,,226001,,,unknown,False,osm,2026-12-05
+osm_node_7018620971,Get-Well Hospital,26.8964072,80.9547467,hospital,,,226024,,,unknown,False,osm,2026-12-05
+osm_node_7018689732,Jan Kalyan Eye Hospiyal,26.8783845,80.9789613,hospital,,,226016,,,unknown,False,osm,2026-12-05
+osm_node_7018809789,Surya Hospital,26.7951291,80.9165476,hospital,,,226012,,,unknown,False,osm,2026-12-05
+osm_node_7018918774,Modern Pathology and Diagnostic Center,26.8510595,81.0097302,clinic,,,226001,,,unknown,False,osm,2026-12-05
+osm_node_7018918784,"Urmil Hospital, Lucknow",26.9024338,80.9382574,hospital,,,226020,,,unknown,False,osm,2026-12-05
+osm_node_7018944945,Nav Jeevan Nursing Home,26.8330813,80.8755521,clinic,,,226001,,,unknown,False,osm,2026-12-05
+osm_node_7018957787,Abhinav Drishti Eye Hospital,26.878323,80.9538938,clinic,,,226006,,,unknown,False,osm,2026-12-05
+osm_node_7018994347,Chandra Mother And Eye Care Pvt Ltd,26.8661579,81.0056037,hospital,,,226010,,,unknown,False,osm,2026-12-05
+osm_node_7019003468,Saral Krishna Hospital,26.891931,80.9450716,hospital,,,226024,,,unknown,False,osm,2026-12-05
+osm_node_7019031518,Ajanta Hospital and Ivf Centre Pvt. Limited,26.8157204,80.9051429,hospital,,,226005,,,unknown,False,osm,2026-12-05
+osm_node_7019151337,Garg Ophthalmic Centre,26.8753527,80.936797,clinic,,,226020,,,unknown,False,osm,2026-12-05
+osm_node_7019214847,"Dewa Hospital, Jankipuram",26.9145412,80.9607169,hospital,,,226021,,,unknown,False,osm,2026-12-05
+osm_node_7019217134,Biraj Maternity and Child Care,26.7813383,80.8987632,hospital,,,226012,,,unknown,False,osm,2026-12-05
+osm_node_7019282384,Tc Eye Care,26.8586631,81.0074189,hospital,,,226010,,,unknown,False,osm,2026-12-05
+osm_node_7019667621,Prabhkar Medical Centre,26.9034671,80.939966,hospital,,,226001,,,unknown,False,osm,2026-12-05
+osm_node_7020160120,Chiranjeev Hospital and Heart Centre,26.8577682,80.9943619,hospital,,,226010,,,unknown,False,osm,2026-12-05
+osm_node_7020296952,Ankur Nursing Home,26.8417269,80.8750592,clinic,,,226003,,,unknown,False,osm,2026-12-05
+osm_node_7020390453,Shalimar Hospital,26.8761679,80.9776597,hospital,,,226016,,,unknown,False,osm,2026-12-05
+osm_node_7020584435,Vishwas Eye and Laser Centre,26.8457355,81.0058692,clinic,,,226010,,,unknown,False,osm,2026-12-05
+osm_node_7020706302,The South City Hospital and Trauma Centre,26.7711457,80.9430787,hospital,,,226025,,,unknown,False,osm,2026-12-05
+osm_node_7020762883,Govind Hospital and Research Centre,26.7859225,80.9303905,hospital,,,"2, 519, Ruchi Khand 2, Sharda Nagar, Lucknow, Uttar Pradesh 226002, 226005",,,unknown,False,osm,2026-12-05
+osm_node_7020885960,Devika Surgical And Maternity Clinic,26.8850431,80.9368023,clinic,,,226024,,,unknown,False,osm,2026-12-05
+osm_node_7020925962,Rml Mehrotra Pathology,26.8783457,80.9326704,hospital,,,226020,,,unknown,False,osm,2026-12-05
+osm_node_7020926004,Jeevan Hospital And Trauma Centre,26.8971164,80.9368868,hospital,,,226024,,,unknown,False,osm,2026-12-05
+osm_node_7020926057,Sun Eye Hospital And Laser Centre Pvt Ltd,26.8068548,80.8961092,hospital,,,226005,,,unknown,False,osm,2026-12-05
+osm_node_7021010374,Precision Eye Care,26.8858601,80.9381582,hospital,,,226024,,,unknown,False,osm,2026-12-05
+osm_node_7021132740,Surgical and Maternity Centre Ahuja Hospital,26.8540339,81.0002527,hospital,,,226010,,,unknown,False,osm,2026-12-05
+osm_node_7021142006,"Eye-Q Super Speciality Eye Hospitals, Rajajipuram",26.8401773,80.8764888,hospital,,private,226017,,,unknown,False,osm,2026-12-05
+osm_node_7021142016,Mayo Medical Centre Pvt.Ltd,26.8512145,80.9965847,hospital,,,226010,,,unknown,False,osm,2026-12-05
+osm_node_7024791011,Dr. Rama Bhatnagar Nursing Home,26.7920502,80.8907247,clinic,,,226001,,,unknown,False,osm,2026-12-05
+osm_node_7024837638,Kapoor Surgical Nursing Home,26.8748096,80.9341127,clinic,,,226001,,,unknown,False,osm,2026-12-05
+osm_node_7024843731,"Shiva Hospital, Lucknow",26.8993812,80.9618992,hospital,,,226001,,,unknown,False,osm,2026-12-05
+osm_node_7025113016,"Harsha Hospital, Lucknow",26.8967834,80.9337847,hospital,,,226010,,,unknown,False,osm,2026-12-05
+osm_node_7025114554,Lucknow Gastroenterology and Gynaecology Centre,26.8748754,80.9402738,hospital,,,226001,,,unknown,False,osm,2026-12-05
+osm_node_7025215055,Raj Scanning Ltd and Lucknow Cancer Institute,26.8468326,80.9612767,hospital,,,226001,,,unknown,False,osm,2026-12-05
+osm_node_7025223724,Rajendra Nagar Hospital,26.8407611,80.9179697,hospital,,,226002,,,unknown,False,osm,2026-12-05
+osm_node_7025223729,Aliganj Orthopadic and Orthoscopy Centre,26.8943447,80.9422197,hospital,,,226024,,,unknown,False,osm,2026-12-05
+osm_node_7025292791,Pankaj Ent,26.808002,80.8963995,clinic,,,226005,,,unknown,False,osm,2026-12-05
+osm_node_7025407268,Brijraj Hospital,26.871304,80.900654,hospital,,,226003,,,unknown,False,osm,2026-12-05
+osm_node_7025470278,Sawhney Nursing Home,26.8220295,80.9118906,clinic,,,226005,,,unknown,False,osm,2026-12-05
+osm_node_7025501312,Kilkari Shishu and Bal Chikitsa,26.8654616,80.9107393,hospital,,,226001,,,unknown,False,osm,2026-12-05
+osm_node_7025610761,M V Hospital and Research Centre,26.86873,80.9069976,hospital,,,226003,,,unknown,False,osm,2026-12-05
+osm_node_7025739665,Dr Subodh Agrawal Memorial (SAM) Eye Hospital,26.8578047,80.9424175,hospital,,,226001,,,unknown,False,osm,2026-12-05
+osm_node_7025773808,Sheela Health Care,26.8124032,80.9085151,hospital,,,226005,,,unknown,False,osm,2026-12-05
+osm_node_7025894908,Lovee Shubh Clinic Private Limited,26.8576204,80.9955132,clinic,,,226010,,,unknown,False,osm,2026-12-05
+osm_node_7026049420,"Satyam Nursing Home, Lucknow",26.8495238,80.9095041,clinic,,,226004,,,unknown,False,osm,2026-12-05
+osm_node_7026121800,Vishal Hospital and Heart Centre,26.9104561,80.9518227,hospital,,,226020,,,unknown,False,osm,2026-12-05
+osm_node_7026285254,Pulse Hospital and Trauma Centre,26.7604851,80.9502523,hospital,,,226025,,,unknown,False,osm,2026-12-05
+osm_node_7026584761,"Chandra Hospital, Lucknow",26.8789677,81.0361232,hospital,,,226021,,,unknown,False,osm,2026-12-05
+osm_node_7026638538,Jivan Jyoti Surgical Center and Nursing Home,26.8806957,80.9850076,clinic,,,226016,,,unknown,False,osm,2026-12-05
+osm_node_7027336988,Daliganj Hospital,26.8715497,80.9284915,hospital,,,226020,,,unknown,False,osm,2026-12-05
+osm_node_7027362232,New Metro Hospital,26.8629696,80.9101506,hospital,,,226003,,,unknown,False,osm,2026-12-05
+osm_node_7027402676,Healing Touch Nursing Home,26.8581002,80.9569243,clinic,,,226001,,,unknown,False,osm,2026-12-05
+osm_node_7027605946,S. C. Trivedi Memorial Mother and Child Trust Hospital,26.8915808,80.946484,hospital,,,226024,,,unknown,False,osm,2026-12-05
+osm_node_7027606295,Tender Care Nursing Home,26.8896217,80.9703876,clinic,,,226006,,,unknown,False,osm,2026-12-05
+osm_node_7027632369,Sushrut Hospital Maternity and Trauma Centre,26.8962346,80.9360992,hospital,,,226020,,,unknown,False,osm,2026-12-05
+osm_node_7027632374,Shyam Hospital and Research Center,26.7389175,80.8561633,hospital,,,226001,,,unknown,False,osm,2026-12-05
+osm_node_7027676285,Rukhsana Medical and Trauma Centre,26.8559474,80.9033789,hospital,,,226003,,,unknown,False,osm,2026-12-05
+osm_node_7027718112,Yashoda Poly clinic,26.9842138,80.9204616,clinic,,,226001,,,unknown,False,osm,2026-12-05
+osm_node_7027726611,Shriram Hospital,26.877733,80.9787894,hospital,,,226016,,,unknown,False,osm,2026-12-05
+osm_node_7027732235,Javitri Hospital,26.7789033,80.9422975,hospital,,,226002,,,unknown,False,osm,2026-12-05
+osm_node_7027743618,Arushi Medical Center,26.8969322,80.9419575,hospital,,,226024,,,unknown,False,osm,2026-12-05
+osm_node_7027743623,Jwala Hospital,26.8830384,80.9962669,hospital,,,226010,,,unknown,False,osm,2026-12-05
+osm_node_7027903606,Neera Hospital - Lucknow,26.8851346,80.9515183,hospital,,,226006,,,unknown,False,osm,2026-12-05
+osm_node_7027932224,Miranda Clinic,26.834993,80.909872,hospital,,,226004,,,unknown,False,osm,2026-12-05
+osm_node_7027942375,Tahilyani Nursing Home Endoscopic Center,26.8491624,80.9964592,clinic,,,226010,,,unknown,False,osm,2026-12-05
+osm_node_7027961501,Shifa Nursing Home(Pvt)Ltd,26.8571203,80.9052703,clinic,,,226003,,,unknown,False,osm,2026-12-05
+osm_node_7028033833,Nur Manzil Psychiatric Centre,26.8479776,80.9360737,clinic,,,226001,,,unknown,False,osm,2026-12-05
+osm_node_7028065727,Chandra Prabha Nursing Home,26.7973043,80.8852771,clinic,,,226021,,,unknown,False,osm,2026-12-05
+osm_node_7028096718,Kamla Devi Memorial Hospital And Fertility Centre,26.8411505,80.9260262,hospital,,,226001,,,unknown,False,osm,2026-12-05
+osm_node_7028149670,Pawars Clinic,26.8939284,80.9503508,clinic,,,226024,,,unknown,False,osm,2026-12-05
+osm_node_7028172591,Indira Gandhi Eye Hospital And Research Centre,26.8508471,80.9325202,hospital,,,226001,,,unknown,False,osm,2026-12-05
+osm_node_7028569926,Hanumant Endosurgery Center,26.8485713,80.9881197,hospital,,,226002,,,unknown,False,osm,2026-12-05
+osm_node_7028758422,F.I. Hosptial,26.8420895,80.9369887,hospital,,,226001,,,unknown,False,osm,2026-12-05
+osm_node_7028836792,Medical Care Centre and Hospital,26.8102996,80.9003149,hospital,,,226005,,,unknown,False,osm,2026-12-05
+osm_node_7028878593,Centre For Neurosciences and Trauma,26.885982,80.9811422,hospital,,,226016,,,unknown,False,osm,2026-12-05
+osm_node_7029017920,B. N. K. Hospital,26.8794653,80.9326687,hospital,,,226020,,,unknown,False,osm,2026-12-05
+osm_node_7029117900,Suri Medical Foundation Hospital,26.8724637,80.9785107,hospital,,,226016,,,unknown,False,osm,2026-12-05
+osm_node_7029323976,Sukriti Eye Care Clinic Pvt Ltd,26.8826071,80.94825,clinic,,,226024,,,unknown,False,osm,2026-12-05
+osm_node_7029765214,Kilkari Child and Mother Care Centre,26.8938644,80.9364402,hospital,,,226024,,,unknown,False,osm,2026-12-05
+osm_node_7030358678,"Gayatri Hospital, Lucknow",26.8697132,80.9782691,hospital,,,226016,,,unknown,False,osm,2026-12-05
+osm_node_7030517275,Globe Medicare,26.8747475,80.9415139,hospital,,,226020,,,unknown,False,osm,2026-12-05
+osm_node_7030703294,Dr Begs Child Care,26.8505198,80.959961,clinic,,,226001,,,unknown,False,osm,2026-12-05
+osm_node_7030815934,Zainiss Hospital,26.858501,80.9968033,hospital,,,226023,,,unknown,False,osm,2026-12-05
+osm_node_7030901228,Susanjeevani Hospital Maternity and Eye Care Centre,26.8807738,80.9477935,hospital,,,226006,,,unknown,False,osm,2026-12-05
+osm_node_7030903305,Gupta Hospital - Lucknow,26.7922704,80.8899697,hospital,,,226023,,,unknown,False,osm,2026-12-05
+osm_node_7030903315,Green Cross Medical center,26.8796945,80.9316971,hospital,,,226001,,,unknown,False,osm,2026-12-05
+osm_node_7030935024,Udyaan Healthcare,26.7908918,80.9268576,hospital,,,226002,,,unknown,False,osm,2026-12-05
+osm_node_7031157737,Krishna Life Line Hospital,26.7821153,80.9421828,hospital,,,226002,,,unknown,False,osm,2026-12-05
+osm_node_7031207670,"Handa Hospital, Lucknow",26.8398841,80.9426891,hospital,,,226001,,,unknown,False,osm,2026-12-05
+osm_node_7031558328,Kamakhaya Hospital,26.8704348,80.9033039,hospital,,,226003,,,unknown,False,osm,2026-12-05
+osm_node_7031558915,Divya Deep Maternity and Heart Centre,26.8819032,80.9962414,hospital,,,226016,,,unknown,False,osm,2026-12-05
+osm_node_7031572221,Manjula Hospital And Trauma Centre,26.8713828,80.9760343,hospital,,,226001,,,unknown,False,osm,2026-12-05
+osm_node_7031578200,"Mother And Child Care Centre, Lucknow",26.873197,80.8894768,hospital,,,226003,,,unknown,False,osm,2026-12-05
+osm_node_7031720589,K.K Hospital,26.8644818,80.9233041,hospital,,,226018,,,unknown,False,osm,2026-12-05
+osm_node_7031760176,Lucknow Hospital,26.7954518,80.8906576,hospital,,,226023,,,unknown,False,osm,2026-12-05
+osm_node_7031809505,Heramba Clinic,26.8488768,80.8793008,clinic,,,226007,,,unknown,False,osm,2026-12-05
+osm_node_7031819435,"Rajdhani Hospital, Lucknow",26.7736708,80.9431384,hospital,,,226014,,,unknown,False,osm,2026-12-05
+osm_node_7032045252,O P Chaudhary Hospital and Research Centre,26.7647348,80.9472428,hospital,,,226025,,,unknown,False,osm,2026-12-05
+osm_node_7032841704,Aastha Hospital For Elderly,26.8821992,80.9505057,clinic,,,226006,,,unknown,False,osm,2026-12-05
+osm_node_7034722300,Rajdhani Hospital and Maternity Centre,26.874404,80.9169191,hospital,,,226004,,,unknown,False,osm,2026-12-05
+osm_node_7034986685,Lal Hospital and Research Centre,26.7965639,80.8925807,hospital,,,226023,,,unknown,False,osm,2026-12-05
+osm_node_7035159291,Deepak Life Sciences Hospital and Trauma Center,26.9247615,80.9360325,hospital,,,226001,,,unknown,False,osm,2026-12-05
+osm_node_7035159322,"National Hospital, Lucknow",26.8499426,80.8864076,hospital,,,226003,,,unknown,False,osm,2026-12-05
+osm_node_7035254921,Sanjivini Lung Centre,26.8674679,81.0253572,hospital,,,226010,,,unknown,False,osm,2026-12-05
+osm_node_7035294903,Dr Madhu Gupta Nursing Home,26.8705753,80.9472562,clinic,,,226007,,,unknown,False,osm,2026-12-05
+osm_node_7035449086,Nazar Eye Care Clinic,26.8849355,80.9971477,clinic,,,226016,,,unknown,False,osm,2026-12-05
+osm_node_7035534786,Autar Hospital,26.842774,80.8945911,hospital,,,226004,,,unknown,False,osm,2026-12-05
+osm_node_7035561729,Chirayu Matenity and Surgical Clinic,26.8387091,80.8879969,clinic,,,226003,,,unknown,False,osm,2026-12-05
+osm_node_7035803370,Lucknow Eye Hospital,26.8379372,80.9277794,hospital,,,226019,,,unknown,False,osm,2026-12-05
+osm_node_7035846137,Sunflower Medical and Gynae Centre,26.8794264,80.9422727,hospital,,,226010,,,unknown,False,osm,2026-12-05
+osm_node_7037430414,Forrd Hospital / Nova Hospital Ltd.,26.853093,80.9980117,hospital,,,226010,,,unknown,False,osm,2026-12-05
+osm_node_7037707473,Aparajita Hospital,26.9113901,80.9504414,hospital,,,226021,,,unknown,False,osm,2026-12-05
+osm_node_7037707484,Savitri Devi Hospital,26.8890167,81.0562009,hospital,,,227105,,,unknown,False,osm,2026-12-05
+osm_node_7037734272,Sahar Hospital,26.861037,80.9214449,hospital,,,226018,,,unknown,False,osm,2026-12-05
+osm_node_7037813506,Eras Lucknow Medical College And Hospital - Lucknow,26.8784473,80.8726466,hospital,,,226003,,,unknown,False,osm,2026-12-05
+osm_node_7038688780,Asha Hospital,26.767523,80.9444185,hospital,,,226005,,,unknown,False,osm,2026-12-05
+osm_node_7038745686,"Balaji Hospital, Namakkal",26.8458773,80.9871507,hospital,,private,226010,,,unknown,False,osm,2026-12-05
+osm_node_7038760203,"Goel Hospital, Lucknow",26.8697774,80.9723262,hospital,,,226006,,,unknown,False,osm,2026-12-05
+osm_node_7039962696,Brahmaesh Orthopaedic And Taruma Centre,26.8488382,80.9460801,clinic,,,226001,,,unknown,False,osm,2026-12-05
+osm_node_7167157778,T.B. HOSPITAL THAKURGANJ,26.8710305,80.8963694,hospital,,,226003,,,unknown,False,osm,2026-12-05
+osm_node_7172783852,Goverment Hospital,26.813663,80.9036596,hospital,,,226005,,,unknown,False,osm,2026-12-05
+osm_node_7177530143,Lokbandhu Sri Rajnarain Combined Hospital,26.7934993,80.9011249,hospital,,,226012,,,unknown,False,osm,2026-12-05
+osm_node_7181171105,RANI LAXMI BAI COMBINED HOSPITAL,26.8313411,80.8917412,hospital,,,226017,,,unknown,False,osm,2026-12-05
+osm_node_7182068661,Bhau Rao Devras Hospital,26.8753323,80.9536104,hospital,,,"Mahanagar, 226006",,,unknown,False,osm,2026-12-05
+osm_node_7187945600,RAM SAGAR MISRA 100 BEDED HOSPITAL,27.0097926,80.9139526,hospital,,,226201,,,unknown,False,osm,2026-12-05
+osm_node_7204046392,Government. Hospital,26.9243227,80.7129224,hospital,,,226302,,,government_likely,False,osm,2026-12-05
+osm_node_7205453350,JHALKARI BAI MAHILA HOSPITALS,26.8460131,80.9452862,hospital,,,,,,government_likely,False,osm,2026-12-05
+osm_node_7205722225,Government Hospital Katra Tiraona,26.9674614,80.5979019,hospital,,,209870,,,government_likely,False,osm,2026-12-05
+osm_node_7279192861,32INTACT,26.9106712,80.9449159,hospital,32INTACT HEALTHCARE PRIVATE LIMITED,private,"UGF-101, Shiva Plaza, Engineering College Chauraha, Lucknow, 226021",,,unknown,False,osm,2026-12-05
+osm_node_7510640707,"Base Hospital, Lucknow",26.8084243,80.9364982,hospital,,,226002,,,unknown,False,osm,2026-12-05
+osm_node_7510640708,Om Hospital,26.7411604,80.8588224,hospital,,,226008,,,unknown,False,osm,2026-12-05
+osm_node_7510640709,Janki Eye Hospital,26.7811435,80.9322093,hospital,,,226002,,,unknown,False,osm,2026-12-05
+osm_node_7510640710,Mehdi Hospital,26.854626,80.8905099,hospital,,,226017,,,unknown,False,osm,2026-12-05
+osm_node_7510640711,Nadsi Hospital,26.8163759,80.8996572,hospital,,,226005,,,unknown,False,osm,2026-12-05
+osm_node_7510640712,Kiran Hospital and Maternity Home,26.7903108,80.9100492,hospital,,,226012,,,unknown,False,osm,2026-12-05
+osm_node_7510640713,B Hope Hospital,26.8532026,80.8888975,hospital,,,226003,,,unknown,False,osm,2026-12-05
+osm_node_7510640714,Shirdi Hospital,26.9140807,80.9588485,hospital,,,226022,,,unknown,False,osm,2026-12-05
+osm_node_7510640716,Oxford Hospital,26.7507776,80.9503758,hospital,,,226014,,,unknown,False,osm,2026-12-05
+osm_node_7510640717,Saha Hospital,26.7906841,80.9001343,hospital,,,226012,,,unknown,False,osm,2026-12-05
+osm_node_7510640718,Autar Hospital,26.8455789,80.897317,hospital,,,226005,,,unknown,False,osm,2026-12-05
+osm_node_7510640719,Globe City Hospital,26.848008,80.8900013,hospital,,,226003,,,unknown,False,osm,2026-12-05
+osm_node_7510640720,Nayab Hospital,26.8401445,80.9285055,hospital,,,226001,,,unknown,False,osm,2026-12-05
+osm_node_7510640721,Eye Hospital,26.8398712,80.8885437,hospital,,,226017,,,unknown,False,osm,2026-12-05
+osm_node_7510640722,Sethi Hospital,26.8466405,80.8852291,hospital,,,226017,,,unknown,False,osm,2026-12-05
+osm_node_7510640723,Brhmashree Eye Hospital,26.780847,80.902821,hospital,,,226012,,,unknown,False,osm,2026-12-05
+osm_node_7510640724,Tulip Eye Hospital,26.7980082,80.8989469,hospital,,,226012,,,unknown,False,osm,2026-12-05
+osm_node_7510640725,Greens Medical Centre,26.796716,80.8976756,hospital,,,226012,,,unknown,False,osm,2026-12-05
+osm_node_7510640726,"Northern Railway Divisional Hospital, Lucknow",26.821399,80.9241858,hospital,,,226002,,,government_likely,False,osm,2026-12-05
+osm_node_7510640727,Mother Care Children Hospital,26.7489984,80.9494975,hospital,,,226014,,,unknown,False,osm,2026-12-05
+osm_node_7510640728,Brahmashree Netra Chikitsalaya,26.7793175,80.9046607,hospital,,,226012,,,unknown,False,osm,2026-12-05
+osm_node_7510640729,Singh Hospital,26.7659805,80.9712574,hospital,,,226002,,,unknown,False,osm,2026-12-05
+osm_node_7510640731,Rama Hospital,26.7212102,80.9690533,hospital,,,226301,,,unknown,False,osm,2026-12-05
+osm_node_7510640732,Cantonment Board Hospital,26.8257088,80.9444723,hospital,,,226002,,,government_likely,False,osm,2026-12-05
+osm_node_7510640733,Holy Family Hospital,26.8565387,80.9011295,hospital,,,226003,,,unknown,False,osm,2026-12-05
+osm_node_7510640734,Medwell Hospital,26.84184,80.9369666,hospital,,,226001,,,unknown,False,osm,2026-12-05
+osm_node_7510640735,St. Mary's Hospital,26.8473332,80.8981588,hospital,,,226004,,,unknown,False,osm,2026-12-05
+osm_node_7510640736,Ram Prakash Gupta Mother And Child State Referral Hospital,26.8083739,81.0088859,hospital,,,226002,,,unknown,False,osm,2026-12-05
+osm_node_7510640737,Ram Swaroop Hospital,26.8444993,80.9185079,hospital,,,226004,,,unknown,False,osm,2026-12-05
+osm_node_7510640738,Welcome Hospital & Trauma Centre,26.8845556,80.9308593,hospital,,,226020,,,unknown,False,osm,2026-12-05
+osm_node_7510640739,Career Institute Of Medical Sciences and Hospital,26.918186,80.885981,hospital,,,226020,,,unknown,False,osm,2026-12-05
+osm_node_7510640740,Ali Hospital,26.8166802,80.9061501,hospital,,,226001,,,unknown,False,osm,2026-12-05
+osm_node_7510640741,Sun Hospital,26.835048,80.824775,hospital,,,226101,,,unknown,False,osm,2026-12-05
+osm_node_7510640742,Dr. Sahani Hospital,26.8217475,80.9120612,hospital,,,226005,,,unknown,False,osm,2026-12-05
+osm_node_7510640743,Zenith Hospital,26.8668996,80.9288802,hospital,,,226007,,,unknown,False,osm,2026-12-05
+osm_node_7510640744,ESIC Hospital,26.7858387,80.8855539,hospital,,,226023,,,unknown,False,osm,2026-12-05
+osm_node_7510640745,Rajpoot Hospital,26.8030319,80.9128033,hospital,,,226005,,,unknown,False,osm,2026-12-05
+osm_node_7510640746,CGHS Wellness Centre-3,26.7907714,80.9044492,hospital,,,226012,,,unknown,False,osm,2026-12-05
+osm_node_7510640747,Fehmina Hospital and Blood Bank,26.8548711,80.9047437,hospital,,,226003,,,unknown,False,osm,2026-12-05
+osm_node_7510640748,Moon Hospital,26.847925,80.866146,hospital,,,226017,,,unknown,False,osm,2026-12-05
+osm_node_7510640749,Silverline Hospital,26.7977709,80.8869151,hospital,,,226023,,,unknown,False,osm,2026-12-05
+osm_node_7510640750,Sai Hospital,26.8454545,80.8746359,hospital,,,226017,,,unknown,False,osm,2026-12-05
+osm_node_7510640751,Shatabdi Hospital,26.8667223,80.9180576,hospital,,,226003,,,unknown,False,osm,2026-12-05
+osm_node_7510640752,Chandra Hospital,26.809509,80.8993645,hospital,,,226005,,,unknown,False,osm,2026-12-05
+osm_node_7510640753,Noor Hospital,26.8557166,80.9214015,hospital,,,226018,,,unknown,False,osm,2026-12-05
+osm_node_7510640754,Health City,26.8566599,80.9934592,hospital,,,226010,,,unknown,False,osm,2026-12-05
+osm_node_7510640755,Bajrang Hospital,26.7374437,80.8595461,hospital,,,226401,,,unknown,False,osm,2026-12-05
+osm_node_7510640756,"A M S Hospital, Lucknow",26.8623674,80.9097648,hospital,,,226003,,,unknown,False,osm,2026-12-05
+osm_node_7510640757,Buddheshwar Hospital,26.8398049,80.8500146,hospital,,,226017,,,unknown,False,osm,2026-12-05
+osm_node_7510640758,Field Hospital,26.8019891,80.9439518,hospital,,,226002,,,unknown,False,osm,2026-12-05
+osm_node_7510640759,Suraj Multispeciality Hospital,26.8183398,80.9478626,hospital,,,226016,,,unknown,False,osm,2026-12-05
+osm_node_7510640760,Charak Hospital,26.872571,80.871309,hospital,,,226003,,,unknown,False,osm,2026-12-05
+osm_node_7510640761,Hitech Hospital & Trauma Centre,26.8524846,80.8580979,hospital,,,226017,,,unknown,False,osm,2026-12-05
+osm_node_7510640762,New Govind Hospital & Trauma Centre,26.7780283,80.9306196,hospital,,,226012,,,unknown,False,osm,2026-12-05
+osm_node_7510640763,Medanta Lucknow Hospital,26.7776953,80.9856814,hospital,,,226030,,,unknown,False,osm,2026-12-05
+osm_node_7510640764,Unique Hospital and Trauma Centre,26.8714561,80.881432,hospital,,,226003,,,unknown,False,osm,2026-12-05
+osm_node_7510640765,Saina Charitable Hospital,26.7913344,80.8897137,hospital,,,226008,,,unknown,False,osm,2026-12-05
+osm_node_7510640766,Eye Q Super Speciality Eye Hospital,26.7935391,80.888399,hospital,,,226005,,,unknown,False,osm,2026-12-05
+osm_node_7510640767,U.P. Hospital,26.872799,80.8733019,hospital,,,226003,,,unknown,False,osm,2026-12-05
+osm_node_7510640768,Agarwal Clinic,26.835095,80.8464471,clinic,,,226017,,,unknown,False,osm,2026-12-05
+osm_node_7510640769,Vinayak Medicare Hospital,26.732054,80.902046,hospital,,,226301,,,unknown,False,osm,2026-12-05
+osm_node_7510640770,City Hospital,26.8167521,80.9049302,hospital,,,226005,,,unknown,False,osm,2026-12-05
+osm_node_7510640771,Kalyan Sewa Hospital Eye Centre,26.8222844,80.8731967,hospital,,,226009,,,unknown,False,osm,2026-12-05
+osm_node_7510640772,Radha Hospital,26.8376948,80.8820987,hospital,,,226017,,,unknown,False,osm,2026-12-05
+osm_node_7510640773,Scope Hospital,26.76562,80.9638961,hospital,,,226001,,,unknown,False,osm,2026-12-05
+osm_node_7510640774,Plus Hospital,26.8619784,80.9073273,hospital,,,226003,,,unknown,False,osm,2026-12-05
+osm_node_7510640775,Mariyam Hospital,26.8472761,80.9460149,hospital,,,226001,,,unknown,False,osm,2026-12-05
+osm_node_7510640776,Crop Hospital,26.7834712,80.8932889,hospital,,,226012,,,unknown,False,osm,2026-12-05
+osm_node_7510640777,Motherhood Hospital,26.7904878,80.9544692,hospital,,,226002,,,unknown,False,osm,2026-12-05
+osm_node_7510640778,India Hospital,26.8434488,80.8600929,hospital,,,226017,,,unknown,False,osm,2026-12-05
+osm_node_7510640779,Balaji Hospital & Eye Centre,26.7954249,80.8933345,hospital,,,226012,,,unknown,False,osm,2026-12-05
+osm_node_7510640780,Rahat Hospital & Trauma Care,26.8641485,80.9114721,hospital,,,226003,,,unknown,False,osm,2026-12-05
+osm_node_7510640781,Anand Hospital,26.910629,80.9365687,hospital,,,226021,,,unknown,False,osm,2026-12-05
+osm_node_7510640782,General Hospital,26.7448114,80.9430851,hospital,,,226014,,,unknown,False,osm,2026-12-05
+osm_node_7510640783,Neelkanth Hospital,26.7853909,80.8902143,hospital,,,226012,,,unknown,False,osm,2026-12-05
+osm_node_7510640784,Madhavbaug Clinic,26.8020406,80.8967853,clinic,,,226005,,,unknown,False,osm,2026-12-05
+osm_node_7510640785,CMC Medical Centre,26.7928072,80.8891023,hospital,,,226023,,,unknown,False,osm,2026-12-05
+osm_node_7510640786,Rajaram Hospital,26.8003634,80.8972183,hospital,,,226012,,,unknown,False,osm,2026-12-05
+osm_node_7510640787,Balaganj Hospital & Maternity Centre,26.8692909,80.8802997,hospital,,,226010,,,unknown,False,osm,2026-12-05
+osm_node_7510640788,Hope Hospital,26.8340056,80.9296976,hospital,,,226001,,,unknown,False,osm,2026-12-05
+osm_node_7510640789,Indira Gandhi Hospital & Research Centre,26.745413,80.9056147,hospital,,,226002,,,unknown,False,osm,2026-12-05
+osm_node_7510640790,Galaxy Hospital,26.7979537,81.0109215,hospital,,,226002,,,unknown,False,osm,2026-12-05
+osm_node_7510640791,Vardaan Children Hospital,26.8095842,80.8994006,hospital,,,226005,,,unknown,False,osm,2026-12-05
+osm_node_7510640792,Indus Hospital & Trauma Centre,26.8448193,80.8521757,hospital,,,226017,,,unknown,False,osm,2026-12-05
+osm_node_7510640793,Janki Hospital,26.774066,80.891097,hospital,,,226008,,,unknown,False,osm,2026-12-05
+osm_node_7510640794,Jaccha Baccha Hospital,26.8469313,80.9046463,hospital,,,"29/1, Pili Colony, Old Labour Colony, Lucknow, 226004",,,unknown,False,osm,2026-12-05
+osm_node_7510640795,"Chandra Hospital, Rajajipuram",26.8323498,80.8782306,hospital,,,226017,,,unknown,False,osm,2026-12-05
+osm_node_7510640796,Shine Hospital,26.8451846,80.897102,hospital,,,226004,,,unknown,False,osm,2026-12-05
+osm_node_7510640797,"Singh Hospital, Lucknow",26.794491,80.9238088,hospital,,,226012,,,unknown,False,osm,2026-12-05
+osm_node_7510640798,Asra Hospital,26.908268,80.9587444,hospital,,,226026,,,unknown,False,osm,2026-12-05
+osm_node_7510640799,Dr.Manju Pankaj Tripathi Diagnostics and Multi Speciality Hospital,26.7980243,80.8858923,hospital,,,226012,,,unknown,False,osm,2026-12-05
+osm_node_7510640800,Rajaji Puram Hospital and Maternity Research Centre,26.8382781,80.876143,hospital,,,226017,,,unknown,False,osm,2026-12-05
+osm_node_7510640801,Shaurya Hospital,26.7891714,80.9100076,hospital,,,226012,,,unknown,False,osm,2026-12-05
+osm_node_7510640802,Medshine Hospital,26.8053968,80.9108482,hospital,,,226005,,,unknown,False,osm,2026-12-05
+osm_node_7510640803,Arogya Hospital,26.7769975,80.9098691,hospital,,,226012,,,unknown,False,osm,2026-12-05
+osm_node_7510640804,Deo's Medical and Surgical,26.8041859,80.8923008,hospital,,,226005,,,unknown,False,osm,2026-12-05
+osm_node_7510640805,Relief Hospital,26.8890258,80.9339719,hospital,,,226020,,,unknown,False,osm,2026-12-05
+osm_node_7510640806,Roy's Hospital Centre,26.7889169,80.9013158,hospital,,,226012,,,unknown,False,osm,2026-12-05
+osm_node_7510640807,"Avadh Hospital, Alambagh",26.8090329,80.8970151,hospital,,,226005,,,unknown,False,osm,2026-12-05
+osm_node_7510640808,SKD Hospital,26.797846,80.9000673,hospital,,,226012,,,unknown,False,osm,2026-12-05
+osm_node_7510640809,United Hospital,26.8745265,80.8992596,hospital,,,226003,,,unknown,False,osm,2026-12-05
+osm_node_7510640810,Khan Hospital,26.8504658,80.8798797,hospital,,,226017,,,unknown,False,osm,2026-12-05
+osm_node_7510640811,Sana Hospital & Research Centre,26.8498931,80.8861973,hospital,,,226017,,,unknown,False,osm,2026-12-05
+osm_node_7510640812,ECHS Polyclinic,26.8192895,80.9409858,clinic,,,226002,,,unknown,False,osm,2026-12-05
+osm_node_7510640813,"SGPGI, Lucknow",26.7464155,80.9360624,hospital,,,226014,,,government_likely,False,osm,2026-12-05
+osm_node_7510640814,Vatsala Hospital,26.8533879,80.9025334,hospital,,,226003,,,unknown,False,osm,2026-12-05
+osm_node_7510640815,Surgical Nursing Home,26.7869465,80.8995506,hospital,,,226012,,,unknown,False,osm,2026-12-05
+osm_node_8860945278,Varsha Hospital,26.8893661,80.9921386,hospital,,,,,,unknown,False,osm,2026-12-05
+osm_node_8860945287,CGHS Hospital,26.8629327,80.9954584,hospital,Goverment Hospital,government,,,,government_likely,False,osm,2026-12-05
+osm_node_8911017295,Indu Medical Center,26.8989354,80.9448174,hospital,,,,,,unknown,False,osm,2026-12-05
+osm_node_8911017316,Indu Hospital Aliganj,26.9010096,80.9417117,hospital,,,,,,unknown,False,osm,2026-12-05
+osm_node_9713846616,Divyavani Clinic,26.8989145,80.9477741,clinic,Novosalus,private,"B-1/45,Sector J Aliganj (Opp. R.B.I Colony), Aliganj,Uttar Pradesh, India, Lucknow, 226024",,"Mo-We,Fr,Sa 09:30-11:30",unknown,False,osm,2026-12-05
+osm_node_9753508717,,26.8748633,80.9402724,clinic,,,Nirala Nagar,,,unknown,False,osm,2026-12-05
+osm_node_9753508917,,26.8825366,80.9564218,clinic,,,,,,unknown,False,osm,2026-12-05
+osm_node_9844152417,Highway Hospital & Trauma Centre,26.9050701,80.9386332,hospital,Novosalus,private,"Snehi Nagar, 373, Sitapur Rd, Tarikhana,Uttar Pradesh, India, Lucknow, 226024",,,unknown,False,osm,2026-12-05
+osm_node_9996549855,Ganga Laxmi IVF,26.8476516,81.0004895,clinic,Novosalus,private,"2/301 , Viram Khand, Gomti Nagar,UttarPradesh, India, Lucknow, 226010",,Mon - Sun : 9:00am to 8:00pm,unknown,False,osm,2026-12-05
+osm_node_10617826021,RK Medical Centre,26.8855924,80.9862047,clinic,,,,,,unknown,False,osm,2026-12-05
+osm_node_10784321591,Kalindi Arthritis Clinic,26.8993265,80.959433,clinic,Novosalus,private,"Nirvan cottage, behind RLB, Sector 3,Vikas Nagar, Lucknow, 226020",,,unknown,False,osm,2026-12-05
+osm_node_10959597112,rishi hospital,26.8665293,81.0220699,hospital,,,"vijayant khand, Chinhat Road, Lucknow, 226010",,,unknown,False,osm,2026-12-05
+osm_node_10959838571,Homeopathy,26.7815349,80.989722,clinic,,,,,,unknown,False,osm,2026-12-05
+osm_node_10959923984,Galaxy Hospital,26.7979262,81.0109279,hospital,,,,,,unknown,False,osm,2026-12-05
+osm_node_11711430393,Sadbhavna Clinic,26.8854208,81.0013022,clinic,,,,,,unknown,False,osm,2026-12-05
+osm_node_11944974725,Cair family clinic,26.8741776,81.0325034,clinic,Maraj Ahmad,,,,Mo-Su 09:00-14:00; Mo-Su 16:00-21:00,unknown,False,osm,2026-12-05
+osm_node_11978561571,Shakuntala eyeclini,26.8722871,81.0297015,clinic,,,Chinhat Market Road,,Mo-Su 18:00-20:00,unknown,False,osm,2026-12-05
+osm_node_12041178534,Apollo Medics Super Speciality hospital,26.7981769,80.9015504,hospital,,private,"Kanpur - Lucknow Rd, Sector B, Bargawan, LDA Colony, Lucknow, Uttar Pradesh 226012, Lucknow, 226012",,,unknown,False,osm,2026-12-05
+osm_node_12462498369,Dr. Santosh Singh,26.8715624,80.9985595,clinic,Novosalus technology,private,"Surya Orthopaedic Hospital and Trauma Center, Opposite K.D.Singh Babu Stadium, Barabanki, 255001",,,unknown,False,osm,2026-12-05
+osm_node_12505663930,SITE,26.7571278,80.9607484,hospital,,,,,,unknown,False,osm,2026-12-05
+osm_node_13105259936,Dr Prasoon Shamshery,26.8767749,80.9422234,clinic,Novosalus Technology,private,"A -9, Officers Colony, Nirala Nagar, Lucknow, Uttar Pradesh, Lucknow, 226020",,,unknown,False,osm,2026-12-05
+osm_node_13131013263,SM Hospital,26.9335057,80.9128296,hospital,,,IIM Road,,,unknown,False,osm,2026-12-05
+osm_node_13203445281,Dr Kanchan Srivastava Dermatologist,26.8910856,80.9469963,hospital,,,"B-18 Sector G, Purania Road, Lucknow",,,unknown,False,osm,2026-12-05
+osm_node_13203468894,The Doctors Corner,26.8926942,80.9460553,hospital,,,"C20, sector H, Lucknow, 226024",,,unknown,False,osm,2026-12-05
+osm_node_13301009582,Dr Sandeep Dubey,26.885208,80.9513446,clinic,Novosaus technology,private,"106/72, Nazarbagh, Cant Road, Lucknow, 226001",,,unknown,False,osm,2026-12-05
+osm_node_13344392294,Nirvan Hospital,26.8988093,80.9675295,hospital,,,,,,unknown,False,osm,2026-12-05
+osm_node_13352682238,Ashirwad Health Care,26.8846698,80.991279,clinic,,,,,,unknown,False,osm,2026-12-05
+osm_node_13352682261,Kejriwal Clinic,26.8780436,80.9911615,clinic,,,,,,unknown,False,osm,2026-12-05
+osm_node_13352682262,Gastro Care Clinic,26.8770396,80.9912129,clinic,,,,,,unknown,False,osm,2026-12-05
+osm_node_13359215289,Shristi Hospital and Neoborn Care Centre,26.8825041,80.993757,hospital,,,,,,unknown,False,osm,2026-12-05
+osm_node_13368772863,Amar Hospital,26.8920082,80.9747252,hospital,,,,,,unknown,False,osm,2026-12-05
+osm_node_13418196601,Wellsun medicity,26.7717095,80.9652655,hospital,,,"Shaheed Path, 226029",,24/7,unknown,False,osm,2026-12-05
+osm_node_13594670513,Titan Medics Hospital,26.9307933,80.9621147,hospital,,,"Nahar Road, Lucknow, 226021",,,unknown,False,osm,2026-12-05
+osm_node_13712007095,Sab Rang Clinic,26.8722864,80.8990064,clinic,,,"CC1, 266003",,10:30-18:30,unknown,False,osm,2026-12-05
+osm_node_13763030702,Noor Mission Hospital,26.8632244,80.8795637,clinic,,,226003,,24/7,unknown,False,osm,2026-12-05
+osm_way_211366357,"St Joseph's Hospital, Lucknow",26.8538253,80.9923073,hospital,,,226002,,,unknown,False,osm,2026-12-05
+osm_way_211461013,Satya Hospital and research institute,26.86381,80.983577,hospital,,,226001,,,unknown,False,osm,2026-12-05
+osm_way_211490103,Sahara Hospital,26.8497583,81.0231148,hospital,,,226010,,,unknown,False,osm,2026-12-05
+osm_way_211515015,Ram Manohar Lohia Combined Hospital,26.8697891,81.0017,hospital,,,226010,,,government_likely,False,osm,2026-12-05
+osm_way_211550498,Divine Heart Hospital and Research Centre,26.8589359,81.0234476,hospital,,,226010,,,unknown,False,osm,2026-12-05
+osm_way_211742439,Fatima General Hospital,26.8714916,80.9521367,hospital,,,,,,unknown,False,osm,2026-12-05
+osm_way_212076043,"Icon Hospital, Lucknow",26.9139109,80.9505162,hospital,,,226021,,,unknown,False,osm,2026-12-05
+osm_way_212500773,King George's Medical University,26.8670308,80.9159432,hospital,,,"Shah Mina Road, 226003",+91 522 225 7452,,government_likely,False,osm,2026-12-05
+osm_way_212503396,"Balrampur Hospital,Lucknow ( District Hospital )",26.8572923,80.9259393,hospital,,,206018,,,government_likely,False,osm,2026-12-05
+osm_way_212503397,Awanti Bai Mahila Hospitals,26.8568308,80.9250269,hospital,,,226001,,,unknown,False,osm,2026-12-05
+osm_way_212818781,Krishna Medical Center,26.8570056,80.9385741,hospital,,,,,,unknown,False,osm,2026-12-05
+osm_way_213889364,,26.8501108,80.9009523,hospital,,,,,,unknown,False,osm,2026-12-05
+osm_way_214190054,,26.87747,80.8716991,hospital,,,,,,unknown,False,osm,2026-12-05
+osm_way_214259312,Queen Mary Hospital,26.8637301,80.9137855,hospital,,,226003,,,government_likely,False,osm,2026-12-05
+osm_way_214733975,St. Mary Polyclinic,26.9238822,80.9684245,clinic,,,226026,,,unknown,False,osm,2026-12-05
+osm_way_214823970,Sanjay Gandhi Postgraduate Institute of Medical Sciences & Hospital,26.7490794,80.9374606,hospital,,,226014,,,government_likely,False,osm,2026-12-05
+osm_way_232975260,Sushma Hospital,26.8735898,81.0026797,hospital,Sarthak Verma,private,"Faizabad Road, Lucknow, 226016",,,unknown,False,osm,2026-12-05
+osm_way_263974835,Vivekananda Polyclinic and Institute Of Medical Sciences,26.8751248,80.9435713,hospital,,,226007,,,unknown,False,osm,2026-12-05
+osm_way_510239078,Aarogyam Narayana,26.8048836,81.0098808,hospital,,,,,,unknown,False,osm,2026-12-05
+osm_way_752830439,CHC Indira Nagar,26.879369,80.9865382,hospital,,,,,,government_likely,False,osm,2026-12-05
+osm_way_1140814494,Health and Family Welfare Training Centre,26.879915,80.9860452,hospital,,,,,,unknown,False,osm,2026-12-05
+osm_way_1176841295,New Sahara Polly Clinic,26.8403544,80.8501572,clinic,,,"2, Budheshwar, Lucknow, Uttar Pradesh 226017",,,unknown,False,osm,2026-12-05
+osm_way_1271226407,Medanta hospital,26.7772831,80.9856534,hospital,,,,,,unknown,False,osm,2026-12-05
+osm_way_1356602368,Unani Hospital,26.7696175,80.9183167,hospital,,,,,,unknown,False,osm,2026-12-05
+osm_way_1360556923,,26.769135,80.9122907,clinic,,,,,,unknown,False,osm,2026-12-05
+osm_way_1455075291,Avicenna Hospital,26.8831579,80.9673368,hospital,,,,,,unknown,False,osm,2026-12-05
+osm_way_1455128007,Regency Health Hospital,26.8985049,80.9678538,hospital,,,,,,unknown,False,osm,2026-12-05
+osm_way_1457991543,Shekhar Hospital,26.8764994,80.9856301,hospital,,,,,,unknown,False,osm,2026-12-05
+osm_way_1471870906,Ram Manohar Lohia Combined Hospital - Admin Block,26.8706492,81.0049412,hospital,,,,,,government_likely,False,osm,2026-12-05
+osm_way_1521361645,H.A.L. Hospital,26.8680617,80.9879503,hospital,,,,,,unknown,False,osm,2026-12-05
+osm_way_1544593202,Talwar Skin centre,26.8764299,80.9880601,hospital,,,,,,unknown,False,osm,2026-12-05
