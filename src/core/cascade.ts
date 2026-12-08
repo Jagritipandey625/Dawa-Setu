@@ -7,6 +7,7 @@
 // Do-not-substitute medicines are a hard stop: no Jan Aushadhi and no private alternatives at all.
 
 import { haversineKm, type LatLng } from './geo'
+import { comparePrimary } from './stockMerge'
 import { counterSlip, listedFree, type FreeLists } from './govtFree'
 import {
   CASCADE,
@@ -51,7 +52,7 @@ export const OUTLETS_PER_TIER = 5
 const OUTLOOK_RANK: Record<Outlook, number> = { recently_in: 0, mixed: 1, unknown: 2, recently_out: 3 }
 const CONFIDENCE_RANK: Record<Confidence, number> = { VERIFIED: 0, ESTIMATED: 1, UNKNOWN: 2 }
 
-/** Index of stock rows by `outletId|key`, newest first. Build once per plan, not per outlet. */
+/** Index of stock rows by `outletId|key`, primary row first (live sheet -> counter -> demo, then newest). Build once per plan. */
 export function indexStock(stock: readonly StockRow[]): Map<string, StockRow[]> {
   const m = new Map<string, StockRow[]>()
   for (const r of stock) {
@@ -60,8 +61,8 @@ export function indexStock(stock: readonly StockRow[]): Map<string, StockRow[]> 
     if (list) list.push(r)
     else m.set(id, [r])
   }
-  const t = (r: StockRow) => (r.lastUpdatedAt ? Date.parse(r.lastUpdatedAt) : -Infinity)
-  for (const list of m.values()) list.sort((a, b) => t(b) - t(a))
+  // primary row first: live sheet -> counter tap -> demo, then newest (PLAN §6.10, stockMerge.ts)
+  for (const list of m.values()) list.sort(comparePrimary)
   return m
 }
 
