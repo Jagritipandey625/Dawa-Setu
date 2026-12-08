@@ -131,7 +131,7 @@ export interface Outlet {
    * Low-cost counters on the same campus (HRF / Jan Aushadhi). Government facilities only, from a
    * verified or derived source only; null/undefined = not known (never assume one exists).
    */
-  lowCostOnCampus?: { kind: 'hrf' | 'ja'; note: string; source: SourceRef }[] | null;
+  lowCostOnCampus?: { kind: 'hrf' | 'ja'; note: string; source: SourceRef; /** Outlet id when it is a Kendra listed in outlets.json. */ outletId?: string }[] | null;
 }
 
 /** Stock of one composition at one outlet. */
