@@ -6,6 +6,7 @@
 import type {
   CompositionKey,
   FacilityLevel,
+  NsqRecord,
   Outlet,
   PatientSignal,
   Product,
@@ -91,6 +92,16 @@ export interface RadarSeedFile {
   signals: { facilityId: string; key: string; status: 'got' | 'not_given'; ageHours: number; source: 'patient_tap' }[]
 }
 
+/** CDSCO NSQ / spurious lists (#42, PLAN §5.7) + the D6 demo rows (`demo: true`, fictional makers). */
+export interface NsqFile {
+  schemaVersion: number
+  kind: 'real'
+  /** Months with real CDSCO rows, e.g. ["2026-08", "2026-09", "2026-10"]. Demo rows do not extend this. */
+  months: string[]
+  source: BundleSource
+  rows: NsqRecord[]
+}
+
 export interface BundleSource {
   id: string
   name: string
@@ -116,6 +127,7 @@ export interface BundleFiles {
   freeLists: FreeListsFile
   stock: StockDemoFile
   radar: RadarSeedFile
+  nsq: NsqFile
 }
 
 // ---- the loaded bundle -----------------------------------------------------------------------------------------
@@ -150,6 +162,8 @@ export interface Bundle {
   stock: StockRow[]
   /** Demo patient taps for the radar (D5), anchored to `loadedAt`. */
   radarSeed: PatientSignal[]
+  /** NSQ lists for the strip check (#43): pass straight to `checkStrip(query, bundle.nsq)`. */
+  nsq: { months: string[]; rows: NsqRecord[] }
 }
 
 const HOUR_MS = 3_600_000
@@ -270,6 +284,7 @@ export function parseBundle(files: BundleFiles, now: Date): Bundle {
     freeLists: new Map(Object.entries(files.freeLists.lists)),
     stock,
     radarSeed,
+    nsq: { months: files.nsq.months, rows: files.nsq.rows },
   }
 }
 
@@ -283,6 +298,7 @@ export const BUNDLE_FILES = {
   freeLists: 'free_lists.json',
   stock: 'stock.demo.json',
   radar: 'radar.seed.json',
+  nsq: 'nsq.json',
 } as const satisfies Record<keyof BundleFiles, string>
 
 export type FetchJson = (file: string) => Promise<unknown>
