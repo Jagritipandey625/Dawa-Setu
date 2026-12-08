@@ -32,9 +32,9 @@ export interface CounterTap {
 
 export const TAP_TTL_SECONDS = 7 * 24 * 3600
 export const MAX_LIST_PAGES = 5
-const OUTLET_RE = /^[A-Za-z0-9_.-]{3,80}$/
+export const OUTLET_RE = /^[A-Za-z0-9_.-]{3,80}$/
 // composition key: salt:strength:unit(+...)|form|release  (validated by shape only; unknown keys simply match nothing)
-const KEY_RE = /^[a-z0-9_]+:[0-9.]+:[a-z0-9/._%-]+(?:\+[a-z0-9_]+:[0-9.]+:[a-z0-9/._%-]+)*\|[a-z_]+\|[A-Z]{2,3}$/
+export const KEY_RE = /^[a-z0-9_]+:[0-9.]+:[a-z0-9/._%-]+(?:\+[a-z0-9_]+:[0-9.]+:[a-z0-9/._%-]+)*\|[a-z_]+\|[A-Z]{2,3}$/
 
 const json = (body: unknown, status = 200) =>
   new Response(JSON.stringify(body), { status, headers: { 'content-type': 'application/json; charset=utf-8', 'cache-control': 'no-store' } })
