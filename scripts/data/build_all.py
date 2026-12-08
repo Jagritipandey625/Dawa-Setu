@@ -12,7 +12,9 @@ STEPS = [
     "build_outlets.py",           # -> public/data/outlets.json (#13)
     "build_free_lists.py",        # -> public/data/free_lists.json (#10); demo stock uses it
     "make_demo_data.py",          # -> stock.demo.json, radar.seed.json, data/demo/* (#14)
-    "build_bundle.py",            # -> products/compositions/safety + meta.json + functions/api/_data (#8), runs last
+    "parse_nsq.py",               # data/raw/cdsco_nsq + data/demo/nsq_demo.json -> nsq.json (#42)
+    "build_bundle.py",            # -> products/compositions/safety + meta.json + functions/api/_data (#8)
+    "validate_bundle.py",         # PLAN §5.6 checks over the fresh bundle (#28); any failure = red build
 ]
 
 for step in STEPS:

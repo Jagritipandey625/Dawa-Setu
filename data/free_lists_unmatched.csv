@@ -159,6 +159,1129 @@ NHSRC_AAM_EML,96,Norfloxacin,,molecule not in our 58 salts: norfloxacin
 NHSRC_AAM_EML,97,Ondansetron,,molecule not in our 58 salts: ondansetron
 NHSRC_AAM_EML,98,Oral rehydration salts (ORS),,molecule not in our 58 salts: oral rehydration salts
 NHSRC_AAM_EML,99,Oxygen,,molecule not in our 58 salts: oxygen
+NHSRC_EDL,CHC p17,Acetylsalicylic Acid,Effervescent/ Dispersible/,parse_status=missing_strength
+NHSRC_EDL,CHC p17,Acetylsalicylic Acid,Enteric coated Tablet 300 mg to 500,parse_status=strength_range
+NHSRC_EDL,CHC p17,Acetylsalicylic Acid,Tablet 300 mg to 500 mg,parse_status=strength_range
+NHSRC_EDL,CHC p17,Atropine,Injection 0.6 mg/ml,molecule not in our 58 salts: atropine
+NHSRC_EDL,CHC p17,Diclofenac,Injection 25 mg/ml,ambiguous salt (no salt word): Diclofenac
+NHSRC_EDL,CHC p17,Diclofenac,Tablet 50 mg,ambiguous salt (no salt word): Diclofenac
+NHSRC_EDL,CHC p17,Glycopyrrolate,Injection 0.2 mg/ml,molecule not in our 58 salts: glycopyrrolate
+NHSRC_EDL,CHC p17,Glycopyrrolate,Tablet 7.5 mg,molecule not in our 58 salts: glycopyrrolate
+NHSRC_EDL,CHC p17,Halothane,Inhalation,parse_status=missing_strength
+NHSRC_EDL,CHC p17,Ibuprofen,Oral liquid 100 mg/5 ml,row/name pairing ambiguous in the PDF table (not used)
+NHSRC_EDL,CHC p17,Isoflurane,Inhalation,parse_status=missing_strength
+NHSRC_EDL,CHC p17,Ketamine,Injection 10 mg/ml,molecule not in our 58 salts: ketamine
+NHSRC_EDL,CHC p17,Ketamine,Injection 50 mg/ml,molecule not in our 58 salts: ketamine
+NHSRC_EDL,CHC p17,Lignocaine,Injection 1%,molecule not in our 58 salts: lignocaine
+NHSRC_EDL,CHC p17,Lignocaine,Injection 2%,row/name pairing ambiguous in the PDF table (not used)
+NHSRC_EDL,CHC p17,Lignocaine,Topical forms 2-5%,parse_status=strength_range
+NHSRC_EDL,CHC p17,Lignocaine (A) +Adrenaline,Injection 1% (A) + 1:200000 (5mcg/ml) (B),parse_status=combination_not_parsed
+NHSRC_EDL,CHC p17,Lignocaine (A) +Adrenaline,Injection 2% (A) + 1:200000 (5mcg/ml) (B),parse_status=combination_not_parsed
+NHSRC_EDL,CHC p17,Mefenamic acid,Capsule 250 mg,molecule not in our 58 salts: mefenamic acid
+NHSRC_EDL,CHC p17,Mefenamic acid,Capsule 500 mg,molecule not in our 58 salts: mefenamic acid
+NHSRC_EDL,CHC p17,Midazolam,Injection 1 mg/ml,molecule not in our 58 salts: midazolam
+NHSRC_EDL,CHC p17,Midazolam,Injection 5 mg/ml,molecule not in our 58 salts: midazolam
+NHSRC_EDL,CHC p17,Midazolam,Oral liquid 2 mg/ml,molecule not in our 58 salts: midazolam
+NHSRC_EDL,CHC p17,Midazolam,Tablet 15 mg,molecule not in our 58 salts: midazolam
+NHSRC_EDL,CHC p17,Nitrous oxide,Inhalation,parse_status=missing_strength
+NHSRC_EDL,CHC p17,Oxygen,Inhalation (Medicinal gas),parse_status=missing_strength
+NHSRC_EDL,CHC p17,Propofol,Injection 10 mg/ml,molecule not in our 58 salts: propofol
+NHSRC_EDL,CHC p17,Sevoflurane,Inhalation,parse_status=missing_strength
+NHSRC_EDL,CHC p17,Thiopentone,Powder for Injection 0.5 g,molecule not in our 58 salts: thiopentone
+NHSRC_EDL,CHC p17,Thiopentone,Powder for Injection 1 g,molecule not in our 58 salts: thiopentone
+NHSRC_EDL,CHC p18,Activated charcoal,Powder (as licensed),parse_status=missing_strength
+NHSRC_EDL,CHC p18,Adrenaline,Injection 1 mg/ml,molecule not in our 58 salts: adrenaline
+NHSRC_EDL,CHC p18,Allopurinol,Tablet 100 mg,molecule not in our 58 salts: allopurinol
+NHSRC_EDL,CHC p18,Allopurinol,Tablet 300 mg,molecule not in our 58 salts: allopurinol
+NHSRC_EDL,CHC p18,Atropine,Injection 1 mg/ml,molecule not in our 58 salts: atropine
+NHSRC_EDL,CHC p18,Cetrizine,Oral liquid 5 mg/5 ml,molecule not in our 58 salts: cetrizine
+NHSRC_EDL,CHC p18,Cetrizine,Tablet 10 mg,molecule not in our 58 salts: cetrizine
+NHSRC_EDL,CHC p18,Chlorpheniramine,Oral liquid 2 mg/5 ml,molecule not in our 58 salts: chlorpheniramine
+NHSRC_EDL,CHC p18,Chlorpheniramine,Tablet 4 mg,molecule not in our 58 salts: chlorpheniramine
+NHSRC_EDL,CHC p18,Colchicine,Tablet 0.5 mg,molecule not in our 58 salts: colchicine
+NHSRC_EDL,CHC p18,Colchicine,Tablet 200 mg,molecule not in our 58 salts: colchicine
+NHSRC_EDL,CHC p18,Colchicine,Tablet 400 mg,molecule not in our 58 salts: colchicine
+NHSRC_EDL,CHC p18,Dexamethasone,Injection 4 mg/ml,molecule not in our 58 salts: dexamethasone
+NHSRC_EDL,CHC p18,Dexamethasone,Tablet 0.5 mg,molecule not in our 58 salts: dexamethasone
+NHSRC_EDL,CHC p18,Hydrocortisone,Powder for Injection 100 mg,molecule not in our 58 salts: hydrocortisone
+NHSRC_EDL,CHC p18,Methotrexate,Tablet 10 mg,molecule not in our 58 salts: methotrexate
+NHSRC_EDL,CHC p18,Methotrexate,Tablet 5 mg,molecule not in our 58 salts: methotrexate
+NHSRC_EDL,CHC p18,Methotrexate,Tablet 7.5 mg,molecule not in our 58 salts: methotrexate
+NHSRC_EDL,CHC p18,Naloxone,Injection 0.4 mg/ml,molecule not in our 58 salts: naloxone
+NHSRC_EDL,CHC p18,Neostigmine,Injection 0.5 mg/ml,molecule not in our 58 salts: neostigmine
+NHSRC_EDL,CHC p18,Paracetamol,Suppository 80 mg,row/name pairing far in the PDF table (not used)
+NHSRC_EDL,CHC p18,Pheniramine,Injection 22.75 mg/ml,molecule not in our 58 salts: pheniramine
+NHSRC_EDL,CHC p18,Pheniramine,Tablet 5 mg,row/name pairing ambiguous in the PDF table (not used)
+NHSRC_EDL,CHC p18,Pralidoxime chloride (2- PAM),Injection 25 mg/ml,molecule not in our 58 salts: pralidoxime chloride 2- pam
+NHSRC_EDL,CHC p18,Prednisolone,Tablet 10 mg,molecule not in our 58 salts: prednisolone
+NHSRC_EDL,CHC p18,Prednisolone,Tablet 20 mg,molecule not in our 58 salts: prednisolone
+NHSRC_EDL,CHC p18,Sulfasalazine,Tablet 500 mg,molecule not in our 58 salts: sulfasalazine
+NHSRC_EDL,CHC p18,Tramadol,Capsule 100 mg,molecule not in our 58 salts: tramadol
+NHSRC_EDL,CHC p18,Tramadol,Capsule 50 mg,molecule not in our 58 salts: tramadol
+NHSRC_EDL,CHC p18,Tramadol,Injection 50 mg/ml,molecule not in our 58 salts: tramadol
+NHSRC_EDL,CHC p18,Tramadol,Suppository 170 mg,row/name pairing far in the PDF table (not used)
+NHSRC_EDL,CHC p19,Albendazole,Injection 100 mg/ml,molecule not in our 58 salts: albendazole
+NHSRC_EDL,CHC p19,Albendazole,Oral liquid 200 mg/5 ml,molecule not in our 58 salts: albendazole
+NHSRC_EDL,CHC p19,Albendazole,Tablet 400 mg,molecule not in our 58 salts: albendazole
+NHSRC_EDL,CHC p19,Amoxicillin (A) +,Tablet 500 mg (A) + 125 mg,parse_status=combination_not_parsed
+NHSRC_EDL,CHC p19,Carbamazepine,Oral liquid 100 mg/5 ml,no product in our list with key carbamazepine:20:mg/ml|syrup|IR
+NHSRC_EDL,CHC p19,Carbamazepine,Tablet 100 mg,row/name pairing far in the PDF table (not used)
+NHSRC_EDL,CHC p19,Diazepam,Injection 5 mg/ml,molecule not in our 58 salts: diazepam
+NHSRC_EDL,CHC p19,Diazepam,Oral liquid 2 mg/5 ml,molecule not in our 58 salts: diazepam
+NHSRC_EDL,CHC p19,Diazepam,Oral liquid 200 mg/5 ml,molecule not in our 58 salts: diazepam
+NHSRC_EDL,CHC p19,Diazepam,Suppository 5 mg,row/name pairing ambiguous in the PDF table (not used)
+NHSRC_EDL,CHC p19,Diethylcarbamazin,Oral liquid 120 mg/5 ml,molecule not in our 58 salts: diethylcarbamazin
+NHSRC_EDL,CHC p19,Diethylcarbamazin,Tablet 100 mg,molecule not in our 58 salts: diethylcarbamazin
+NHSRC_EDL,CHC p19,Diethylcarbamazin,Tablet 50 mg,molecule not in our 58 salts: diethylcarbamazin
+NHSRC_EDL,CHC p19,Magnesium sulphate,Injection 500 mg/ml,molecule not in our 58 salts: 
+NHSRC_EDL,CHC p19,Mebendazole,Oral liquid 100 mg/5 ml,molecule not in our 58 salts: mebendazole
+NHSRC_EDL,CHC p19,Mebendazole,Tablet 100 mg,molecule not in our 58 salts: mebendazole
+NHSRC_EDL,CHC p19,Phenobarbitone,Injection 200 mg/ml,molecule not in our 58 salts: phenobarbitone
+NHSRC_EDL,CHC p19,Phenobarbitone,Oral liquid 20 mg/5 ml,molecule not in our 58 salts: phenobarbitone
+NHSRC_EDL,CHC p19,Phenobarbitone,Tablet 30 mgTablet 60 mg,molecule not in our 58 salts: phenobarbitone
+NHSRC_EDL,CHC p19,Phenobarbitone,Tablet 50 mg,row/name pairing far in the PDF table (not used)
+NHSRC_EDL,CHC p19,Phenytoin,Injection 25 mg/ml,row/name pairing far in the PDF table (not used)
+NHSRC_EDL,CHC p19,Phenytoin,Oral liquid 125 mg/5 ml,no product in our list with key phenytoin_sodium:25:mg/ml|syrup|IR
+NHSRC_EDL,CHC p19,Phenytoin,Oral liquid 30 mg/5 ml,no product in our list with key phenytoin_sodium:6:mg/ml|syrup|IR
+NHSRC_EDL,CHC p19,Sodium valproate,Injection 50 mg/ml,row/name pairing far in the PDF table (not used)
+NHSRC_EDL,CHC p19,Sodium valproate,Oral liquid 200 mg/5ml,row/name pairing far in the PDF table (not used)
+NHSRC_EDL,CHC p19,Sodium valproate,Tablet 200 mg,molecule not in our 58 salts: valproate
+NHSRC_EDL,CHC p19,Sodium valproate,Tablet 300 mg,molecule not in our 58 salts: valproate
+NHSRC_EDL,CHC p19,Sodium valproate,Tablet 500 mg,molecule not in our 58 salts: valproate
+NHSRC_EDL,CHC p20,Ampicillin,Dry Syrup 125 mg (A) + 31.25,parse_status=combination_not_parsed
+NHSRC_EDL,CHC p20,Ampicillin,Oral liquid 200 mg (A) + 28.5,row/name pairing far in the PDF table (not used)
+NHSRC_EDL,CHC p20,Ampicillin,Powder for Injection 1 g (A) +,parse_status=combination_not_parsed
+NHSRC_EDL,CHC p20,Azithromycin,Injection 200 mg/100 ml,no product in our list with key azithromycin:2:mg/ml|injection|IR
+NHSRC_EDL,CHC p20,Azithromycin,Oral liquid 250 mg/5ml,no product in our list with key azithromycin:50:mg/ml|syrup|IR
+NHSRC_EDL,CHC p20,Azithromycin,Powder for Injection 1 g,row/name pairing far in the PDF table (not used)
+NHSRC_EDL,CHC p20,Azithromycin,Powder for Injection 1 g,row/name pairing far in the PDF table (not used)
+NHSRC_EDL,CHC p20,Azithromycin,Powder for Injection 250 mg,row/name pairing far in the PDF table (not used)
+NHSRC_EDL,CHC p20,Azithromycin,Powder for Injection 500 mg,row/name pairing far in the PDF table (not used)
+NHSRC_EDL,CHC p20,Azithromycin,Tablet 250 mg,row/name pairing far in the PDF table (not used)
+NHSRC_EDL,CHC p20,Azithromycin,Tablet 500 mg,row/name pairing far in the PDF table (not used)
+NHSRC_EDL,CHC p20,Benzathine benzylpenicillin,Powder for Injection 1 g,molecule not in our 58 salts: benzathine benzylpenicillin
+NHSRC_EDL,CHC p20,Benzathine benzylpenicillin,Powder for Injection 12 lac units,row/name pairing far in the PDF table (not used)
+NHSRC_EDL,CHC p20,Benzathine benzylpenicillin,Powder for Injection 500 mg,molecule not in our 58 salts: benzathine benzylpenicillin
+NHSRC_EDL,CHC p20,Benzathine benzylpenicillin,Powder for Injection 500 mg,molecule not in our 58 salts: benzathine benzylpenicillin
+NHSRC_EDL,CHC p20,Benzathine benzylpenicillin,Powder for Injection 6 lac units,row/name pairing far in the PDF table (not used)
+NHSRC_EDL,CHC p20,Cefixime,Oral liquid 100 mg/5 ml,row/name pairing far in the PDF table (not used)
+NHSRC_EDL,CHC p20,Cefixime,Oral liquid 125 mg/5 ml,"not in NLEM 2022 (dropped from the current national list, or a mis-paired PDF row): cefixime:25:mg/ml|syrup|IR"
+NHSRC_EDL,CHC p20,Cefixime,Oral liquid 50 mg/5 ml,row/name pairing far in the PDF table (not used)
+NHSRC_EDL,CHC p20,Cefixime,Powder for Injection 1 g,no product in our list with key cefixime:1:g|injection|IR
+NHSRC_EDL,CHC p20,Cefixime,Powder for Injection 1 g,row/name pairing far in the PDF table (not used)
+NHSRC_EDL,CHC p20,Cefixime,Powder for Injection 10 lac units,row/name pairing far in the PDF table (not used)
+NHSRC_EDL,CHC p20,Cefixime,Powder for Injection 250 mg,row/name pairing ambiguous in the PDF table (not used)
+NHSRC_EDL,CHC p20,Cefixime,Powder for Injection 250 mg,row/name pairing far in the PDF table (not used)
+NHSRC_EDL,CHC p20,Cefixime,Powder for Injection 500 mg,no product in our list with key cefixime:500:mg|injection|IR
+NHSRC_EDL,CHC p20,Cefixime,Powder for Injection 500 mg,row/name pairing far in the PDF table (not used)
+NHSRC_EDL,CHC p20,Cefixime,Tablet 1 g,no product in our list with key cefixime:1:g|tablet|IR
+NHSRC_EDL,CHC p20,Cefixime,Tablet 400 mg,row/name pairing far in the PDF table (not used)
+NHSRC_EDL,CHC p20,Cefixime,Tablet 500 mg,"not in NLEM 2022 (dropped from the current national list, or a mis-paired PDF row): cefixime:500:mg|tablet|IR"
+NHSRC_EDL,CHC p21,Clotrimazole,Oral liquid 50 mg/5 ml,molecule not in our 58 salts: clotrimazole
+NHSRC_EDL,CHC p21,Clotrimazole,Tablet 125 mg,molecule not in our 58 salts: clotrimazole
+NHSRC_EDL,CHC p21,Clotrimazole,Tablet 250 mg,molecule not in our 58 salts: clotrimazole
+NHSRC_EDL,CHC p21,Clotrimazole,Tablet 375 mg,molecule not in our 58 salts: clotrimazole
+NHSRC_EDL,CHC p21,Clotrimazole,Tablet 400 mg,molecule not in our 58 salts: clotrimazole
+NHSRC_EDL,CHC p21,Doxycycline,Injection 10 mg/ml,row/name pairing ambiguous in the PDF table (not used)
+NHSRC_EDL,CHC p21,Doxycycline,Oral liquid 125mg/5 ml,row/name pairing far in the PDF table (not used)
+NHSRC_EDL,CHC p21,Doxycycline,Oral liquid 200 mg (A) + 40 mg(B)/5 ml,parse_status=combination_not_parsed
+NHSRC_EDL,CHC p21,Doxycycline,Tablet 400 mg (A) + 80 mg,row/name pairing far in the PDF table (not used)
+NHSRC_EDL,CHC p21,Doxycycline,Tablet 500 mg,row/name pairing far in the PDF table (not used)
+NHSRC_EDL,CHC p21,Doxycycline,Tablet 800 mg (A) + 160 mg,row/name pairing far in the PDF table (not used)
+NHSRC_EDL,CHC p21,Fluconazole,Injection 500 mg/100 ml,molecule not in our 58 salts: fluconazole
+NHSRC_EDL,CHC p21,Fluconazole,Oral liquid 200 mg/5 ml,molecule not in our 58 salts: fluconazole
+NHSRC_EDL,CHC p21,Fluconazole,Tablet 200 mg,molecule not in our 58 salts: fluconazole
+NHSRC_EDL,CHC p21,Fluconazole,Tablet 200 mg,molecule not in our 58 salts: fluconazole
+NHSRC_EDL,CHC p21,Fluconazole,Tablet 400 mg,molecule not in our 58 salts: fluconazole
+NHSRC_EDL,CHC p21,Fluconazole,Tablet 400 mg,molecule not in our 58 salts: fluconazole
+NHSRC_EDL,CHC p21,Gentamicin,Injection 40 mg/ml,molecule not in our 58 salts: gentamicin
+NHSRC_EDL,CHC p21,Gentamicin,Tablet 200 mg,molecule not in our 58 salts: gentamicin
+NHSRC_EDL,CHC p21,Gentamicin,Tablet 400 mg,molecule not in our 58 salts: gentamicin
+NHSRC_EDL,CHC p21,Griseofulvin,Tablet 20 mg (A) + 120 mg,row/name pairing ambiguous in the PDF table (not used)
+NHSRC_EDL,CHC p21,Griseofulvin,Tablet 40 mg (A) + 240 mg,parse_status=combination_not_parsed
+NHSRC_EDL,CHC p21,Griseofulvin,Tablet 80 mg (A) + 480 mg,parse_status=combination_not_parsed
+NHSRC_EDL,CHC p21,Metronidazole,Injection 500 mg/100 ml,molecule not in our 58 salts: metronidazole
+NHSRC_EDL,CHC p21,Metronidazole,Oral liquid 200 mg/5 ml,molecule not in our 58 salts: metronidazole
+NHSRC_EDL,CHC p21,Metronidazole,Oral liquid 25 mg/5 ml,molecule not in our 58 salts: metronidazole
+NHSRC_EDL,CHC p21,Metronidazole,Tablet 100 mg,molecule not in our 58 salts: metronidazole
+NHSRC_EDL,CHC p21,Nitrofurantoin,Pessary 100 mg,parse_status=no_form
+NHSRC_EDL,CHC p21,Nitrofurantoin,Tablet 100 mg,molecule not in our 58 salts: nitrofurantoin
+NHSRC_EDL,CHC p21,Nitrofurantoin,Tablet 150 mg,molecule not in our 58 salts: nitrofurantoin
+NHSRC_EDL,CHC p21,Nitrofurantoin,Tablet 50 mg,molecule not in our 58 salts: nitrofurantoin
+NHSRC_EDL,CHC p22,Artesunate,Oral liquid 80 mg (A) + 480 mg(B)/5 ml,parse_status=combination_not_parsed
+NHSRC_EDL,CHC p22,Artesunate (A) + Sulphadoxine -,Powder for Injection 60 mg,row/name pairing ambiguous in the PDF table (not used)
+NHSRC_EDL,CHC p22,Ferrous salt (A) + Folic acid,Tablet 100 mg elemental iron,parse_status=combination_not_parsed
+NHSRC_EDL,CHC p22,Ferrous salt (A) + Folic acid,Tablet 45mg elemental iron,parse_status=combination_not_parsed
+NHSRC_EDL,CHC p22,Ferrous salts,Oral liquid equivalent to 25 mg of elemental iron/ml,parse_status=strength_range
+NHSRC_EDL,CHC p22,Ferrous salts,Tablet equivalent to 60 mg of,parse_status=strength_range
+NHSRC_EDL,CHC p22,Flunarizine,Tablet 10 mg,molecule not in our 58 salts: flunarizine
+NHSRC_EDL,CHC p22,Flunarizine,Tablet 5 mg,molecule not in our 58 salts: flunarizine
+NHSRC_EDL,CHC p22,Pyrimethamine (B). Combi,Powder for Injection 120 mg,parse_status=combination_not_parsed
+NHSRC_EDL,CHC p22,Pyrimethamine (B). Combi,Tablet(500 mg + 25 mg) (B),row/name pairing far in the PDF table (not used)
+NHSRC_EDL,CHC p22,Pyrimethamine (B). Combi,Tablet(500 mg + 25 mg) (B),row/name pairing far in the PDF table (not used)
+NHSRC_EDL,CHC p22,Pyrimethamine (B). Combi,Tablet(750 mg + 37.5 mg) (B),row/name pairing far in the PDF table (not used)
+NHSRC_EDL,CHC p22,Quinine,Injection 300 mg/ml,molecule not in our 58 salts: quinine
+NHSRC_EDL,CHC p22,Quinine,Oral liquid 50 mg/5 ml,row/name pairing far in the PDF table (not used)
+NHSRC_EDL,CHC p22,Quinine,Tablet 15 mg,molecule not in our 58 salts: quinine
+NHSRC_EDL,CHC p22,Quinine,Tablet 150 mg,row/name pairing far in the PDF table (not used)
+NHSRC_EDL,CHC p22,Quinine,Tablet 2.5 mg,molecule not in our 58 salts: quinine
+NHSRC_EDL,CHC p22,Quinine,Tablet 300 mg,molecule not in our 58 salts: quinine
+NHSRC_EDL,CHC p22,Quinine,Tablet 7.5 mg,molecule not in our 58 salts: quinine
+NHSRC_EDL,CHC p22,Quinine,Tablet(750 mg + 37.5 mg) (B),row/name pairing far in the PDF table (not used)
+NHSRC_EDL,CHC p22,trimoxazole[Sulphamethoxa,Oral liquid 200 mg (A) + 40 mg(B)/5 ml,parse_status=combination_not_parsed
+NHSRC_EDL,CHC p22,trimoxazole[Sulphamethoxa,Tablet 400 mg (A) + 80 mg,parse_status=combination_not_parsed
+NHSRC_EDL,CHC p22,trimoxazole[Sulphamethoxa,Tablet 800 mg (A) + 160 mg,parse_status=combination_not_parsed
+NHSRC_EDL,CHC p23,Amlodipine,Tablet 10 mg,row/name pairing ambiguous in the PDF table (not used)
+NHSRC_EDL,CHC p23,Atenolol,Tablet 100 mg,"not in NLEM 2022 (dropped from the current national list, or a mis-paired PDF row): atenolol:100:mg|tablet|IR"
+NHSRC_EDL,CHC p23,Atenolol,Tablet 50 mg,"not in NLEM 2022 (dropped from the current national list, or a mis-paired PDF row): atenolol:50:mg|tablet|IR"
+NHSRC_EDL,CHC p23,Glyceryl trinitrate,Injection 5 mg/ml,molecule not in our 58 salts: glyceryl trinitrate
+NHSRC_EDL,CHC p23,Heparin,Injection 1000 IU/ml,molecule not in our 58 salts: heparin
+NHSRC_EDL,CHC p23,Heparin,Injection 5000 IU/ml,molecule not in our 58 salts: heparin
+NHSRC_EDL,CHC p23,Hydroxocobalamin,Injection 1 mg/ml,molecule not in our 58 salts: hydroxocobalamin
+NHSRC_EDL,CHC p23,Hydroxyurea,Capsule 500 mg,molecule not in our 58 salts: hydroxyurea
+NHSRC_EDL,CHC p23,Iron sucrose,Injection 20 mg/ml,molecule not in our 58 salts: iron sucrose
+NHSRC_EDL,CHC p23,Isosorbide dinitrate,Tablet 10 mg,molecule not in our 58 salts: isosorbide dinitrate
+NHSRC_EDL,CHC p23,Isosorbide dinitrate,Tablet 5 mg,molecule not in our 58 salts: isosorbide dinitrate
+NHSRC_EDL,CHC p23,Isosorbide-5- mononitrate,Tablet 10 mg,molecule not in our 58 salts: isosorbide-5- mononitrate
+NHSRC_EDL,CHC p23,Isosorbide-5- mononitrate,Tablet 20 mg,molecule not in our 58 salts: isosorbide-5- mononitrate
+NHSRC_EDL,CHC p23,Labetalol,Injection 5 mg/ml,molecule not in our 58 salts: labetalol
+NHSRC_EDL,CHC p23,Lignocaine,Injection 2% (Preservative free,molecule not in our 58 salts: lignocaine
+NHSRC_EDL,CHC p23,Methyldopa,Tablet 250 mg,molecule not in our 58 salts: methyldopa
+NHSRC_EDL,CHC p23,Metoprolol,Tablet 25 mg,ambiguous salt (no salt word): Metoprolol
+NHSRC_EDL,CHC p23,Metoprolol,Tablet 50 mg,ambiguous salt (no salt word): Metoprolol
+NHSRC_EDL,CHC p23,Phytomenadione(Vitamin,Injection 10 mg/ml,molecule not in our 58 salts: phytomenadione vitamin
+NHSRC_EDL,CHC p23,Phytomenadione(Vitamin,Tablet 10mg,molecule not in our 58 salts: phytomenadione vitamin
+NHSRC_EDL,CHC p23,Tranexamic acid,Injection 100 mg/ml,molecule not in our 58 salts: tranexamic acid
+NHSRC_EDL,CHC p23,Tranexamic acid,Tablet 500 mg,molecule not in our 58 salts: tranexamic acid
+NHSRC_EDL,CHC p23,Verapamil,Injection 2.5 mg/ml,molecule not in our 58 salts: verapamil
+NHSRC_EDL,CHC p23,Verapamil,Tablet 40 mg,molecule not in our 58 salts: verapamil
+NHSRC_EDL,CHC p23,Verapamil,Tablet 80 mg,molecule not in our 58 salts: verapamil
+NHSRC_EDL,CHC p24,Acetylsalicylic acid,Effervescent/ Dispersible/,parse_status=missing_strength
+NHSRC_EDL,CHC p24,Acetylsalicylic acid,Effervescent/ Dispersible/,parse_status=missing_strength
+NHSRC_EDL,CHC p24,Acetylsalicylic acid,Enteric coated Tablet 100 mg,no product in our list with key acetylsalicylic_acid:100:mg|tablet|DR
+NHSRC_EDL,CHC p24,Benzoyl peroxide,Gel 2.5%,molecule not in our 58 salts: benzoyl peroxide
+NHSRC_EDL,CHC p24,Betamethasone,Cream 0.05%,molecule not in our 58 salts: betamethasone
+NHSRC_EDL,CHC p24,Betamethasone,Cream 0.1%,molecule not in our 58 salts: betamethasone
+NHSRC_EDL,CHC p24,Calamine,Lotion (As per IP),parse_status=missing_strength
+NHSRC_EDL,CHC p24,Clotrimazole,Cream 1%,molecule not in our 58 salts: clotrimazole
+NHSRC_EDL,CHC p24,Coal tar,Solution 5%,molecule not in our 58 salts: coal tar
+NHSRC_EDL,CHC p24,Digoxin,Injection 0.25 mg/ml,row/name pairing ambiguous in the PDF table (not used)
+NHSRC_EDL,CHC p24,Digoxin,Oral liquid 0.05 mg/ml,no product in our list with key digoxin:0.05:mg/ml|syrup|IR
+NHSRC_EDL,CHC p24,Dobutamine,Injection 50 mg/ml,molecule not in our 58 salts: dobutamine
+NHSRC_EDL,CHC p24,Dopamine,Injection 40 mg/ml,molecule not in our 58 salts: dopamine
+NHSRC_EDL,CHC p24,Framycetin,Cream 0.5%,molecule not in our 58 salts: framycetin
+NHSRC_EDL,CHC p24,Heparin,Enteric coated Tablet 150 mg,molecule not in our 58 salts: heparin
+NHSRC_EDL,CHC p24,Heparin,Injection 1000 IU/ml,molecule not in our 58 salts: heparin
+NHSRC_EDL,CHC p24,Heparin,Injection 5000 IU/ml,molecule not in our 58 salts: heparin
+NHSRC_EDL,CHC p24,Noradrenaline,Effervescent/ Dispersible/,row/name pairing ambiguous in the PDF table (not used)
+NHSRC_EDL,CHC p24,Noradrenaline,Injection 2 mg/ml,molecule not in our 58 salts: noradrenaline
+NHSRC_EDL,CHC p24,Povidone iodine,Solution 4% to 10%,parse_status=strength_range
+NHSRC_EDL,CHC p24,Propranolol,Tablet 10 mg,molecule not in our 58 salts: propranolol
+NHSRC_EDL,CHC p24,Propranolol,Tablet 40 mg,molecule not in our 58 salts: propranolol
+NHSRC_EDL,CHC p24,Propranolol,Tablet 80 mg,molecule not in our 58 salts: propranolol
+NHSRC_EDL,CHC p24,Ramipril,Tablet 500 mg,no product in our list with key ramipril:500:mg|tablet|IR
+NHSRC_EDL,CHC p24,Salicylic acid,Ointment 6%,molecule not in our 58 salts: salicylic acid
+NHSRC_EDL,CHC p24,Silver sulphadiazine,Cream 1%,molecule not in our 58 salts: silver sulphadiazine
+NHSRC_EDL,CHC p24,Sodiumnitroprusside,Injection 10 mg/ml,molecule not in our 58 salts: sodiumnitroprusside
+NHSRC_EDL,CHC p24,Sodiumnitroprusside,Tablet 20 mg,row/name pairing ambiguous in the PDF table (not used)
+NHSRC_EDL,CHC p25,Barium sulphate,Oral liquid 100% w/v,molecule not in our 58 salts: barium
+NHSRC_EDL,CHC p25,Barium sulphate,Oral liquid 250% w/v,molecule not in our 58 salts: barium
+NHSRC_EDL,CHC p25,Budesonide,Nasal Spray 100 mcg/dose,molecule not in our 58 salts: budesonide
+NHSRC_EDL,CHC p25,Budesonide,Nasal Spray 50 mcg/dose,molecule not in our 58 salts: budesonide
+NHSRC_EDL,CHC p25,Cetrimide,Solution 20% (Concentrate for,molecule not in our 58 salts: cetrimide
+NHSRC_EDL,CHC p25,Chlorhexidine,Solution 5% (Concentrate for,molecule not in our 58 salts: chlorhexidine
+NHSRC_EDL,CHC p25,Clotrimazole,Drops 1%,molecule not in our 58 salts: clotrimazole
+NHSRC_EDL,CHC p25,Ethyl alcohol(Denatured),Solution 70%,molecule not in our 58 salts: ethyl alcohol denatured
+NHSRC_EDL,CHC p25,Fluorescein,Eye drop 1%,molecule not in our 58 salts: fluorescein
+NHSRC_EDL,CHC p25,Glutaraldehyde,Solution 2%,molecule not in our 58 salts: glutaraldehyde
+NHSRC_EDL,CHC p25,Hydrogen peroxide,Solution 6%,molecule not in our 58 salts: hydrogen peroxide
+NHSRC_EDL,CHC p25,Lignocaine,Eye drop 4%,molecule not in our 58 salts: lignocaine
+NHSRC_EDL,CHC p25,Ondansetron,Oral liquid 2 mg/5 ml,molecule not in our 58 salts: ondansetron
+NHSRC_EDL,CHC p25,Ondansetron,Tablet 4 mg,molecule not in our 58 salts: ondansetron
+NHSRC_EDL,CHC p25,Pantoprazole,Tablet 150 mg,row/name pairing ambiguous in the PDF table (not used)
+NHSRC_EDL,CHC p25,Permethrin,Cream 5 %,molecule not in our 58 salts: permethrin
+NHSRC_EDL,CHC p25,Permethrin,Lotion 1 %,molecule not in our 58 salts: permethrin
+NHSRC_EDL,CHC p25,Povidone iodine,Solution 4% to 10%,parse_status=strength_range
+NHSRC_EDL,CHC p25,Ranitidine,Injection 25 mg/ml,row/name pairing ambiguous in the PDF table (not used)
+NHSRC_EDL,CHC p25,Ranitidine,Oral liquid 75 mg/5 ml,"not in NLEM 2022 (dropped from the current national list, or a mis-paired PDF row): ranitidine_hcl:15:mg/ml|syrup|IR"
+NHSRC_EDL,CHC p25,Tropicamide,Eye drop 1%,molecule not in our 58 salts: tropicamide
+NHSRC_EDL,CHC p25,Xylometazoline,Nasal drops 0.05 %,molecule not in our 58 salts: xylometazoline
+NHSRC_EDL,CHC p25,Xylometazoline,Nasal drops 0.1 %,molecule not in our 58 salts: xylometazoline
+NHSRC_EDL,CHC p26,Bisacodyl,Suppository 5 mg,parse_status=no_form
+NHSRC_EDL,CHC p26,Bisacodyl,Tablet 5 mg,molecule not in our 58 salts: bisacodyl
+NHSRC_EDL,CHC p26,Dexamethasone,Injection 4 mg/ml,molecule not in our 58 salts: dexamethasone
+NHSRC_EDL,CHC p26,Dexamethasone,Tablet 0.5 mg,molecule not in our 58 salts: dexamethasone
+NHSRC_EDL,CHC p26,Dicyclomine,Injection 10 mg/ml,row/name pairing ambiguous in the PDF table (not used)
+NHSRC_EDL,CHC p26,Dicyclomine,Injection 2 mg/ml,molecule not in our 58 salts: dicyclomine
+NHSRC_EDL,CHC p26,Dicyclomine,Tablet 10 mg,molecule not in our 58 salts: dicyclomine
+NHSRC_EDL,CHC p26,Ethinylestradiol,Tablet 0.01 mg,molecule not in our 58 salts: ethinylestradiol
+NHSRC_EDL,CHC p26,Ethinylestradiol,Tablet 0.05 mg,molecule not in our 58 salts: ethinylestradiol
+NHSRC_EDL,CHC p26,Ethinylestradiol(A) + Levonorgestrel,Tablet 0.03 mg (A) + 0.15 mg,parse_status=combination_not_parsed
+NHSRC_EDL,CHC p26,Ethinylestradiol(A) + Norethisterone,Tablet 0.035 mg (A) + 1 mg,parse_status=combination_not_parsed
+NHSRC_EDL,CHC p26,Hydrocortisone,Injection 100 mg/ml,molecule not in our 58 salts: hydrocortisone
+NHSRC_EDL,CHC p26,Hydrocortisone,Tablet 10 mg,molecule not in our 58 salts: hydrocortisone
+NHSRC_EDL,CHC p26,Hydrocortisone,Tablet 5 mg,molecule not in our 58 salts: hydrocortisone
+NHSRC_EDL,CHC p26,Hyoscine butylbromide,Injection 20 mg/ml,molecule not in our 58 salts: hyoscine butylbromide
+NHSRC_EDL,CHC p26,Hyoscine butylbromide,Tablet 10 mg,molecule not in our 58 salts: hyoscine butylbromide
+NHSRC_EDL,CHC p26,Insulin (Soluble),Injection 40 IU/ml,molecule not in our 58 salts: insulin soluble
+NHSRC_EDL,CHC p26,Intermediate Acting (NPH),Injection 40 IU/ml,molecule not in our 58 salts: intermediate acting nph
+NHSRC_EDL,CHC p26,Lactulose,Oral liquid 10 g/15 ml,molecule not in our 58 salts: lactulose
+NHSRC_EDL,CHC p26,Levonorgestrel,Tablet 0.75 mg,molecule not in our 58 salts: levonorgestrel
+NHSRC_EDL,CHC p26,Methylprednisolone,Injection 40 mg/ml,molecule not in our 58 salts: methylprednisolone
+NHSRC_EDL,CHC p26,Methylprednisolone,Tablet 16 mg,molecule not in our 58 salts: methylprednisolone
+NHSRC_EDL,CHC p26,Methylprednisolone,Tablet 32 mg,molecule not in our 58 salts: methylprednisolone
+NHSRC_EDL,CHC p26,Methylprednisolone,Tablet 8 mg,molecule not in our 58 salts: methylprednisolone
+NHSRC_EDL,CHC p26,Prednisolone,Tablet 10 mg,molecule not in our 58 salts: prednisolone
+NHSRC_EDL,CHC p26,Prednisolone,Tablet 20 mg,molecule not in our 58 salts: prednisolone
+NHSRC_EDL,CHC p26,Prednisolone,Tablet 5 mg,molecule not in our 58 salts: prednisolone
+NHSRC_EDL,CHC p26,Zinc sulphate,Dispersible Tablet 20 mg,molecule not in our 58 salts: zinc dispersible
+NHSRC_EDL,CHC p27,Acyclovir,Ointment 3%,molecule not in our 58 salts: acyclovir
+NHSRC_EDL,CHC p27,Atracurium,Injection 10 mg/ml,molecule not in our 58 salts: atracurium
+NHSRC_EDL,CHC p27,Atropine,Drops 1%,molecule not in our 58 salts: atropine
+NHSRC_EDL,CHC p27,Atropine,Ointment 1%,molecule not in our 58 salts: atropine
+NHSRC_EDL,CHC p27,Betamethasone(pre term,Injection 4 mg/ml,molecule not in our 58 salts: betamethasone pre term
+NHSRC_EDL,CHC p27,Carbimazole,Tablet 10 mg,molecule not in our 58 salts: carbimazole
+NHSRC_EDL,CHC p27,Carbimazole,Tablet 5 mg,molecule not in our 58 salts: carbimazole
+NHSRC_EDL,CHC p27,Dinoprostone,Gel 0.5 mg,molecule not in our 58 salts: dinoprostone
+NHSRC_EDL,CHC p27,Dinoprostone,Tablet 0.5 mg,molecule not in our 58 salts: dinoprostone
+NHSRC_EDL,CHC p27,Erythromycin,Ointment 0.5%,molecule not in our 58 salts: erythromycin
+NHSRC_EDL,CHC p27,Gentamicin,Drops 0.3%,molecule not in our 58 salts: gentamicin
+NHSRC_EDL,CHC p27,Glucose ( Hypoglycaemia),Injection 25 %,molecule not in our 58 salts: glucose hypoglycaemia
+NHSRC_EDL,CHC p27,Homatropine,Drops 2%,molecule not in our 58 salts: homatropine
+NHSRC_EDL,CHC p27,Levothyroxine,Tablet 12.5 mcg to 150 mcg*,parse_status=strength_range
+NHSRC_EDL,CHC p27,Metformin,Tablet 1000 mg,row/name pairing ambiguous in the PDF table (not used)
+NHSRC_EDL,CHC p27,Metformin,Tablet 750 mg,"not in NLEM 2022 (dropped from the current national list, or a mis-paired PDF row): metformin_hcl:750:mg|tablet|IR"
+NHSRC_EDL,CHC p27,Methylergometrine,Injection 0.2 mg/ml,molecule not in our 58 salts: methylergometrine
+NHSRC_EDL,CHC p27,Methylergometrine,Tablet 0.125 mg,molecule not in our 58 salts: methylergometrine
+NHSRC_EDL,CHC p27,Misoprostol,Tablet 100 mcg,molecule not in our 58 salts: misoprostol
+NHSRC_EDL,CHC p27,Misoprostol,Tablet 200 mcg,molecule not in our 58 salts: misoprostol
+NHSRC_EDL,CHC p27,Neostigmine,Injection 0.5 mg/ml,molecule not in our 58 salts: neostigmine
+NHSRC_EDL,CHC p27,Neostigmine,Tablet 15 mg,molecule not in our 58 salts: neostigmine
+NHSRC_EDL,CHC p27,Norethisterone,Tablet 5 mg,molecule not in our 58 salts: norethisterone
+NHSRC_EDL,CHC p27,Oxytocin,Injection 10 IU/ml,molecule not in our 58 salts: oxytocin
+NHSRC_EDL,CHC p27,Oxytocin,Injection 5 IU/ml,molecule not in our 58 salts: oxytocin
+NHSRC_EDL,CHC p27,Phenylephrine,Drops 10 %,molecule not in our 58 salts: phenylephrine
+NHSRC_EDL,CHC p27,Phenylephrine,Drops 5%,molecule not in our 58 salts: phenylephrine
+NHSRC_EDL,CHC p27,Povidone iodine,Drops 0.6% & Drops 5%,molecule not in our 58 salts: povidone iodine
+NHSRC_EDL,CHC p27,Premix Insulin30:70,Injection 40 IU/ml,molecule not in our 58 salts: premix insulin30:70
+NHSRC_EDL,CHC p27,Succinylcholine,Injection 50 mg/ml,molecule not in our 58 salts: succinylcholine
+NHSRC_EDL,CHC p27,Tropicamide,Drops 1%,molecule not in our 58 salts: tropicamide
+NHSRC_EDL,CHC p27,Vecuronium,Powder for Injection 10 mg,molecule not in our 58 salts: vecuronium
+NHSRC_EDL,CHC p27,Vecuronium,Powder for Injection 4 mg,molecule not in our 58 salts: vecuronium
+NHSRC_EDL,CHC p28,Amitriptyline,Tablet 10 mg,molecule not in our 58 salts: amitriptyline
+NHSRC_EDL,CHC p28,Amitriptyline,Tablet 25 mg,molecule not in our 58 salts: amitriptyline
+NHSRC_EDL,CHC p28,Amitriptyline,Tablet 50 mg,molecule not in our 58 salts: amitriptyline
+NHSRC_EDL,CHC p28,Clomipramine,Capsule 10 mg,molecule not in our 58 salts: clomipramine
+NHSRC_EDL,CHC p28,Clomipramine,Capsule 25 mg,molecule not in our 58 salts: clomipramine
+NHSRC_EDL,CHC p28,Clomipramine,Capsule 75 mg,molecule not in our 58 salts: clomipramine
+NHSRC_EDL,CHC p28,Clonazepam,Tablet 0.25 mg,molecule not in our 58 salts: clonazepam
+NHSRC_EDL,CHC p28,Clonazepam,Tablet 0.5 mg,molecule not in our 58 salts: clonazepam
+NHSRC_EDL,CHC p28,Clonazepam,Tablet 1 mg,molecule not in our 58 salts: clonazepam
+NHSRC_EDL,CHC p28,Fluoxetine,Capsule 10 mg,molecule not in our 58 salts: fluoxetine
+NHSRC_EDL,CHC p28,Fluoxetine,Capsule 20 mg,molecule not in our 58 salts: fluoxetine
+NHSRC_EDL,CHC p28,Fluoxetine,Tablet 75 mg,molecule not in our 58 salts: fluoxetine
+NHSRC_EDL,CHC p28,Glucose,Injection 10%,molecule not in our 58 salts: glucose
+NHSRC_EDL,CHC p28,Glucose,Injection 25%,molecule not in our 58 salts: glucose
+NHSRC_EDL,CHC p28,Glucose,Injection 5%,molecule not in our 58 salts: glucose
+NHSRC_EDL,CHC p28,Glucose (A) + Sodium,Injection 5% (A) + 0.9% (B) L,parse_status=combination_not_parsed
+NHSRC_EDL,CHC p28,Glucose (A) + Sodium,Injection 50%,parse_status=combination_not_parsed
+NHSRC_EDL,CHC p28,Hydrocortisone,Injection 100 mg,molecule not in our 58 salts: hydrocortisone
+NHSRC_EDL,CHC p28,Hydrocortisone,Injection 200 mg,molecule not in our 58 salts: hydrocortisone
+NHSRC_EDL,CHC p28,Ipratropium,Inhalation (MDI/DPI) 20 mcg/dose,molecule not in our 58 salts: ipratropium
+NHSRC_EDL,CHC p28,Ipratropium,Respirator solution for use in,parse_status=missing_strength
+NHSRC_EDL,CHC p28,Ipratropium,Tablet 2 mg,row/name pairing far in the PDF table (not used)
+NHSRC_EDL,CHC p28,Nifedipine(pre term labour),Tablet 10 mg,molecule not in our 58 salts: nifedipine pre term labour
+NHSRC_EDL,CHC p28,Risperidone,Tablet 1 mg,molecule not in our 58 salts: risperidone
+NHSRC_EDL,CHC p28,Risperidone,Tablet 2 mg,molecule not in our 58 salts: risperidone
+NHSRC_EDL,CHC p28,Risperidone,Tablet 4 mg,molecule not in our 58 salts: risperidone
+NHSRC_EDL,CHC p28,Salbutamol,Inhalation (MDI/DPI) 100 mcg/dose,molecule not in our 58 salts: salbutamol
+NHSRC_EDL,CHC p28,Salbutamol,Oral liquid 2 mg/5 ml,molecule not in our 58 salts: salbutamol
+NHSRC_EDL,CHC p28,Salbutamol,Respirator solution for use in nebulizer 5mg/ml,row/name pairing ambiguous in the PDF table (not used)
+NHSRC_EDL,CHC p28,Salbutamol,Tablet 4 mg,molecule not in our 58 salts: salbutamol
+NHSRC_EDL,CHC p28,Sodium valproate,Tablet 200 mg,molecule not in our 58 salts: valproate
+NHSRC_EDL,CHC p28,Sodium valproate,Tablet 500 mg,molecule not in our 58 salts: valproate
+NHSRC_EDL,CHC p28,Tiotropium,Inhalation (DPI) 18 mcg/dose,molecule not in our 58 salts: tiotropium
+NHSRC_EDL,CHC p28,Tiotropium,Inhalation (MDI) 9 mcg/dose,molecule not in our 58 salts: tiotropium
+NHSRC_EDL,CHC p29,Ascorbic acid(Vitamin C),Oral liquid 400 IU/ml,molecule not in our 58 salts: ascorbic acid vitamin c
+NHSRC_EDL,CHC p29,Ascorbic acid(Vitamin C),Tablet 10 mg,molecule not in our 58 salts: ascorbic acid vitamin c
+NHSRC_EDL,CHC p29,Ascorbic acid(Vitamin C),Tablet 50 mg,molecule not in our 58 salts: ascorbic acid vitamin c
+NHSRC_EDL,CHC p29,Calcium carbonate,Tablet 100 mg,molecule not in our 58 salts: carbonate
+NHSRC_EDL,CHC p29,Calcium carbonate,Tablet 5 mg,molecule not in our 58 salts: carbonate
+NHSRC_EDL,CHC p29,Calcium carbonate,Tablet 50 mg,molecule not in our 58 salts: carbonate
+NHSRC_EDL,CHC p29,Calcium gluconate,Capsule 5000 IU,molecule not in our 58 salts: 
+NHSRC_EDL,CHC p29,Calcium gluconate,Capsule 50000 IU,row/name pairing ambiguous in the PDF table (not used)
+NHSRC_EDL,CHC p29,Calcium gluconate,Injection 100 mg/ml,molecule not in our 58 salts: 
+NHSRC_EDL,CHC p29,Calcium gluconate,Tablet 100 mg,molecule not in our 58 salts: 
+NHSRC_EDL,CHC p29,Cholecalciferol,Capsule 100000 IU,no product in our list with key cholecalciferol:100000:IU|capsule|IR
+NHSRC_EDL,CHC p29,Cholecalciferol,Oral Liquid,row/name pairing ambiguous in the PDF table (not used)
+NHSRC_EDL,CHC p29,Cholecalciferol,Oral liquid 100000 IU/ml,no product in our list with key cholecalciferol:100000:IU/ml|syrup|IR
+NHSRC_EDL,CHC p29,Nicotinamide,Drops 0.1%,molecule not in our 58 salts: nicotinamide
+NHSRC_EDL,CHC p29,Nicotinamide,Drops 0.5%& Drops 1 %,molecule not in our 58 salts: nicotinamide
+NHSRC_EDL,CHC p29,Nicotinamide,Drops 1%,row/name pairing ambiguous in the PDF table (not used)
+NHSRC_EDL,CHC p29,Oral rehydration salts,Injection 150 mg/ml,molecule not in our 58 salts: rehydration salts
+NHSRC_EDL,CHC p29,Oral rehydration salts,Oral liquid 500 mg/5 ml,row/name pairing ambiguous in the PDF table (not used)
+NHSRC_EDL,CHC p29,Potassium chloride,Injection (as per IP),parse_status=missing_strength
+NHSRC_EDL,CHC p29,Potassium chloride,Injection (as per IP),parse_status=missing_strength
+NHSRC_EDL,CHC p29,Pyridoxine,Drops 0.5%,molecule not in our 58 salts: pyridoxine
+NHSRC_EDL,CHC p29,Pyridoxine,Tablet 250 mg,row/name pairing ambiguous in the PDF table (not used)
+NHSRC_EDL,CHC p29,Riboflavin,Drops 2%,molecule not in our 58 salts: riboflavin
+NHSRC_EDL,CHC p29,Riboflavin,Drops 4%,molecule not in our 58 salts: riboflavin
+NHSRC_EDL,CHC p29,Ringer lactate,Injection 0.45%,row/name pairing ambiguous in the PDF table (not used)
+NHSRC_EDL,CHC p29,Ringer lactate,Injection 0.9%,molecule not in our 58 salts: ringer
+NHSRC_EDL,CHC p29,Sodium bicarbonate,Injection,row/name pairing ambiguous in the PDF table (not used)
+NHSRC_EDL,CHC p29,Sodium bicarbonate,Injection 3%,molecule not in our 58 salts: bicarbonate
+NHSRC_EDL,CHC p29,Sodium chloride,Tablet 100 mg,molecule not in our 58 salts: chloride
+NHSRC_EDL,CHC p29,Sodium chloride,Tablet 250 mg,row/name pairing ambiguous in the PDF table (not used)
+NHSRC_EDL,CHC p29,Sodium chloride,Tablet 500 mg,molecule not in our 58 salts: chloride
+NHSRC_EDL,CHC p29,Thiamine,Drops 0.25%,molecule not in our 58 salts: thiamine
+NHSRC_EDL,CHC p29,Thiamine,Drops 0.5%,molecule not in our 58 salts: thiamine
+NHSRC_EDL,CHC p29,Water for Injection,Injection 100 mg/ml,molecule not in our 58 salts: water for
+NHSRC_EDL,CHC p29,Water for Injection,"Tablet 1000 IU,",molecule not in our 58 salts: water for
+NHSRC_EDL,CHC p29,Water for Injection,Tablet 500 mg,molecule not in our 58 salts: water for
+NHSRC_EDL,CHC p29,Water for Injection,Tablet 60000 IU,row/name pairing ambiguous in the PDF table (not used)
+NHSRC_EDL,DH p31,Acetylsalicylic Acid,Effervescent/ Dispersible/ Enteric coated Tablet 300 mg to 500 mg,parse_status=strength_range
+NHSRC_EDL,DH p31,Acetylsalicylic Acid,Tablet 300 mg to 500 mg,parse_status=strength_range
+NHSRC_EDL,DH p31,Atropine,Injection 0.6 mg/ml,molecule not in our 58 salts: atropine
+NHSRC_EDL,DH p31,Diclofenac,Injection 25 mg/ml,ambiguous salt (no salt word): Diclofenac
+NHSRC_EDL,DH p31,Diclofenac,Tablet 50 mg,ambiguous salt (no salt word): Diclofenac
+NHSRC_EDL,DH p31,Glycopyrrolate,Injection 0.2 mg/ml,molecule not in our 58 salts: glycopyrrolate
+NHSRC_EDL,DH p31,Glycopyrrolate,Tablet 7.5 mg,molecule not in our 58 salts: glycopyrrolate
+NHSRC_EDL,DH p31,Isoflurane,Inhalation,parse_status=missing_strength
+NHSRC_EDL,DH p31,Ketamine,Injection 10 mg/ml,molecule not in our 58 salts: ketamine
+NHSRC_EDL,DH p31,Ketamine,Injection 50 mg/ml,molecule not in our 58 salts: ketamine
+NHSRC_EDL,DH p31,Lignocaine,Injection 0.5% with 7.5% glucose,molecule not in our 58 salts: lignocaine
+NHSRC_EDL,DH p31,Lignocaine,Injection 1%,molecule not in our 58 salts: lignocaine
+NHSRC_EDL,DH p31,Lignocaine,Injection 2%,molecule not in our 58 salts: lignocaine
+NHSRC_EDL,DH p31,Lignocaine,Topical forms 2-5%,parse_status=strength_range
+NHSRC_EDL,DH p31,Lignocaine (A) +Adrenaline,Injection 1% (A) + 1:200000 (5mcg/ml) (B),parse_status=combination_not_parsed
+NHSRC_EDL,DH p31,Lignocaine (A) +Adrenaline,Injection 2% (A) + 1:200000 (5mcg/ml) (B),row/name pairing ambiguous in the PDF table (not used)
+NHSRC_EDL,DH p31,Lignocaine (A) +Adrenaline,Injection 5% with 7.5% Glucose,parse_status=combination_not_parsed
+NHSRC_EDL,DH p31,Midazolam,Injection 1 mg/ml,molecule not in our 58 salts: midazolam
+NHSRC_EDL,DH p31,Midazolam,Oral liquid 2 mg/ml,molecule not in our 58 salts: midazolam
+NHSRC_EDL,DH p31,Midazolam,Tablet 15 mg,molecule not in our 58 salts: midazolam
+NHSRC_EDL,DH p31,Morphine,Injection 10 mg/ml,molecule not in our 58 salts: morphine
+NHSRC_EDL,DH p31,Morphine,Injection 15 mg/ml,molecule not in our 58 salts: morphine
+NHSRC_EDL,DH p31,Morphine,Injection 5 mg/ml,molecule not in our 58 salts: morphine
+NHSRC_EDL,DH p31,Nitrous oxide,Inhalation,parse_status=missing_strength
+NHSRC_EDL,DH p31,Oxygen,Inhalation (Medicinal gas),parse_status=missing_strength
+NHSRC_EDL,DH p31,Prilocaine (A) +Lignocaine,Cream 2.5% (A) + 2.5% (B),parse_status=combination_not_parsed
+NHSRC_EDL,DH p31,Propofol,Injection 10 mg/ml,molecule not in our 58 salts: propofol
+NHSRC_EDL,DH p31,Sevoflurane,Inhalation,parse_status=missing_strength
+NHSRC_EDL,DH p31,Thiopentone,Injection 0.5%,row/name pairing ambiguous in the PDF table (not used)
+NHSRC_EDL,DH p31,Thiopentone,Powder for Injection 0.5 g,molecule not in our 58 salts: thiopentone
+NHSRC_EDL,DH p31,Thiopentone,Powder for Injection 1 g,molecule not in our 58 salts: thiopentone
+NHSRC_EDL,DH p32,Adrenaline,Injection 1 mg/ml,molecule not in our 58 salts: adrenaline
+NHSRC_EDL,DH p32,Allopurinol,Tablet 100 mg,molecule not in our 58 salts: allopurinol
+NHSRC_EDL,DH p32,Allopurinol,Tablet 300 mg,molecule not in our 58 salts: allopurinol
+NHSRC_EDL,DH p32,Azathioprine,Tablet 50 mg,molecule not in our 58 salts: azathioprine
+NHSRC_EDL,DH p32,Cetrizine,Oral liquid 5 mg/5 ml,molecule not in our 58 salts: cetrizine
+NHSRC_EDL,DH p32,Cetrizine,Tablet 10 mg,molecule not in our 58 salts: cetrizine
+NHSRC_EDL,DH p32,Chlorpheniramine,Oral liquid 2 mg/5 ml,molecule not in our 58 salts: chlorpheniramine
+NHSRC_EDL,DH p32,Chlorpheniramine,Tablet 4 mg,molecule not in our 58 salts: chlorpheniramine
+NHSRC_EDL,DH p32,Colchicine,Tablet 0.5 mg,molecule not in our 58 salts: colchicine
+NHSRC_EDL,DH p32,Dexamethasone,Injection 4 mg/ml,molecule not in our 58 salts: dexamethasone
+NHSRC_EDL,DH p32,Dexamethasone,Tablet 0.5 mg,molecule not in our 58 salts: dexamethasone
+NHSRC_EDL,DH p32,Fentanyl,Injection 50 mcg/ml,molecule not in our 58 salts: fentanyl
+NHSRC_EDL,DH p32,Fentanyl,Suppository 170 mg,parse_status=no_form
+NHSRC_EDL,DH p32,Fentanyl,Tablet 10 mg,row/name pairing ambiguous in the PDF table (not used)
+NHSRC_EDL,DH p32,Hydrocortisone,Powder for Injection 100 mg,molecule not in our 58 salts: hydrocortisone
+NHSRC_EDL,DH p32,Hydroxychloroqui,Tablet 200 mg,molecule not in our 58 salts: hydroxychloroqui
+NHSRC_EDL,DH p32,Hydroxychloroqui,Tablet 400 mg,molecule not in our 58 salts: hydroxychloroqui
+NHSRC_EDL,DH p32,Leflunomide,Tablet 10 mg,molecule not in our 58 salts: leflunomide
+NHSRC_EDL,DH p32,Leflunomide,Tablet 20 mg,molecule not in our 58 salts: leflunomide
+NHSRC_EDL,DH p32,Mefenamic acid,Capsule 250 mg,molecule not in our 58 salts: mefenamic acid
+NHSRC_EDL,DH p32,Mefenamic acid,Capsule 500 mg,molecule not in our 58 salts: mefenamic acid
+NHSRC_EDL,DH p32,Mefenamic acid,Oral liquid 100 mg/5 ml,molecule not in our 58 salts: mefenamic acid
+NHSRC_EDL,DH p32,Mefenamic acid,Tablet 400 mg,molecule not in our 58 salts: mefenamic acid
+NHSRC_EDL,DH p32,Mefenamic acid,Tablet 500 mg,molecule not in our 58 salts: mefenamic acid
+NHSRC_EDL,DH p32,Methotrexate,Tablet 10 mg,molecule not in our 58 salts: methotrexate
+NHSRC_EDL,DH p32,Methotrexate,Tablet 5 mg,molecule not in our 58 salts: methotrexate
+NHSRC_EDL,DH p32,Methotrexate,Tablet 7.5 mg,molecule not in our 58 salts: methotrexate
+NHSRC_EDL,DH p32,Morphine,Injection 10 mg/ml,molecule not in our 58 salts: morphine
+NHSRC_EDL,DH p32,Morphine,Injection 15 mg/ml,molecule not in our 58 salts: morphine
+NHSRC_EDL,DH p32,Paracetamol,Suppository 80 mg,row/name pairing far in the PDF table (not used)
+NHSRC_EDL,DH p32,Pheniramine,Injection 22.75 mg/ml,molecule not in our 58 salts: pheniramine
+NHSRC_EDL,DH p32,Sulfasalazine,Injection 25 mg/ ml,molecule not in our 58 salts: sulfasalazine
+NHSRC_EDL,DH p32,Sulfasalazine,Tablet 500 mg,molecule not in our 58 salts: sulfasalazine
+NHSRC_EDL,DH p32,Tramadol,Capsule 100 mg,molecule not in our 58 salts: tramadol
+NHSRC_EDL,DH p32,Tramadol,Capsule 50 mg,molecule not in our 58 salts: tramadol
+NHSRC_EDL,DH p32,Tramadol,Injection 50 mg/ml,molecule not in our 58 salts: tramadol
+NHSRC_EDL,DH p33,Activated charcoal,Powder (as licensed),parse_status=missing_strength
+NHSRC_EDL,DH p33,Atropine,Injection 1 mg/ml,molecule not in our 58 salts: atropine
+NHSRC_EDL,DH p33,Calcium gluconate,Injection 100 mg/ml,molecule not in our 58 salts: 
+NHSRC_EDL,DH p33,Carbamazepine,Oral liquid 100 mg/5 ml,no product in our list with key carbamazepine:20:mg/ml|syrup|IR
+NHSRC_EDL,DH p33,Desferrioxamine,Powder for Injection 500 mg,molecule not in our 58 salts: desferrioxamine
+NHSRC_EDL,DH p33,Diazepam,Injection 5 mg/ml,molecule not in our 58 salts: diazepam
+NHSRC_EDL,DH p33,Diazepam,Oral liquid 2 mg/5 ml,molecule not in our 58 salts: diazepam
+NHSRC_EDL,DH p33,Diazepam,Oral liquid 200 mg/5 ml,molecule not in our 58 salts: diazepam
+NHSRC_EDL,DH p33,Diazepam,Suppository 5 mg,parse_status=no_form
+NHSRC_EDL,DH p33,Lorazepam,Injection 2 mg/ml,row/name pairing ambiguous in the PDF table (not used)
+NHSRC_EDL,DH p33,Lorazepam,Tablet 1 mg,molecule not in our 58 salts: lorazepam
+NHSRC_EDL,DH p33,Lorazepam,Tablet 2 mg,molecule not in our 58 salts: lorazepam
+NHSRC_EDL,DH p33,Magnesium sulphate,Injection 500 mg/ml,molecule not in our 58 salts: 
+NHSRC_EDL,DH p33,Magnesium sulphate,Tablet 30 mg,row/name pairing ambiguous in the PDF table (not used)
+NHSRC_EDL,DH p33,Methylthioninium chloride,Injection 10 mg/ml,molecule not in our 58 salts: methylthioninium chloride
+NHSRC_EDL,DH p33,Naloxone,Injection 0.4 mg/ml,molecule not in our 58 salts: naloxone
+NHSRC_EDL,DH p33,Neostigmine,Injection 0.5 mg/ml,molecule not in our 58 salts: neostigmine
+NHSRC_EDL,DH p33,Phenobarbitone,Injection 200 mg/ml,molecule not in our 58 salts: phenobarbitone
+NHSRC_EDL,DH p33,Phenobarbitone,Oral liquid 20 mg/5 ml,molecule not in our 58 salts: phenobarbitone
+NHSRC_EDL,DH p33,Phenobarbitone,Tablet 60 mg,molecule not in our 58 salts: phenobarbitone
+NHSRC_EDL,DH p33,Pralidoxime chloride (2- PAM),Injection 25 mg/ml,molecule not in our 58 salts: pralidoxime chloride 2- pam
+NHSRC_EDL,DH p33,Prednisolone,Oral liquid 15 mg/5 ml,row/name pairing ambiguous in the PDF table (not used)
+NHSRC_EDL,DH p33,Prednisolone,Oral liquid 5 mg/5 ml,molecule not in our 58 salts: prednisolone
+NHSRC_EDL,DH p33,Prednisolone,Tablet 10 mg,molecule not in our 58 salts: prednisolone
+NHSRC_EDL,DH p33,Prednisolone,Tablet 20 mg,molecule not in our 58 salts: prednisolone
+NHSRC_EDL,DH p33,Prednisolone,Tablet 5 mg,molecule not in our 58 salts: prednisolone
+NHSRC_EDL,DH p33,Sodium nitrite,Injection 30 mg/ml,molecule not in our 58 salts: nitrite
+NHSRC_EDL,DH p33,Sodium thiosulphate,Injection 100 mg/ml,molecule not in our 58 salts: thiosulphate
+NHSRC_EDL,DH p33,Sodium thiosulphate,Tablet 100 mg,molecule not in our 58 salts: thiosulphate
+NHSRC_EDL,DH p34,Albendazole,Injection 100 mg/ml,molecule not in our 58 salts: albendazole
+NHSRC_EDL,DH p34,Albendazole,Oral liquid 200 mg/5 ml,molecule not in our 58 salts: albendazole
+NHSRC_EDL,DH p34,Albendazole,Tablet 400 mg,molecule not in our 58 salts: albendazole
+NHSRC_EDL,DH p34,Amoxicillin,Tablet 500 mg (A) + 125 mg (B,parse_status=combination_not_parsed
+NHSRC_EDL,DH p34,Ampicillin,Powder for Injection 1 g,molecule not in our 58 salts: ampicillin
+NHSRC_EDL,DH p34,Ampicillin,Powder for Injection 500 mg,molecule not in our 58 salts: ampicillin
+NHSRC_EDL,DH p34,Ampicillin,Powder for Injection 500 mg (A),parse_status=combination_not_parsed
+NHSRC_EDL,DH p34,Benzathine benzylpenicillin,Powder for Injection 12 lac units,parse_status=missing_strength
+NHSRC_EDL,DH p34,Benzathine benzylpenicillin,Powder for Injection 6 lac units,parse_status=missing_strength
+NHSRC_EDL,DH p34,Benzyl penicillin,Powder for Injection 10 lac units,parse_status=missing_strength
+NHSRC_EDL,DH p34,Benzyl penicillin,Tablet 500 mg,row/name pairing ambiguous in the PDF table (not used)
+NHSRC_EDL,DH p34,Cefadroxil,Oral liquid 125 mg/5 ml,molecule not in our 58 salts: cefadroxil
+NHSRC_EDL,DH p34,Cefadroxil,Tablet 1 g,molecule not in our 58 salts: cefadroxil
+NHSRC_EDL,DH p34,Clavulanic acid (B),Dry Syrup 125 mg (A) + 31.25 (B)/5 ml,parse_status=combination_not_parsed
+NHSRC_EDL,DH p34,Clavulanic acid (B),Oral liquid 200 mg (A) + 28.5 mg,row/name pairing far in the PDF table (not used)
+NHSRC_EDL,DH p34,Clavulanic acid (B),Powder for Injection 1 g (A) + 200,parse_status=combination_not_parsed
+NHSRC_EDL,DH p34,Diethylcarbamazin,Oral liquid 120 mg/5 ml,row/name pairing ambiguous in the PDF table (not used)
+NHSRC_EDL,DH p34,Diethylcarbamazin,Tablet 100 mg,molecule not in our 58 salts: diethylcarbamazin
+NHSRC_EDL,DH p34,Diethylcarbamazin,Tablet 50 mg,molecule not in our 58 salts: diethylcarbamazin
+NHSRC_EDL,DH p34,Mebendazole,Oral liquid 100 mg/5 ml,molecule not in our 58 salts: mebendazole
+NHSRC_EDL,DH p34,Mebendazole,Tablet 100 mg,molecule not in our 58 salts: mebendazole
+NHSRC_EDL,DH p34,Praziquantel (Anti- schistosomal),Tablet 600 mg,molecule not in our 58 salts: praziquantel anti- schistosomal
+NHSRC_EDL,DH p34,Sodium valproate,Injection 25 mg/ml,row/name pairing far in the PDF table (not used)
+NHSRC_EDL,DH p34,Sodium valproate,Injection 50 mg/ml,row/name pairing far in the PDF table (not used)
+NHSRC_EDL,DH p34,Sodium valproate,Oral liquid 125 mg/5 ml,row/name pairing far in the PDF table (not used)
+NHSRC_EDL,DH p34,Sodium valproate,Oral liquid 200 mg/5ml,row/name pairing far in the PDF table (not used)
+NHSRC_EDL,DH p34,Sodium valproate,Oral liquid 30 mg/5 ml,row/name pairing far in the PDF table (not used)
+NHSRC_EDL,DH p34,Sodium valproate,Tablet 200 mg,molecule not in our 58 salts: valproate
+NHSRC_EDL,DH p34,Sodium valproate,Tablet 300 mg,molecule not in our 58 salts: valproate
+NHSRC_EDL,DH p34,Sodium valproate,Tablet 500 mg,molecule not in our 58 salts: valproate
+NHSRC_EDL,DH p35,Azithromycin,Powder for Injection 1 g,row/name pairing ambiguous in the PDF table (not used)
+NHSRC_EDL,DH p35,Cefixime,Powder for Injection 1 g,no product in our list with key cefixime:1:g|injection|IR
+NHSRC_EDL,DH p35,Cefixime,Powder for Injection 500 mg,no product in our list with key cefixime:500:mg|injection|IR
+NHSRC_EDL,DH p35,Cefixime,Tablet 200 mg,row/name pairing ambiguous in the PDF table (not used)
+NHSRC_EDL,DH p35,Cefotaxime,Tablet 400 mg,molecule not in our 58 salts: cefotaxime
+NHSRC_EDL,DH p35,Ceftazidime,Oral liquid 50 mg/5 ml,molecule not in our 58 salts: ceftazidime
+NHSRC_EDL,DH p35,Ceftriaxone,Oral liquid 100 mg/5 ml,molecule not in our 58 salts: ceftriaxone
+NHSRC_EDL,DH p35,Ciprofloxacin,Powder for Injection 250 mg,"not in NLEM 2022 (dropped from the current national list, or a mis-paired PDF row): ciprofloxacin_hcl:250:mg|injection|IR"
+NHSRC_EDL,DH p35,Cloxacillin,Powder for Injection 250 mg,molecule not in our 58 salts: cloxacillin
+NHSRC_EDL,DH p35,Cloxacillin,Powder for Injection 500 mg,row/name pairing ambiguous in the PDF table (not used)
+NHSRC_EDL,DH p35,Co-trimoxazole,Powder for Injection 1 g,molecule not in our 58 salts: co-trimoxazole
+NHSRC_EDL,DH p35,Doxycycline,Powder for Injection 1 g,no product in our list with key doxycycline_hyclate:1:g|injection|IR
+NHSRC_EDL,DH p35,Gentamicin,Capsule 100 mg,row/name pairing far in the PDF table (not used)
+NHSRC_EDL,DH p35,Gentamicin,Capsule 100 mg,row/name pairing far in the PDF table (not used)
+NHSRC_EDL,DH p35,Gentamicin,Capsule 250 mg,molecule not in our 58 salts: gentamicin
+NHSRC_EDL,DH p35,Gentamicin,Capsule 50 mg,row/name pairing far in the PDF table (not used)
+NHSRC_EDL,DH p35,Gentamicin,Capsule 500 mg,molecule not in our 58 salts: gentamicin
+NHSRC_EDL,DH p35,Gentamicin,Injection 10 mg/ml,row/name pairing far in the PDF table (not used)
+NHSRC_EDL,DH p35,Gentamicin,Injection 200 mg/100 ml,row/name pairing far in the PDF table (not used)
+NHSRC_EDL,DH p35,Gentamicin,Injection 40 mg/ml,row/name pairing far in the PDF table (not used)
+NHSRC_EDL,DH p35,Gentamicin,Injection 500 mg/100 ml,row/name pairing far in the PDF table (not used)
+NHSRC_EDL,DH p35,Gentamicin,Oral Liquid 125 mg/5 ml,molecule not in our 58 salts: gentamicin
+NHSRC_EDL,DH p35,Gentamicin,Oral liquid 200 mg (A) + 40 mg(B)/5 ml,row/name pairing far in the PDF table (not used)
+NHSRC_EDL,DH p35,Gentamicin,Oral liquid 200 mg/5 ml,row/name pairing far in the PDF table (not used)
+NHSRC_EDL,DH p35,Gentamicin,Oral liquid 200 mg/5ml,row/name pairing far in the PDF table (not used)
+NHSRC_EDL,DH p35,Gentamicin,Oral liquid 25 mg/5 ml,row/name pairing far in the PDF table (not used)
+NHSRC_EDL,DH p35,Gentamicin,Oral liquid 250 mg/5ml,row/name pairing far in the PDF table (not used)
+NHSRC_EDL,DH p35,Gentamicin,Powder for Injection 250 mg,molecule not in our 58 salts: gentamicin
+NHSRC_EDL,DH p35,Gentamicin,Powder for Injection 500 mg,row/name pairing far in the PDF table (not used)
+NHSRC_EDL,DH p35,Gentamicin,Tablet 100 mg,row/name pairing far in the PDF table (not used)
+NHSRC_EDL,DH p35,Gentamicin,Tablet 200 mg,row/name pairing far in the PDF table (not used)
+NHSRC_EDL,DH p35,Gentamicin,Tablet 25 mg,row/name pairing far in the PDF table (not used)
+NHSRC_EDL,DH p35,Gentamicin,Tablet 250 mg,row/name pairing far in the PDF table (not used)
+NHSRC_EDL,DH p35,Gentamicin,Tablet 250 mg,row/name pairing far in the PDF table (not used)
+NHSRC_EDL,DH p35,Gentamicin,Tablet 400 mg,row/name pairing far in the PDF table (not used)
+NHSRC_EDL,DH p35,Gentamicin,Tablet 400 mg (A) + 80 mg (B),row/name pairing far in the PDF table (not used)
+NHSRC_EDL,DH p35,Gentamicin,Tablet 50 mg,row/name pairing far in the PDF table (not used)
+NHSRC_EDL,DH p35,Gentamicin,Tablet 500 mg,row/name pairing far in the PDF table (not used)
+NHSRC_EDL,DH p35,Gentamicin,Tablet 500 mg,row/name pairing far in the PDF table (not used)
+NHSRC_EDL,DH p35,Gentamicin,Tablet 800 mg (A) + 160 mg (B),row/name pairing far in the PDF table (not used)
+NHSRC_EDL,DH p35,[Sulphamethoxazol e (A) +,Powder for Injection 250 mg,parse_status=combination_not_parsed
+NHSRC_EDL,DH p35,[Sulphamethoxazol e (A) +,Powder for Injection 500 mg,row/name pairing ambiguous in the PDF table (not used)
+NHSRC_EDL,DH p36,Acyclovir ( Anti herpes),Oral liquid 400 mg/5 ml,row/name pairing ambiguous in the PDF table (not used)
+NHSRC_EDL,DH p36,Acyclovir ( Anti herpes),Powder for Injection 250 mg,molecule not in our 58 salts: acyclovir anti herpes
+NHSRC_EDL,DH p36,Acyclovir ( Anti herpes),Powder for Injection 500 mg,molecule not in our 58 salts: acyclovir anti herpes
+NHSRC_EDL,DH p36,Acyclovir ( Anti herpes),Tablet 200 mg,molecule not in our 58 salts: acyclovir anti herpes
+NHSRC_EDL,DH p36,Acyclovir ( Anti herpes),Tablet 400 mg,molecule not in our 58 salts: acyclovir anti herpes
+NHSRC_EDL,DH p36,Amphotericin,Powder for Injection 50 mg,molecule not in our 58 salts: amphotericin
+NHSRC_EDL,DH p36,Artemether (A) +,Tablet 40 mg (A) + 240 mg (B),parse_status=combination_not_parsed
+NHSRC_EDL,DH p36,Capreomycin,Powder for Injection 1 g,molecule not in our 58 salts: capreomycin
+NHSRC_EDL,DH p36,Clotrimazole,Pessary 100 mg,parse_status=no_form
+NHSRC_EDL,DH p36,Clotrimazole,Tablet 100 mg,molecule not in our 58 salts: clotrimazole
+NHSRC_EDL,DH p36,Entecavir,Tablet 0.5 mg,molecule not in our 58 salts: entecavir
+NHSRC_EDL,DH p36,Entecavir,Tablet 1 mg,molecule not in our 58 salts: entecavir
+NHSRC_EDL,DH p36,Fluconazole,Oral liquid 50 mg/5 ml,row/name pairing far in the PDF table (not used)
+NHSRC_EDL,DH p36,Fluconazole,Tablet 150 mg,molecule not in our 58 salts: fluconazole
+NHSRC_EDL,DH p36,Fluconazole,Tablet 400 mg,molecule not in our 58 salts: fluconazole
+NHSRC_EDL,DH p36,Fluconazole,Tablet 50 mg,molecule not in our 58 salts: fluconazole
+NHSRC_EDL,DH p36,Griseofulvin,Injection 200 mg /100 ml,molecule not in our 58 salts: griseofulvin
+NHSRC_EDL,DH p36,Griseofulvin,Tablet 125 mg,molecule not in our 58 salts: griseofulvin
+NHSRC_EDL,DH p36,Griseofulvin,Tablet 250 mg,molecule not in our 58 salts: griseofulvin
+NHSRC_EDL,DH p36,Griseofulvin,Tablet 375 mg,molecule not in our 58 salts: griseofulvin
+NHSRC_EDL,DH p36,Metronidazole,Injection 500 mg/100 ml,molecule not in our 58 salts: metronidazole
+NHSRC_EDL,DH p36,Metronidazole,Oral liquid 200 mg/5 ml,molecule not in our 58 salts: metronidazole
+NHSRC_EDL,DH p36,Metronidazole,Tablet 200 mg,molecule not in our 58 salts: metronidazole
+NHSRC_EDL,DH p36,Metronidazole,Tablet 400 mg,molecule not in our 58 salts: metronidazole
+NHSRC_EDL,DH p36,Pegylated interferon alfa 2a,Injection 100 mcg,molecule not in our 58 salts: pegylated interferon alfa 2a
+NHSRC_EDL,DH p36,Pegylated interferon alfa 2a,Injection 180 mcg,molecule not in our 58 salts: pegylated interferon alfa 2a
+NHSRC_EDL,DH p36,Pegylated interferon alfa 2a,Injection 80 mcg,molecule not in our 58 salts: pegylated interferon alfa 2a
+NHSRC_EDL,DH p36,Ribavirin,Capsule 200 mg,molecule not in our 58 salts: ribavirin
+NHSRC_EDL,DH p36,Ribavirin,Injection 120 mcg,molecule not in our 58 salts: ribavirin
+NHSRC_EDL,DH p36,Rifampicin ( Anti leprosy),Capsule 150 mg,molecule not in our 58 salts: rifampicin anti leprosy
+NHSRC_EDL,DH p36,Rifampicin ( Anti leprosy),Capsule 300 mg,molecule not in our 58 salts: rifampicin anti leprosy
+NHSRC_EDL,DH p36,Rifampicin ( Anti leprosy),Tablet 100 mg,molecule not in our 58 salts: rifampicin anti leprosy
+NHSRC_EDL,DH p36,Sofosbuvir,Tablet 400 mg,molecule not in our 58 salts: sofosbuvir
+NHSRC_EDL,DH p36,Tenofovir,Tablet 300 mg,molecule not in our 58 salts: tenofovir
+NHSRC_EDL,DH p37,Artesunate,Oral liquid 80 mg (A) + 480 mg(B)/5 ml,parse_status=combination_not_parsed
+NHSRC_EDL,DH p37,Artesunate,Powder for Injection 120 mg,molecule not in our 58 salts: artesunate
+NHSRC_EDL,DH p37,Artesunate,Powder for Injection 60 mg,molecule not in our 58 salts: artesunate
+NHSRC_EDL,DH p37,Artesunate,Tablet 20 mg (A) + 120 mg (B),row/name pairing far in the PDF table (not used)
+NHSRC_EDL,DH p37,Artesunate,Tablet 80 mg (A) + 480 mg (B),row/name pairing far in the PDF table (not used)
+NHSRC_EDL,DH p37,Chloroquine,Oral liquid 50 mg/5 ml,molecule not in our 58 salts: chloroquine
+NHSRC_EDL,DH p37,Chloroquine,Tablet 150 mg,molecule not in our 58 salts: chloroquine
+NHSRC_EDL,DH p37,Co- trimoxazole[Sulphamethoxaz,Oral liquid 200 mg (A) + 40 mg(B)/5 ml,parse_status=combination_not_parsed
+NHSRC_EDL,DH p37,Co- trimoxazole[Sulphamethoxaz,Tablet 400 mg (A) + 80 mg (B),parse_status=combination_not_parsed
+NHSRC_EDL,DH p37,Co- trimoxazole[Sulphamethoxaz,Tablet 800 mg (A) + 160 mg (B),parse_status=combination_not_parsed
+NHSRC_EDL,DH p37,Erythropoietin,Injection 10000 IU/ml,molecule not in our 58 salts: erythropoietin
+NHSRC_EDL,DH p37,Erythropoietin,Injection 2000 IU/ml,molecule not in our 58 salts: erythropoietin
+NHSRC_EDL,DH p37,Ferrous salt (A) + Folic acid,Tablet 45mg elemental iron (A) +400 mcg (B),parse_status=combination_not_parsed
+NHSRC_EDL,DH p37,Ferrous salts,Oral liquid equivalent to 25 mg of,parse_status=strength_range
+NHSRC_EDL,DH p37,Ferrous salts,Tablet equivalent to 60 mg of,parse_status=strength_range
+NHSRC_EDL,DH p37,Flunarizine,Tablet 10 mg,molecule not in our 58 salts: flunarizine
+NHSRC_EDL,DH p37,Flunarizine,Tablet 5 mg,molecule not in our 58 salts: flunarizine
+NHSRC_EDL,DH p37,Primaquine,Tablet 15 mg,row/name pairing ambiguous in the PDF table (not used)
+NHSRC_EDL,DH p37,Primaquine,Tablet 2.5 mg,molecule not in our 58 salts: primaquine
+NHSRC_EDL,DH p37,Primaquine,Tablet 7.5 mg,molecule not in our 58 salts: primaquine
+NHSRC_EDL,DH p37,Propranolol,Tablet 10 mg,molecule not in our 58 salts: propranolol
+NHSRC_EDL,DH p37,Propranolol,Tablet 40 mg,molecule not in our 58 salts: propranolol
+NHSRC_EDL,DH p37,Propranolol,Tablet 80 mg,molecule not in our 58 salts: propranolol
+NHSRC_EDL,DH p37,Quinine,Injection 300 mg/ml,molecule not in our 58 salts: quinine
+NHSRC_EDL,DH p37,Quinine,Tablet 300 mg,molecule not in our 58 salts: quinine
+NHSRC_EDL,DH p38,Adenosine,Injection 3 mg/ml,molecule not in our 58 salts: adenosine
+NHSRC_EDL,DH p38,Adenosine,Tablet 100 mg,row/name pairing ambiguous in the PDF table (not used)
+NHSRC_EDL,DH p38,Amiodarone,Injection 50 mg/ml,molecule not in our 58 salts: amiodarone
+NHSRC_EDL,DH p38,Amiodarone,Tablet 200 mg,molecule not in our 58 salts: amiodarone
+NHSRC_EDL,DH p38,Clopidogrel,Tablet 30 mg,row/name pairing ambiguous in the PDF table (not used)
+NHSRC_EDL,DH p38,Diltiazem,Tablet 60 mg,molecule not in our 58 salts: diltiazem
+NHSRC_EDL,DH p38,Enoxaparin,Injection 40 mg/0.4 ml,molecule not in our 58 salts: enoxaparin
+NHSRC_EDL,DH p38,Enoxaparin,Injection 60 mg/0.6 ml,molecule not in our 58 salts: enoxaparin
+NHSRC_EDL,DH p38,Folic acid,Tablet 100 mg elemental iron (A) + 500 mcg (B),row/name pairing far in the PDF table (not used)
+NHSRC_EDL,DH p38,Glyceryl trinitrate,Injection 5 mg/ml,molecule not in our 58 salts: glyceryl trinitrate
+NHSRC_EDL,DH p38,Glyceryl trinitrate,Injection 5 mg/ml,molecule not in our 58 salts: glyceryl trinitrate
+NHSRC_EDL,DH p38,Heparin,Injection 1000 IU/ml,molecule not in our 58 salts: heparin
+NHSRC_EDL,DH p38,Heparin,Injection 5000 IU/ml,molecule not in our 58 salts: heparin
+NHSRC_EDL,DH p38,Hydroxocobalamin,Injection 1 mg/ml,molecule not in our 58 salts: hydroxocobalamin
+NHSRC_EDL,DH p38,Hydroxyurea,Capsule 500 mg,molecule not in our 58 salts: hydroxyurea
+NHSRC_EDL,DH p38,Iron sucrose,Injection 20 mg/ml,molecule not in our 58 salts: iron sucrose
+NHSRC_EDL,DH p38,Isosorbide dinitrate,Tablet 10 mg,molecule not in our 58 salts: isosorbide dinitrate
+NHSRC_EDL,DH p38,Isosorbide dinitrate,Tablet 5 mg,molecule not in our 58 salts: isosorbide dinitrate
+NHSRC_EDL,DH p38,Isosorbide-5- mononitrate,Tablet 10 mg,molecule not in our 58 salts: isosorbide-5- mononitrate
+NHSRC_EDL,DH p38,Isosorbide-5- mononitrate,Tablet 20 mg,molecule not in our 58 salts: isosorbide-5- mononitrate
+NHSRC_EDL,DH p38,Metoprolol,Tablet 25 mg,ambiguous salt (no salt word): Metoprolol
+NHSRC_EDL,DH p38,Metoprolol,Tablet 50 mg,ambiguous salt (no salt word): Metoprolol
+NHSRC_EDL,DH p38,Phytomenadione(Vitamin,Injection 10 mg/ml,molecule not in our 58 salts: phytomenadione vitamin
+NHSRC_EDL,DH p38,Phytomenadione(Vitamin,Tablet 10mg,molecule not in our 58 salts: phytomenadione vitamin
+NHSRC_EDL,DH p38,Protamine,Injection 10 mg/ml,molecule not in our 58 salts: protamine
+NHSRC_EDL,DH p38,Tranexamic acid,Injection 100 mg/ml,molecule not in our 58 salts: tranexamic acid
+NHSRC_EDL,DH p38,Tranexamic acid,Tablet 500 mg,molecule not in our 58 salts: tranexamic acid
+NHSRC_EDL,DH p39,Acetylsalicylic acid,Effervescent/ Dispersible/ Enteric coated Tablet 100 mg,molecule not in our 58 salts: acetylsalicylic acid effervescent/ dispersible/
+NHSRC_EDL,DH p39,Acetylsalicylic acid,Effervescent/ Dispersible/ Enteric coated Tablet 150 mg,molecule not in our 58 salts: acetylsalicylic acid effervescent/ dispersible/
+NHSRC_EDL,DH p39,Amlodipine,Tablet 10 mg,row/name pairing ambiguous in the PDF table (not used)
+NHSRC_EDL,DH p39,Atenolol,Tablet 100 mg,"not in NLEM 2022 (dropped from the current national list, or a mis-paired PDF row): atenolol:100:mg|tablet|IR"
+NHSRC_EDL,DH p39,Atenolol,Tablet 50 mg,"not in NLEM 2022 (dropped from the current national list, or a mis-paired PDF row): atenolol:50:mg|tablet|IR"
+NHSRC_EDL,DH p39,Digoxin,Injection 0.25 mg/ml,row/name pairing ambiguous in the PDF table (not used)
+NHSRC_EDL,DH p39,Digoxin,Oral liquid 0.05 mg/ml,no product in our list with key digoxin:0.05:mg/ml|syrup|IR
+NHSRC_EDL,DH p39,Dobutamine,Injection 50 mg/ml,molecule not in our 58 salts: dobutamine
+NHSRC_EDL,DH p39,Dopamine,Injection 40 mg/ml,molecule not in our 58 salts: dopamine
+NHSRC_EDL,DH p39,Heparin,Injection 1000 IU/ml,molecule not in our 58 salts: heparin
+NHSRC_EDL,DH p39,Heparin,Injection 5000 IU/ml,molecule not in our 58 salts: heparin
+NHSRC_EDL,DH p39,Labetalol,Injection 5 mg/ml,molecule not in our 58 salts: labetalol
+NHSRC_EDL,DH p39,Lignocaine,Injection 2% (Preservative free for IV,molecule not in our 58 salts: lignocaine
+NHSRC_EDL,DH p39,Methyldopa,Tablet 250 mg,molecule not in our 58 salts: methyldopa
+NHSRC_EDL,DH p39,Methyldopa,Tablet 500 mg,molecule not in our 58 salts: methyldopa
+NHSRC_EDL,DH p39,Noradrenaline,Effervescent/ Dispersible/ Enteric coated Tablet 75 mg,row/name pairing ambiguous in the PDF table (not used)
+NHSRC_EDL,DH p39,Noradrenaline,Injection 2 mg/ml,molecule not in our 58 salts: noradrenaline
+NHSRC_EDL,DH p39,Streptokinase,"Injection 15,00,000 IU",molecule not in our 58 salts: streptokinase
+NHSRC_EDL,DH p39,Streptokinase,"Injection 750,000 IU",molecule not in our 58 salts: streptokinase
+NHSRC_EDL,DH p39,Verapamil,Injection 2.5 mg/ml,row/name pairing ambiguous in the PDF table (not used)
+NHSRC_EDL,DH p39,Verapamil,Tablet 40 mg,molecule not in our 58 salts: verapamil
+NHSRC_EDL,DH p39,Verapamil,Tablet 80 mg,molecule not in our 58 salts: verapamil
+NHSRC_EDL,DH p40,Barium sulphate,Oral liquid 100% w/v,molecule not in our 58 salts: barium
+NHSRC_EDL,DH p40,Barium sulphate,Oral liquid 250% w/v,molecule not in our 58 salts: barium
+NHSRC_EDL,DH p40,Benzoyl peroxide,Gel 2.5%,molecule not in our 58 salts: benzoyl peroxide
+NHSRC_EDL,DH p40,Betamethasone,Cream 0.05%,molecule not in our 58 salts: betamethasone
+NHSRC_EDL,DH p40,Betamethasone,Cream 0.1%,molecule not in our 58 salts: betamethasone
+NHSRC_EDL,DH p40,Calamine,Lotion (As per IP),parse_status=missing_strength
+NHSRC_EDL,DH p40,Cetrimide,Solution 20% (Concentrate for,molecule not in our 58 salts: cetrimide
+NHSRC_EDL,DH p40,Chlorhexidine,Solution 5% (Concentrate for,molecule not in our 58 salts: chlorhexidine
+NHSRC_EDL,DH p40,Clotrimazole,Cream 1%,molecule not in our 58 salts: clotrimazole
+NHSRC_EDL,DH p40,Coal tar,Solution 5%,molecule not in our 58 salts: coal tar
+NHSRC_EDL,DH p40,Ethyl alcohol(Denatured),Solution 70%,molecule not in our 58 salts: ethyl alcohol denatured
+NHSRC_EDL,DH p40,Fluorescein,Eye drop 1%,molecule not in our 58 salts: fluorescein
+NHSRC_EDL,DH p40,Glutaraldehyde,Solution 2%,molecule not in our 58 salts: glutaraldehyde
+NHSRC_EDL,DH p40,Glycerin,Oral Liquid,parse_status=missing_strength
+NHSRC_EDL,DH p40,Hydrogen peroxide,Solution 6%,molecule not in our 58 salts: hydrogen peroxide
+NHSRC_EDL,DH p40,Iohexol,Injection 140 to 350 mg iodine/ml,parse_status=strength_range
+NHSRC_EDL,DH p40,Lignocaine,Eye drop 4%,molecule not in our 58 salts: lignocaine
+NHSRC_EDL,DH p40,Permethrin,Cream 5%,molecule not in our 58 salts: permethrin
+NHSRC_EDL,DH p40,Permethrin,Lotion 1%,molecule not in our 58 salts: permethrin
+NHSRC_EDL,DH p40,Povidone iodine,Solution 4% to 10%,parse_status=strength_range
+NHSRC_EDL,DH p40,Povidone iodine,Solution 4% to 10%,parse_status=strength_range
+NHSRC_EDL,DH p40,Salicylic acid,Ointment 6%,molecule not in our 58 salts: salicylic acid
+NHSRC_EDL,DH p40,Silver sulphadiazine,Cream 1%,molecule not in our 58 salts: silver sulphadiazine
+NHSRC_EDL,DH p40,Tropicamide,Eye drop 1%,molecule not in our 58 salts: tropicamide
+NHSRC_EDL,DH p41,Bisacodyl,Suppository 5 mg,parse_status=no_form
+NHSRC_EDL,DH p41,Bisacodyl,Tablet 5 mg,molecule not in our 58 salts: bisacodyl
+NHSRC_EDL,DH p41,Clotrimazole,Drops 1%,molecule not in our 58 salts: clotrimazole
+NHSRC_EDL,DH p41,Dexamethasone,Injection 4 mg/ml,molecule not in our 58 salts: dexamethasone
+NHSRC_EDL,DH p41,Dexamethasone,Tablet 0.5 mg,molecule not in our 58 salts: dexamethasone
+NHSRC_EDL,DH p41,Dicyclomine,Injection 10 mg/ml,row/name pairing ambiguous in the PDF table (not used)
+NHSRC_EDL,DH p41,Dicyclomine,Tablet 10 mg,molecule not in our 58 salts: dicyclomine
+NHSRC_EDL,DH p41,Hydrochlorothiazide,Tablet 50 mg,no product in our list with key hydrochlorothiazide:50:mg|tablet|IR
+NHSRC_EDL,DH p41,Hydrocortisone,Injection 100 mg/ml,molecule not in our 58 salts: hydrocortisone
+NHSRC_EDL,DH p41,Hydrocortisone,Tablet 10 mg,molecule not in our 58 salts: hydrocortisone
+NHSRC_EDL,DH p41,Hydrocortisone,Tablet 5 mg,molecule not in our 58 salts: hydrocortisone
+NHSRC_EDL,DH p41,Hyoscine butylbromide,Injection 20 mg/ml,molecule not in our 58 salts: hyoscine butylbromide
+NHSRC_EDL,DH p41,Hyoscine butylbromide,Tablet 10 mg,molecule not in our 58 salts: hyoscine butylbromide
+NHSRC_EDL,DH p41,Lactulose,Oral liquid 10 g/15 ml,molecule not in our 58 salts: lactulose
+NHSRC_EDL,DH p41,Mannitol,Injection 10%,molecule not in our 58 salts: mannitol
+NHSRC_EDL,DH p41,Mannitol,Injection 20%,molecule not in our 58 salts: mannitol
+NHSRC_EDL,DH p41,Methylprednisolone,Injection 40 mg/ml,molecule not in our 58 salts: methylprednisolone
+NHSRC_EDL,DH p41,Methylprednisolone,Tablet 16 mg,molecule not in our 58 salts: methylprednisolone
+NHSRC_EDL,DH p41,Methylprednisolone,Tablet 32 mg,molecule not in our 58 salts: methylprednisolone
+NHSRC_EDL,DH p41,Methylprednisolone,Tablet 8 mg,molecule not in our 58 salts: methylprednisolone
+NHSRC_EDL,DH p41,Ondansetron,Injection 2 mg/ml,molecule not in our 58 salts: ondansetron
+NHSRC_EDL,DH p41,Ondansetron,Oral liquid 2 mg/5 ml,molecule not in our 58 salts: ondansetron
+NHSRC_EDL,DH p41,Ondansetron,Tablet 4 mg,molecule not in our 58 salts: ondansetron
+NHSRC_EDL,DH p41,Pantoprazole,Tablet 150 mg,row/name pairing ambiguous in the PDF table (not used)
+NHSRC_EDL,DH p41,Ranitidine,Injection 25 mg/ml,row/name pairing ambiguous in the PDF table (not used)
+NHSRC_EDL,DH p41,Ranitidine,Oral liquid 75 mg/5 ml,"not in NLEM 2022 (dropped from the current national list, or a mis-paired PDF row): ranitidine_hcl:15:mg/ml|syrup|IR"
+NHSRC_EDL,DH p41,Xylometazoline,Nasal drops 0.05 %,molecule not in our 58 salts: xylometazoline
+NHSRC_EDL,DH p41,Xylometazoline,Nasal drops 0.1 %,molecule not in our 58 salts: xylometazoline
+NHSRC_EDL,DH p41,Zinc sulphate,Dispersible Tablet 20 mg,molecule not in our 58 salts: zinc dispersible
+NHSRC_EDL,DH p42,Acyclovir,Ointment 3%,molecule not in our 58 salts: acyclovir
+NHSRC_EDL,DH p42,Atracurium,Injection 10 mg/ml,molecule not in our 58 salts: atracurium
+NHSRC_EDL,DH p42,Carbimazole,Tablet 10 mg,molecule not in our 58 salts: carbimazole
+NHSRC_EDL,DH p42,Carbimazole,Tablet 5 mg,molecule not in our 58 salts: carbimazole
+NHSRC_EDL,DH p42,Clomiphene ( Ovulation),Tablet 100 mg,molecule not in our 58 salts: clomiphene ovulation
+NHSRC_EDL,DH p42,Clomiphene ( Ovulation),Tablet 50 mg,molecule not in our 58 salts: clomiphene ovulation
+NHSRC_EDL,DH p42,Ethinylestradiol,Tablet 0.01 mg,molecule not in our 58 salts: ethinylestradiol
+NHSRC_EDL,DH p42,Ethinylestradiol,Tablet 0.05 mg,molecule not in our 58 salts: ethinylestradiol
+NHSRC_EDL,DH p42,Ethinylestradiol(A) + Levonorgestrel,Tablet 0.03 mg (A) + 0.15 mg (B),parse_status=combination_not_parsed
+NHSRC_EDL,DH p42,Ethinylestradiol(A) + Norethisterone,Tablet 0.035 mg (A) + 1 mg (B),parse_status=combination_not_parsed
+NHSRC_EDL,DH p42,Glucose ( Hypoglycaemia),Injection 25 %,molecule not in our 58 salts: glucose hypoglycaemia
+NHSRC_EDL,DH p42,Insulin (Soluble),Injection 40 IU/ml,molecule not in our 58 salts: insulin soluble
+NHSRC_EDL,DH p42,Intermediate Acting (NPH),Injection 40 IU/ml,molecule not in our 58 salts: intermediate acting nph
+NHSRC_EDL,DH p42,Levonorgestrel,Tablet 0.75 mg,molecule not in our 58 salts: levonorgestrel
+NHSRC_EDL,DH p42,Levothyroxine,Tablet 12.5 mcg to 150 mcg*,parse_status=strength_range
+NHSRC_EDL,DH p42,Metformin,Tablet 1000 mg,row/name pairing ambiguous in the PDF table (not used)
+NHSRC_EDL,DH p42,Metformin,Tablet 750 mg,"not in NLEM 2022 (dropped from the current national list, or a mis-paired PDF row): metformin_hcl:750:mg|tablet|IR"
+NHSRC_EDL,DH p42,Neostigmine,Injection 0.5 mg/ml,molecule not in our 58 salts: neostigmine
+NHSRC_EDL,DH p42,Neostigmine,Tablet 15 mg,molecule not in our 58 salts: neostigmine
+NHSRC_EDL,DH p42,Norethisterone,Tablet 5 mg,molecule not in our 58 salts: norethisterone
+NHSRC_EDL,DH p42,Prednisolone,Tablet 10 mg,molecule not in our 58 salts: prednisolone
+NHSRC_EDL,DH p42,Prednisolone,Tablet 20 mg,molecule not in our 58 salts: prednisolone
+NHSRC_EDL,DH p42,Prednisolone,Tablet 5 mg,molecule not in our 58 salts: prednisolone
+NHSRC_EDL,DH p42,Premix Insulin30:70,Injection 40 IU/ml,molecule not in our 58 salts: premix insulin30:70
+NHSRC_EDL,DH p42,Surfactant,Suspension for intratracheal instillation (As liensed),parse_status=missing_strength
+NHSRC_EDL,DH p43,Amitriptyline,Oral liquid 1 mg/ml,molecule not in our 58 salts: amitriptyline
+NHSRC_EDL,DH p43,Amitriptyline,Tablet 10 mg,molecule not in our 58 salts: amitriptyline
+NHSRC_EDL,DH p43,Amitriptyline,Tablet 25 mg,molecule not in our 58 salts: amitriptyline
+NHSRC_EDL,DH p43,Amitriptyline,Tablet 50 mg,molecule not in our 58 salts: amitriptyline
+NHSRC_EDL,DH p43,Atropine,Drops 0.5%,molecule not in our 58 salts: atropine
+NHSRC_EDL,DH p43,Atropine,Drops 1%,row/name pairing ambiguous in the PDF table (not used)
+NHSRC_EDL,DH p43,Betamethasone(pre term,Injection 10 IU/ml,molecule not in our 58 salts: betamethasone pre term
+NHSRC_EDL,DH p43,Carboxymethylcellulose,Drops 0.5%& Drops 1 %,molecule not in our 58 salts: carboxymethylcellulose
+NHSRC_EDL,DH p43,Carboxymethylcellulose,Tablet 0.5 mg,row/name pairing ambiguous in the PDF table (not used)
+NHSRC_EDL,DH p43,Ciprofloxacin,Ointment 0.5%,row/name pairing ambiguous in the PDF table (not used)
+NHSRC_EDL,DH p43,Dinoprostone,Gel 0.5 mg,molecule not in our 58 salts: dinoprostone
+NHSRC_EDL,DH p43,Dinoprostone,Tablet 0.125 mg,row/name pairing ambiguous in the PDF table (not used)
+NHSRC_EDL,DH p43,Gentamicin,Drops 0.3%,molecule not in our 58 salts: gentamicin
+NHSRC_EDL,DH p43,Homatropine,Ointment 1%,molecule not in our 58 salts: homatropine
+NHSRC_EDL,DH p43,Methylergometrine,Injection 0.2 mg/ml,molecule not in our 58 salts: methylergometrine
+NHSRC_EDL,DH p43,Misoprostol,Tablet 100 mcg,row/name pairing ambiguous in the PDF table (not used)
+NHSRC_EDL,DH p43,Misoprostol,Tablet 200 mg,molecule not in our 58 salts: misoprostol
+NHSRC_EDL,DH p43,Nifedipine(pre term labour),Injection 4 mg/ml,molecule not in our 58 salts: nifedipine pre term labour
+NHSRC_EDL,DH p43,Nifedipine(pre term labour),Tablet 10 mg,molecule not in our 58 salts: nifedipine pre term labour
+NHSRC_EDL,DH p43,Oxytocin,Injection 5 IU/ml,row/name pairing ambiguous in the PDF table (not used)
+NHSRC_EDL,DH p43,Oxytocin,Tablet 200 mcg,molecule not in our 58 salts: oxytocin
+NHSRC_EDL,DH p43,Phenylephrine,Drops 2%,molecule not in our 58 salts: phenylephrine
+NHSRC_EDL,DH p43,Phenylephrine,Drops 5%,row/name pairing ambiguous in the PDF table (not used)
+NHSRC_EDL,DH p43,Pilocarpine(Miotics),Drops 2%,row/name pairing ambiguous in the PDF table (not used)
+NHSRC_EDL,DH p43,Pilocarpine(Miotics),Tablet 250 mg,molecule not in our 58 salts: pilocarpine miotics
+NHSRC_EDL,DH p43,Povidone iodine,Drops 0.6% & Drops 5%,molecule not in our 58 salts: povidone iodine
+NHSRC_EDL,DH p43,Prednisolone(Antiinflamma,Drops 0.1%,row/name pairing ambiguous in the PDF table (not used)
+NHSRC_EDL,DH p43,Proparacaine (Local,Drops 1%,molecule not in our 58 salts: proparacaine local
+NHSRC_EDL,DH p43,Risperidone,Tablet 1 mg,row/name pairing ambiguous in the PDF table (not used)
+NHSRC_EDL,DH p43,Risperidone,Tablet 2 mg,molecule not in our 58 salts: risperidone
+NHSRC_EDL,DH p43,Risperidone,Tablet 4 mg,molecule not in our 58 salts: risperidone
+NHSRC_EDL,DH p43,Timolol(Miotics),Drops 0.25%,row/name pairing ambiguous in the PDF table (not used)
+NHSRC_EDL,DH p43,Timolol(Miotics),Drops 4%,molecule not in our 58 salts: timolol miotics
+NHSRC_EDL,DH p43,Tropicamide,Drops 1%,row/name pairing ambiguous in the PDF table (not used)
+NHSRC_EDL,DH p43,Tropicamide,Drops 10 %,molecule not in our 58 salts: tropicamide
+NHSRC_EDL,DH p43,anaesthetics),Drops 0.5%,molecule not in our 58 salts: anaesthetics
+NHSRC_EDL,DH p44,Budesonide,Inhalation (MDI/DPI) 100 mcg/dose,molecule not in our 58 salts: budesonide
+NHSRC_EDL,DH p44,Budesonide,Inhalation (MDI/DPI) 200 mcg/dose,molecule not in our 58 salts: budesonide
+NHSRC_EDL,DH p44,Budesonide,Respirator solution for use in nebulizer 0.5 mg/ml,molecule not in our 58 salts: budesonide respirator
+NHSRC_EDL,DH p44,Budesonide,Respirator solution for use in nebulizer 1 mg/ml,molecule not in our 58 salts: budesonide respirator
+NHSRC_EDL,DH p44,Budesonide (A)+ Formoterol,Inhalation (MDI/DPI) 100 mcg (A) + 6 mcg (B),parse_status=combination_not_parsed
+NHSRC_EDL,DH p44,Budesonide (A)+ Formoterol,Inhalation (MDI/DPI) 200 mcg (A) + 6 mcg (B),parse_status=combination_not_parsed
+NHSRC_EDL,DH p44,Budesonide (A)+ Formoterol,Inhalation (MDI/DPI) 400 mcg (A) + 6 mcg (B),parse_status=combination_not_parsed
+NHSRC_EDL,DH p44,Clomipramine,Capsule 10 mg,molecule not in our 58 salts: clomipramine
+NHSRC_EDL,DH p44,Clomipramine,Capsule 25 mg,molecule not in our 58 salts: clomipramine
+NHSRC_EDL,DH p44,Clomipramine,Capsule 75 mg,molecule not in our 58 salts: clomipramine
+NHSRC_EDL,DH p44,Clonazepam,Tablet 0.25 mg,molecule not in our 58 salts: clonazepam
+NHSRC_EDL,DH p44,Clonazepam,Tablet 0.5 mg,molecule not in our 58 salts: clonazepam
+NHSRC_EDL,DH p44,Clonazepam,Tablet 1 mg,molecule not in our 58 salts: clonazepam
+NHSRC_EDL,DH p44,Escitalopram,Tablet 10 mg,molecule not in our 58 salts: escitalopram
+NHSRC_EDL,DH p44,Escitalopram,Tablet 20 mg,row/name pairing ambiguous in the PDF table (not used)
+NHSRC_EDL,DH p44,Escitalopram,Tablet 5 mg,molecule not in our 58 salts: escitalopram
+NHSRC_EDL,DH p44,Escitalopram,Tablet 75 mg,molecule not in our 58 salts: escitalopram
+NHSRC_EDL,DH p44,Fluoxetine,Capsule 10 mg,molecule not in our 58 salts: fluoxetine
+NHSRC_EDL,DH p44,Fluoxetine,Capsule 10 mg,molecule not in our 58 salts: fluoxetine
+NHSRC_EDL,DH p44,Fluoxetine,Capsule 20 mg,molecule not in our 58 salts: fluoxetine
+NHSRC_EDL,DH p44,Fluoxetine,Capsule 20 mg,molecule not in our 58 salts: fluoxetine
+NHSRC_EDL,DH p44,Fluoxetine,Capsule 40 mg,molecule not in our 58 salts: fluoxetine
+NHSRC_EDL,DH p44,Fluoxetine,Capsule 60 mg,molecule not in our 58 salts: fluoxetine
+NHSRC_EDL,DH p44,Hydrocortisone,Injection 100 mg,molecule not in our 58 salts: hydrocortisone
+NHSRC_EDL,DH p44,Hydrocortisone,Injection 200 mg,molecule not in our 58 salts: hydrocortisone
+NHSRC_EDL,DH p44,Ipratropium,Inhalation (MDI/DPI) 20 mcg/dose,molecule not in our 58 salts: ipratropium
+NHSRC_EDL,DH p44,Ipratropium,Respirator solution for use in,parse_status=missing_strength
+NHSRC_EDL,DH p44,Ipratropium,Tablet 2 mg,row/name pairing ambiguous in the PDF table (not used)
+NHSRC_EDL,DH p44,Salbutamol,Inhalation (MDI/DPI) 100 mcg/dose,molecule not in our 58 salts: salbutamol
+NHSRC_EDL,DH p44,Salbutamol,Oral liquid 2 mg/5 ml,molecule not in our 58 salts: salbutamol
+NHSRC_EDL,DH p44,Salbutamol,Respirator solution for use in nebulizer 5mg/ml,molecule not in our 58 salts: salbutamol respirator
+NHSRC_EDL,DH p44,Salbutamol,Tablet 4 mg,molecule not in our 58 salts: salbutamol
+NHSRC_EDL,DH p44,Sodium valproate,Tablet 200 mg,molecule not in our 58 salts: valproate
+NHSRC_EDL,DH p44,Sodium valproate,Tablet 500 mg,molecule not in our 58 salts: valproate
+NHSRC_EDL,DH p45,Ascorbic acid(Vitamin C),Tablet 100 mg,molecule not in our 58 salts: ascorbic acid vitamin c
+NHSRC_EDL,DH p45,Ascorbic acid(Vitamin C),Tablet 500 mg,molecule not in our 58 salts: ascorbic acid vitamin c
+NHSRC_EDL,DH p45,Calcium carbonate,Tablet 250 mg,molecule not in our 58 salts: carbonate
+NHSRC_EDL,DH p45,Calcium carbonate,Tablet 500 mg,molecule not in our 58 salts: carbonate
+NHSRC_EDL,DH p45,Calcium gluconate,Injection 100 mg/ml,molecule not in our 58 salts: 
+NHSRC_EDL,DH p45,Calcium gluconate,"Tablet 1000 IU,",row/name pairing ambiguous in the PDF table (not used)
+NHSRC_EDL,DH p45,Cholecalciferol,Oral liquid 400 IU/ml,row/name pairing ambiguous in the PDF table (not used)
+NHSRC_EDL,DH p45,Cholecalciferol,Tablet 60000 IU,"not in NLEM 2022 (dropped from the current national list, or a mis-paired PDF row): cholecalciferol:60000:IU|tablet|IR"
+NHSRC_EDL,DH p45,Glucose,Injection 10%,molecule not in our 58 salts: glucose
+NHSRC_EDL,DH p45,Glucose,Injection 25%,molecule not in our 58 salts: glucose
+NHSRC_EDL,DH p45,Glucose,Injection 5%,molecule not in our 58 salts: glucose
+NHSRC_EDL,DH p45,Glucose (A) + Sodium,Injection 5% (A) + 0.9% (B) L,parse_status=combination_not_parsed
+NHSRC_EDL,DH p45,Glucose (A) + Sodium,Injection 50%,parse_status=combination_not_parsed
+NHSRC_EDL,DH p45,Nicotinamide,Tablet 10 mg,row/name pairing ambiguous in the PDF table (not used)
+NHSRC_EDL,DH p45,Nicotinamide,Tablet 50 mg,molecule not in our 58 salts: nicotinamide
+NHSRC_EDL,DH p45,Potassium chloride,Injection 150 mg/ml,molecule not in our 58 salts: chloride
+NHSRC_EDL,DH p45,Potassium chloride,Oral liquid 500 mg/5 ml,molecule not in our 58 salts: chloride
+NHSRC_EDL,DH p45,Pyridoxine,Tablet 100 mg,row/name pairing ambiguous in the PDF table (not used)
+NHSRC_EDL,DH p45,Pyridoxine,Tablet 50 mg,molecule not in our 58 salts: pyridoxine
+NHSRC_EDL,DH p45,Riboflavin,Tablet 5 mg,molecule not in our 58 salts: riboflavin
+NHSRC_EDL,DH p45,Ringer lactate,Injection (as per IP),parse_status=missing_strength
+NHSRC_EDL,DH p45,Sodium bicarbonate,Injection (as per IP),parse_status=missing_strength
+NHSRC_EDL,DH p45,Sodium bicarbonate,Injection 0.9%,row/name pairing ambiguous in the PDF table (not used)
+NHSRC_EDL,DH p45,Sodium chloride,Injection 0.45%,molecule not in our 58 salts: chloride
+NHSRC_EDL,DH p45,Sodium chloride,Injection 3%,molecule not in our 58 salts: chloride
+NHSRC_EDL,DH p45,Thiamine,Injection 100 mg/ml,molecule not in our 58 salts: thiamine
+NHSRC_EDL,DH p45,Thiamine,Tablet 100 mg,molecule not in our 58 salts: thiamine
+NHSRC_EDL,DH p45,Tiotropium,Inhalation (DPI) 18 mcg/dose,molecule not in our 58 salts: tiotropium
+NHSRC_EDL,DH p45,Tiotropium,Inhalation (MDI) 9 mcg/dose,molecule not in our 58 salts: tiotropium
+NHSRC_EDL,DH p45,Vitamin A,Capsule 100000 IU,molecule not in our 58 salts: vitamin a
+NHSRC_EDL,DH p45,Vitamin A,Capsule 5000 IU,molecule not in our 58 salts: vitamin a
+NHSRC_EDL,DH p45,Vitamin A,Capsule 50000 IU,molecule not in our 58 salts: vitamin a
+NHSRC_EDL,DH p45,Vitamin A,Oral liquid 100000 IU/ml,molecule not in our 58 salts: vitamin a
+NHSRC_EDL,DH p45,Water for Injection,Injection,parse_status=missing_strength
+NHSRC_EDL,PHC p10,Artemether (A) + Lumefantrine,Oral liquid 80 mg (A) + 480 mg(B)/5 ml,row/name pairing far in the PDF table (not used)
+NHSRC_EDL,PHC p10,Artemether (A) + Lumefantrine,Powder for Injection 60 mg,row/name pairing far in the PDF table (not used)
+NHSRC_EDL,PHC p10,Artemether (A) + Lumefantrine,Tablet 20 mg (A) + 120 mg (B),parse_status=combination_not_parsed
+NHSRC_EDL,PHC p10,Artemether (A) + Lumefantrine,Tablet 40 mg (A) + 240 mg (B),parse_status=combination_not_parsed
+NHSRC_EDL,PHC p10,Artemether (A) + Lumefantrine,Tablet 80 mg (A) + 480 mg (B),parse_status=combination_not_parsed
+NHSRC_EDL,PHC p10,Chloroquine,Powder for Injection 120 mg,row/name pairing far in the PDF table (not used)
+NHSRC_EDL,PHC p10,Chloroquine,Tablet (250 mg + 12.5 mg) (B),row/name pairing far in the PDF table (not used)
+NHSRC_EDL,PHC p10,Chloroquine,Tablet(500 mg + 25 mg),parse_status=combination_not_parsed
+NHSRC_EDL,PHC p10,Clindamycin,Capsule 150 mg,row/name pairing far in the PDF table (not used)
+NHSRC_EDL,PHC p10,Clindamycin,Capsule 300 mg,row/name pairing far in the PDF table (not used)
+NHSRC_EDL,PHC p10,Clindamycin,Oral liquid 50 mg/5 ml,row/name pairing far in the PDF table (not used)
+NHSRC_EDL,PHC p10,Clindamycin,Tablet 15 mg,row/name pairing far in the PDF table (not used)
+NHSRC_EDL,PHC p10,Clindamycin,Tablet 150 mg,row/name pairing far in the PDF table (not used)
+NHSRC_EDL,PHC p10,Clindamycin,Tablet 2.5 mg,row/name pairing far in the PDF table (not used)
+NHSRC_EDL,PHC p10,Clindamycin,Tablet 300 mg,row/name pairing far in the PDF table (not used)
+NHSRC_EDL,PHC p10,Clindamycin,Tablet 7.5 mg,row/name pairing far in the PDF table (not used)
+NHSRC_EDL,PHC p10,Clindamycin,Tablet(500 mg + 25 mg),parse_status=combination_not_parsed
+NHSRC_EDL,PHC p10,Clindamycin,Tablet(750 mg + 37.5,parse_status=combination_not_parsed
+NHSRC_EDL,PHC p10,Clindamycin,Tablet(750 mg + 37.5 mg) (B),row/name pairing far in the PDF table (not used)
+NHSRC_EDL,PHC p10,Fluconazole,Oral liquid 50 mg/5 ml,molecule not in our 58 salts: fluconazole
+NHSRC_EDL,PHC p10,Fluconazole,Pessary 100 mg,parse_status=no_form
+NHSRC_EDL,PHC p10,Fluconazole,Tablet 100 mg,molecule not in our 58 salts: fluconazole
+NHSRC_EDL,PHC p10,Fluconazole,Tablet 150 mg,molecule not in our 58 salts: fluconazole
+NHSRC_EDL,PHC p10,Fluconazole,Tablet 400 mg,row/name pairing ambiguous in the PDF table (not used)
+NHSRC_EDL,PHC p10,Fluconazole,Tablet 50 mg,molecule not in our 58 salts: fluconazole
+NHSRC_EDL,PHC p11,Amlodipine,Tablet 10 mg,row/name pairing ambiguous in the PDF table (not used)
+NHSRC_EDL,PHC p11,Atenolol,Tablet 100 mg,"not in NLEM 2022 (dropped from the current national list, or a mis-paired PDF row): atenolol:100:mg|tablet|IR"
+NHSRC_EDL,PHC p11,Atenolol,Tablet 50 mg,"not in NLEM 2022 (dropped from the current national list, or a mis-paired PDF row): atenolol:50:mg|tablet|IR"
+NHSRC_EDL,PHC p11,Co-trimoxazole,Injection 300 mg/ml,row/name pairing far in the PDF table (not used)
+NHSRC_EDL,PHC p11,Co-trimoxazole,Oral liquid 200 mg (A) + 40 mg(B)/5 ml,parse_status=combination_not_parsed
+NHSRC_EDL,PHC p11,Co-trimoxazole,Tablet 400 mg (A) + 80,parse_status=combination_not_parsed
+NHSRC_EDL,PHC p11,Co-trimoxazole,Tablet 800 mg (A) + 160 mg (B),parse_status=combination_not_parsed
+NHSRC_EDL,PHC p11,Ferrous salt (A) + Folic acid (B),Tablet 100 mg elemental,parse_status=combination_not_parsed
+NHSRC_EDL,PHC p11,Ferrous salts,Oral liquid equivalent to 25 mg of elemental,parse_status=strength_range
+NHSRC_EDL,PHC p11,Ferrous salts,Tablet 45mg elemental,row/name pairing ambiguous in the PDF table (not used)
+NHSRC_EDL,PHC p11,Ferrous salts,Tablet equivalent to 60 mg of elemental iron,parse_status=strength_range
+NHSRC_EDL,PHC p11,Flunarizine,Tablet 10 mg,molecule not in our 58 salts: flunarizine
+NHSRC_EDL,PHC p11,Flunarizine,Tablet 5 mg,molecule not in our 58 salts: flunarizine
+NHSRC_EDL,PHC p11,Glyceryl trinitrate,Injection 5 mg/ml,molecule not in our 58 salts: glyceryl trinitrate
+NHSRC_EDL,PHC p11,Hydroxocobalamin,Injection 1 mg/ml,molecule not in our 58 salts: hydroxocobalamin
+NHSRC_EDL,PHC p11,Isosorbide dinitrate,Tablet 10 mg,molecule not in our 58 salts: isosorbide dinitrate
+NHSRC_EDL,PHC p11,Isosorbide dinitrate,Tablet 5 mg,molecule not in our 58 salts: isosorbide dinitrate
+NHSRC_EDL,PHC p11,Propanalol,Tablet 10 mg,molecule not in our 58 salts: propanalol
+NHSRC_EDL,PHC p11,Propanalol,Tablet 40 mg,molecule not in our 58 salts: propanalol
+NHSRC_EDL,PHC p11,Propanalol,Tablet 80 mg,molecule not in our 58 salts: propanalol
+NHSRC_EDL,PHC p12,Betamethasone,Cream 5%,molecule not in our 58 salts: betamethasone
+NHSRC_EDL,PHC p12,Bleaching powder,Injection 20%,molecule not in our 58 salts: bleaching
+NHSRC_EDL,PHC p12,Bleaching powder,Tablet 25 mg,row/name pairing ambiguous in the PDF table (not used)
+NHSRC_EDL,PHC p12,Calamine,Solution 6%,row/name pairing ambiguous in the PDF table (not used)
+NHSRC_EDL,PHC p12,Calamine,Solution 70%,molecule not in our 58 salts: calamine
+NHSRC_EDL,PHC p12,Clotrimazole,Cream 0.05%,row/name pairing ambiguous in the PDF table (not used)
+NHSRC_EDL,PHC p12,Clotrimazole,Cream 1%,molecule not in our 58 salts: clotrimazole
+NHSRC_EDL,PHC p12,Dobutamine,Cream 1%,molecule not in our 58 salts: dobutamine
+NHSRC_EDL,PHC p12,Dopamine,Solution 4% to 10%,row/name pairing ambiguous in the PDF table (not used)
+NHSRC_EDL,PHC p12,Ethyl alcohol(Denatured),solution,row/name pairing ambiguous in the PDF table (not used)
+NHSRC_EDL,PHC p12,Glutaraldehyde,Tablet 50 mg,molecule not in our 58 salts: glutaraldehyde
+NHSRC_EDL,PHC p12,Hydrogen peroxide,Tablet 40 mg,row/name pairing ambiguous in the PDF table (not used)
+NHSRC_EDL,PHC p12,Labetalol,Injection 40 mg/ml,row/name pairing ambiguous in the PDF table (not used)
+NHSRC_EDL,PHC p12,Labetalol,Injection 5 mg/ml,molecule not in our 58 salts: labetalol
+NHSRC_EDL,PHC p12,Labetalol,Injection 50 mg/ml,molecule not in our 58 salts: labetalol
+NHSRC_EDL,PHC p12,Methylrosanilinium,Cream 0.1%,molecule not in our 58 salts: methylrosanilinium
+NHSRC_EDL,PHC p12,Methylrosanilinium,Injection 10 mg/ ml,molecule not in our 58 salts: methylrosanilinium
+NHSRC_EDL,PHC p12,Methylrosanilinium,Lotion (As per IP),parse_status=missing_strength
+NHSRC_EDL,PHC p12,Methylrosanilinium,Oral liquid 10 mg/ml,molecule not in our 58 salts: methylrosanilinium
+NHSRC_EDL,PHC p12,Permethrin,Solution 2%,row/name pairing ambiguous in the PDF table (not used)
+NHSRC_EDL,PHC p12,Potassium permanganate,Drops 0.3 %,molecule not in our 58 salts: permanganate
+NHSRC_EDL,PHC p12,Potassium permanganate,Drops 1%,molecule not in our 58 salts: permanganate
+NHSRC_EDL,PHC p12,Povidone iodine,Injection 10%,row/name pairing ambiguous in the PDF table (not used)
+NHSRC_EDL,PHC p12,Povidone iodine,Ointment 6%,molecule not in our 58 salts: povidone iodine
+NHSRC_EDL,PHC p12,Povidone iodine,Tablet 25 mg,molecule not in our 58 salts: povidone iodine
+NHSRC_EDL,PHC p12,Silver sulphadiazine,Lotion 1%,row/name pairing ambiguous in the PDF table (not used)
+NHSRC_EDL,PHC p12,White Petrolatum,Solution 4% to 10%,parse_status=strength_range
+NHSRC_EDL,PHC p13,Bisacodyl,Suppository 5 mg,parse_status=no_form
+NHSRC_EDL,PHC p13,Bisacodyl,Tablet 5 mg,molecule not in our 58 salts: bisacodyl
+NHSRC_EDL,PHC p13,Dicyclomine,Injection 10 mg/ml,row/name pairing ambiguous in the PDF table (not used)
+NHSRC_EDL,PHC p13,Dicyclomine,Tablet 10 mg,molecule not in our 58 salts: dicyclomine
+NHSRC_EDL,PHC p13,Ethinylestradiol,Tablet 0.01 mg,molecule not in our 58 salts: ethinylestradiol
+NHSRC_EDL,PHC p13,Ethinylestradiol,Tablet 0.05 mg,molecule not in our 58 salts: ethinylestradiol
+NHSRC_EDL,PHC p13,Ethinylestradiol(A) + Levonorgestrel,Tablet 0.03 mg (A) + 0.15 mg (B),parse_status=combination_not_parsed
+NHSRC_EDL,PHC p13,Ethinylestradiol(A) + Norethisterone,Tablet 0.035 mg (A) + 1 mg (B),parse_status=combination_not_parsed
+NHSRC_EDL,PHC p13,Hydrocortisone,Injection 100 mg/ml,molecule not in our 58 salts: hydrocortisone
+NHSRC_EDL,PHC p13,Hydrocortisone,Tablet 10 mg,molecule not in our 58 salts: hydrocortisone
+NHSRC_EDL,PHC p13,Hydrocortisone,Tablet 5 mg,molecule not in our 58 salts: hydrocortisone
+NHSRC_EDL,PHC p13,Hyoscine butylbromide,Injection 20 mg/ml,molecule not in our 58 salts: hyoscine butylbromide
+NHSRC_EDL,PHC p13,Hyoscine butylbromide,Tablet 10 mg,molecule not in our 58 salts: hyoscine butylbromide
+NHSRC_EDL,PHC p13,Ispaghula,Granules/ Husk/ Powder,parse_status=missing_strength
+NHSRC_EDL,PHC p13,Lactulose,Oral liquid 10 g/15 ml,molecule not in our 58 salts: lactulose
+NHSRC_EDL,PHC p13,Levonorgestrel,Tablet 0.75 mg,molecule not in our 58 salts: levonorgestrel
+NHSRC_EDL,PHC p13,Omeprazole,Powder for oral liquid 20 mg,no product in our list with key omeprazole:20:mg|syrup|IR
+NHSRC_EDL,PHC p13,Ondansetron,Injection 2 mg/ml,molecule not in our 58 salts: ondansetron
+NHSRC_EDL,PHC p13,Ondansetron,Oral liquid 2 mg/5 ml,molecule not in our 58 salts: ondansetron
+NHSRC_EDL,PHC p13,Ondansetron,Tablet 4 mg,molecule not in our 58 salts: ondansetron
+NHSRC_EDL,PHC p13,Ranitidine,Injection 25 mg/ml,row/name pairing ambiguous in the PDF table (not used)
+NHSRC_EDL,PHC p13,Ranitidine,Oral liquid 75 mg/5 ml,"not in NLEM 2022 (dropped from the current national list, or a mis-paired PDF row): ranitidine_hcl:15:mg/ml|syrup|IR"
+NHSRC_EDL,PHC p13,Ranitidine,Tablet 150 mg,"not in NLEM 2022 (dropped from the current national list, or a mis-paired PDF row): ranitidine_hcl:150:mg|tablet|IR"
+NHSRC_EDL,PHC p13,Zinc sulphate,Dispersible Tablet 20 mg,molecule not in our 58 salts: zinc dispersible
+NHSRC_EDL,PHC p14,Amitriptyline,Tablet 10 mg,molecule not in our 58 salts: amitriptyline
+NHSRC_EDL,PHC p14,Amitriptyline,Tablet 25 mg,molecule not in our 58 salts: amitriptyline
+NHSRC_EDL,PHC p14,Amitriptyline,Tablet 50 mg,molecule not in our 58 salts: amitriptyline
+NHSRC_EDL,PHC p14,Amitriptyline,Tablet 75 mg,molecule not in our 58 salts: amitriptyline
+NHSRC_EDL,PHC p14,Betamethasone(pre term labour),Injection 4 mg/ml,molecule not in our 58 salts: betamethasone pre term labour
+NHSRC_EDL,PHC p14,Erythromycin,Ointment 0.5%,molecule not in our 58 salts: erythromycin
+NHSRC_EDL,PHC p14,Gentamicin,Drops 0.3%,molecule not in our 58 salts: gentamicin
+NHSRC_EDL,PHC p14,Glucose ( Hypoglycaemia),Injection 25 %,molecule not in our 58 salts: glucose hypoglycaemia
+NHSRC_EDL,PHC p14,Insulin (Soluble),Injection 40 IU/ml,molecule not in our 58 salts: insulin soluble
+NHSRC_EDL,PHC p14,Intermediate Acting (NPH),Injection 40 IU/ml,molecule not in our 58 salts: intermediate acting nph
+NHSRC_EDL,PHC p14,Levothyroxine,Tablet 12.5 mcg to 150 mcg*,parse_status=strength_range
+NHSRC_EDL,PHC p14,Metformin,Tablet 1000 mg,row/name pairing ambiguous in the PDF table (not used)
+NHSRC_EDL,PHC p14,Metformin,Tablet 750 mg,"not in NLEM 2022 (dropped from the current national list, or a mis-paired PDF row): metformin_hcl:750:mg|tablet|IR"
+NHSRC_EDL,PHC p14,Methylergometrine,Injection 0.2 mg/ml,molecule not in our 58 salts: methylergometrine
+NHSRC_EDL,PHC p14,Methylergometrine,Tablet 0.125 mg,molecule not in our 58 salts: methylergometrine
+NHSRC_EDL,PHC p14,Misoprostol,Tablet 100 mcg,molecule not in our 58 salts: misoprostol
+NHSRC_EDL,PHC p14,Misoprostol,Tablet 200 mcg,molecule not in our 58 salts: misoprostol
+NHSRC_EDL,PHC p14,Nifedipine (pre term labour),Tablet 10 mg,molecule not in our 58 salts: nifedipine pre term labour
+NHSRC_EDL,PHC p14,Oxytocin,Injection 10 IU/ml,molecule not in our 58 salts: oxytocin
+NHSRC_EDL,PHC p14,Oxytocin,Injection 5 IU/ml,molecule not in our 58 salts: oxytocin
+NHSRC_EDL,PHC p14,Povidone iodine,Drops 0.6% & Drops 5%,molecule not in our 58 salts: povidone iodine
+NHSRC_EDL,PHC p14,Premix Insulin30:70,Injection 40 IU/ml,molecule not in our 58 salts: premix insulin30:70
+NHSRC_EDL,PHC p14,Proparacaine (Local,Drops 0.5%,molecule not in our 58 salts: proparacaine local
+NHSRC_EDL,PHC p14,Salbutamol,Inhalation (MDI/DPI) 100 mcg/dose,molecule not in our 58 salts: salbutamol
+NHSRC_EDL,PHC p14,Salbutamol,Oral liquid 2 mg/5 ml,molecule not in our 58 salts: salbutamol
+NHSRC_EDL,PHC p14,Salbutamol,Respirator solution for use in nebulizer 5mg/ml,molecule not in our 58 salts: salbutamol respirator
+NHSRC_EDL,PHC p14,Salbutamol,Tablet 2 mg,row/name pairing far in the PDF table (not used)
+NHSRC_EDL,PHC p14,Salbutamol,Tablet 4 mg,molecule not in our 58 salts: salbutamol
+NHSRC_EDL,PHC p15,Ascorbic acid(Vitamin C),Tablet 250 mg,molecule not in our 58 salts: ascorbic acid vitamin c
+NHSRC_EDL,PHC p15,Ascorbic acid(Vitamin C),Tablet 500 mg,molecule not in our 58 salts: ascorbic acid vitamin c
+NHSRC_EDL,PHC p15,Ascorbic acid(Vitamin C),Tablet 500 mg,row/name pairing ambiguous in the PDF table (not used)
+NHSRC_EDL,PHC p15,Calcium carbonate,Injection 100 mg/ml,molecule not in our 58 salts: carbonate
+NHSRC_EDL,PHC p15,Calcium gluconate,"Tablet 1000 IU,",molecule not in our 58 salts: 
+NHSRC_EDL,PHC p15,Calcium gluconate,Tablet 60000 IU,row/name pairing ambiguous in the PDF table (not used)
+NHSRC_EDL,PHC p15,Cholecalciferol,Oral liquid 400 IU/ml,no product in our list with key cholecalciferol:400:IU/ml|syrup|IR
+NHSRC_EDL,PHC p15,Cholecalciferol,Tablet 50 mg,row/name pairing ambiguous in the PDF table (not used)
+NHSRC_EDL,PHC p15,Glucose,Injection 10%,molecule not in our 58 salts: glucose
+NHSRC_EDL,PHC p15,Glucose,Injection 25%,row/name pairing ambiguous in the PDF table (not used)
+NHSRC_EDL,PHC p15,Glucose,Injection 5%,molecule not in our 58 salts: glucose
+NHSRC_EDL,PHC p15,Glucose (A) + Sodium,Injection 50%,parse_status=combination_not_parsed
+NHSRC_EDL,PHC p15,Nicotinamide,Tablet 10 mg,molecule not in our 58 salts: nicotinamide
+NHSRC_EDL,PHC p15,Nicotinamide,Tablet 50 mg,row/name pairing ambiguous in the PDF table (not used)
+NHSRC_EDL,PHC p15,Others,Injection 10 mg/ml,molecule not in our 58 salts: others
+NHSRC_EDL,PHC p15,Others,Oral Liquid,parse_status=missing_strength
+NHSRC_EDL,PHC p15,Phytomenadione(Vitamin K1),Oral liquid 100000 IU/ml,molecule not in our 58 salts: phytomenadione vitamin k1
+NHSRC_EDL,PHC p15,Phytomenadione(Vitamin K1),Tablet 10mg,row/name pairing ambiguous in the PDF table (not used)
+NHSRC_EDL,PHC p15,Potassium chloride,Injection 150 mg/ml,molecule not in our 58 salts: chloride
+NHSRC_EDL,PHC p15,Potassium chloride,Oral liquid 500 mg/5 ml,molecule not in our 58 salts: chloride
+NHSRC_EDL,PHC p15,Potassium chloride,Oral liquid 500 mg/5 ml,row/name pairing ambiguous in the PDF table (not used)
+NHSRC_EDL,PHC p15,Potassium chloride,Tablet 100 mg,row/name pairing ambiguous in the PDF table (not used)
+NHSRC_EDL,PHC p15,Pyridoxine,Tablet 100 mg,molecule not in our 58 salts: pyridoxine
+NHSRC_EDL,PHC p15,Pyridoxine,Tablet 5 mg,row/name pairing ambiguous in the PDF table (not used)
+NHSRC_EDL,PHC p15,Riboflavin,Tablet 100 mg,molecule not in our 58 salts: riboflavin
+NHSRC_EDL,PHC p15,Ringer lactate,Injection (as per IP),parse_status=missing_strength
+NHSRC_EDL,PHC p15,Sodium bicarbonate,Injection (as per IP),parse_status=missing_strength
+NHSRC_EDL,PHC p15,Sodium bicarbonate,Injection 0.45%,molecule not in our 58 salts: bicarbonate
+NHSRC_EDL,PHC p15,Sodium bicarbonate,Injection 0.9%,molecule not in our 58 salts: bicarbonate
+NHSRC_EDL,PHC p15,Thiamine,Capsule 5000 IU,row/name pairing ambiguous in the PDF table (not used)
+NHSRC_EDL,PHC p15,Thiamine,Injection 100 mg/ml,molecule not in our 58 salts: thiamine
+NHSRC_EDL,PHC p15,Vitamin A,Capsule 100000 IU,row/name pairing ambiguous in the PDF table (not used)
+NHSRC_EDL,PHC p15,Vitamin A,Capsule 50000 IU,molecule not in our 58 salts: vitamin a
+NHSRC_EDL,PHC p15,Water for Injection,Injection,parse_status=missing_strength
+NHSRC_EDL,PHC p15,Water for Injection,Injection 150 mg/ml,row/name pairing ambiguous in the PDF table (not used)
+NHSRC_EDL,PHC p15,Water for Injection,Injection 3%,molecule not in our 58 salts: water for
+NHSRC_EDL,PHC p15,chloride(B),Injection 5% (A) + 0.9%,parse_status=combination_not_parsed
+NHSRC_EDL,PHC p7,Acetylsalicylic Acid,Dispersible/ Enteric coated Tablet 300 mg to,parse_status=strength_range
+NHSRC_EDL,PHC p7,Acetylsalicylic Acid,Effervescent/,parse_status=missing_strength
+NHSRC_EDL,PHC p7,Acetylsalicylic Acid,Tablet 300 mg to 500 mg,parse_status=strength_range
+NHSRC_EDL,PHC p7,Adrenaline,Injection 1 mg/ml,molecule not in our 58 salts: adrenaline
+NHSRC_EDL,PHC p7,Adrenaline,Suppository 170 mg,parse_status=no_form
+NHSRC_EDL,PHC p7,Atropine,Injection 0.6 mg/ml,molecule not in our 58 salts: atropine
+NHSRC_EDL,PHC p7,Atropine,Injection 2% (A) + 1:200000 (5mcg/ml) (B),row/name pairing far in the PDF table (not used)
+NHSRC_EDL,PHC p7,Atropine,Tablet 7.5 mg,row/name pairing ambiguous in the PDF table (not used)
+NHSRC_EDL,PHC p7,Cetrizine,Oral liquid 5 mg/5 ml,molecule not in our 58 salts: cetrizine
+NHSRC_EDL,PHC p7,Cetrizine,Tablet 10 mg,molecule not in our 58 salts: cetrizine
+NHSRC_EDL,PHC p7,Diclofenac,Injection 25 mg/ml,ambiguous salt (no salt word): Diclofenac
+NHSRC_EDL,PHC p7,Diclofenac,Tablet 50 mg,ambiguous salt (no salt word): Diclofenac
+NHSRC_EDL,PHC p7,Ibuprofen,Oral liquid 100 mg/5 ml,row/name pairing ambiguous in the PDF table (not used)
+NHSRC_EDL,PHC p7,Lignocaine,Injection 1%,molecule not in our 58 salts: lignocaine
+NHSRC_EDL,PHC p7,Lignocaine,Injection 1% (A) + 1:200000 (5mcg/ml) (B),parse_status=combination_not_parsed
+NHSRC_EDL,PHC p7,Lignocaine,Topical forms 2-5%,parse_status=strength_range
+NHSRC_EDL,PHC p7,Mefenamic acid,Capsule 250 mg,molecule not in our 58 salts: mefenamic acid
+NHSRC_EDL,PHC p7,Mefenamic acid,Capsule 500 mg,molecule not in our 58 salts: mefenamic acid
+NHSRC_EDL,PHC p7,Mefenamic acid,Tablet 500 mg,molecule not in our 58 salts: mefenamic acid
+NHSRC_EDL,PHC p7,Midazolam,Oral liquid 2 mg/ml,molecule not in our 58 salts: midazolam
+NHSRC_EDL,PHC p7,Midazolam,Tablet 15 mg,molecule not in our 58 salts: midazolam
+NHSRC_EDL,PHC p7,Oxygen,Inhalation (Medicinal gas),parse_status=missing_strength
+NHSRC_EDL,PHC p7,Paracetamol,Suppository 80 mg,row/name pairing far in the PDF table (not used)
+NHSRC_EDL,PHC p8,Activated charcoal,Powder (as licensed),parse_status=missing_strength
+NHSRC_EDL,PHC p8,Albendazole,Oral liquid 200 mg/5 ml,molecule not in our 58 salts: albendazole
+NHSRC_EDL,PHC p8,Albendazole,Tablet 400 mg,molecule not in our 58 salts: albendazole
+NHSRC_EDL,PHC p8,Atropine,Injection 1 mg/ml,molecule not in our 58 salts: atropine
+NHSRC_EDL,PHC p8,Chlorpheniramine,Oral liquid 2 mg/5 ml,molecule not in our 58 salts: chlorpheniramine
+NHSRC_EDL,PHC p8,Chlorpheniramine,Tablet 4 mg,molecule not in our 58 salts: chlorpheniramine
+NHSRC_EDL,PHC p8,Dexamethasone,Tablet 0.5 mg,molecule not in our 58 salts: dexamethasone
+NHSRC_EDL,PHC p8,Diazepam,Injection 5 mg/ml,molecule not in our 58 salts: diazepam
+NHSRC_EDL,PHC p8,Diazepam,Suppository 5 mg,parse_status=no_form
+NHSRC_EDL,PHC p8,Diethylcarbamazin,Oral liquid 120 mg/5 ml,molecule not in our 58 salts: diethylcarbamazin
+NHSRC_EDL,PHC p8,Diethylcarbamazin,Tablet 100 mg,molecule not in our 58 salts: diethylcarbamazin
+NHSRC_EDL,PHC p8,Diethylcarbamazin,Tablet 50 mg,molecule not in our 58 salts: diethylcarbamazin
+NHSRC_EDL,PHC p8,Hydrocortisone,Powder for Injection 100 mg,molecule not in our 58 salts: hydrocortisone
+NHSRC_EDL,PHC p8,Magnesium sulphate,Injection 500 mg/ml,molecule not in our 58 salts: 
+NHSRC_EDL,PHC p8,Magnesium sulphate,Oral liquid 2 mg/5 ml,row/name pairing ambiguous in the PDF table (not used)
+NHSRC_EDL,PHC p8,Pheniramine,Injection 22.75 mg/ml,molecule not in our 58 salts: pheniramine
+NHSRC_EDL,PHC p8,Phenobarbitone,Oral liquid 20 mg/5 ml,molecule not in our 58 salts: phenobarbitone
+NHSRC_EDL,PHC p8,Phenobarbitone,Tablet 30 mg Tablet 60,molecule not in our 58 salts: phenobarbitone
+NHSRC_EDL,PHC p8,Phenobarbitone,Tablet 50 mg,row/name pairing ambiguous in the PDF table (not used)
+NHSRC_EDL,PHC p8,Pralidoxime chloride (2-PAM),Injection 25 mg/ml,molecule not in our 58 salts: pralidoxime chloride 2-pam
+NHSRC_EDL,PHC p8,Prednisolone,Drops 0.1%,molecule not in our 58 salts: prednisolone
+NHSRC_EDL,PHC p8,Prednisolone,Drops 1%,molecule not in our 58 salts: prednisolone
+NHSRC_EDL,PHC p8,Prednisolone,Tablet 10 mg,molecule not in our 58 salts: prednisolone
+NHSRC_EDL,PHC p8,Prednisolone,Tablet 5 mg,molecule not in our 58 salts: prednisolone
+NHSRC_EDL,PHC p8,Sodium valproate,Injection 50 mg/ml,molecule not in our 58 salts: valproate
+NHSRC_EDL,PHC p8,Sodium valproate,Tablet 200 mg,molecule not in our 58 salts: valproate
+NHSRC_EDL,PHC p8,Sodium valproate,Tablet 500 mg,molecule not in our 58 salts: valproate
+NHSRC_EDL,PHC p9,Amoxicillin (A) + Clavulanic,Tablet 500 mg (A) + 125,parse_status=combination_not_parsed
+NHSRC_EDL,PHC p9,Ampicillin,Oral liquid 200 mg (A) +,parse_status=combination_not_parsed
+NHSRC_EDL,PHC p9,Benzathine benzylpenicillin,Dry Syrup 125 mg (A) +,parse_status=combination_not_parsed
+NHSRC_EDL,PHC p9,Cefazolin,Powder for Injection 500,parse_status=missing_strength
+NHSRC_EDL,PHC p9,Co-trimoxazole,Powder for Injection 1 g,molecule not in our 58 salts: co-trimoxazole
+NHSRC_EDL,PHC p9,Co-trimoxazole,Powder for Injection 6,parse_status=missing_strength
+NHSRC_EDL,PHC p9,Doxycycline,Powder for Injection 10 lac units,parse_status=missing_strength
+NHSRC_EDL,PHC p9,Metronidazole,Capsule 100 mg,row/name pairing far in the PDF table (not used)
+NHSRC_EDL,PHC p9,Metronidazole,Injection 10 mg/ml,row/name pairing far in the PDF table (not used)
+NHSRC_EDL,PHC p9,Metronidazole,Injection 40 mg/ml,row/name pairing far in the PDF table (not used)
+NHSRC_EDL,PHC p9,Metronidazole,Injection 500 mg/100 ml,row/name pairing far in the PDF table (not used)
+NHSRC_EDL,PHC p9,Metronidazole,Oral liquid 125 mg/5 ml,molecule not in our 58 salts: metronidazole
+NHSRC_EDL,PHC p9,Metronidazole,Oral liquid 200 mg (A) + 40 mg(B)/5 ml,row/name pairing far in the PDF table (not used)
+NHSRC_EDL,PHC p9,Metronidazole,Oral liquid 200 mg/5 ml,row/name pairing far in the PDF table (not used)
+NHSRC_EDL,PHC p9,Metronidazole,Oral liquid 200 mg/5 ml,row/name pairing far in the PDF table (not used)
+NHSRC_EDL,PHC p9,Metronidazole,Oral liquid 25 mg/5 ml,row/name pairing far in the PDF table (not used)
+NHSRC_EDL,PHC p9,Metronidazole,Oral liquid 250 mg/5ml,row/name pairing far in the PDF table (not used)
+NHSRC_EDL,PHC p9,Metronidazole,Powder for Injection 1 g,row/name pairing far in the PDF table (not used)
+NHSRC_EDL,PHC p9,Metronidazole,Powder for Injection 500 mg,molecule not in our 58 salts: metronidazole
+NHSRC_EDL,PHC p9,Metronidazole,Tablet 1 g,molecule not in our 58 salts: metronidazole
+NHSRC_EDL,PHC p9,Metronidazole,Tablet 100 mg,row/name pairing far in the PDF table (not used)
+NHSRC_EDL,PHC p9,Metronidazole,Tablet 200 mg,row/name pairing far in the PDF table (not used)
+NHSRC_EDL,PHC p9,Metronidazole,Tablet 200 mg,row/name pairing far in the PDF table (not used)
+NHSRC_EDL,PHC p9,Metronidazole,Tablet 250 mg,row/name pairing far in the PDF table (not used)
+NHSRC_EDL,PHC p9,Metronidazole,Tablet 400 mg,row/name pairing far in the PDF table (not used)
+NHSRC_EDL,PHC p9,Metronidazole,Tablet 400 mg,row/name pairing far in the PDF table (not used)
+NHSRC_EDL,PHC p9,Metronidazole,Tablet 400 mg (A) + 80 mg (B),row/name pairing far in the PDF table (not used)
+NHSRC_EDL,PHC p9,Metronidazole,Tablet 500 mg,molecule not in our 58 salts: metronidazole
+NHSRC_EDL,PHC p9,Metronidazole,Tablet 500 mg,row/name pairing far in the PDF table (not used)
+NHSRC_EDL,PHC p9,Metronidazole,Tablet 800 mg (A) + 160 mg (B),row/name pairing far in the PDF table (not used)
+NHSRC_EDL,PHC p9,Trimethoprim (B)],Powder for Injection 12 lac units,row/name pairing ambiguous in the PDF table (not used)
+NHSRC_EDL,SC p3,Albendazole,Tablet 400 mg,molecule not in our 58 salts: albendazole
+NHSRC_EDL,SC p3,Amoxicillin,Oral liquid 250 mg/5 ml,no product in our list with key amoxicillin_trihydrate:50:mg/ml|syrup|IR
+NHSRC_EDL,SC p3,Cetrizine,Tablet 10 mg,molecule not in our 58 salts: cetrizine
+NHSRC_EDL,SC p3,Chloroquine,Tab 150 mg,molecule not in our 58 salts: chloroquine
+NHSRC_EDL,SC p3,Chloroquine,Tablet 2.5 mg,row/name pairing ambiguous in the PDF table (not used)
+NHSRC_EDL,SC p3,Chlorpheniramine,Oral liquid 2 mg/5 ml,molecule not in our 58 salts: chlorpheniramine
+NHSRC_EDL,SC p3,Chlorpheniramine,Tablet 4 mg,molecule not in our 58 salts: chlorpheniramine
+NHSRC_EDL,SC p3,Diclofenac,Injection 25 mg/ml,ambiguous salt (no salt word): Diclofenac
+NHSRC_EDL,SC p3,Diclofenac,Tablet 50 mg,ambiguous salt (no salt word): Diclofenac
+NHSRC_EDL,SC p3,Diethylcarbamazin,Tablet 100 mg,molecule not in our 58 salts: diethylcarbamazin
+NHSRC_EDL,SC p3,Diethylcarbamazin,Tablet 50 mg,molecule not in our 58 salts: diethylcarbamazin
+NHSRC_EDL,SC p3,Gentamicin,Injection 10 mg/ml,molecule not in our 58 salts: gentamicin
+NHSRC_EDL,SC p3,Gentamicin,Injection 40 mg/ml,molecule not in our 58 salts: gentamicin
+NHSRC_EDL,SC p3,Lignocaine,Topical forms 2-5%,parse_status=strength_range
+NHSRC_EDL,SC p3,Metronidazole,Tablet 200 mg,molecule not in our 58 salts: metronidazole
+NHSRC_EDL,SC p3,Metronidazole,Tablet 400 mg,molecule not in our 58 salts: metronidazole
+NHSRC_EDL,SC p3,Primaquine,Tablet 15 mg,molecule not in our 58 salts: primaquine
+NHSRC_EDL,SC p3,Primaquine,Tablet 7.5 mg,molecule not in our 58 salts: primaquine
+NHSRC_EDL,SC p4,Dicyclomine,Tablet 10 mg,molecule not in our 58 salts: dicyclomine
+NHSRC_EDL,SC p4,Ethyl,Solution 70%,molecule not in our 58 salts: ethyl
+NHSRC_EDL,SC p4,Ferrous salt (A) + Folic acid (B),Tablet 100 mg elemental iron (A) + 500 mcg (B),parse_status=combination_not_parsed
+NHSRC_EDL,SC p4,Ferrous salt (A) + Folic acid (B),Tablet 45mg elemental iron (A) +400 mcg (B),parse_status=combination_not_parsed
+NHSRC_EDL,SC p4,Ferrous salts,Oral liquid equivalent to 25 mg of,parse_status=strength_range
+NHSRC_EDL,SC p4,Ferrous salts,Tablet equivalent to 60 mg of elemental,parse_status=strength_range
+NHSRC_EDL,SC p4,Folic acid (B),Oral liquid 20 mg elemental iron(A) + 100 mcg (B)/ml,parse_status=combination_not_parsed
+NHSRC_EDL,SC p4,Framycetin,Cream 0.5%,molecule not in our 58 salts: framycetin
+NHSRC_EDL,SC p4,Hydrogen peroxide,Solution 6%,molecule not in our 58 salts: hydrogen peroxide
+NHSRC_EDL,SC p4,Methylergometrine,Tablet 0.125 mg,molecule not in our 58 salts: methylergometrine
+NHSRC_EDL,SC p4,Methylergometrine,Tablet 100 mcg,molecule not in our 58 salts: methylergometrine
+NHSRC_EDL,SC p4,Povidone iodine,Solution 4% to 10%,parse_status=strength_range
+NHSRC_EDL,SC p4,Ranitidine,Tablet 150 mg,"not in NLEM 2022 (dropped from the current national list, or a mis-paired PDF row): ranitidine_hcl:150:mg|tablet|IR"
+NHSRC_EDL,SC p4,Water for Injection,Injection,parse_status=missing_strength
+NHSRC_EDL,SC p4,Zinc sulphate,Dispersible Tablet 20 mg,molecule not in our 58 salts: zinc dispersible
+NHSRC_EDL,SC p4,chloride(Gentian,Topical preparation 0.25% to 2%,parse_status=strength_range
+NHSRC_EDL,SC p5,Ascorbic,Tablet 100 mg,molecule not in our 58 salts: ascorbic
+NHSRC_EDL,SC p5,Cholecalciferol,Capsule 100000 IU,row/name pairing far in the PDF table (not used)
+NHSRC_EDL,SC p5,Cholecalciferol,Capsule 5000 IU,no product in our list with key cholecalciferol:5000:IU|capsule|IR
+NHSRC_EDL,SC p5,Cholecalciferol,Capsule 50000 IU,no product in our list with key cholecalciferol:50000:IU|capsule|IR
+NHSRC_EDL,SC p5,Cholecalciferol,Injection 10 mg/ml,row/name pairing far in the PDF table (not used)
+NHSRC_EDL,SC p5,Cholecalciferol,Oral liquid 100000 IU/ml,row/name pairing far in the PDF table (not used)
+NHSRC_EDL,SC p5,Cholecalciferol,Oral liquid 400 IU/ml,no product in our list with key cholecalciferol:400:IU/ml|syrup|IR
+NHSRC_EDL,SC p5,Cholecalciferol,"Tablet 1000 IU,",no product in our list with key cholecalciferol:1000:IU|tablet|IR
+NHSRC_EDL,SC p5,Cholecalciferol,Tablet 60000 IU,"not in NLEM 2022 (dropped from the current national list, or a mis-paired PDF row): cholecalciferol:60000:IU|tablet|IR"
 NLEM_2022,1.1.1,Halothane,Liquid for inhalation,molecule not in our 58 salts: halothane
 NLEM_2022,1.1.2,Isoflurane,Liquid for inhalation,molecule not in our 58 salts: isoflurane
 NLEM_2022,1.1.3,Ketamine,Injection 10 mg/mL,molecule not in our 58 salts: ketamine

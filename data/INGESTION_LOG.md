@@ -194,3 +194,41 @@ Known limits (do NOT treat as verified composition):
 - NHSRC AAM-PHC EML has names only: added as a second PHC source on keys NLEM already lists at PHC; never a listing by itself.
 - Known gap: the NLEM levothyroxine row did not parse (strength text garbled in the PDF) -> not listed. Missed, never wrong. NHSRC facility-wise EDL is #29.
 - Demo stock (#14) now uses this file instead of the interim lookup; demo-path states unchanged.
+
+## NHSRC facility-wise EDL parsed into the free lists (issue #29) — 2026-12-09
+- Source: `data/raw/nhsrc_facility_wise_edl.pdf` (46 pp, "Facility-wise EDL based on NLEM 2015", sections Sub Centre, Primary
+  Health Centre, Community Health Centre, District Hospital; no SDH section found in the text). PDF creation date 2016-07 (used as
+  the source date). The download URL was not recorded when the file was collected, so `url` is null (not guessed).
+- Parser: `scripts/data/parse_nhsrc_edl.py` (stdlib + `pdftotext -layout`; not part of `data:build`, re-run by hand) ->
+  `data/clean/nhsrc_facility_edl.csv`, 1,257 dosage rows (SC 53, PHC 267, CHC 430, DH 507). The drug name is a merged cell
+  centred across its dosage lines, so each dosage line is paired with the nearest name line on the same page; ties
+  (`align=ambiguous`, 103) and names more than 4 lines away (`align=far`, 108) stay in the CSV but are never used. Combination
+  cells, strength ranges ("300 mg to 500 mg") and qualified strengths ("equivalent to ... elemental iron") are marked, not used.
+- `build_free_lists.py` adds it as source `NHSRC_EDL` for that row's level only (never "and above"), exact keys only (no
+  molecule_form), sourceRef label with the level and page. Cross-check: the key must also be in NLEM 2022 (any level); 19 rows
+  failed it and are in `data/free_lists_unmatched.csv` (atenolol 50/100, ranitidine 150 + syrup, metformin 750, cefixime,
+  cholecalciferol 60000 IU, ciprofloxacin 250 inj: medicines/strengths the 2022 list dropped or does not have, so a 2016 list is
+  not enough to call them listed today). 134 EDL rows used.
+- Coverage of our 883 keys (exact), before -> after: SC 0 -> 10, PHC 75 -> 75, CHC 89 -> 89, DH 89 -> 89, MC 96 -> 96. The EDL
+  is a second source on 25 PHC / 48 CHC / 47 DH keys; the new SC listings are amoxicillin 250/500 caps, ciprofloxacin 250/500 tab
+  + 0.3% drops/ointment, domperidone 10, folic acid 5, paracetamol 500/650. No govt outlet in `outlets.json` is level SC yet, so
+  the SC lists do not show in the demo. Demo-path facts unchanged (Amlopres listed at DH; metformin 500 SR and pantoprazole 40
+  tablet not listed).
+## CDSCO NSQ / spurious batch lists (issue #42) — 2026-12-09
+- The cdsco.gov.in "Latest Alerts" page stops at the June 2025 PDFs. CDSCO's notice "Availability of Not Standard Quality
+  (NSQ) Alert on New Link in CDSCO Website" (28 Aug 2025) moved the monthly lists to the official CDSCO online portal:
+  https://cdscoonline.gov.in/CDSCO/viewPublicNSQDrug (embedded in cdsco.gov.in -> Notifications -> NSQ Alerts). The portal
+  serves the same table as JSON (`/CDSCO/filteredNsqDrugTable?month=Oct-2026&source=All&tab=nsq`, and
+  `filteredSpuriousDrugTable` for the spurious list). So no PDF parsing was needed for the latest months.
+- Months on the portal on 2026-12-09: NSQ Jan–Oct 2026; spurious Jan–May, Jul–Sep 2026. Downloaded the latest three NSQ months
+  (Aug, Sep, Oct 2026; State labs + CDSCO labs) and the spurious lists for Aug and Sep 2026 (no Oct spurious list yet) into
+  `data/raw/cdsco_nsq/*.json` (raw responses, ~460 KB in total). Re-fetch: `python scripts/data/parse_nsq.py --fetch`.
+- `scripts/data/parse_nsq.py` (stdlib) -> `public/data/nsq.json`: **875 real rows** = NSQ Aug 220, Sep 330, Oct 323 (portal
+  states 324; one exact duplicate row dropped) + spurious Aug 1, Sep 1. Every portal count matched the rows received.
+  0 rows unparsed (`data/nsq_unparsed.csv` is written with a header only). Fields copied as published (whitespace collapsed);
+  where the portal gives a brand name it is appended to the product in brackets. The portal mixes UTF-8 with a few
+  Windows-1252 bytes (registered sign); only those bytes are decoded as cp1252.
+- Plus the **2 D6 demo rows** from `data/demo/nsq_demo.json` (`demo: true`, fictional makers Kesarbagh Formulations /
+  Charbagh Healthline Labs; checked: their batch numbers and maker names do not appear in the real rows). `months` and
+  `meta.json.nsqMonths` = 2026-08, 2026-09, 2026-10 (real months only; demo rows do not extend coverage).
+- Spurious rows name the maker as "Under Investigation" (as published); the strip check never counts that as a maker match.
