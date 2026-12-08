@@ -6,7 +6,6 @@
 // (recently in > mixed > unknown > recently out), then confidence (VERIFIED > ESTIMATED > UNKNOWN), then distance.
 // Do-not-substitute medicines are a hard stop: no Jan Aushadhi and no private alternatives at all.
 
-import { confidenceOf } from './freshness'
 import { haversineKm, type LatLng } from './geo'
 import { counterSlip, listedFree, type FreeLists } from './govtFree'
 import {
@@ -23,7 +22,7 @@ import {
   type Tier,
 } from './types'
 
-/** Stock outlook for one (outlet, key). The confidence engine (#39, stockScore.ts) provides the real one. */
+/** Stock outlook for one (outlet, key): `makeOutlookOf` from the confidence engine (stockScore.ts, #39). */
 export type OutlookOf = (outletId: string, key: CompositionKey | null) => StockOutlook
 
 export interface CascadeContext {
@@ -40,7 +39,7 @@ export interface CascadeContext {
   freeLists: FreeLists
   /** Merged stock rows (demo + live, #38); used for the primary evidence row of each outlet. */
   stock: readonly StockRow[]
-  /** Outlook per (outlet, key). Until #39 lands, use `basicOutlook(stock, now)`. */
+  /** Outlook per (outlet, key): `makeOutlookOf({ stock, demoSignals: radarSeed, liveSignals, now })`. */
   outlookOf: OutlookOf
   now: Date
 }
@@ -64,29 +63,6 @@ export function indexStock(stock: readonly StockRow[]): Map<string, StockRow[]> 
   const t = (r: StockRow) => (r.lastUpdatedAt ? Date.parse(r.lastUpdatedAt) : -Infinity)
   for (const list of m.values()) list.sort((a, b) => t(b) - t(a))
   return m
-}
-
-/**
- * TEMPORARY outlook until the confidence engine (#39) lands: the newest row decides. UNKNOWN freshness -> unknown;
- * otherwise in stock -> recently_in, out -> recently_out. #39 replaces this with weighted evidence + patient taps.
- */
-export function basicOutlook(stock: readonly StockRow[], now: Date): OutlookOf {
-  const idx = indexStock(stock)
-  return (outletId, key) => {
-    const newest = key ? idx.get(`${outletId}|${key}`)?.[0] : undefined
-    if (!newest) return { outlook: 'unknown', confidence: 'UNKNOWN', strength: null, newest: null, lines: [] }
-    const confidence = confidenceOf(newest, now)
-    const outlook: Outlook = confidence === 'UNKNOWN' ? 'unknown' : newest.status === 'in_stock' ? 'recently_in' : 'recently_out'
-    return {
-      outlook,
-      confidence,
-      strength: confidence === 'UNKNOWN' ? null : 1,
-      newest: newest.lastUpdatedAt
-        ? { source: newest.verificationSource, ts: newest.lastUpdatedAt, dataSource: newest.dataSource }
-        : null,
-      lines: [],
-    }
-  }
 }
 
 function rank(outlets: readonly Outlet[], key: CompositionKey | null, ctx: CascadeContext, stockIdx: Map<string, StockRow[]>): RankedOutlet[] {

@@ -2,7 +2,8 @@
 import { readFileSync } from 'node:fs'
 import { fileURLToPath } from 'node:url'
 import { describe, expect, it } from 'vitest'
-import { basicOutlook, buildMedicinePlan, type CascadeContext } from '@/core/cascade'
+import { buildMedicinePlan, type CascadeContext } from '@/core/cascade'
+import { badgeKind, makeOutlookOf } from '@/core/stockScore'
 import type { CompositionKey } from '@/core/types'
 import { BUNDLE_FILES, parseBundle, type BundleFiles } from './loadBundle'
 
@@ -17,7 +18,7 @@ const cases = read('data/demo/demo_cases.json') as {
 const facility = b.outletById.get(cases.facility)!
 const ctx: CascadeContext = {
   facility, location: null, byKey: b.byKey, outlets: b.outlets, outletById: b.outletById, freeLists: b.freeLists,
-  stock: b.stock, outlookOf: basicOutlook(b.stock, NOW), now: NOW,
+  stock: b.stock, outlookOf: makeOutlookOf({ stock: b.stock, demoSignals: b.radarSeed, now: NOW }), now: NOW,
 }
 const planFor = (key: string) => {
   const line = cases.lines.find((l) => l.key === key)!
@@ -42,12 +43,16 @@ describe('demo path at Balrampur Hospital (real bundle)', () => {
     const p = planFor('amlodipine_besilate:5:mg|tablet|IR')
     expect(p.govt).toMatchObject({ listed: true, match: 'exact' })
     expect(p.govt.counter?.outlook).toMatchObject({ outlook: 'recently_in', confidence: 'VERIFIED' })
+    expect(badgeKind(p.govt.counter!.outlook)).toBe('available')
   })
 
   it('Telma 40: listed free, counter reported out; campus Kendra has it', () => {
     const p = planFor('telmisartan:40:mg|tablet|IR')
     expect(p.govt.listed).toBe(true)
     expect(p.govt.counter?.outlook.outlook).toBe('recently_out')
+    expect(badgeKind(p.govt.counter!.outlook)).toBe('reported_out')
+    // the radar seed's "Not given" taps at Balrampur show up as an evidence line
+    expect(p.govt.counter!.outlook.lines.some((l) => l.startsWith('patients_not_given|'))).toBe(true)
     expect(p.ja?.outlets[0]).toMatchObject({ outlet: { id: cases.campusKendra }, outlook: { outlook: 'recently_in' } })
     expect(p.ja?.saving).toBeGreaterThan(0)
   })

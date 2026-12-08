@@ -11,6 +11,7 @@ One entry per decision: date, decision, why. Newest last. Change a decision by a
 | D5 | 2026-12-08 | Confidence shown as **words + freshness badge**; the 1–5 evidence strength appears only in "How do we know?" | Simple for the patient; dots read like a probability. |
 | D6 | 2026-12-08 | Dummy **quality** data (NSQ "flagged" batches) uses **fictional manufacturers only** | Never imply a real company's batch failed a test. |
 | D7 | 2026-12-08 | `types.ts`: `askFor` is an object (`AskFor`), the JA saving field is `saving`, and the trust-layer types are part of the first contract (#2) | Resolves the PLAN §6.3 / §7.2 mismatch; adding the types now avoids a second contract PR. |
+| D8 | 2026-12-09 | Confidence engine: "not enough evidence" threshold is **summed weight < 0.1** (PLAN §6.9 first said 0.5); evidence lines are `kind\|param` strings (`sheet`, `counter`, `patients_got`, `patients_not_given`) parsed with `parseEvidenceLine` | With 0.5 a single patient tap (weight ≤ 0.5) could never count, contradicting T27, and a lone 30 h old sheet row would read "Stock not known" instead of PLAN §4.4's "Possibly available · 30 h ago". With 0.1 any named-source row inside 72 h counts and a lone patient tap counts for about a day. `StockOutlook.lines` stays `string[]` so `types.ts` does not change. |
 
 ## Open (to record when answered)
 - Organisers: is pre-written code allowed? Final deliverables (video length, slides, repo link)? Judging rounds?
