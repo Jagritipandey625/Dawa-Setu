@@ -110,7 +110,7 @@ def main() -> None:
     doc = {"schemaVersion": 1, "kind": "derived",
            "note": "Real public sources (OSM, PMBI). Ownership and level by name rules; locations not checked on the ground.",
            "outlets": outlets}
-    OUT.write_text(json.dumps(doc, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
+    OUT.write_text(json.dumps(doc, ensure_ascii=False, separators=(",", ":")), encoding="utf-8", newline="\n")
     counts = {k: sum(1 for o in outlets if o["kind"] == k) for k in ("govt", "ja", "private")}
     print(f"wrote {OUT.relative_to(ROOT)}: {len(outlets)} outlets {counts}, {OUT.stat().st_size // 1024} KB")
 
