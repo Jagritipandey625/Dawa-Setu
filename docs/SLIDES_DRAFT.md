@@ -15,7 +15,7 @@ only lists what must and must not be claimed, so his text stays consistent with 
 
 ---
 
-## Status at 01:30, 9 Dec — confirm at 9:00 before anything is claimed
+## Status at 02:00, 9 Dec — confirm at 9:00 before anything is claimed
 
 | Feature | Status now | Can the slide say "works"? |
 |---|---|---|
@@ -26,11 +26,11 @@ only lists what must and must not be claimed, so his text stays consistent with 
 | Confidence engine (stock badge) | Built + tested, on demo evidence | Yes, "on demo stock" |
 | Screens S1, S3–S7, Radar, About | Built | Yes, once deployed and checked on a phone |
 | Got it / Not given → anonymous signal → radar | Built (this device only) | Yes, "on one device" |
-| Prescription photo OCR (Gemini) | **Manoj building (#23)** | Only if it works at 9:00 |
-| Deploy to a live URL (#25) | **Not done** | Only once live |
+| Prescription photo OCR (Gemini) | Built and merged (#63); **live site answers 503 until `GEMINI_API_KEY` is set** | Only if it works on the live URL at 9:00 |
+| Live URL (#25) | **Live: https://dawa-setu.pages.dev** — an integration build of all open PRs, not yet `main` | Yes — redeploy from `main` after the merges |
 | Outlet stock sheets via Google Sheets API | **Not built** | No — say "next" |
 | Live radar across phones (`/api/signal`) | **Not built** | No — say "next" |
-| Counter mode for pharmacists (#33) | **Skipped** | No — say "next" |
+| Counter mode for pharmacists (#33) | Built (PR #69, #70): demo PIN, taps stored in Cloudflare KV, visible on other phones after Refresh | Yes, as "demo counter mode" |
 | Strip check against CDSCO NSQ lists (#44) | **Skipped** | No — say "next" |
 
 PLAN §16 marks some of the "Not built" rows as Implemented. Go by this table, not §16.
@@ -123,7 +123,7 @@ deck's 71% / "2017 CAG" / "287 NSQ" figures.
 
 **Must not claim**
 - The model decides a substitution (it never does — exact composition keys do).
-- Live stock from outlets, live cross-phone radar, strip check, counter mode — not built.
+- Live stock from outlet sheets, live cross-phone radar, strip check — not built.
 
 ---
 
@@ -185,7 +185,7 @@ deck's 71% / "2017 CAG" / "287 NSQ" figures.
 - Free lists are **national** (NLEM / NHSRC); UP's own list is not public and may differ.
 - **All stock and the radar history are demo data**; no outlet has shared a live sheet yet.
 - Branded prices come from an undated online dataset.
-- Not built yet: outlet sheet feed, cross-phone radar, counter mode, strip check — list them as next.
+- Not built yet: outlet sheet feed, cross-phone radar, strip check — list them as next.
 
 **Next steps**
 - One-district pilot: one hospital dispensary + its campus Kendra sharing their stock sheets.
