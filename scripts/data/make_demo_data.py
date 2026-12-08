@@ -14,8 +14,8 @@ Outputs (demo): public/data/stock.demo.json      D1 govt counter + D2 Kendra + D
                 data/demo/DEMO_DATA_SUMMARY.md   counts and distributions, for the PR and the judges
 
 Realism rules and the public fact behind each (PLAN §5.4):
-  D1 Govt counter stock, per facility x free-list key: in-stock share by level PHC 0.60 / CHC 0.70 / DH 0.80 /
-     MC 0.85 (CAG 8/2024: in Lucknow's PHCs 7-10 of 20 sampled drugs were never available). 15% of keys are in a
+  D1 Govt counter stock, per facility x free-list key: average in-stock share by level PHC 0.60 / CHC 0.70 / DH 0.80 /
+     MC 0.85 (calibrated) (CAG 8/2024: in Lucknow's PHCs 7-10 of 20 sampled drugs were never available). 15% of keys are in a
      district-wide shortage (x0.35) so stock-outs cluster. Updated by counter taps, mostly during OPD hours.
   D2 Kendra stock: the PMBI stocking mandate (200 commonly used medicines). Popularity = number of brands on the
      market for that composition (real, from our product list). Top-200 JA compositions ~90% in stock, others ~55%,
@@ -87,7 +87,9 @@ DEMO_STRIPS = [  # printed mock strips (#47): A matches a demo NSQ row, B matche
      "manufacturer": "Saryu Remedies Lucknow", "expect": "no_match"},
 ]
 
-LEVEL_SHARE = {"PHC": 0.60, "CHC": 0.70, "DH": 0.80, "MC": 0.85}
+LEVEL_SHARE = {"PHC": 0.60, "CHC": 0.70, "DH": 0.80, "MC": 0.85}  # target average in-stock share (PLAN §5.4 D1)
+SHORT_SHARE, SHORT_FACTOR = 0.15, 0.35   # 15% of keys in a district-wide shortage, stock odds x0.35 there
+RUN_RANGE = (0.92, 1.06)                 # facility-to-facility spread
 LEVEL_TAP_WEIGHT = {"MC": 30, "DH": 12, "CHC": 3, "PHC": 1}
 NLEM_TO_LEVELS = {"P": {"PHC", "CHC", "DH", "MC"}, "S": {"CHC", "DH", "MC"}, "T": {"MC"}}
 SHEET_HEADER = ["medicine_id", "checked_at (YYYY-MM-DD HH:MM)", "outlet_id", "outlet_name", "product_name_on_pack",
@@ -180,16 +182,22 @@ class Gen:
     # ---- D1 / D2 / D3 ----------------------------------------------------------------------------------
     def make_stock(self) -> None:
         keys_sorted = sorted(self.comps)
-        short = {k for k in keys_sorted if self.rng.random() < 0.15}  # district-wide shortages (clustered)
+        short = {k for k in keys_sorted if self.rng.random() < SHORT_SHARE}  # district-wide shortages (clustered)
+        # Calibrate so the level's AVERAGE in-stock share hits LEVEL_SHARE while shortages and facility quality
+        # still spread it: base x E[run] x E[shortage factor] = target.
+        mean_mult = (1 - SHORT_SHARE) + SHORT_SHARE * SHORT_FACTOR
+        mean_run = sum(RUN_RANGE) / 2
         for o in self.outlets:
             if o["kind"] != "govt":
                 continue
-            run = self.rng.uniform(0.85, 1.10)  # some facilities are better run than others
+            run = self.rng.uniform(*RUN_RANGE)  # some facilities are better run than others
+            base = LEVEL_SHARE[o["level"]] / (mean_run * mean_mult)
             for k in sorted(self.levels_of):
                 if o["level"] not in self.levels_of[k]:
                     continue
-                p = LEVEL_SHARE[o["level"]] * run * (0.35 if k in short else 1.0)
-                self.stock[(o["id"], k)] = (int(self.rng.random() < min(p, 0.97)), self.age("govt"), "counter_tap")
+                p = base * run * (SHORT_FACTOR if k in short else 1.0)
+                self.stock[(o["id"], k)] = (int(self.rng.random() < min(p, 0.98)), self.age("govt"), "counter_tap")
+        self.calibrate_govt(short)
 
         ja_keys = sorted(k for k, v in self.comps.items() if v["has_jan_aushadhi"])
         top = set(sorted(ja_keys, key=lambda k: (-self.brand_count[k], k))[:200])
@@ -215,6 +223,19 @@ class Gen:
                     continue  # no report at all for this store and medicine
                 src = "patient_report" if self.rng.random() < 0.8 else "counter_tap"
                 self.stock[(o["id"], k)] = (int(self.rng.random() < 0.95), self.age("private"), src)
+
+    def calibrate_govt(self, short: set[str]) -> None:
+        """Hit LEVEL_SHARE exactly per level (sampling noise in a ~100-key list is several points). Only rows
+        outside the district-wide shortages are flipped, so stock-outs stay clustered."""
+        level = {o["id"]: o["level"] for o in self.outlets if o["kind"] == "govt"}
+        for lv, target in LEVEL_SHARE.items():
+            rows = sorted(r for r in self.stock if r[0] in level and level[r[0]] == lv)
+            need = round(target * len(rows)) - sum(self.stock[r][0] for r in rows)
+            want = 0 if need > 0 else 1  # flip out->in when below target, in->out when above
+            pool = [r for r in rows if self.stock[r][0] == want and r[1] not in short]
+            for r in self.rng.sample(pool, min(abs(need), len(pool))):
+                s, a, v = self.stock[r]
+                self.stock[r] = (1 - s, a, v)
 
     def apply_demo_states(self) -> str:
         fac = self.out_by_id[DEMO_FACILITY]
