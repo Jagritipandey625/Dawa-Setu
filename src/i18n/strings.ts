@@ -73,6 +73,15 @@ const en = {
   'action.notGiven': 'Not given',
   'action.undo': 'Undo',
 
+  // Relative time — every stock claim is shown with its age (CLAUDE.md §2)
+  'time.justNow': 'just now',
+  'time.minutesAgo': '{n} min ago',
+  'time.hoursAgo': '{n} h ago',
+  'time.daysAgo': '{n} d ago',
+
+  // Footer
+  'footer.about': 'About AI & data',
+
   // Grievance (information only, verified channel)
   'complaint.card': 'Free-list medicine not given? National health helpline 104',
 } as const
@@ -139,6 +148,15 @@ const hi: Record<StringKey, string> = {
   'action.gotIt': 'मिल गई',
   'action.notGiven': 'नहीं मिली',
   'action.undo': 'वापस',
+
+  // Relative time
+  'time.justNow': 'अभी',
+  'time.minutesAgo': '{n} मिनट पहले',
+  'time.hoursAgo': '{n} घंटे पहले',
+  'time.daysAgo': '{n} दिन पहले',
+
+  // Footer
+  'footer.about': 'AI और डेटा के बारे में',
 
   // Grievance
   'complaint.card': 'मुफ़्त सूची की दवा नहीं मिली? राष्ट्रीय स्वास्थ्य हेल्पलाइन 104',
