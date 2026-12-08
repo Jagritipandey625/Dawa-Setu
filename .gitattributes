@@ -1,0 +1,14 @@
+# Normalise line endings to LF everywhere (keeps .githooks/* working on Windows Git Bash too)
+* text=auto eol=lf
+
+# binaries
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.webp binary
+*.ico binary
+*.woff2 binary
+*.pdf binary
+*.gz binary
+*.xlsx binary
+*.zip binary
