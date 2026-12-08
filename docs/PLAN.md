@@ -293,9 +293,9 @@ timestamps at load (`lastUpdatedAt = loadTime − ageHours`) so the demo looks r
 
 | File | Shape |
 |---|---|
-| `meta.json` | `{ builtAt, schemaVersion, files: [{ name, kind: 'real'|'derived'|'demo', sources: [{id, name, url, date}] }], counts, nsqMonths }` |
-| `products.min.json` | `{ id, n, a, t ('ja'|'brand'), k (key|null), c ([saltId,strength,unit]…), f, r, mrp, ppu, ps (price source id), pd (price date), dns }[]` |
-| `compositions.min.json` | `key → { ids, ja (JA product id|null), cheapestPpu }` |
+| `meta.json` | `{ schemaVersion, version (content hash), dataAsOf, files: [{ name, kind: 'real'|'derived'|'demo', bytes, gzipBytes, sha256, sources: [{id, name, url, date}] }], counts, nsqMonths }` — no build timestamp, so re-runs are byte-identical |
+| `products.min.json` | `{ kind: 'derived', salts: { saltId → name }, keys: string[], products: { id, n, a? (only aliases the matcher can't derive), t ('ja'|'brand'), k (index into keys | null), mrp, ppu, ps (price source id), pd (price date), dns? (1), c/f/r only when k is null }[] }`. Keyed rows read components/form/release back from the key (the builder checks they match), keeping the file < 5 MB |
+| `compositions.min.json` | `{ kind: 'derived', compositions: key → { ids (cheapest first), ja (JA product id|null), cheapestPpu, nlem (0|1) } }` |
 | `free_lists.json` | §5.2 |
 | `nppa.json` | `key → { ceilingPpu, date, sourceRef }` |
 | `outlets.json` | govt + ja + private with `kind` |
