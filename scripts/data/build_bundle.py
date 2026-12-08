@@ -36,6 +36,8 @@ SOURCES = {
                   "date": "2026-02"},
     "nlem_2022": {"name": "National List of Essential Medicines 2022",
                   "url": "https://qps.nhsrcindia.org/sites/default/files/2022-09/nlem2022.pdf", "date": "2022-09"},
+    "nhsrc_aam_eml": {"name": "NHSRC Essential Medicines List, AAM-PHC/UPHC (names only; confirms NLEM PHC keys)",
+                      "url": None, "date": None},
     "osm": {"name": "OpenStreetMap contributors (Overpass API)", "url": "https://www.openstreetmap.org/copyright",
             "date": "2026-12-08"},
     "pmbi_kendras": {"name": "PMBI Kendra search, Lucknow", "url": "https://www.pmbi.co.in/KendraDetails.aspx",
@@ -53,7 +55,7 @@ FILES = [
     ("compositions.min.json", "derived", ["pmbi_mrp", "kaggle_1mg", "nlem_2022"]),
     ("safety.json", "derived", ["starter_dns"]),
     ("outlets.json", "derived", ["osm", "pmbi_kendras"]),
-    ("free_lists.json", "derived", ["nlem_2022"]),       # issue #10
+    ("free_lists.json", "derived", ["nlem_2022", "nhsrc_aam_eml"]),  # issue #10
     ("nppa.json", "real", []),                          # later
     ("nsq.json", "real", []),                           # issue #42 (demo rows tagged per row)
     ("stock.demo.json", "demo", ["make_demo_data"]),

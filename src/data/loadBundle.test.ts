@@ -32,6 +32,11 @@ function fixture(): BundleFiles {
     },
     safety: { schemaVersion: 1, doNotSubstitute: [{ saltId: 'levothyroxine_sodium', saltName: 'Levothyroxine Sodium', reason: 'NTI' }] },
     outlets: { schemaVersion: 1, kind: 'derived', outlets: [] },
+    freeLists: {
+      schemaVersion: 1,
+      kind: 'derived',
+      lists: { [K_AMLO]: [{ level: 'PHC', source: 'NLEM_2022', sourceRef: { id: 'nlem_2022', label: 'NLEM 2022', date: '2022-09' }, match: 'exact' }] },
+    },
     stock: {
       kind: 'demo',
       outlets: ['govt_a', 'ja_b'],
@@ -154,6 +159,12 @@ describe('the generated bundle in public/data (#8)', () => {
     for (const file of Object.values(BUNDLE_FILES)) if (file !== 'meta.json') expect(listed.has(file), file).toBe(true)
     expect(listed.get('stock.demo.json')).toBe('demo')
     expect(listed.get('radar.seed.json')).toBe('demo')
+    // #10 acceptance: amlodipine 5 mg tablet IR is listed free at PHC (NLEM P); metformin 500 SR is not listed
+    expect(b.freeLists.get(K_AMLO)!.some((e) => e.level === 'PHC' && e.source === 'NLEM_2022' && e.match === 'exact')).toBe(true)
+    expect(b.freeLists.has('metformin_hcl:500:mg|tablet|SR')).toBe(false)
+    expect(b.freeLists.has('metformin_hcl:500:mg|tablet|IR')).toBe(true)
+    // every exact free-list key is one of our compositions
+    for (const k of b.freeLists.keys()) if (k.split('|')[0]!.includes(':')) expect(b.compositions.has(k as CompositionKey), k).toBe(true)
     // DNS products carry the flag
     expect(b.byKey.get(K_LEVO)!.every((p) => p.dns)).toBe(true)
     expect(ms).toBeLessThan(1500)
