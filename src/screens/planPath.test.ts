@@ -4,10 +4,11 @@ import { readFileSync } from 'node:fs'
 import type { Product } from '../core/types'
 import { BUNDLE_FILES, parseBundle } from '../data'
 import type { BundleFiles } from '../data/loadBundle'
-import { buildDemoPlan } from './demoPlan'
+import { buildPlan } from './plan'
 
 /**
- * The demo path, checked end to end against the real bundle (#15-#21).
+ * The demo path, checked end to end against the real bundle and the real cascade
+ * (#12 buildMedicinePlan, #11 govtFree, #39 stockScore).
  * These assert the rules that must never break, not cosmetics.
  */
 
@@ -34,7 +35,7 @@ function planFor(productIds: string[]) {
     if (!chosen) throw new Error(`demo product ${id} missing from the bundle`)
     return { id: `rx_${i}`, chosen: chosen as Product }
   })
-  return buildDemoPlan({ bundle, facility, now: NOW }, lines)
+  return buildPlan(bundle, facility, lines, NOW)
 }
 
 describe('demo plan at Balrampur Hospital', () => {

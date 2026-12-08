@@ -2,28 +2,12 @@ import { useMemo, useState } from 'react'
 import type { Product } from '../core/types'
 import { useSession } from '../store'
 import { AppShell, BigButton, Card, CompositionLine, DemoRibbon, Footer, Icon, useT } from '../ui'
-import { buildDemoPlan } from './demoPlan'
+import { buildNameIndex, search as searchNames } from '../core/nameMatcher'
+import { buildPlan } from './plan'
 import { useBundle } from './useBundle'
 
 /** Medicines on the generated demo prescription (data/demo/demo_cases.json), for the live demo. */
 const DEMO_PRODUCT_IDS = ['p_15042', 'p_1721', 'p_32626', 'p_19307', 'p_33839']
-
-/**
- * TEMPORARY search: plain substring over names and aliases, until the fuzzy name matcher (#9) lands.
- * Candidates are only ever offered — the patient taps one (human gate 1), nothing is pre-selected.
- */
-function search(products: readonly Product[], query: string): Product[] {
-  const q = query.trim().toLowerCase()
-  if (q.length < 2) return []
-  const hits: Product[] = []
-  for (const p of products) {
-    if (p.name.toLowerCase().includes(q) || p.aliases.some((a) => a.toLowerCase().includes(q))) {
-      hits.push(p)
-      if (hits.length === 3) break
-    }
-  }
-  return hits
-}
 
 export default function S3Confirm() {
   const tr = useT()
@@ -37,9 +21,12 @@ export default function S3Confirm() {
   const setPlanLines = useSession((s) => s.setPlanLines)
   const setStep = useSession((s) => s.setStep)
 
+  // Built once: the fuzzy matcher's index over every product name and alias (#9).
+  const nameIndex = useMemo(() => (bundle ? buildNameIndex(bundle.products) : null), [bundle])
+
   const candidates = useMemo(
-    () => (bundle ? search(bundle.products, query) : []),
-    [bundle, query],
+    () => (nameIndex ? searchNames(query, nameIndex, 3) : []),
+    [nameIndex, query],
   )
 
   const confirmed = rxLines.filter((l) => l.chosen)
@@ -64,7 +51,7 @@ export default function S3Confirm() {
       .getState()
       .rxLines.filter((l): l is typeof l & { chosen: Product } => l.chosen !== null)
       .map((l) => ({ id: l.id, chosen: l.chosen }))
-    setPlanLines(buildDemoPlan({ bundle, facility, now: new Date() }, lines))
+    setPlanLines(buildPlan(bundle, facility, lines, new Date()))
     setStep('plan')
   }
 
