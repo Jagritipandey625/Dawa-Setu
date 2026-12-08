@@ -81,9 +81,22 @@ describe('scoreStock (#39, PLAN §6.9)', () => {
   })
 
   it('strength buckets 1-5 by summed weight', () => {
-    const n = (k: number) => scoreStock(Array.from({ length: k }, () => ev('in_stock', 0, 'counter_tap')), NOW).strength
-    expect([n(1), n(2), n(3), n(5)]).toEqual([3, 4, 5, 5])
+    const n = (k: number) => scoreStock(Array.from({ length: k }, () => ev('in_stock', 0, 'patient_report')), NOW).strength
+    expect([n(1), n(2), n(4), n(6)]).toEqual([2, 3, 4, 5])
+    expect(scoreStock([ev('in_stock', 0, 'counter_tap'), ev('in_stock', 0, 'outlet_sheet')], NOW).strength).toBe(4)
     expect(scoreStock([ev('in_stock', 30, 'counter_tap')], NOW).strength).toBe(1)
+  })
+
+  it('a newer counter tap (or sheet row) replaces the older one from the same source; patient taps all count', () => {
+    // counter said "in" 2 h ago, the same counter says "out" now -> out, not mixed
+    const o = scoreStock([ev('in_stock', 2, 'counter_tap'), ev('out_of_stock', 0, 'counter_tap')], NOW)
+    expect(o).toMatchObject({ outlook: 'recently_out', confidence: 'VERIFIED', strength: 3 })
+    expect(o.lines).toEqual([`counter|${ago(0)}`])
+    expect(scoreStock([ev('out_of_stock', 5, 'outlet_sheet'), ev('in_stock', 1, 'outlet_sheet')], NOW).outlook).toBe('recently_in')
+    // two different named sources still weigh against each other (T29)
+    expect(scoreStock([ev('in_stock', 2, 'counter_tap'), ev('out_of_stock', 2, 'outlet_sheet')], NOW).outlook).toBe('mixed')
+    // patient taps are separate events
+    expect(scoreStock([ev('in_stock', 1, 'patient_report'), ev('out_of_stock', 2, 'patient_report'), ev('out_of_stock', 3, 'patient_report')], NOW).lines).toEqual(['patients_got|1', 'patients_not_given|2'])
   })
 
   it('at most 3 lines; patient counts only for the last 24 h; missing dataSource is treated as demo', () => {

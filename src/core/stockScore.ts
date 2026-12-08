@@ -4,6 +4,7 @@
 // outlook; the UI maps it to words with `badgeKind` and never decides a badge itself (CLAUDE.md §2).
 // "Available" only when recently in + VERIFIED. Patient reports are never VERIFIED. No percentages anywhere.
 //
+// Evidence: the newest outlet-sheet row, the newest counter tap, and every patient tap of the last 72 h.
 // Weight of one piece: w = base(source) x 0.5^(ageHours / halfLife); in_stock adds +w, out_of_stock adds -w.
 //   evidence = sum of w;  evidence < MIN_EVIDENCE -> unknown
 //   net > 0.3 x evidence -> recently_in;  net < -0.3 x evidence -> recently_out;  else mixed.
@@ -73,9 +74,15 @@ const EMPTY: StockOutlook = { outlook: 'unknown', confidence: 'UNKNOWN', strengt
 
 /** All evidence for one (outlet, key) -> StockOutlook (PLAN §6.9). */
 export function scoreStock(evidence: readonly Evidence[], now: Date): StockOutlook {
-  const live = evidence
+  const inWindow = evidence
     .map((e) => ({ e, h: hoursSince(e.ts, now) }))
     .filter((x): x is { e: Evidence; h: number } => x.h !== null && x.h <= WINDOW_HOURS)
+  // A sheet row or a counter tap is the outlet's CURRENT state: a newer one from the same source replaces the older
+  // one (the counter correcting itself is not a second vote). Patient taps are separate events and all count.
+  const newestNamed = new Map<VerificationSource, number>()
+  for (const x of inWindow)
+    if (x.e.verificationSource !== 'patient_report') newestNamed.set(x.e.verificationSource, Math.min(newestNamed.get(x.e.verificationSource) ?? Infinity, x.h))
+  const live = inWindow.filter((x) => x.e.verificationSource === 'patient_report' || x.h === newestNamed.get(x.e.verificationSource))
   if (!live.length) return EMPTY
 
   let total = 0
