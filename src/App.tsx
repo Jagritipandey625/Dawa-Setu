@@ -10,6 +10,8 @@ import S5Slip from './screens/S5Slip'
 import S6Replan from './screens/S6Replan'
 import S7Summary from './screens/S7Summary'
 import UiGallery from './screens/UiGallery'
+import { refreshLiveStock } from './data/liveStock'
+import { watchSignalSync } from './data/signalsSync'
 import { useSession } from './store'
 import { LangProvider } from './ui'
 
@@ -21,6 +23,13 @@ export default function App() {
   const [hash, setHash] = useState(() => window.location.hash)
   const step = useSession((s) => s.step)
   const lang = useSession((s) => s.lang)
+
+  // Once per app start (#38, #41): warm the outlet-sheet cache, and send queued patient taps now and on every
+  // reconnect. Both have timeouts, never throw, and the app works fully without them.
+  useEffect(() => {
+    void refreshLiveStock(localStorage)
+    return watchSignalSync(localStorage)
+  }, [])
 
   useEffect(() => {
     const onHashChange = () => setHash(window.location.hash)

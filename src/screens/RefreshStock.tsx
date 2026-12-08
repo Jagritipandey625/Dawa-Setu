@@ -2,6 +2,7 @@ import { useState } from 'react'
 import type { Product } from '../core/types'
 import { cacheRemoteRows, fetchCounterTaps } from '../data/counterTaps'
 import { refreshLiveStock } from '../data/liveStock'
+import { fetchRemoteSignals, flushSignals } from '../data/signalsSync'
 import { useSession } from '../store'
 import { BigButton, useT } from '../ui'
 import { buildPlan } from './plan'
@@ -25,7 +26,9 @@ export function RefreshStock() {
     setState('busy')
     // counter taps (GET /api/stock/tap) and outlet sheets (GET /api/stock), in parallel, 4 s each; both cache themselves
     const store = typeof localStorage !== 'undefined' ? localStorage : null
-    const [rows, sheets] = await Promise.all([fetchCounterTaps(), store ? refreshLiveStock(store) : Promise.resolve(null)])
+    // ...and patient taps (#41): send this phone's unsent taps, then fetch everyone's recent taps; both cache themselves.
+    const signals = store ? flushSignals(store).then(() => fetchRemoteSignals(store)) : Promise.resolve(null)
+    const [rows, sheets] = await Promise.all([fetchCounterTaps(), store ? refreshLiveStock(store) : Promise.resolve(null), signals])
     if (rows && store) cacheRemoteRows(store, rows)
     // Rebuild even when the fetch failed: this phone's own counter taps may be newer than the plan.
     const { rxLines, planLines } = useSession.getState()

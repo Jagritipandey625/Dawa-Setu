@@ -1,11 +1,11 @@
 import { buildMedicinePlan, type CascadeContext } from '../core/cascade'
-import { readSignals } from '../core/signals'
 import { mergeStock } from '../core/stockMerge'
 import { makeOutlookOf } from '../core/stockScore'
 import type { Outlet, PatientSignal, PlanLine, Product, StockRow } from '../core/types'
 import type { Bundle } from '../data'
 import { counterStock } from '../data/counterTaps'
 import { liveStockRows } from '../data/liveStock'
+import { liveSignals } from '../data/signalsSync'
 
 /**
  * Builds the medicine plan for the screens from Manoj's core: the government-first cascade
@@ -27,7 +27,8 @@ function liveRows(): StockRow[] {
 
 function thisDeviceSignals(): PatientSignal[] {
   if (typeof localStorage === 'undefined') return []
-  return readSignals(localStorage)
+  // This phone's taps plus other phones' taps from the last /api/signal fetch (#41), each tap once.
+  return liveSignals(localStorage)
 }
 
 export function buildPlanContext(
