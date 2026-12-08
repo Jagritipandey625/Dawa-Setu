@@ -1,7 +1,8 @@
-import { useMemo, useState } from 'react'
-import { aggregate, readSignals, type SignalCount } from '../core/signals'
+import { useCallback, useEffect, useMemo, useState } from 'react'
+import { aggregate, type SignalCount } from '../core/signals'
+import { cachedSignalCounts, fetchSignalCounts, unsyncedSignals } from '../data/signalsSync'
 import type { FacilityLevel, PatientSignal } from '../core/types'
-import { AppShell, Card, DemoTag, Icon, agoLabel, useT } from '../ui'
+import { AppShell, BigButton, Card, DemoTag, Icon, agoLabel, useT } from '../ui'
 import { useBundle } from './useBundle'
 
 /**
@@ -14,38 +15,91 @@ import { useBundle } from './useBundle'
 
 const LEVELS: FacilityLevel[] = ['PHC', 'CHC', 'DH', 'MC']
 const WINDOW_DAYS = 7
+const POLL_MS = 60_000
 
-function localSignals(): PatientSignal[] {
+/** This phone's taps not yet on the server; synced ones arrive inside the remote counts (no double count). */
+function unsentSignals(): PatientSignal[] {
   if (typeof localStorage === 'undefined') return []
-  return readSignals(localStorage)
+  return unsyncedSignals(localStorage)
+}
+
+interface Live {
+  counts: SignalCount[]
+  fetchedAt: string | null
+  offline: boolean
+}
+
+/**
+ * Remote 7-day counts from every phone (`/api/signal`, KV): the saved copy at once, then a fetch now and every
+ * minute — only while this screen is open and visible. Each fetch lists KV keys, and Cloudflare's free tier allows
+ * 1,000 list reads a day.
+ */
+function useLiveCounts(): [Live, () => void] {
+  const [live, setLive] = useState<Live>(() => {
+    const saved = typeof localStorage === 'undefined' ? null : cachedSignalCounts(localStorage, WINDOW_DAYS)
+    return { counts: saved?.counts ?? [], fetchedAt: saved?.fetchedAt ?? null, offline: false }
+  })
+
+  const refresh = useCallback(() => {
+    if (typeof localStorage === 'undefined') return
+    void fetchSignalCounts(localStorage, { days: WINDOW_DAYS }).then((counts) => {
+      setLive((prev) =>
+        counts ? { counts, fetchedAt: new Date().toISOString(), offline: false } : { ...prev, offline: true },
+      )
+    })
+  }, [])
+
+  useEffect(() => {
+    let timer: ReturnType<typeof setInterval> | null = null
+    const start = () => {
+      if (timer || document.visibilityState !== 'visible') return
+      refresh()
+      timer = setInterval(refresh, POLL_MS)
+    }
+    const stop = () => {
+      if (timer) clearInterval(timer)
+      timer = null
+    }
+    const onVisibility = () => (document.visibilityState === 'visible' ? start() : stop())
+    start()
+    document.addEventListener('visibilitychange', onVisibility)
+    return () => {
+      stop()
+      document.removeEventListener('visibilitychange', onVisibility)
+    }
+  }, [refresh])
+
+  return [live, refresh]
 }
 
 export default function Radar() {
   const tr = useT()
   const { bundle } = useBundle()
   const [level, setLevel] = useState<FacilityLevel | 'all'>('all')
-  const now = useMemo(() => new Date(), [])
+  const [live, refresh] = useLiveCounts()
+  // Re-anchor "now" whenever live counts arrive, so the window and "last seen" stay current.
+  const now = useMemo(() => new Date(live.fetchedAt ?? Date.now()), [live.fetchedAt])
 
   const rows = useMemo(() => {
     if (!bundle) return []
-    const local = localSignals()
-    const current = aggregate(bundle.radarSeed, local, [], now, WINDOW_DAYS)
-    // The 14-day window minus the last 7 gives the previous 7, for the trend.
-    const fortnight = aggregate(bundle.radarSeed, local, [], now, WINDOW_DAYS * 2)
-    const previous = new Map<string, number>()
-    for (const row of fortnight) previous.set(`${row.facilityId}\u0000${row.key}`, row.notGiven)
+    const local = unsentSignals()
+    const id = (r: SignalCount) => `${r.facilityId}|${r.key}`
+    const current = aggregate(bundle.radarSeed, local, live.counts, now, WINDOW_DAYS)
+    // Previous 7 days for the trend = 14-day minus 7-day, from the history and this phone. Live taps are all
+    // from this week, so leaving them out of the previous window is exact and saves a second KV read.
+    const recent = new Map(aggregate(bundle.radarSeed, local, [], now, WINDOW_DAYS).map((r) => [id(r), r.notGiven]))
+    const previous = new Map(
+      aggregate(bundle.radarSeed, local, [], now, WINDOW_DAYS * 2).map((r) => [id(r), r.notGiven - (recent.get(id(r)) ?? 0)]),
+    )
 
     return current
-      .filter((row) => {
-        if (level === 'all') return true
-        return bundle.outletById.get(row.facilityId)?.level === level
-      })
-      .map((row) => {
-        const before = (previous.get(`${row.facilityId}\u0000${row.key}`) ?? row.notGiven) - row.notGiven
-        return { row, trend: row.notGiven - before }
-      })
+      .filter((row) => level === 'all' || bundle.outletById.get(row.facilityId)?.level === level)
+      .map((row) => ({ row, trend: row.notGiven - (previous.get(id(row)) ?? 0) }))
       .slice(0, 10)
-  }, [bundle, level, now])
+  }, [bundle, level, now, live.counts])
+
+  const liveAgoLabel = agoLabel(live.fetchedAt, now)
+  const liveAgo = liveAgoLabel ? tr(liveAgoLabel.key, liveAgoLabel.params) : ''
 
   const max = rows.reduce((m, r) => Math.max(m, r.row.notGiven), 0) || 1
 
@@ -72,6 +126,18 @@ export default function Radar() {
         <header>
           <h1 className="text-2xl font-bold">{tr('radar.title')}</h1>
           <p className="text-base text-grey">{tr('radar.subtitle')}</p>
+          <div className="mt-2 flex flex-wrap items-center gap-3">
+            <p role="status" className="text-base">
+              {live.offline
+                ? tr('radar.offline')
+                : live.fetchedAt
+                  ? tr('radar.liveUpdated', { ago: liveAgo })
+                  : tr('common.loading')}
+            </p>
+            <BigButton variant="secondary" icon="refresh" full={false} onClick={refresh}>
+              {tr('radar.refresh')}
+            </BigButton>
+          </div>
         </header>
 
         <div className="flex flex-wrap gap-2">
