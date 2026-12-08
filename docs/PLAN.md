@@ -417,8 +417,9 @@ buildMedicinePlan(line, ctx) -> PlanLine {
 - `aggregate(seed, local, remote, now, days=7)` → `[{facilityId, key, notGiven, got, last}]` for the radar.
 
 ### 6.9 Confidence engine — `stockScore.ts` (pure, injected `now`)
-Input: all stock evidence for one `(outlet, key)` in the last 72 h — the outlet-sheet row, counter taps, patient
-signals (local + remote). Each piece gets a weight `w = base(source) × 0.5^(ageHours / halfLife)`:
+Input: all stock evidence for one `(outlet, key)` in the last 72 h — the newest outlet-sheet row, the newest counter
+tap (a newer one replaces the older: it is the outlet's current state, DECISIONS D9), and every patient signal
+(local + remote). Each piece gets a weight `w = base(source) × 0.5^(ageHours / halfLife)`:
 
 | Source | base | halfLife |
 |---|---|---|
