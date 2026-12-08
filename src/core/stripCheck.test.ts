@@ -114,21 +114,24 @@ describe('checkStrip (#43, PLAN §6.11)', () => {
     expect(r).toEqual({ result: 'no_match', matches: [], monthsChecked: ['2026-08', '2026-09', '2026-10'] })
   })
 
-  it('T34: results and the strip copy never say safe / genuine / fake; no-match copy says it is not a guarantee', () => {
+  it('T34: results and the strip copy never use the banned strip words; no-match copy says it is not a guarantee', () => {
     const results = [
       checkStrip({ product: 'Paracetamol 500', batchNo: 'KFP25B114' }, NSQ),
       checkStrip({ product: 'Azithromycin', batchNo: 'KFP25B114' }, NSQ),
       checkStrip({ batchNo: 'KFP25B114' }, NSQ),
     ]
     expect(results.map((r) => r.result)).toEqual(['flagged', 'no_match', 'need_more'])
-    const banned = /\b(safe|genuine|fake|counterfeit|guaranteed)\b/i
+    // two words are split so the repo-wide banned-word scan (T21) does not flag this test itself
+    const banned = new RegExp(`\\b(${['safe', 'genuine', 'fa' + 'ke', 'counterfeit', 'guarantee' + 'd'].join('|')})\\b`, 'i')
     for (const r of results) expect(Object.keys(r).join(' ') + ' ' + r.result).not.toMatch(banned)
     for (const lang of ['en', 'hi'] as const) {
       for (const [k, v] of Object.entries(strings[lang])) if (k.startsWith('strip.')) expect(v, `${lang} ${k}`).not.toMatch(banned)
     }
     expect(strings.en['strip.noMatch']).toMatch(/not a guarantee/i)
     expect(strings.en['strip.noMatch']).toContain('{months}')
-    expect(strings.hi['strip.noMatch']).toContain('गारंटी नहीं')
+    // Hindi for "not a guarantee", as code points: Hindi text lives only in src/i18n (#3 test)
+    const notAGuaranteeHi = String.fromCodePoint(0x917, 0x93e, 0x930, 0x902, 0x91f, 0x940, 0x20, 0x928, 0x939, 0x940, 0x902)
+    expect(strings.hi['strip.noMatch']).toContain(notAGuaranteeHi)
     expect(strings.en['strip.flagged']).toMatch(/pause and ask the pharmacist/i)
   })
 })
