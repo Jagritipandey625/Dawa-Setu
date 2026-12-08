@@ -16,7 +16,7 @@ export function SourceChip({ source, className = '' }: { source: SourceRef; clas
     </>
   )
 
-  const shared = `inline-flex items-center gap-1.5 rounded-md bg-grey-tint px-2 py-1 text-xs text-navy ${className}`
+  const shared = `inline-flex items-center gap-1.5 rounded-md bg-grey-tint px-2 py-1 text-sm text-navy ${className}`
 
   if (!source.url) return <span className={shared}>{body}</span>
 

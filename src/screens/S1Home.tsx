@@ -1,5 +1,6 @@
 import { useEffect, useMemo, useState } from 'react'
 import type { Outlet } from '../core/types'
+import { LANGS } from '../i18n/strings'
 import { useSession } from '../store'
 import { AppShell, BigButton, Card, DemoRibbon, Footer, Icon, useT } from '../ui'
 import { useBundle } from './useBundle'
@@ -65,6 +66,8 @@ export default function S1Home() {
   const setFacility = useSession((s) => s.setFacility)
   const setStep = useSession((s) => s.setStep)
   const [picking, setPicking] = useState(false)
+  const lang = useSession((s) => s.lang)
+  const setLang = useSession((s) => s.setLang)
 
   // Default to the demo facility the first time, so the patient can start with one tap.
   useEffect(() => {
@@ -85,6 +88,23 @@ export default function S1Home() {
       <DemoRibbon />
       <main className="flex flex-1 flex-col gap-4 p-4">
         <header className="pt-2">
+          {/* Language switch: Hindi first. Each button is written in its own language. */}
+          <div className="mb-2 flex justify-end gap-2" role="group">
+            {LANGS.map((l) => (
+              <button
+                key={l}
+                type="button"
+                lang={l}
+                aria-pressed={l === lang}
+                onClick={() => setLang(l)}
+                className={`min-h-12 rounded-xl border-2 px-4 text-base font-semibold ${
+                  l === lang ? 'border-teal bg-teal text-white' : 'border-grey-tint bg-white text-navy'
+                }`}
+              >
+                {tr(l === 'hi' ? 'lang.hi' : 'lang.en')}
+              </button>
+            ))}
+          </div>
           <h1 className="text-3xl font-bold">{tr('app.name')}</h1>
           <p className="text-base text-grey">{tr('app.tagline')}</p>
         </header>

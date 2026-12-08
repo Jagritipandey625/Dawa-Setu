@@ -1,5 +1,4 @@
 import type { ReactNode } from 'react'
-import { useSession } from '../store'
 import { AppShell, BigButton, Card, DemoRibbon, Icon, SourceChip, useT } from '../ui'
 import { useBundle } from './useBundle'
 
@@ -35,7 +34,6 @@ function Bullets({ items, icon }: { items: string[]; icon: 'check' | 'cross' | '
 export default function About() {
   const tr = useT()
   const { bundle } = useBundle()
-  const setStep = useSession((s) => s.setStep)
 
   const kindLabel: Record<string, string> = {
     real: tr('about.kindReal'),
@@ -135,9 +133,9 @@ export default function About() {
         <div className="mt-auto">
           <BigButton
             variant="secondary"
+            // Close About and return to wherever the patient was — never reset their journey.
             onClick={() => {
               window.location.hash = ''
-              setStep('home')
             }}
           >
             {tr('common.back')}

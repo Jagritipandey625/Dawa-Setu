@@ -1,5 +1,6 @@
-import { record } from '../core/signals'
-import type { PlanLine } from '../core/types'
+import { useRef } from 'react'
+import { SIGNALS_STORAGE_KEY, readSignals, record } from '../core/signals'
+import type { PatientSignal, PlanLine } from '../core/types'
 import { useSession } from '../store'
 import {
   AppShell,
@@ -12,6 +13,15 @@ import {
   useT,
 } from '../ui'
 
+/** Take one signal back out of this phone's list (undo). Nothing else is touched. */
+function forgetSignal(signal: PatientSignal) {
+  if (typeof localStorage === 'undefined') return
+  const kept = readSignals(localStorage).filter(
+    (s) => !(s.ts === signal.ts && s.key === signal.key && s.facilityId === signal.facilityId),
+  )
+  localStorage.setItem(SIGNALS_STORAGE_KEY, JSON.stringify(kept))
+}
+
 /** The counter slip (#18): what to ask for, in big type, with one tap per answer. */
 export default function S5Slip() {
   const tr = useT()
@@ -23,11 +33,18 @@ export default function S5Slip() {
   const lastTap = useSession((s) => s.lastTap)
   const setStep = useSession((s) => s.setStep)
 
-  /** Every tap is an anonymous signal: facility, composition, status, time. Nothing else. */
+  /** The signal each tap recorded, so Undo can take it back off the radar too. */
+  const sent = useRef(new Map<string, PatientSignal>())
+
+  /**
+   * A tap is an anonymous signal about the government counter: facility, composition, status, time.
+   * Only for medicines on this facility's free list — a brand that was never listed free is not a
+   * government shortage, so it must not reach the department's radar.
+   */
   function recordTap(line: PlanLine, status: 'got' | 'not_given') {
     const key = line.product.key
-    if (!facility || !key || typeof localStorage === 'undefined') return
-    record(localStorage, { facilityId: facility.id, key, status, now: new Date() })
+    if (!line.govt.listed || !facility || !key || typeof localStorage === 'undefined') return
+    sent.current.set(line.rxLineId, record(localStorage, { facilityId: facility.id, key, status, now: new Date() }))
   }
 
   function onGot(line: PlanLine) {
@@ -40,7 +57,19 @@ export default function S5Slip() {
     recordTap(line, 'not_given')
   }
 
-  const answered = planLines.filter((l) => l.status !== 'pending').length
+  function onUndo() {
+    if (lastTap) {
+      const signal = sent.current.get(lastTap.rxLineId)
+      if (signal) {
+        forgetSignal(signal)
+        sent.current.delete(lastTap.rxLineId)
+      }
+    }
+    undoLast()
+  }
+
+  const tappedLine = lastTap ? planLines.find((l) => l.rxLineId === lastTap.rxLineId) : undefined
+  const unanswered = planLines.filter((l) => l.status === 'pending').length
   const anyMissing = planLines.some((l) => l.status === 'not_got')
 
   return (
@@ -65,7 +94,7 @@ export default function S5Slip() {
                     .filter(Boolean)
                     .join(' · ')}
                 </p>
-                <p className="text-sm text-grey">{line.product.name}</p>
+                <p className="text-base text-grey">{line.product.name}</p>
                 {line.hardStop ? <HardStopBanner /> : null}
 
                 {line.status === 'pending' ? (
@@ -87,14 +116,20 @@ export default function S5Slip() {
           ))}
         </ul>
 
-        {lastTap ? (
-          <UndoToast message={tr('action.undo')} onUndo={undoLast} />
+        {lastTap && tappedLine ? (
+          <UndoToast
+            message={tr(tappedLine.status === 'not_got' ? 's5.markedNotGiven' : 's5.markedGot', {
+              name: tappedLine.product.name,
+            })}
+            onUndo={onUndo}
+          />
         ) : null}
 
         <div className="mt-auto flex flex-col gap-2">
+          {unanswered > 0 ? <p className="text-base text-grey">{tr('s5.answerAll')}</p> : null}
           <BigButton
             icon="counter"
-            disabled={answered === 0}
+            disabled={unanswered > 0}
             onClick={() => setStep(anyMissing ? 'replan' : 'summary')}
           >
             {tr('s5.allAnswered')}

@@ -1,7 +1,7 @@
 import { create } from 'zustand'
 import { createJSONStorage, persist } from 'zustand/middleware'
 import type { Outlet, PlanLine, Product, RxLine, Tier } from '../core/types'
-import { DEFAULT_LANG, type Lang } from '../i18n/strings'
+import { getLang, setLang as saveLang, type Lang } from '../i18n/strings'
 
 /**
  * Session store + step machine (issue #5). Shared file: coordinate before changing its shape.
@@ -71,7 +71,7 @@ const INITIAL: SessionData = {
   rxLines: [],
   planLines: [],
   stockFetchedAt: null,
-  lang: DEFAULT_LANG,
+  lang: getLang(),
   lastTap: null,
 }
 
@@ -112,7 +112,11 @@ export const useSession = create<SessionState>()(
       ...INITIAL,
 
       setStep: (step) => set({ step }),
-      setLang: (lang) => set({ lang }),
+      // One source of truth: t()'s default language (localStorage['ds.lang']) follows the store.
+      setLang: (lang) => {
+        saveLang(lang)
+        set({ lang })
+      },
       setFacility: (facility) => set({ facility }),
       setUserLocation: (userLocation) => set({ userLocation }),
       setPlanLines: (planLines) => set({ planLines }),
