@@ -3,6 +3,7 @@ import About from './screens/About'
 import Radar from './screens/Radar'
 import S10Counter from './screens/S10Counter'
 import S1Home from './screens/S1Home'
+import S2Capture from './screens/S2Capture'
 import S3Confirm from './screens/S3Confirm'
 import S4Plan from './screens/S4Plan'
 import S5Slip from './screens/S5Slip'
@@ -38,8 +39,10 @@ export default function App() {
     screen = <S10Counter />
   } else {
     switch (step) {
-      case 'confirm':
       case 'capture':
+        screen = <S2Capture />
+        break
+      case 'confirm':
         screen = <S3Confirm />
         break
       case 'plan':

@@ -68,6 +68,13 @@ describe('rx lines (#5)', () => {
     expect(line?.chosen).toBeNull()
   })
 
+  it('removes one line and nothing else ("None of these")', () => {
+    const a = useSession.getState().addRxLine('Tab Amlopres 5 mg')
+    const b = useSession.getState().addRxLine('Tab Telma 40')
+    useSession.getState().removeRxLine(a)
+    expect(useSession.getState().rxLines.map((l) => l.id)).toEqual([b])
+  })
+
   it('records the candidate the patient taps', () => {
     const id = useSession.getState().addRxLine('Glycomet 500 SR')
     const chosen = product('p_1', 'Glycomet 500 SR')
