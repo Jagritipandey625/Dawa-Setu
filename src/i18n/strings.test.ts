@@ -142,8 +142,16 @@ describe('strings (#4)', () => {
   })
 
   it('switches every phrase when the language changes', () => {
-    // Keys that are the same word in both languages by design (brand name, language names).
-    const shared = new Set<StringKey>(['app.name', 'lang.hi', 'lang.en'])
+    // Keys that are the same in both languages by design: the brand name, the language names,
+    // abbreviations used as-is in Hindi, and a template that is only placeholders.
+    const shared = new Set<StringKey>([
+      'app.name',
+      'lang.hi',
+      'lang.en',
+      'level.PHC',
+      'level.CHC',
+      's6.distanceExact',
+    ])
     const keys = Object.keys(strings.en) as StringKey[]
     const differing = keys.filter((k) => !shared.has(k) && strings.hi[k] !== strings.en[k])
     expect(differing.length).toBe(keys.length - shared.size)
