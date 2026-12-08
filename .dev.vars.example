@@ -1,0 +1,4 @@
+# Copy to .dev.vars (gitignored) for local `wrangler pages dev`. Dummy values only; never commit real keys.
+# In production these are Cloudflare Pages secrets / variables (set in the dashboard, never in the repo).
+GEMINI_API_KEY=replace-with-your-key
+GEMINI_MODEL=gemini-flash-latest
