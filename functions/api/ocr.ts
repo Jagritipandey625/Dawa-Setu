@@ -7,7 +7,7 @@
 //            -> the app goes to type-ahead / manual entry. The app works fully without this endpoint.
 //
 // Rules: the key comes only from env (Cloudflare secret / local .dev.vars) and never reaches the browser; the image
-// is never logged or stored; temperature 0; JSON-only response; 3.5 s upstream timeout. Only synthetic demo slips
+// is never logged or stored; temperature 0; JSON-only response; upstream timeout 3.5 s by default (GEMINI_TIMEOUT_MS). Only synthetic demo slips
 // and mock strips are ever sent (never a real patient's prescription).
 
 import { sanitizeRxLines, sanitizeStrip, type OcrMode } from '../../src/core/ocrResult'
@@ -16,6 +16,10 @@ export interface OcrEnv {
   GEMINI_API_KEY?: string
   /** A current Gemini Flash model id; default below. */
   GEMINI_MODEL?: string
+  /** Upstream timeout in ms (wrangler.toml [vars]); clamped to 1000-9000, default UPSTREAM_TIMEOUT_MS. */
+  GEMINI_TIMEOUT_MS?: string
+  /** Thinking setting: 'minimal' | 'low' | 'medium' | 'high' -> thinkingLevel; digits -> thinkingBudget; unset -> model default. */
+  GEMINI_THINKING?: string
 }
 
 export const DEFAULT_MODEL = 'gemini-flash-latest'
@@ -49,12 +53,27 @@ const SCHEMAS: Record<OcrMode, unknown> = {
   },
 }
 
-const json = (body: unknown, status = 200) =>
-  new Response(JSON.stringify(body), { status, headers: { 'content-type': 'application/json; charset=utf-8', 'cache-control': 'no-store' } })
-const fail = (status: number, error: string) => json({ error }, status)
+const json = (body: unknown, status = 200, extra: Record<string, string> = {}) =>
+  new Response(JSON.stringify(body), { status, headers: { 'content-type': 'application/json; charset=utf-8', 'cache-control': 'no-store', ...extra } })
+const fail = (status: number, error: string, extra: Record<string, string> = {}) => json({ error }, status, extra)
+
+/** Timeout from env, clamped so the client (8.5 s, src/data/ocr.ts) always outlasts the server. */
+export function timeoutFromEnv(env: OcrEnv, fallback: number): number {
+  const n = Number(env.GEMINI_TIMEOUT_MS)
+  return Number.isFinite(n) && n > 0 ? Math.min(9000, Math.max(1000, Math.round(n))) : fallback
+}
+
+/** Gemini thinking config from env; undefined leaves the model default. */
+export function thinkingFromEnv(env: OcrEnv): Record<string, unknown> | undefined {
+  const v = env.GEMINI_THINKING?.trim().toLowerCase()
+  if (!v) return undefined
+  if (/^\d{1,5}$/.test(v)) return { thinkingBudget: Number(v) }
+  if (['minimal', 'low', 'medium', 'high'].includes(v)) return { thinkingLevel: v }
+  return undefined
+}
 
 /** The whole handler, with `fetch` injectable for tests. */
-export async function handleOcr(request: Request, env: OcrEnv, fetchImpl: typeof fetch = fetch, timeoutMs = UPSTREAM_TIMEOUT_MS): Promise<Response> {
+export async function handleOcr(request: Request, env: OcrEnv, fetchImpl: typeof fetch = fetch, timeoutMs?: number): Promise<Response> {
   if (request.method !== 'POST') return fail(405, 'method_not_allowed')
   if (!env.GEMINI_API_KEY) return fail(503, 'ocr_unavailable') // fast: before reading the body
 
@@ -75,8 +94,16 @@ export async function handleOcr(request: Request, env: OcrEnv, fetchImpl: typeof
 
   const model = env.GEMINI_MODEL || DEFAULT_MODEL
   const url = `https://generativelanguage.googleapis.com/v1beta/models/${encodeURIComponent(model)}:generateContent`
+  const limit = timeoutMs ?? timeoutFromEnv(env, UPSTREAM_TIMEOUT_MS)
+  const thinking = thinkingFromEnv(env)
   const controller = new AbortController()
-  const timer = setTimeout(() => controller.abort(), timeoutMs)
+  const timer = setTimeout(() => controller.abort(), limit)
+  const started = Date.now()
+  // Diagnostics only: upstream time and status code. Never the image, the key or the upstream body.
+  const diag = (status?: number): Record<string, string> => ({
+    'server-timing': `upstream;dur=${Date.now() - started}`,
+    ...(status ? { 'x-upstream-status': String(status) } : {}),
+  })
   let upstream: Response
   try {
     upstream = await fetchImpl(url, {
@@ -85,15 +112,16 @@ export async function handleOcr(request: Request, env: OcrEnv, fetchImpl: typeof
       headers: { 'content-type': 'application/json', 'x-goog-api-key': env.GEMINI_API_KEY },
       body: JSON.stringify({
         contents: [{ role: 'user', parts: [{ text: PROMPTS[mode] }, { inline_data: { mime_type: 'image/jpeg', data: raw } }] }],
-        generationConfig: { temperature: 0, responseMimeType: 'application/json', responseSchema: SCHEMAS[mode] },
+        generationConfig: { temperature: 0, responseMimeType: 'application/json', responseSchema: SCHEMAS[mode], ...(thinking ? { thinkingConfig: thinking } : {}) },
       }),
     })
   } catch (e) {
-    return fail((e as { name?: string })?.name === 'AbortError' ? 504 : 502, (e as { name?: string })?.name === 'AbortError' ? 'timeout' : 'upstream_error')
+    const aborted = (e as { name?: string })?.name === 'AbortError'
+    return fail(aborted ? 504 : 502, aborted ? 'timeout' : 'upstream_error', diag())
   } finally {
     clearTimeout(timer)
   }
-  if (!upstream.ok) return fail(502, 'upstream_error') // status only; the upstream body is not echoed or logged
+  if (!upstream.ok) return fail(502, 'upstream_error', diag(upstream.status)) // status only; the upstream body is not echoed or logged
 
   let parsed: unknown
   try {
@@ -101,9 +129,9 @@ export async function handleOcr(request: Request, env: OcrEnv, fetchImpl: typeof
     const text = out.candidates?.[0]?.content?.parts?.map((p) => p.text ?? '').join('') ?? ''
     parsed = JSON.parse(text.replace(/^```(?:json)?\s*|\s*```$/g, ''))
   } catch {
-    return fail(502, 'unreadable_output')
+    return fail(502, 'unreadable_output', diag(upstream.status))
   }
-  return mode === 'rx' ? json({ lines: sanitizeRxLines(parsed) }) : json(sanitizeStrip(parsed))
+  return json(mode === 'rx' ? { lines: sanitizeRxLines(parsed) } : sanitizeStrip(parsed), 200, diag())
 }
 
 /** Pages entry point (all methods; anything but POST gets 405). */
