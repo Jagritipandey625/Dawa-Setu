@@ -19,7 +19,7 @@ Free-list levels from: public/data/free_lists.json (#10).
 Freshness mix (at app load): 12-72 h: 18310, <=12 h: 30742, >72 h: 4715, no timestamp: 4855
 
 ## D5 patient taps (`public/data/radar.seed.json`)
-1533 taps over 14 days; Not given 39%.
+1534 taps over 14 days; Not given 40%.
 
 Hotspots:
 - `telmisartan:40:mg|tablet|IR` at Balrampur Hospital, Lucknow (District Hospital), Awanti Bai Mahila Hospital, Urban Health Centre, Maulviganj (6 days)

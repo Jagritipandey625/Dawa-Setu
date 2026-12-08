@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "version": "460b3010f6c9",
+ "version": "9198b4f94682",
  "dataAsOf": "2026-12-08",
  "note": "Bundle index (#8). Every file has a kind: real (public source as published), derived (built by our scripts from public sources), demo (generated; shown with a Demo tag).",
  "files": [
@@ -133,9 +133,9 @@
   {
    "name": "radar.seed.json",
    "kind": "demo",
-   "bytes": 210089,
-   "gzipBytes": 11331,
-   "sha256": "5c21f17e9b78f42a",
+   "bytes": 210233,
+   "gzipBytes": 11332,
+   "sha256": "2bf08d9f8064fa1b",
    "sources": [
     {
      "id": "make_demo_data",

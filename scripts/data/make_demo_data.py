@@ -298,9 +298,12 @@ class Gen:
                     if t <= ANCHOR:
                         taps.append((g["id"], k, "not_given" if self.rng.random() < 0.9 else "got", t))
             hotspots.append({"key": k, "facilities": [g["name"] for g in near], "days": days})
-        # demo: two "Got it" taps today for atorvastatin at the demo facility -> mixed with the counter's old "out"
+        # demo: "counter mixed reports" for atorvastatin at the demo facility: two "Got it" taps today and one
+        # "Not given" this morning, on top of the counter's old "out" -> the confidence engine says mixed (validator
+        # R7 needs all four outlooks on the demo path; with only the two "Got it" taps it read recently_in).
         for h in (10, 11):
             taps.append((DEMO_FACILITY, "atorvastatin_calcium:10:mg|tablet|IR", "got", ANCHOR.replace(hour=h, minute=20)))
+        taps.append((DEMO_FACILITY, "atorvastatin_calcium:10:mg|tablet|IR", "not_given", ANCHOR.replace(hour=9, minute=20)))
 
         taps.sort(key=lambda x: (x[3], x[0], x[1]))
         rows = [{"facilityId": f, "key": k, "status": s, "ageHours": r1((ANCHOR - t).total_seconds() / 3600),
