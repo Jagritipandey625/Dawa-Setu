@@ -62,7 +62,7 @@ export interface OutletsFile {
 /** One free-list entry (#10). Keys are exact composition keys, or `saltId|form|release` for `molecule_form`. */
 export interface FreeListEntry {
   level: FacilityLevel
-  /** 'NLEM_2022' | 'NHSRC_AAM_EML' | later 'NHSRC_EDL' (#29). */
+  /** 'NLEM_2022' | 'NHSRC_EDL' (facility-wise EDL, #29) | 'NHSRC_AAM_EML'. */
   source: string
   sourceRef: SourceRef
   /** 'exact' = same key; 'molecule_form' = strength not given in the list (label only, never an alternative). */
