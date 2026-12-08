@@ -31,8 +31,13 @@ Without a key, `POST /api/ocr` answers `503 {"error":"ocr_unavailable"}` at once
 4. Deploy: `npm run pages:deploy` -> prints the `https://<hash>.dawa-setu.pages.dev` URL; production is
    `https://dawa-setu.pages.dev` when deployed from `main`.
 
-Later secrets / bindings, added with the features that need them: `SHEETS_API_KEY`, `STOCK_SHEETS` (#37),
-`COUNTER_PIN` (#33), KV namespace `DS_KV` (#37, #41) in `wrangler.toml`.
+Counter mode (#33) needs, once:
+- KV: `npm run cf -- kv namespace create DS_KV` -> add the printed id to `wrangler.toml` as
+  `[[kv_namespaces]]` `binding = "DS_KV"`, `id = "<id>"` (the id is not a secret).
+- PIN: `npm run cf -- pages secret put COUNTER_PIN --project-name dawa-setu` (a demo PIN, typed at the prompt).
+Locally, `npm run pages:dev` binds a local KV (`--kv DS_KV`) and reads `COUNTER_PIN` from `.dev.vars`.
+
+Later: `SHEETS_API_KEY`, `STOCK_SHEETS` (#37).
 
 ## After each deploy
 - Open the app on the demo phones, close and reopen once so the new service worker takes over.
