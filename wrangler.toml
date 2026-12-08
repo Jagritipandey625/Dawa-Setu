@@ -7,6 +7,11 @@ compatibility_date = "2026-12-01"
 
 [vars]
 GEMINI_MODEL = "gemini-flash-lite-latest"
+# Outlet stock sheets for /api/stock (#36/#37), a JSON string; sheet ids are not secret (the key SHEETS_API_KEY is).
+# Format: [{"outletId":"ja_PMBJK03980","sheetId":"<spreadsheet id>","range":"A:R","dataSource":"sample_sheet"}, ...]
+# or {"ja_PMBJK03980":"<spreadsheet id>[/<range>]", ...}. Our demo sheets are "sample_sheet" (Demo tag); "live_sheet" only
+# for a real outlet's own sheet. Empty -> /api/stock answers 503 and the app keeps its cached / demo stock.
+STOCK_SHEETS = "[]"
 
 [[kv_namespaces]]
 binding = "DS_KV"
