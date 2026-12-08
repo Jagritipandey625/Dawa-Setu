@@ -1,0 +1,102 @@
+import { describe, expect, it } from 'vitest'
+import { fileURLToPath } from 'node:url'
+import { readFileSync } from 'node:fs'
+import type { Product } from '../core/types'
+import { BUNDLE_FILES, parseBundle } from '../data'
+import type { BundleFiles } from '../data/loadBundle'
+import { buildPlan } from './plan'
+
+/**
+ * The demo path, checked end to end against the real bundle and the real cascade
+ * (#12 buildMedicinePlan, #11 govtFree, #39 stockScore).
+ * These assert the rules that must never break, not cosmetics.
+ */
+
+const NOW = new Date('2026-12-09T06:00:00Z')
+const BALRAMPUR = 'govt_osm_way_212503396'
+
+function readBundle() {
+  const files = Object.fromEntries(
+    Object.entries(BUNDLE_FILES).map(([key, file]) => [
+      key,
+      JSON.parse(readFileSync(fileURLToPath(new URL(`../../public/data/${file}`, import.meta.url)), 'utf8')),
+    ]),
+  ) as unknown as BundleFiles
+  return parseBundle(files, NOW)
+}
+
+const bundle = readBundle()
+const facility = bundle.outletById.get(BALRAMPUR)
+
+function planFor(productIds: string[]) {
+  if (!facility) throw new Error('demo facility missing from the bundle')
+  const lines = productIds.map((id, i) => {
+    const chosen = bundle.byId.get(id)
+    if (!chosen) throw new Error(`demo product ${id} missing from the bundle`)
+    return { id: `rx_${i}`, chosen: chosen as Product }
+  })
+  return buildPlan(bundle, facility, lines, NOW)
+}
+
+describe('demo plan at Balrampur Hospital', () => {
+  it('has the demo facility, at District Hospital level, with its campus Kendra', () => {
+    expect(facility).toBeTruthy()
+    expect(facility?.level).toBe('DH')
+    expect(facility?.lowCostOnCampus?.some((c) => c.kind === 'ja')).toBe(true)
+  })
+
+  it('does not claim metformin 500 SR is free — NLEM lists the IR, not the SR', () => {
+    const [line] = planFor(['p_15042'])
+    expect(line?.product.releaseType).toBe('SR')
+    expect(line?.govt.listed).toBe(false)
+    expect(line?.govt.match).toBeNull()
+  })
+
+  it('offers only same-key alternatives, so SR never becomes IR', () => {
+    const [line] = planFor(['p_15042'])
+    expect(line?.ja?.product.key).toBe(line?.product.key)
+    expect(line?.ja?.product.releaseType).toBe('SR')
+  })
+
+  it('shows amlodipine 5 mg as listed free at this level', () => {
+    const [line] = planFor(['p_1721'])
+    expect(line?.govt.listed).toBe(true)
+    expect(line?.govt.match).toBe('exact')
+    expect(line?.govt.askFor.genericName).toContain('Amlodipine')
+    expect(line?.govt.askFor.release).toBe('IR')
+  })
+
+  it('hard-stops levothyroxine: no alternatives in any tier', () => {
+    const [line] = planFor(['p_33839'])
+    expect(line?.hardStop).toBe(true)
+    expect(line?.ja).toBeNull()
+    expect(line?.private).toBeNull()
+    expect(line?.govt.askFor.jaProductName).toBeNull()
+  })
+
+  it('never invents a price: a missing price stays null', () => {
+    const lines = planFor(['p_15042', 'p_1721', 'p_32626', 'p_19307'])
+    for (const line of lines) {
+      expect(line.private?.ceilingPpu ?? null).toBeNull()
+      if (line.ja && line.ja.ppu !== null) expect(line.ja.ppu).toBeGreaterThan(0)
+      if (line.ja && line.ja.saving !== null) expect(line.ja.saving).toBeGreaterThan(0)
+    }
+  })
+
+  it('ranks outlets without reordering the tiers', () => {
+    const [line] = planFor(['p_32626'])
+    expect(line?.ja?.outlets.length).toBeGreaterThan(0)
+    // Every ranked outlet carries an outlook, and an outlook with no evidence stays UNKNOWN.
+    for (const ranked of line?.ja?.outlets ?? []) {
+      if (!ranked.outlook.newest) expect(ranked.outlook.confidence).toBe('UNKNOWN')
+    }
+  })
+
+  it('builds a line for every confirmed medicine, in order', () => {
+    const ids = ['p_15042', 'p_1721', 'p_32626', 'p_19307', 'p_33839']
+    const lines = planFor(ids)
+    expect(lines).toHaveLength(ids.length)
+    expect(lines.map((l) => l.product.id)).toEqual(ids)
+    expect(lines.every((l) => l.status === 'pending')).toBe(true)
+  })
+})

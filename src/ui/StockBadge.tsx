@@ -1,14 +1,15 @@
-import type { Confidence, VerificationSource } from '../core/types'
+import type { Confidence, StockOutlook, VerificationSource } from '../core/types'
 import { DemoTag } from './DemoTag'
 import { Icon } from './icons'
 import { useT } from './lang'
-import { stockBadgeFor, type BadgeTone } from './badge'
+import { stockBadgeFor, stockBadgeForOutlook, type BadgeTone } from './badge'
 import { agoLabel } from './time'
 
 const TONES: Record<BadgeTone, string> = {
   teal: 'border-teal bg-teal-tint text-navy',
   amber: 'border-amber bg-amber-tint text-navy',
   grey: 'border-grey bg-grey-tint text-navy',
+  red: 'border-red bg-red-tint text-navy',
 }
 
 /**
@@ -21,6 +22,7 @@ export function StockBadge({
   lastUpdatedAt,
   now,
   source,
+  outlook,
   demo = false,
   className = '',
 }: {
@@ -28,13 +30,19 @@ export function StockBadge({
   lastUpdatedAt: string | null
   now: Date
   source?: VerificationSource | null
+  /** From the confidence engine (#39). When given it decides the word, not `confidence`. */
+  outlook?: StockOutlook | null
   demo?: boolean
   className?: string
 }) {
   const tr = useT()
   const ago = agoLabel(lastUpdatedAt, now)
   // No timestamp -> no claim, whatever the caller passed in (CLAUDE.md §2).
-  const spec = ago ? stockBadgeFor(confidence, source) : stockBadgeFor('UNKNOWN')
+  const spec = !ago
+    ? stockBadgeFor('UNKNOWN')
+    : outlook
+      ? stockBadgeForOutlook(outlook)
+      : stockBadgeFor(confidence, source)
   const word = tr(spec.key, ago ? { ago: tr(ago.key, ago.params) } : undefined)
 
   return (
