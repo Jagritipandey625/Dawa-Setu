@@ -427,7 +427,7 @@ signals (local + remote). Each piece gets a weight `w = base(source) × 0.5^(age
 | `patient_report` / patient signal | 0.5 | 12 h |
 
 `in_stock` adds `+w`, `out_of_stock` adds `−w`. Output `StockOutlook`:
-- `evidence = Σw`; `evidence < 0.5` → `outlook: 'unknown'`.
+- `evidence = Σw`; `evidence < 0.1` → `outlook: 'unknown'` (was 0.5; changed so one patient tap can count, T27 — DECISIONS D8).
 - else `net = Σ signed w`; `net > 0.3·evidence` → `recently_in`; `net < −0.3·evidence` → `recently_out`; else `mixed`.
 - `newest` = the most recent piece (source + ts) → `confidenceOf(newest)` gives VERIFIED/ESTIMATED/UNKNOWN.
 - `strength` = 1–5 (evidence bucketed) — shown only inside the "How do we know?" sheet, never as a probability.

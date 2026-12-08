@@ -123,7 +123,7 @@ class Gen:
     def free_list_levels(self) -> tuple[dict[str, set[str]], str]:
         fl = ROOT / "public/data/free_lists.json"
         if fl.exists():  # issue #10 output wins
-            data = json.loads(fl.read_text(encoding="utf-8"))
+            data = json.loads(fl.read_text(encoding="utf-8"))["lists"]
             out = {k: {e["level"] for e in v if e.get("match") == "exact"} for k, v in data.items()}
             return {k: v for k, v in out.items() if v}, "public/data/free_lists.json (#10)"
         # Interim until #10: exact match of (base molecule, strength, unit) + form + release against NLEM 2022 rows.

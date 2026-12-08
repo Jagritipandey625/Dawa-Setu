@@ -1,3 +1,12 @@
 // Pure TypeScript logic: no React, no fetch, inject `now`. Owner: Manoj. See docs/PLAN.md §6.
 export * from './types'
 export { buildKey, sameComposition, trimScale } from './compositionKey'
+export { confidenceOf, hoursSince, VERIFIED_MAX_HOURS, ESTIMATED_MAX_HOURS } from './freshness'
+export { haversineKm, mapsUrl, formatDistance } from './geo'
+export type { LatLng } from './geo'
+export { listedFree, counterSlip } from './govtFree'
+export type { FreeLists, FreeListing } from './govtFree'
+export { buildMedicinePlan, planTiers, indexStock } from './cascade'
+export type { CascadeContext, OutlookOf } from './cascade'
+export { scoreStock, badgeKind, makeOutlookOf, parseEvidenceLine, rowEvidence, signalEvidence, WEIGHTS, MIN_EVIDENCE } from './stockScore'
+export type { Evidence, EvidenceLine, BadgeKind } from './stockScore'

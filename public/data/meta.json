@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "version": "3b8c94e9d2a5",
+ "version": "460b3010f6c9",
  "dataAsOf": "2026-12-08",
  "note": "Bundle index (#8). Every file has a kind: real (public source as published), derived (built by our scripts from public sources), demo (generated; shown with a Demo tag).",
  "files": [
@@ -95,11 +95,32 @@
    ]
   },
   {
+   "name": "free_lists.json",
+   "kind": "derived",
+   "bytes": 96756,
+   "gzipBytes": 2387,
+   "sha256": "1b3f2c1b1e5bf82e",
+   "sources": [
+    {
+     "id": "nlem_2022",
+     "name": "National List of Essential Medicines 2022",
+     "url": "https://qps.nhsrcindia.org/sites/default/files/2022-09/nlem2022.pdf",
+     "date": "2022-09"
+    },
+    {
+     "id": "nhsrc_aam_eml",
+     "name": "NHSRC Essential Medicines List, AAM-PHC/UPHC (names only; confirms NLEM PHC keys)",
+     "url": null,
+     "date": null
+    }
+   ]
+  },
+  {
    "name": "stock.demo.json",
    "kind": "demo",
-   "bytes": 1077674,
-   "gzipBytes": 263512,
-   "sha256": "ac3e6b675d57071b",
+   "bytes": 1086630,
+   "gzipBytes": 266592,
+   "sha256": "690abfb647dea0bc",
    "sources": [
     {
      "id": "make_demo_data",
@@ -112,9 +133,9 @@
   {
    "name": "radar.seed.json",
    "kind": "demo",
-   "bytes": 210851,
-   "gzipBytes": 11252,
-   "sha256": "45f1dc0f48aca751",
+   "bytes": 210089,
+   "gzipBytes": 11331,
+   "sha256": "5c21f17e9b78f42a",
    "sources": [
     {
      "id": "make_demo_data",
