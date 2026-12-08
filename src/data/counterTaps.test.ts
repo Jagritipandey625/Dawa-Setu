@@ -98,3 +98,16 @@ describe('fetchCounterTaps + mergeCounterRows (two-device view)', () => {
     expect(mergeCounterRows([b], [a])).toEqual([b])
   })
 })
+
+describe('counterStock (plan input)', () => {
+  it('merges this device with the cached remote taps; survives a bad cache', async () => {
+    const { cacheRemoteRows, counterStock, COUNTER_REMOTE_KEY } = await import('./counterTaps')
+    const s = store()
+    const mine = recordCounterTap(s, { outletId: OUT, key: K, status: 'in_stock', now: NOW })
+    const theirs = toRow({ outletId: 'ja_PMBJK03980', key: K, status: 'out_of_stock', ts: NOW.toISOString() })
+    cacheRemoteRows(s, [theirs, toRow({ outletId: OUT, key: K, status: 'out_of_stock', ts: '2026-12-09T07:00:00.000Z' })])
+    expect(counterStock(s)).toEqual([theirs, mine]) // the older remote row for OUT is replaced by this device's newer tap
+    s.setItem(COUNTER_REMOTE_KEY, 'garbage')
+    expect(counterStock(s)).toEqual([mine])
+  })
+})

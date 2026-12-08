@@ -175,3 +175,15 @@ export function mergeCounterRows(local: readonly StockRow[], remote: readonly St
   }
   return [...best.values()]
 }
+
+export const COUNTER_REMOTE_KEY = 'ds.counterRemote'
+
+/** Keep the last successful GET /api/stock/tap result, so the plan has it offline too. */
+export function cacheRemoteRows(store: KeyValueStore, rows: readonly StockRow[]): void {
+  store.setItem(COUNTER_REMOTE_KEY, JSON.stringify(rows.slice(0, 2000)))
+}
+
+/** All counter rows this device knows: its own taps + the last fetched remote taps, newest per outlet + key. */
+export function counterStock(store: KeyValueStore): StockRow[] {
+  return mergeCounterRows(localCounterRows(store), readList(store, COUNTER_REMOTE_KEY, isRow))
+}
