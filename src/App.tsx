@@ -1,13 +1,36 @@
-// Placeholder screen for issue #1 (setup check only).
-// Replaced by the step machine (#5) and screens (#15+). Real UI text must come from src/i18n (#4).
-export default function App() {
+import { useEffect, useState } from 'react'
+import UiGallery from './screens/UiGallery'
+import { AppShell, DemoRibbon, Footer, useT } from './ui'
+
+// Placeholder home screen until the step machine (#5) and S1 (#15) land.
+// All text comes from src/i18n (#4).
+function Home() {
+  const tr = useT()
   return (
-    <main className="mx-auto flex min-h-dvh max-w-[480px] flex-col justify-center gap-3 bg-slate-100 p-6 text-slate-900">
-      <h1 className="text-4xl font-bold">दवा सेतु</h1>
-      <p className="text-lg font-semibold">Dawa Setu</p>
-      <p className="text-base">
-        हिंदी फ़ॉन्ट जाँच: मुफ़्त सरकारी दवा पहले — Setup check for issue #1.
-      </p>
-    </main>
+    <AppShell>
+      <DemoRibbon />
+      <main className="flex flex-1 flex-col justify-center gap-3 p-6">
+        <h1 className="text-4xl font-bold">{tr('app.name')}</h1>
+        <p className="text-base">{tr('app.tagline')}</p>
+        <p className="text-sm text-grey">
+          <a className="underline" href="#ui">
+            /#ui
+          </a>
+        </p>
+      </main>
+      <Footer />
+    </AppShell>
   )
+}
+
+export default function App() {
+  const [hash, setHash] = useState(() => window.location.hash)
+
+  useEffect(() => {
+    const onHashChange = () => setHash(window.location.hash)
+    window.addEventListener('hashchange', onHashChange)
+    return () => window.removeEventListener('hashchange', onHashChange)
+  }, [])
+
+  return hash === '#ui' ? <UiGallery /> : <Home />
 }
