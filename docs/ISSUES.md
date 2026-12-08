@@ -495,7 +495,7 @@ How to use:
 **Owner:** M (screen file in `src/screens/` by agreement with J) · **Labels:** P1, ai, ui · **Depends on:** #16, #23 · **Est:** 1.5 h · **Plan:** §4.3 S2
 - `<input type="file" accept="image/*" capture="environment">`.
 - Compress on a canvas to ≤1600 px JPEG at quality 0.8 (shared helper reused by #45).
-- POST with a 4 s `AbortController` timeout.
+- POST with an 8 s `AbortController` timeout (DECISIONS D10; was 4 s).
 - Each OCR line → `nameMatcher.top3` → S3 cards.
 - Timeout, error or offline → S3 with type-ahead open and the message "Couldn't read the photo — type the name".
 **Acceptance:**

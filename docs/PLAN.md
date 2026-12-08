@@ -176,7 +176,7 @@ sheet edit on B changes the badge on A after "Refresh stock"; a "Not given" on A
 | ID | Screen | Content | Must-haves |
 |---|---|---|---|
 | S1 | **Home** | App name + tagline; "Take a photo of the prescription" (primary), "Type the medicine name" (secondary), "Check a medicine strip" (tertiary); **"Which hospital are you at?"** facility picker (nearest govt facilities if location allowed, else searchable list); language toggle | Demo-data ribbon; works offline |
-| S2 | **Photo / OCR** | Camera or gallery input → compress to ≤1600 px JPEG → `/api/ocr` → "Reading the prescription…" | 4 s timeout → S3 type-ahead with "Couldn't read the photo — type the name" |
+| S2 | **Photo / OCR** | Camera or gallery input → compress to ≤1600 px JPEG → `/api/ocr` → "Reading the prescription…" | 8 s timeout (D10) → S3 type-ahead with "Couldn't read the photo — type the name" |
 | S3 | **Confirm medicines** | One card per line: OCR text as read + **top-3 candidate chips** (none pre-selected) + "None of these → type the name"; add/remove line | **Human gate 1**; score <0.45 → no chips; Tier-0 (name-only) items marked "Composition not known — show this to the pharmacist" |
 | S4 | **Medicine plan** | Per medicine card: `CompositionLine`; ① govt badge ("Listed as free · CHC level" + source chip) **plus the facility counter's stock badge**; ② JA price/unit + saving + nearest Kendra badge; ③ private = legal max price; hard-stop banner when DNS | Fixed tier order; no ✅ on alternatives; `SourceChip` on every number |
 | S5 | **Counter slip** | Big-type list "Ask for these medicines at the counter": generic, strength, form, release (brand in small text). Each row: **Got it** / **Not given**, one tap, undo toast | Text ≥20 px; works offline; every tap records a signal |
@@ -560,8 +560,8 @@ export interface StripCheckResult { result: 'flagged' | 'no_match' | 'need_more'
   judge quality or authenticity."*
 - `temperature: 0`, `responseMimeType: application/json`. Model from env `GEMINI_MODEL` (a current Flash model),
   key from env `GEMINI_API_KEY` (Pages secret).
-- Server: 3.5 s upstream timeout; reject images > 2 MB; no logging of image bodies.
-- Client: 4 s timeout → on fail, go to manual entry / type-ahead. The app is fully usable without the proxy.
+- Server: 7.5 s upstream budget with one retry on 429/500/503 (DECISIONS D10); reject images > 2 MB; no logging of image bodies.
+- Client: 8 s timeout → on fail, go to manual entry / type-ahead. The app is fully usable without the proxy.
 - **Never** send real patient prescriptions; use the synthetic demo slips and mock strips (§12.2).
 
 ### 7.4 Offline / PWA
