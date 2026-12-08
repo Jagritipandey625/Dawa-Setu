@@ -1,3 +1,4 @@
+import { useMemo } from 'react'
 import { useSession } from '../store'
 import {
   AppShell,
@@ -21,7 +22,8 @@ export default function S6Replan() {
   const planLines = useSession((s) => s.planLines)
   const facility = useSession((s) => s.facility)
   const setStep = useSession((s) => s.setStep)
-  const now = new Date()
+  // One clock per render pass, so every badge on the screen agrees.
+  const now = useMemo(() => new Date(), [])
 
   const missing = planLines.filter((l) => l.status === 'not_got')
   const campusKendraId = facility?.lowCostOnCampus?.find((c) => c.kind === 'ja')?.outletId ?? null

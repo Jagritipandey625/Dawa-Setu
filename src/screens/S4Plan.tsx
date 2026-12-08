@@ -1,3 +1,4 @@
+import { useMemo } from 'react'
 import { formatDistance, mapsUrl } from '../core/geo'
 import type { PlanLine, RankedOutlet } from '../core/types'
 import { useSession } from '../store'
@@ -143,7 +144,8 @@ export default function S4Plan() {
   const tr = useT()
   const planLines = useSession((s) => s.planLines)
   const setStep = useSession((s) => s.setStep)
-  const now = new Date()
+  // One clock per render pass, so every badge on the screen agrees.
+  const now = useMemo(() => new Date(), [])
 
   return (
     <AppShell>

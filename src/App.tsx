@@ -1,4 +1,6 @@
 import { useEffect, useState } from 'react'
+import About from './screens/About'
+import Radar from './screens/Radar'
 import S1Home from './screens/S1Home'
 import S3Confirm from './screens/S3Confirm'
 import S4Plan from './screens/S4Plan'
@@ -27,6 +29,10 @@ export default function App() {
   let screen
   if (hash === '#ui') {
     screen = <UiGallery />
+  } else if (hash === '#radar') {
+    screen = <Radar />
+  } else if (hash === '#about') {
+    screen = <About />
   } else {
     switch (step) {
       case 'confirm':
