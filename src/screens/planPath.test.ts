@@ -5,7 +5,9 @@ import type { Product } from '../core/types'
 import { BUNDLE_FILES, parseBundle } from '../data'
 import type { BundleFiles } from '../data/loadBundle'
 import { buildNameIndex, search } from '../core/nameMatcher'
-import { buildPlan } from './plan'
+import { checkStrip } from '../core/stripCheck'
+import { remainingLines, replan } from '../core/planner'
+import { buildPlan, buildPlanContext } from './plan'
 
 /**
  * The demo path, checked end to end against the real bundle and the real cascade
@@ -115,5 +117,37 @@ describe('demo prescription on S3 (human gate 1)', () => {
       expect(shortlist.length).toBeLessThanOrEqual(3)
       expect(shortlist.map((p) => p.id), product!.name).toContain(id)
     }
+  })
+})
+
+describe('S11 strip check on the real bundle (#44)', () => {
+  it('covers at least one CDSCO month and carries the demo rows with fictional makers', () => {
+    expect(bundle.nsq.months.length).toBeGreaterThan(0)
+    expect(bundle.nsq.rows.some((r) => r.demo)).toBe(true)
+  })
+
+  it('flags the demo strip by batch + product, and never flags an unknown batch', () => {
+    const demo = bundle.nsq.rows.find((r) => r.demo)!
+    const hit = checkStrip({ product: demo.product, batchNo: demo.batchNo, manufacturer: '' }, bundle.nsq)
+    expect(hit.result).toBe('flagged')
+    const miss = checkStrip({ product: demo.product, batchNo: 'ZZ00000', manufacturer: '' }, bundle.nsq)
+    expect(miss.result).toBe('no_match')
+    expect(miss.monthsChecked).toEqual(bundle.nsq.months)
+  })
+})
+
+describe('S6 re-plan on the real bundle (#21)', () => {
+  it('re-plans Telma "Not given" to Jan Aushadhi first; private never before JA; hard stops never in a stop', () => {
+    const lines = planFor(['p_32626', 'p_33839']).map((l) => ({ ...l, status: 'not_got' as const }))
+    const ctx = buildPlanContext(bundle, facility ?? null, NOW, [], [])
+    const result = replan(remainingLines(lines), ctx)
+
+    const tiers = result.stops.map((s) => s.tier)
+    expect(tiers.indexOf('private') === -1 || tiers.lastIndexOf('jan_aushadhi') < tiers.indexOf('private')).toBe(true)
+    const telmaStop = result.stops.find((s) => s.lines.some((l) => l.rxLineId === lines[0]!.rxLineId))
+    if (telmaStop) expect(telmaStop.tier).toBe('jan_aushadhi')
+    const thyronormId = lines[1]!.rxLineId
+    expect(result.stops.some((s) => s.lines.some((l) => l.rxLineId === thyronormId))).toBe(false)
+    expect(result.hardStops).toContain(thyronormId)
   })
 })

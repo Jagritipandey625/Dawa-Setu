@@ -1,6 +1,7 @@
 import { useRef } from 'react'
 import { SIGNALS_STORAGE_KEY, readSignals, record } from '../core/signals'
 import type { PatientSignal, PlanLine } from '../core/types'
+import { flushSignals } from '../data/signalsSync'
 import { useSession } from '../store'
 import {
   AppShell,
@@ -130,7 +131,12 @@ export default function S5Slip() {
           <BigButton
             icon="counter"
             disabled={unanswered > 0}
-            onClick={() => setStep(anyMissing ? 'replan' : 'summary')}
+            onClick={() => {
+              // Answers are final now (no more undo here): send the anonymous taps so the department radar
+              // on other phones sees them. Offline -> they stay queued and go on the next reconnect.
+              if (typeof localStorage !== 'undefined') void flushSignals(localStorage)
+              setStep(anyMissing ? 'replan' : 'summary')
+            }}
           >
             {tr('s5.allAnswered')}
           </BigButton>

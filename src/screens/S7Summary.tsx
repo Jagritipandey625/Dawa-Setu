@@ -29,6 +29,9 @@ export default function S7Summary() {
         </Card>
 
         <div className="mt-auto flex flex-col gap-2">
+          <BigButton variant="secondary" icon="info" onClick={() => (window.location.hash = '#strip')}>
+            {tr('s1.checkStrip')}
+          </BigButton>
           <BigButton
             icon="refresh"
             onClick={() => {

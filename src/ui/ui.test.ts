@@ -2,10 +2,10 @@ import { describe, expect, it } from 'vitest'
 import { fileURLToPath } from 'node:url'
 import { readFileSync, readdirSync } from 'node:fs'
 import { join } from 'node:path'
-import type { Comp } from '../core/types'
+import type { Comp, StockOutlook } from '../core/types'
 import { strings } from '../i18n/strings'
 import { compositionText } from './composition'
-import { stockBadgeFor } from './badge'
+import { evidenceText, stockBadgeFor, stockBadgeForOutlook, strengthWord } from './badge'
 import { agoLabel } from './time'
 
 // Issue #3. Design system: docs/PLAN.md §8. Copy rules: CLAUDE.md §2.
@@ -120,5 +120,54 @@ describe('no hard-coded UI text (#3 acceptance)', () => {
   it('keeps every Hindi string in src/i18n', () => {
     const offenders = filesUnder(SRC).filter((f) => hasDevanagari(readFileSync(f, 'utf8')))
     expect(offenders.map((f) => f.slice(SRC.length + 1)), offenders.join('\n')).toEqual([])
+  })
+})
+
+describe('StockBadge v2 + How do we know? (#40)', () => {
+  const ts = '2026-12-09T08:00:00Z'
+  const o = (outlook: StockOutlook['outlook'], confidence: StockOutlook['confidence']): StockOutlook => ({
+    outlook,
+    confidence,
+    strength: 3,
+    newest: { source: 'outlet_sheet', ts, dataSource: 'sample_sheet' },
+    lines: [],
+  })
+
+  it('gives all five badge kinds a distinct word and icon', () => {
+    const specs = [
+      stockBadgeForOutlook(o('recently_in', 'VERIFIED')),
+      stockBadgeForOutlook(o('recently_in', 'ESTIMATED')),
+      stockBadgeForOutlook(o('recently_out', 'VERIFIED')),
+      stockBadgeForOutlook(o('mixed', 'ESTIMATED')),
+      stockBadgeForOutlook(o('unknown', 'UNKNOWN')),
+    ]
+    expect(new Set(specs.map((s) => s.key)).size).toBe(5)
+    expect(new Set(specs.map((s) => s.icon)).size).toBe(5)
+  })
+
+  it('says Available only for recently in + VERIFIED', () => {
+    const available = (s: { key: string }) => s.key === 'stock.availableSheet' || s.key === 'stock.availableCounter'
+    for (const outlook of ['recently_in', 'recently_out', 'mixed', 'unknown'] as const) {
+      for (const confidence of ['VERIFIED', 'ESTIMATED', 'UNKNOWN'] as const) {
+        const spec = stockBadgeForOutlook(o(outlook, confidence))
+        expect(available(spec), `${outlook}/${confidence}`).toBe(outlook === 'recently_in' && confidence === 'VERIFIED')
+      }
+    }
+    expect(stockBadgeForOutlook({ ...o('recently_in', 'VERIFIED'), newest: null }).key).toBe('stock.unknown')
+  })
+
+  it('puts evidence strength into words, never a number', () => {
+    expect(strengthWord(null)).toBe('how.none')
+    expect(strengthWord(1)).toBe('how.weak')
+    expect(strengthWord(3)).toBe('how.some')
+    expect(strengthWord(5)).toBe('how.strong')
+  })
+
+  it('turns engine evidence lines into i18n keys', () => {
+    expect(evidenceText('sheet|2026-12-09T08:00:00Z')?.key).toBe('evidence.sheetUpdated')
+    expect(evidenceText('counter|2026-12-09T08:00:00Z')?.key).toBe('evidence.fromCounter')
+    expect(evidenceText('patients_got|2')).toEqual({ key: 'evidence.patientsGotToday', params: { n: 2 } })
+    expect(evidenceText('patients_not_given|3')?.key).toBe('evidence.patientsNotGivenToday')
+    expect(evidenceText('nonsense')).toBeNull()
   })
 })
