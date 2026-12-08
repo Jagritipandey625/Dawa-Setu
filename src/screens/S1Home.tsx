@@ -156,6 +156,9 @@ export default function S1Home() {
           <BigButton variant="secondary" icon="pill" disabled={!bundle} onClick={() => setStep('confirm')}>
             {tr('s1.typeName')}
           </BigButton>
+          <BigButton variant="secondary" icon="info" onClick={() => (window.location.hash = '#strip')}>
+            {tr('s1.checkStrip')}
+          </BigButton>
         </div>
       </main>
       <Footer />
