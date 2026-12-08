@@ -1,5 +1,6 @@
 import { describe, expect, it } from 'vitest'
-import { basicOutlook, buildMedicinePlan, planTiers, type CascadeContext } from './cascade'
+import { buildMedicinePlan, planTiers, type CascadeContext } from './cascade'
+import { makeOutlookOf } from './stockScore'
 import type { FreeListEntryLike } from './govtFree'
 import { CASCADE, type CompositionKey, type Outlet, type Product, type StockRow } from './types'
 
@@ -59,7 +60,7 @@ function ctx(over: Partial<CascadeContext> = {}): CascadeContext {
     outletById: new Map(outlets.map((o) => [o.id, o])),
     freeLists: new Map<string, FreeListEntryLike[]>([[K, [{ level: 'DH', match: 'exact', sourceRef: src }]]]),
     stock,
-    outlookOf: basicOutlook(stock, NOW),
+    outlookOf: makeOutlookOf({ stock, now: NOW }),
     now: NOW,
     ...over,
   }
@@ -132,16 +133,5 @@ describe('buildMedicinePlan (#12, PLAN §6.5)', () => {
   it('measures distance from the patient when the location is known', () => {
     const plan = buildMedicinePlan({ rxLineId: 'l1', product: amlopres }, ctx({ location: { lat: 26.95, lng: 81.0 } }))
     expect(plan.ja?.outlets.find((o) => o.outlet.id === 'ja_far')?.distanceKm).toBeCloseTo(0, 5)
-  })
-})
-
-describe('basicOutlook (temporary until #39)', () => {
-  it('uses the newest row: old rows are unknown, out-of-stock rows are recently_out', () => {
-    const o = basicOutlook([row('a', 'in_stock', 100), row('b', 'out_of_stock', 30), row('b', 'in_stock', 50), row('c', 'in_stock', null)], NOW)
-    expect(o('a', K)).toMatchObject({ outlook: 'unknown', confidence: 'UNKNOWN', strength: null })
-    expect(o('b', K)).toMatchObject({ outlook: 'recently_out', confidence: 'ESTIMATED', newest: { source: 'counter_tap', ts: ago(30) } })
-    expect(o('c', K)).toMatchObject({ outlook: 'unknown', newest: null })
-    expect(o('zzz', K).outlook).toBe('unknown')
-    expect(o('a', null).outlook).toBe('unknown')
   })
 })
