@@ -6,5 +6,5 @@ GEMINI_MODEL=gemini-flash-lite-latest
 COUNTER_PIN=change-me
 # Google Sheets API v4 key (read-only, restricted to the Sheets API) for /api/stock (#37). Sheet ids go in STOCK_SHEETS.
 SHEETS_API_KEY=replace-with-your-key
-# Optional local override of wrangler.toml [vars] STOCK_SHEETS (see the format there).
+# Outlet sheets list (a secret in production, see wrangler.toml for the format).
 # STOCK_SHEETS=[{"outletId":"ja_PMBJK03980","sheetId":"replace-with-sheet-id","range":"A:R","dataSource":"sample_sheet"}]

@@ -1,4 +1,4 @@
-# Cloudflare Pages config (issue #25). Secrets (GEMINI_API_KEY, SHEETS_API_KEY, COUNTER_PIN) are set with
+# Cloudflare Pages config (issue #25). Secrets (GEMINI_API_KEY, SHEETS_API_KEY, STOCK_SHEETS, COUNTER_PIN) are set with
 # `npm run cf -- pages secret put <NAME> --project-name dawa-setu` or in the dashboard, never in this file.
 # KV namespace DS_KV: demo counter taps (#33), later patient signals (#41). The id is not a secret.
 name = "dawa-setu"
@@ -7,11 +7,10 @@ compatibility_date = "2026-12-01"
 
 [vars]
 GEMINI_MODEL = "gemini-flash-lite-latest"
-# Outlet stock sheets for /api/stock (#36/#37), a JSON string; sheet ids are not secret (the key SHEETS_API_KEY is).
-# Format: [{"outletId":"ja_PMBJK03980","sheetId":"<spreadsheet id>","range":"A:R","dataSource":"sample_sheet"}, ...]
-# or {"ja_PMBJK03980":"<spreadsheet id>[/<range>]", ...}. Our demo sheets are "sample_sheet" (Demo tag); "live_sheet" only
-# for a real outlet's own sheet. Empty -> /api/stock answers 503 and the app keeps its cached / demo stock.
-STOCK_SHEETS = "[]"
+# Outlet stock sheets for /api/stock (#36/#37): STOCK_SHEETS is set as a Pages secret (not here), so the sheet ids stay
+# out of this public repo. Format: [{"outletId":"ja_PMBJK03980","sheetId":"<spreadsheet id>","range":"A:R",
+# "dataSource":"sample_sheet"}, ...]. Our demo sheets are "sample_sheet" (Demo tag); "live_sheet" only for a real
+# outlet's own sheet. Unset -> /api/stock answers 503 and the app keeps its cached / demo stock.
 
 [[kv_namespaces]]
 binding = "DS_KV"

@@ -11,9 +11,11 @@ login token, cache, logs and temp files inside the repo folder (`.wrangler/`, `t
   signals (`sig:`).
 - Secrets set: `GEMINI_API_KEY` (photo reading, model `gemini-flash-lite-latest`, DECISIONS D10) and `COUNTER_PIN`
   (demo PIN; the value is in the local, gitignored `.dev.vars`).
-- **Not configured yet:** `SHEETS_API_KEY` (secret) and `STOCK_SHEETS` (var in `wrangler.toml`), so `/api/stock`
-  answers 503 `stock_unavailable` and the app uses demo stock plus counter taps. Set both once the outlet sheets
-  exist (#36), then redeploy.
+- Outlet stock sheets (#36): the three demo sheets (`data/demo/sheets/*.csv`, imported into Google Sheets, shared
+  "anyone with the link can view") are listed in the `STOCK_SHEETS` **secret** (kept out of this public repo), with
+  `dataSource: "sample_sheet"` so the app shows them with the Demo tag. `/api/stock` also needs the
+  `SHEETS_API_KEY` secret (a Google Cloud API key restricted to the Sheets API); without it the app uses demo stock
+  plus counter taps. Secrets apply from the next deployment.
 - Checked live from `main`: `/`, manifest, service worker, `/data/*` (incl. `nsq.json`), the sample-prescription
   photo flow (5 lines read -> plan), `/api/signal` GET 200, `/api/stock/tap` 401 with a wrong PIN, and the offline
   cold-start journey in headless Chrome at 360 px (type-ahead -> plan works with the network off; the photo button
@@ -42,7 +44,7 @@ Counter mode (#33) needs, once:
 - PIN: `npm run cf -- pages secret put COUNTER_PIN --project-name dawa-setu` (a demo PIN, typed at the prompt).
 Locally, `npm run pages:dev` binds a local KV (`--kv DS_KV`) and reads `COUNTER_PIN` from `.dev.vars`.
 
-Later: `SHEETS_API_KEY`, `STOCK_SHEETS` (#37).
+Also: `SHEETS_API_KEY`, `STOCK_SHEETS` (#36/#37), both secrets.
 
 ## After each deploy
 - Open the app on the demo phones, close and reopen once so the new service worker takes over.
