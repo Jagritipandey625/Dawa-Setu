@@ -257,7 +257,9 @@ async function readSheet(
   let res: Response
   let body: unknown
   try {
-    res = await deps.fetchImpl(sheetUrl(c), { method: 'GET', signal: controller.signal, headers: { 'x-goog-api-key': key, accept: 'application/json' } })
+    // Call fetch unbound: as a method (deps.fetchImpl(...)) Workers throws "Illegal invocation".
+    const doFetch = deps.fetchImpl
+    res = await doFetch(sheetUrl(c), { method: 'GET', signal: controller.signal, headers: { 'x-goog-api-key': key, accept: 'application/json' } })
     if (!res.ok) return { result: { ...base, error: 'upstream_error', status: res.status }, rows: [], droppedBy: {} }
     body = await res.json()
   } catch (e) {

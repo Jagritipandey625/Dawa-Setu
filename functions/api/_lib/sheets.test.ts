@@ -192,6 +192,19 @@ describe('GET /api/stock (#37, PLAN §7.5)', () => {
     ])
   })
 
+  it('calls fetch unbound, as Workers requires (no "Illegal invocation")', async () => {
+    // Workers' fetch throws when called with a `this` (e.g. as deps.fetchImpl(...)); mimic that.
+    const thisSeen: unknown[] = []
+    const f = function (this: unknown) {
+      thisSeen.push(this)
+      if (this !== undefined) throw new TypeError('Illegal invocation')
+      return Promise.resolve(ok([['name', 'qty'], ['x', 1]]))
+    } as unknown as typeof fetch
+    const env2 = { SHEETS_API_KEY: KEY, STOCK_SHEETS: JSON.stringify({ a_1x: SHEET_A }) }
+    await handleStock(req(), env2, { ids: IDS, fetchImpl: f, now: () => NOW, cache: null })
+    expect(thisSeen).toEqual([undefined])
+  })
+
   it('trims whitespace and quotes a pasted key carries', async () => {
     let sent = ''
     const f = (async (_url: string, init?: RequestInit) => {
