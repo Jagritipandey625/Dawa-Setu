@@ -201,7 +201,14 @@ describe('GET /api/stock (#37, PLAN §7.5)', () => {
     }) as unknown as typeof fetch
     const res = await handleStock(req(), env2, { ids: IDS, fetchImpl: f, now: () => NOW, cache: null })
     expect(res.status).toBe(502)
-    expect(await res.json()).toEqual({ error: 'upstream_error' })
+    expect(await res.json()).toEqual({
+      error: 'upstream_error',
+      sources: [
+        { outletId: 'a_1x', error: 'unreadable', status: null },
+        { outletId: 'b_1x', error: 'unreadable', status: null },
+        { outletId: 'c_1x', error: 'unreadable', status: 200 },
+      ],
+    })
   })
 
   it('30 s edge cache: a second request within the window does not read the sheets again', async () => {

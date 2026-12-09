@@ -1,5 +1,5 @@
 import type { ReactNode } from 'react'
-import { AppShell, BigButton, Card, DemoRibbon, Icon, SourceChip, useT } from '../ui'
+import { AppShell, BigButton, Card, Icon, SourceChip, useT } from '../ui'
 import { useBundle } from './useBundle'
 
 /**
@@ -43,7 +43,6 @@ export default function About() {
 
   return (
     <AppShell>
-      <DemoRibbon />
       <main className="flex flex-1 flex-col gap-4 p-4">
         <h1 className="text-2xl font-bold">{tr('about.title')}</h1>
 
