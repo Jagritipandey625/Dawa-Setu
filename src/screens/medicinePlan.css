@@ -1,0 +1,144 @@
+.screen-frame.plan-frame { max-width: 64rem; }
+.medicine-plan, .plan-medicines { display: grid; align-content: start; gap: 1.35rem; }
+.plan-medicines > li, .plan-medicine { min-width: 0; }
+.plan-header {
+  display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: .8rem 1.5rem;
+  padding-bottom: .4rem;
+}
+.plan-header h1 {
+  color: var(--ink); font-size: clamp(1.8rem, 3.6vw, 2.65rem); font-weight: 700;
+  line-height: 1.25; letter-spacing: -.035em;
+}
+.plan-header p { margin-top: .35rem; color: var(--color-grey); }
+.plan-header .big-button { border-radius: .55rem; font-size: 1rem; }
+
+.plan-medicine {
+  --plan-inset: clamp(.75rem, 2.6vw, 1.5rem);
+  display: grid; gap: .85rem; padding-bottom: var(--plan-inset); border: 1px solid var(--edge);
+  border-radius: 1rem; background: var(--paper); box-shadow: 0 3px 14px rgb(31 62 77 / 5%);
+}
+.plan-medicine-heading {
+  display: flex; align-items: center; gap: 1rem; padding: 1.2rem var(--plan-inset);
+  color: #fff; background: #173f52; border-radius: .93rem .93rem 0 0;
+}
+.plan-medicine-heading > div { min-width: 0; }
+.plan-medicine-symbol, .plan-tier-symbol {
+  display: inline-grid; flex: 0 0 auto; place-items: center; width: 2.7rem; height: 2.7rem;
+  border-radius: .65rem; font-size: 1.42rem;
+}
+.plan-medicine-symbol { color: #a6e3da; background: #26566a; border: 1px solid #467183; }
+.plan-prescribed-label { font-size: .8rem; font-weight: 600; color: #b9dcdf; }
+.plan-medicine-heading h2 { font-size: clamp(1.25rem, 2.4vw, 1.65rem); line-height: 1.4; font-weight: 700; }
+.plan-composition { margin-top: .15rem; line-height: 1.5; color: #e1edf1; }
+.plan-warning, .plan-tier { margin-inline: var(--plan-inset); }
+.plan-tier {
+  border: 1px solid var(--tier-edge); border-radius: .75rem;
+  --tier-pad: clamp(.8rem, 2vw, 1.15rem);
+}
+.plan-free { --tier-tone: #165e4d; --tier-bg: #edf7f2; --tier-edge: #c6dfd1; --tier-icon: #cfeadd; }
+.plan-low-cost { --tier-tone: #205984; --tier-bg: #edf4fb; --tier-edge: #c6d9ea; --tier-icon: #d3e5f6; }
+.plan-private { --tier-tone: #5e4d75; --tier-bg: #f3f0f7; --tier-edge: #dfd7e8; --tier-icon: #e5ddec; }
+.plan-tier-heading {
+  display: flex; align-items: center; gap: .7rem; flex-wrap: wrap;
+  padding: .75rem var(--tier-pad); background: var(--tier-bg); border-radius: inherit; color: var(--tier-tone);
+}
+.plan-free .plan-tier-heading, .plan-option[open] > summary { border-radius: .68rem .68rem 0 0; }
+.plan-tier-symbol { width: 2.35rem; height: 2.35rem; border-radius: .55rem; font-size: 1.25rem; background: var(--tier-icon); }
+.plan-tier-title { min-width: 0; flex: 1 1 9rem; }
+.plan-tier-title strong, h3.plan-tier-title { font-size: 1.06rem; font-weight: 700; line-height: 1.45; }
+.plan-tier-title small { display: block; margin-top: .15rem; font-size: .875rem; color: var(--color-grey); }
+.plan-unlisted {
+  display: inline-flex; align-items: center; gap: .35rem; border-radius: .4rem;
+  padding: .22rem .5rem; background: #fff3d9; color: #744e11; font-size: .875rem; font-weight: 650;
+}
+.plan-unlisted svg, .plan-map svg, .plan-outlet-heading svg { flex-shrink: 0; }
+.plan-free-body, .plan-option-body { padding: .8rem var(--tier-pad); }
+.plan-free-body, .plan-option-body { display: grid; gap: .65rem; }
+.plan-ask-label { color: #456459; font-weight: 600; }
+.plan-ask-name { font-size: clamp(1.23rem, 2.5vw, 1.55rem); font-weight: 700; margin-block: .2rem; }
+.plan-ask-form { font-weight: 600; }
+.plan-listing { margin-top: .25rem; color: #215e4c; font-weight: 600; }
+.plan-list-sources { display: flex; flex-wrap: wrap; align-items: center; gap: .15rem .65rem; }
+.plan-list-sources p, .plan-saving small { color: var(--color-grey); font-size: .875rem; line-height: 1.5; }
+.plan-list-sources .source-credit { min-height: 48px; }
+.plan-option > summary, .plan-counter-details > summary, .plan-other-locations > summary {
+  cursor: pointer; list-style: none; min-height: 48px;
+}
+.plan-option > summary::-webkit-details-marker, .plan-counter-details > summary::-webkit-details-marker,
+.plan-other-locations > summary::-webkit-details-marker { display: none; }
+.plan-option > summary:focus-visible, .plan-counter-details > summary:focus-visible,
+.plan-other-locations > summary:focus-visible { outline: 3px solid #28779e; outline-offset: 2px; }
+.plan-option > summary:hover .plan-tier-title strong, .plan-other-locations > summary:hover,
+.plan-counter-details > summary:hover { text-decoration: underline; text-underline-offset: .16em; }
+.plan-chevron { display: grid; flex: 0 0 auto; place-items: center; width: 1.5rem; height: 1.5rem; color: inherit; }
+.plan-chevron::before {
+  content: ''; width: .52rem; height: .52rem; border: solid currentColor; border-width: 0 2px 2px 0;
+  transform: translateY(-2px) rotate(45deg); transition: transform .16s ease;
+}
+details[open] > summary > .plan-chevron::before { transform: translateY(2px) rotate(225deg); }
+@media (prefers-reduced-motion: reduce) { .plan-chevron::before { transition: none; } }
+.plan-alternative { display: grid; gap: .75rem; align-items: start; }
+.plan-alternative h4 { font-size: 1.1rem; font-weight: 700; line-height: 1.5; }
+.plan-alternative > div > p { margin-top: .2rem; color: var(--color-grey); }
+.plan-price-block { padding: .65rem .8rem; background: #f2f6fb; border-radius: .5rem; }
+.plan-price { display: inline-flex; flex-wrap: wrap; align-items: center; gap: .15rem .65rem; }
+.plan-price strong { font-size: 1.05rem; color: #184569; }
+.plan-alternative .plan-saving { color: #165c50; font-weight: 600; }
+.plan-saving small { display: block; font-weight: 400; }
+.plan-outlets, .plan-counter-location { container: plan-directory / inline-size; }
+.plan-counter-location, .plan-outlets {
+  border-top: 1px solid var(--edge);
+}
+.plan-outlet {
+  display: grid; grid-template-columns: minmax(0, 1fr) auto;
+  grid-template-areas: 'name name' 'stock distance' 'map map';
+  gap: .55rem 1rem; align-items: start; padding-block: .9rem;
+}
+.plan-outlet-heading { grid-area: name; display: flex; align-items: baseline; gap: .45rem; line-height: 1.5; }
+.plan-outlet-heading svg { align-self: flex-start; margin-top: .2em; color: var(--color-grey); }
+.plan-outlet-stock { grid-area: stock; min-width: 0; }
+.plan-outlet-stock .stock-explainer { vertical-align: top; }
+.plan-outlet-stock .stock-footnote { align-items: flex-start; }
+.plan-distance { grid-area: distance; display: grid; gap: .15rem; font-size: .95rem; line-height: 1.4; }
+.plan-field-label { color: var(--color-grey); font-size: .8rem; }
+.plan-map {
+  grid-area: map; justify-self: start; display: inline-flex; align-items: center; justify-content: center; gap: .4rem;
+  min-height: 48px; padding-inline: .7rem; border: 1px solid #b5cad5; border-radius: .45rem;
+  background: #fff; color: #214f68; font-size: .9rem; font-weight: 600; line-height: 1.4;
+}
+.plan-map:hover { background: #eff5f8; border-color: #7498aa; }
+.plan-other-locations, .plan-counter-details { border-top: 1px solid var(--edge); }
+.plan-other-locations > summary, .plan-counter-details > summary {
+  display: flex; align-items: center; justify-content: space-between; gap: .75rem;
+  font-size: .95rem; font-weight: 600; color: var(--deep-teal);
+}
+.plan-other-locations .plan-outlet { border-top: 1px solid var(--edge); }
+.plan-tools { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: .75rem; }
+.plan-tools > * { width: auto; }
+@container plan-directory (min-width: 30rem) {
+  .plan-outlet {
+    grid-template-columns: minmax(0, 1fr) minmax(4rem, auto) max-content;
+    grid-template-areas: 'name name map' 'stock distance map';
+  }
+  .plan-map { align-self: center; }
+}
+@container plan-directory (min-width: 44rem) {
+  .plan-outlet {
+    grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr) minmax(4.7rem, .4fr) minmax(7.2rem, auto);
+    grid-template-areas: 'name stock distance map'; align-items: start; gap: 1.15rem;
+  }
+  .plan-map { justify-self: end; align-self: start; }
+}
+@media (min-width: 760px) {
+  .plan-alternative { grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr); gap: 1.5rem; padding-block: .35rem; }
+}
+@media (max-width: 460px) {
+  .plan-header .big-button { width: 100%; }
+  .plan-medicine { --plan-inset: .62rem; gap: .65rem; }
+  .plan-medicine-heading { padding: .95rem; gap: .7rem; align-items: start; }
+  .plan-medicine-symbol { width: 2.2rem; height: 2.2rem; font-size: 1.1rem; }
+  .plan-tier-heading { gap: .45rem .6rem; }
+  .plan-free .plan-tier-title { flex-basis: calc(100% - 3rem); }
+  .plan-unlisted { margin-inline-start: 2.95rem; }
+  .plan-tools > * { flex: 1 1 11rem; }
+}

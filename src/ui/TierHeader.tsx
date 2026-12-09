@@ -17,7 +17,7 @@ export function TierHeader({ tier, className = '' }: { tier: Tier; className?: s
   const tr = useT()
   const spec = TIERS[tier]
   return (
-    <h2 className={`rounded-lg px-3 py-2 text-base font-bold ${spec.className} ${className}`}>
+    <h2 className={`tier-heading px-3 py-2 text-base font-bold ${spec.className} ${className}`}>
       {tr(spec.key)}
     </h2>
   )

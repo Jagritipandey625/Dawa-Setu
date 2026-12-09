@@ -411,13 +411,13 @@ How to use:
 
 ### #27 S9 Department shortage radar (`#radar`)
 **Owner:** J · **Labels:** P1, ui, demo · **Depends on:** #19, #14, #41 (this-device only until #41) · **Est:** 2 h · **Plan:** §4.3 S9, §6.8
-- Top: "DEMO DATA — synthetic history + live demo taps" watermark (always visible).
+- Label demo report counts in each row and explain the data below the list.
 - Top-10 shortages (facility × medicine, "Not given" count over the last 7 days, last seen), trend vs previous 7 days.
 - Facility filter (by level). Simple CSS bar list (no chart library).
 - Live: polls `/api/signal` every 10 s when online; merges seed + remote + this device; a new tap animates its count once.
 - **Desktop layout:** full width on screens wider than 600 px (table + bars side by side); still usable at 360 px (stacked).
 **Acceptance:**
-- [ ] The watermark can't be hidden.
+- [ ] Each demo report count has a visible Demo tag.
 - [ ] Works offline (seed + this device).
 - [ ] A "Not given" on another phone raises its count within ~10 s (two-device test).
 - [ ] Checked at 1366 px (full-width layout) and 360 px (stacked).
@@ -600,7 +600,7 @@ How to use:
   - SR≠IR;
   - Not given → re-plan;
   - sheet edit + counter tap changing a badge, and "How do we know?";
-  - radar updating from a tap, with the watermark;
+  - radar updating from a tap, with the report labelled;
   - strip check (both results);
   - About-AI and the "what's real" table.
 - Export 1080p MP4 and keep a backup copy on both laptops.

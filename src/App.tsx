@@ -1,6 +1,7 @@
-import { useEffect, useState } from 'react'
+import { useEffect, useRef, useState } from 'react'
 import About from './screens/About'
 import Radar from './screens/Radar'
+import Sources from './screens/Sources'
 import S10Counter from './screens/S10Counter'
 import S11Strip from './screens/S11Strip'
 import S1Home from './screens/S1Home'
@@ -25,6 +26,10 @@ export default function App() {
   const step = useSession((s) => s.step)
   const lang = useSession((s) => s.lang)
 
+  useEffect(() => {
+    document.documentElement.lang = lang
+  }, [lang])
+
   // Once per app start (#38, #41): warm the outlet-sheet cache, and send queued patient taps now and on every
   // reconnect. Both have timeouts, never throw, and the app works fully without them.
   useEffect(() => {
@@ -43,6 +48,8 @@ export default function App() {
     screen = <UiGallery />
   } else if (hash === '#radar') {
     screen = <Radar />
+  } else if (hash === '#sources') {
+    screen = <Sources />
   } else if (hash === '#about') {
     screen = <About />
   } else if (hash === '#strip') {
@@ -73,6 +80,19 @@ export default function App() {
         screen = <S1Home />
     }
   }
+
+  const screenType = screen.type
+  const previousScreen = useRef(screenType)
+  useEffect(() => {
+    if (previousScreen.current === screenType) return
+    previousScreen.current = screenType
+    const heading = document.querySelector<HTMLElement>('main h1')
+    if (heading) {
+      heading.tabIndex = -1
+      heading.focus({ preventScroll: true })
+    }
+    window.scrollTo(0, 0)
+  }, [screenType])
 
   return <LangProvider lang={lang}>{screen}</LangProvider>
 }

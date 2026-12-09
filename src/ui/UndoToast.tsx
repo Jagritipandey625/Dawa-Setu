@@ -18,7 +18,7 @@ export function UndoToast({
   return (
     <div
       role="status"
-      className={`flex items-center justify-between gap-3 rounded-xl bg-navy px-4 py-3 text-white ${className}`}
+      className={`toast flex items-center justify-between gap-3 rounded-xl bg-navy px-4 py-3 text-white ${className}`}
     >
       <span className="text-base">{message}</span>
       <button

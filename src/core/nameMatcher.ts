@@ -262,7 +262,7 @@ export function matchLine(text: string, index: NameIndex, limit = MAX_CANDIDATES
  */
 export function search(query: string, index: NameIndex, limit = 8): Product[] {
   const q = normalize(query)
-  if (q.length < 2) return []
+  if (!q) return []
   const out: Product[] = []
   const seen = new Set<number>()
   const fresh = dedupe()
@@ -288,6 +288,8 @@ export function search(query: string, index: NameIndex, limit = 8): Product[] {
     prefix.push(i)
   }
   prefix.sort((x, y) => index.names[x]!.length - index.names[y]!.length || x - y).forEach((i) => push(index.owner[i]!))
+  // A single character can identify a prefix, but is too short for a useful fuzzy match.
+  if (q.length === 1) return out
   if (out.length < limit) for (const c of scored(q, index, shortlist(q, index, 100))) if (c.score >= MATCH_THRESHOLD) push(c.pi)
   return out
 }

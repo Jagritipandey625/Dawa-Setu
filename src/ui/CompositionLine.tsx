@@ -16,7 +16,7 @@ export function CompositionLine({
   className?: string
 }) {
   return (
-    <p className={`font-semibold text-navy ${slip ? 'text-slip' : 'text-base'} ${className}`}>
+    <p className={`break-words font-semibold text-navy ${slip ? 'text-slip' : 'text-base'} ${className}`}>
       {compositionText(components, dosageForm, releaseType)}
     </p>
   )

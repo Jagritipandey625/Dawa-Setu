@@ -4,9 +4,9 @@ import { Icon, type IconName } from './icons'
 export type ButtonVariant = 'primary' | 'secondary' | 'danger'
 
 const VARIANTS: Record<ButtonVariant, string> = {
-  primary: 'bg-teal text-white border-teal',
-  secondary: 'bg-white text-navy border-teal',
-  danger: 'bg-white text-red border-red',
+  primary: 'button-primary',
+  secondary: 'button-secondary',
+  danger: 'button-danger',
 }
 
 /**
@@ -29,7 +29,7 @@ export function BigButton({
   return (
     <button
       type="button"
-      className={`inline-flex min-h-12 items-center justify-center gap-2 rounded-xl border-2 px-5 text-lg font-semibold
+      className={`big-button inline-flex min-h-12 items-center justify-center gap-2 text-lg font-semibold
         disabled:opacity-50 ${VARIANTS[variant]} ${full ? 'w-full' : ''} ${className}`}
       {...rest}
     >

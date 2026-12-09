@@ -3,8 +3,9 @@ import { checkStrip, stripMissing, type StripQuery } from '../core/stripCheck'
 import type { NsqRecord, StripCheckResult } from '../core/types'
 import { readStripPhoto } from '../data/stripRead'
 import type { StringKey } from '../i18n/strings'
-import { AppShell, BigButton, Card, DemoTag, Footer, Icon, SourceChip, useT } from '../ui'
+import { AppShell, ScreenHeading, BigButton, Card, DemoTag, Icon, SourceChip, useT } from '../ui'
 import { useBundle } from './useBundle'
+import './patientForms.css'
 
 /**
  * S11 Check a strip (#44, PLAN §4.3). Product, batch and maker -> CDSCO "Not of Standard Quality" /
@@ -158,13 +159,12 @@ export default function S11Strip() {
   return (
     <AppShell>
       <main className="flex flex-1 flex-col gap-4 p-4">
-        <header>
-          <h1 className="text-2xl font-bold">{tr('s11.title')}</h1>
+        <ScreenHeading icon="scan" title={tr('s11.title')}>
           <p className="text-base text-grey">{tr('s11.intro')}</p>
           {months.length > 0 ? (
             <p className="mt-1 text-base font-semibold">{tr('s11.monthsChecked', { months: months.join(', ') })}</p>
           ) : null}
-        </header>
+        </ScreenHeading>
 
         {reading ? (
           <div role="status" aria-live="polite" className="flex flex-col items-center gap-3 py-8">
@@ -172,20 +172,20 @@ export default function S11Strip() {
             <p className="text-lg font-semibold">{tr('s11.reading')}</p>
           </div>
         ) : (
-          <>
+          <div className="strip-photo-tools">
             <BigButton icon="camera" onClick={() => camera.current?.click()}>
               {tr('s11.takePhoto')}
             </BigButton>
-            <div className="flex gap-2">
+            <div className="strip-samples">
               {SAMPLE_STRIPS.map((s) => (
                 <BigButton key={s.src} variant="secondary" onClick={() => void readSample(s.src)}>
                   <DemoTag /> {tr(s.label)}
                 </BigButton>
               ))}
             </div>
-            <p className="text-base text-grey">{tr('s11.photoNote')}</p>
+            <p className="photo-privacy"><Icon name="info" />{tr('s11.photoNote')}</p>
             <input ref={camera} type="file" accept="image/*" capture="environment" className="hidden" onChange={onPick} />
-          </>
+          </div>
         )}
 
         {notice ? (
@@ -195,6 +195,7 @@ export default function S11Strip() {
         ) : null}
 
         <Card className="flex flex-col gap-3">
+          <h2 className="form-section-title"><Icon name="pill" />{tr('s11.details')}</h2>
           <Field label={tr('s11.product')} value={query.product} onChange={(v) => update('product', v)} />
           <Field
             label={tr('s11.batch')}
@@ -266,7 +267,6 @@ export default function S11Strip() {
           </BigButton>
         </div>
       </main>
-      <Footer />
     </AppShell>
   )
 }

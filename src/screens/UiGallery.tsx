@@ -6,9 +6,7 @@ import {
   BigButton,
   Card,
   CompositionLine,
-  DemoRibbon,
   DemoTag,
-  Footer,
   HardStopBanner,
   Icon,
   ICON_NAMES,
@@ -61,7 +59,6 @@ export default function UiGallery() {
 
   return (
     <AppShell>
-      <DemoRibbon />
 
       <div className="flex flex-col gap-5 p-4">
         <div className="flex gap-2">
@@ -143,7 +140,6 @@ export default function UiGallery() {
             </Card>
           </Section>
 
-          <Footer />
         </LangProvider>
       </div>
     </AppShell>

@@ -10,7 +10,7 @@ export function HardStopBanner({ className = '' }: { className?: string }) {
   return (
     <p
       role="alert"
-      className={`flex items-start gap-2 rounded-xl border-2 border-red bg-red-tint p-3 text-base
+      className={`hard-stop flex items-start gap-2 rounded-xl border-2 border-red bg-red-tint p-3 text-base
         font-semibold text-navy ${className}`}
     >
       <Icon name="alert" className="mt-0.5 shrink-0 text-xl text-red" />

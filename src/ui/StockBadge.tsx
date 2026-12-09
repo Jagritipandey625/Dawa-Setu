@@ -1,17 +1,25 @@
 import { useState } from 'react'
 import type { Confidence, StockOutlook, VerificationSource } from '../core/types'
+import type { StringKey } from '../i18n/strings'
 import { DemoTag } from './DemoTag'
 import { Icon } from './icons'
 import { useT } from './lang'
-import { evidenceText, stockBadgeFor, stockBadgeForOutlook, type BadgeTone } from './badge'
+import { evidenceText, stockBadgeFor, stockBadgeForOutlook } from './badge'
 import { HowWeKnowSheet } from './HowWeKnowSheet'
 import { agoLabel } from './time'
+import './evidence.css'
 
-const TONES: Record<BadgeTone, string> = {
-  teal: 'border-teal bg-teal-tint text-navy',
-  amber: 'border-amber bg-amber-tint text-navy',
-  grey: 'border-grey bg-grey-tint text-navy',
-  red: 'border-red bg-red-tint text-navy',
+const SHORT_LABEL: Partial<Record<StringKey, StringKey>> = {
+  'stock.availableSheet': 'stockLabel.available',
+  'stock.availableCounter': 'stockLabel.available',
+  'stock.possiblyAvailable': 'stockLabel.possible',
+  'stock.reportedOut': 'stockLabel.out',
+}
+
+const SOURCE_LINE: Record<VerificationSource, StringKey> = {
+  outlet_sheet: 'evidence.sheetUpdated',
+  counter_tap: 'evidence.fromCounter',
+  patient_report: 'stockLabel.patientReport',
 }
 
 /**
@@ -45,25 +53,37 @@ export function StockBadge({
     : outlook
       ? stockBadgeForOutlook(outlook)
       : stockBadgeFor(confidence, source)
-  const word = tr(spec.key, ago ? { ago: tr(ago.key, ago.params) } : undefined)
+  const age = ago ? tr(ago.key, ago.params) : ''
+  const newestSource = outlook?.newest?.source ?? source
+  const sourceKey = newestSource ? SOURCE_LINE[newestSource] : null
+  const provenance = age && sourceKey ? tr(sourceKey, { ago: age, time: age }) : null
+  const word = tr((provenance && SHORT_LABEL[spec.key]) || spec.key, { ago: age })
   const [open, setOpen] = useState(false)
 
   const badge = (
-    <span
-      className={`inline-flex items-center gap-2 rounded-lg border px-2.5 py-1.5 text-base font-semibold
-        ${TONES[spec.tone]} ${className}`}
-    >
-      <Icon name={spec.icon} className="shrink-0 text-base" />
-      <span>{word}</span>
+    <span className="stock-status-row">
+      <span className={`stock-status stock-status-${spec.tone} ${className}`}>
+        <Icon name={spec.icon} />
+        {word}
+      </span>
       {demo ? <DemoTag /> : null}
     </span>
   )
 
-  // Without an outlook there is nothing more to explain: a plain badge.
-  if (!outlook) return badge
+  if (!outlook) {
+    return (
+      <span className="stock-summary">
+        {badge}
+        {provenance && <span className="stock-detail">{provenance}</span>}
+      </span>
+    )
+  }
 
-  // One evidence line under the badge (#40), e.g. "Store sheet updated 3 h ago" / "2 patients got it today".
-  const first = outlook.lines.map(evidenceText).find((l) => l !== null) ?? null
+  // Keep additional evidence, such as patient counts or a report from a different source.
+  // A named report that exactly matches the provenance above only needs to be printed once.
+  const first = outlook.lines.map(evidenceText).find((line) => line && !(
+    provenance && line.key === sourceKey && line.ts === lastUpdatedAt
+  ))
   const firstAgo = first?.ts ? agoLabel(first.ts, now) : null
   const firstAgoText = firstAgo ? tr(firstAgo.key, firstAgo.params) : ''
   const evidence = first ? tr(first.key, { ...first.params, ago: firstAgoText, time: firstAgoText }) : null
@@ -74,13 +94,14 @@ export function StockBadge({
         type="button"
         onClick={() => setOpen(true)}
         aria-haspopup="dialog"
-        className="inline-flex min-h-12 flex-col items-start gap-1 text-left"
+        className="stock-summary stock-explainer"
       >
         {badge}
-        <span className="flex items-center gap-1 text-base text-grey">
-          {evidence ? <span>{evidence} ·</span> : null}
-          <span className="underline">{tr('evidence.howWeKnow')}</span>
+        <span className="stock-footnote">
+          {provenance && <span className="stock-detail">{provenance}</span>}
+          <span className="stock-evidence-link"><Icon name="info" />{tr('evidence.howWeKnow')}</span>
         </span>
+        {evidence && <span className="stock-detail">{evidence}</span>}
       </button>
       {open ? <HowWeKnowSheet outlook={outlook} demo={demo} now={now} onClose={() => setOpen(false)} /> : null}
     </>
