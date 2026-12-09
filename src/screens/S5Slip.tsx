@@ -7,7 +7,6 @@ import {
   AppShell,
   BigButton,
   Card,
-  DemoRibbon,
   Footer,
   HardStopBanner,
   UndoToast,
@@ -75,7 +74,6 @@ export default function S5Slip() {
 
   return (
     <AppShell>
-      <DemoRibbon />
       <main className="flex flex-1 flex-col gap-4 p-4">
         <h1 className="text-2xl font-bold">{tr('s5.title')}</h1>
         <p className="text-base text-grey">{tr('s5.showThisScreen')}</p>

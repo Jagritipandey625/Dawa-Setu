@@ -2,7 +2,7 @@ import { useEffect, useMemo, useState } from 'react'
 import type { Outlet } from '../core/types'
 import { LANGS } from '../i18n/strings'
 import { useSession } from '../store'
-import { AppShell, BigButton, Card, DemoRibbon, Footer, Icon, useT } from '../ui'
+import { AppShell, BigButton, Card, Footer, Icon, useT } from '../ui'
 import { useBundle } from './useBundle'
 
 /** Balrampur Hospital (District Hospital) — the facility the demo runs at. */
@@ -85,7 +85,6 @@ export default function S1Home() {
 
   return (
     <AppShell>
-      <DemoRibbon />
       <main className="flex flex-1 flex-col gap-4 p-4">
         <header className="pt-2">
           {/* Language switch: Hindi first. Each button is written in its own language. */}

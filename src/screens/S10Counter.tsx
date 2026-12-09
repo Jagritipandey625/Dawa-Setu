@@ -11,7 +11,7 @@ import {
   undoCounterTap,
   type FlushResult,
 } from '../data/counterTaps'
-import { AppShell, BigButton, Card, DemoRibbon, DemoTag, Footer, StockBadge, UndoToast, compositionText, useT } from '../ui'
+import { AppShell, BigButton, Card, DemoTag, Footer, StockBadge, UndoToast, compositionText, useT } from '../ui'
 import { useBundle } from './useBundle'
 
 /**
@@ -144,7 +144,6 @@ export default function S10Counter() {
 
   return (
     <AppShell>
-      <DemoRibbon />
       <main className="flex flex-1 flex-col gap-4 p-4">
         <header className="flex flex-col gap-1">
           <h1 className="flex items-center gap-2 text-2xl font-bold">

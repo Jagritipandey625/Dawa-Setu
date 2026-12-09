@@ -1,5 +1,5 @@
 import { useSession } from '../store'
-import { AppShell, BigButton, Card, DemoRibbon, Footer, Icon, useT } from '../ui'
+import { AppShell, BigButton, Card, Footer, Icon, useT } from '../ui'
 
 /** What actually happened on this trip (#22). Counts only — no invented savings. */
 export default function S7Summary() {
@@ -12,7 +12,6 @@ export default function S7Summary() {
 
   return (
     <AppShell>
-      <DemoRibbon />
       <main className="flex flex-1 flex-col gap-4 p-4">
         <h1 className="text-2xl font-bold">{tr('s7.title')}</h1>
 

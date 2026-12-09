@@ -3,7 +3,7 @@ import { checkStrip, stripMissing, type StripQuery } from '../core/stripCheck'
 import type { NsqRecord, StripCheckResult } from '../core/types'
 import { readStripPhoto } from '../data/stripRead'
 import type { StringKey } from '../i18n/strings'
-import { AppShell, BigButton, Card, DemoRibbon, DemoTag, Footer, Icon, SourceChip, useT } from '../ui'
+import { AppShell, BigButton, Card, DemoTag, Footer, Icon, SourceChip, useT } from '../ui'
 import { useBundle } from './useBundle'
 
 /**
@@ -157,7 +157,6 @@ export default function S11Strip() {
 
   return (
     <AppShell>
-      <DemoRibbon />
       <main className="flex flex-1 flex-col gap-4 p-4">
         <header>
           <h1 className="text-2xl font-bold">{tr('s11.title')}</h1>

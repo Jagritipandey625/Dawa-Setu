@@ -1,7 +1,7 @@
 import { useMemo, useState } from 'react'
 import type { Product } from '../core/types'
 import { useSession } from '../store'
-import { AppShell, BigButton, Card, CompositionLine, DemoRibbon, Footer, Icon, useT } from '../ui'
+import { AppShell, BigButton, Card, CompositionLine, Footer, Icon, useT } from '../ui'
 import { buildNameIndex, search as searchNames } from '../core/nameMatcher'
 import { takeOcrNotice } from './ocrNotice'
 import { buildPlan } from './plan'
@@ -77,7 +77,6 @@ export default function S3Confirm() {
 
   return (
     <AppShell>
-      <DemoRibbon />
       <main className="flex flex-1 flex-col gap-4 p-4">
         <h1 className="text-2xl font-bold">{tr('s3.title')}</h1>
         <p className="text-base text-grey">{tr('s3.tapTheOne')}</p>

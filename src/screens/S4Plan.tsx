@@ -7,7 +7,6 @@ import {
   BigButton,
   Card,
   CompositionLine,
-  DemoRibbon,
   Footer,
   HardStopBanner,
   Icon,
@@ -182,7 +181,6 @@ export default function S4Plan() {
 
   return (
     <AppShell>
-      <DemoRibbon />
       <main className="flex flex-1 flex-col gap-4 p-4">
         <h1 className="text-2xl font-bold">{tr('s4.title')}</h1>
 

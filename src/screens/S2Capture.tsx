@@ -4,7 +4,7 @@ import { linesFromOcr } from '../core/rxFromOcr'
 import { compressPhoto } from '../data/image'
 import { readPrescription } from '../data/ocr'
 import { useSession } from '../store'
-import { AppShell, BigButton, DemoRibbon, DemoTag, Footer, Icon, useT } from '../ui'
+import { AppShell, BigButton, DemoTag, Footer, Icon, useT } from '../ui'
 import { setOcrNotice } from './ocrNotice'
 import { useBundle } from './useBundle'
 
@@ -80,7 +80,6 @@ export default function S2Capture() {
 
   return (
     <AppShell>
-      <DemoRibbon />
       <main className="flex flex-1 flex-col gap-4 p-4">
         <h1 className="text-2xl font-bold">{tr('s2.title')}</h1>
 

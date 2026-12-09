@@ -8,7 +8,6 @@ import {
   AppShell,
   BigButton,
   Card,
-  DemoRibbon,
   Footer,
   HardStopBanner,
   Icon,
@@ -135,7 +134,6 @@ export default function S6Replan() {
 
   return (
     <AppShell>
-      <DemoRibbon />
       <main className="flex flex-1 flex-col gap-4 p-4">
         <h1 className="text-2xl font-bold">{tr('s6.title')}</h1>
 
