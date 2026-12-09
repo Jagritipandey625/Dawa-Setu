@@ -2,7 +2,7 @@ import { useCallback, useEffect, useMemo, useState } from 'react'
 import { aggregate, type SignalCount } from '../core/signals'
 import { cachedSignalCounts, fetchSignalCounts, unsyncedSignals } from '../data/signalsSync'
 import type { FacilityLevel, PatientSignal } from '../core/types'
-import { AppShell, BigButton, Card, DemoTag, Icon, agoLabel, useT } from '../ui'
+import { AppShell, BigButton, Card, DemoTag, Icon, agoLabel, compositionText, useT } from '../ui'
 import { useBundle } from './useBundle'
 
 /**
@@ -103,9 +103,10 @@ export default function Radar() {
 
   const max = rows.reduce((m, r) => Math.max(m, r.row.notGiven), 0) || 1
 
+  /** The department plans by composition, not brand: "Telmisartan 40 mg · tablet · IR". */
   function medicineName(row: SignalCount): string {
     const product = bundle?.byKey.get(row.key)?.[0]
-    return product ? product.name : row.key
+    return product ? compositionText(product.components, product.dosageForm, product.releaseType) : row.key
   }
 
   function trendText(trend: number): string {

@@ -68,6 +68,7 @@ function MatchCard({ row }: { row: NsqRecord }) {
       </p>
       {row.reason ? <p className="text-base">{tr('s11.reason', { reason: row.reason })}</p> : null}
       {row.lab ? <p className="text-base">{tr('s11.lab', { lab: row.lab })}</p> : null}
+      {/* The chip already shows the Demo tag for a demo row; showing it once is enough. */}
       <p className="flex flex-wrap items-center gap-2">
         <SourceChip
           source={{
@@ -78,7 +79,6 @@ function MatchCard({ row }: { row: NsqRecord }) {
             demo: row.demo,
           }}
         />
-        {row.demo ? <DemoTag /> : null}
       </p>
     </li>
   )

@@ -1,5 +1,8 @@
 # Slide draft — official 7-slide template
 
+> **Superseded 9 Dec, 06:00:** the final deck is `Dawa_Setu_PPT.pptx` (built from the official template;
+> strip check, live stock pipe and cross-phone radar are now built). The status table below is the 02:00 snapshot.
+
 > Working notes for Jagriti and Manoj. Not for submission as-is: paste the **On the slide** text into
 > `AI_Kaushal_Hackathon_Template.pptx`. Do not add or remove slides; delete the dark GUIDE panels.
 > The template's own slide titles win — the numbering below is a guess; remap if it differs.

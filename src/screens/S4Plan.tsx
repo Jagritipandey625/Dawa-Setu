@@ -14,6 +14,7 @@ import {
   StockBadge,
   SourceChip,
   TierHeader,
+  useLang,
   useT,
 } from '../ui'
 import { RefreshStock } from './RefreshStock'
@@ -29,9 +30,10 @@ export function DistanceText({ ranked }: { ranked: RankedOutlet }) {
 
 export function OutletRow({ ranked, now }: { ranked: RankedOutlet; now: Date }) {
   const tr = useT()
+  const lang = useLang()
   return (
     <li className="flex flex-col gap-1 border-t border-grey-tint py-2">
-      <span className="text-base font-semibold">{ranked.outlet.nameHi ?? ranked.outlet.name}</span>
+      <span className="text-base font-semibold">{lang === 'hi' ? (ranked.outlet.nameHi ?? ranked.outlet.name) : ranked.outlet.name}</span>
       <div className="flex flex-wrap items-center gap-2">
         <StockBadge
           confidence={ranked.outlook.confidence}

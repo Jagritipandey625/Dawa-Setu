@@ -161,7 +161,7 @@ export default function S3Confirm() {
                     <button
                       type="button"
                       onClick={() => removeRxLine(line.id)}
-                      className="min-h-12 shrink-0 px-2 text-sm font-semibold text-grey underline"
+                      className="min-h-12 min-w-12 shrink-0 px-2 text-sm font-semibold text-grey underline"
                     >
                       {tr('s3.remove')}
                     </button>

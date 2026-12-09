@@ -45,7 +45,7 @@ const en = {
 
   // Evidence lines shown under the badge
   'evidence.sheetUpdated': 'Store sheet updated {time}',
-  'evidence.patientsGotToday': '{n} patients got it today',
+  'evidence.patientsGotToday': 'Patients who got it today: {n}',
   'evidence.fromCounter': 'From the counter, {ago}',
   'evidence.howWeKnow': 'How do we know?',
 
@@ -244,7 +244,7 @@ const en = {
   'radar.liveUpdated': 'Live counts updated {ago}',
   'radar.offline': 'Offline — showing saved counts',
   'radar.refresh': 'Refresh',
-  'evidence.patientsNotGivenToday': '{n} patients were not given it today',
+  'evidence.patientsNotGivenToday': 'Patients not given it today: {n}',
   'how.strong': 'Strong evidence',
   'how.some': 'Some evidence',
   'how.weak': 'Weak evidence',

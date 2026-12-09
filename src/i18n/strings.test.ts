@@ -159,7 +159,7 @@ describe('strings (#4)', () => {
 
   it('fills placeholders', () => {
     expect(t('govt.listedFree', { level: 'CHC' }, 'en')).toBe('Listed as free (CHC level)')
-    expect(t('evidence.patientsGotToday', { n: 2 }, 'en')).toBe('2 patients got it today')
+    expect(t('evidence.patientsGotToday', { n: 2 }, 'en')).toBe('Patients who got it today: 2')
     expect(t('govt.listedFree', { level: 'CHC' }, 'hi')).toContain('CHC')
   })
 
