@@ -4,9 +4,10 @@ import { linesFromOcr } from '../core/rxFromOcr'
 import { compressPhoto } from '../data/image'
 import { readPrescription } from '../data/ocr'
 import { useSession } from '../store'
-import { AppShell, BigButton, DemoTag, Footer, Icon, useT } from '../ui'
+import { AppShell, ScreenHeading, BigButton, DemoTag, Icon, useT } from '../ui'
 import { setOcrNotice } from './ocrNotice'
 import { useBundle } from './useBundle'
+import './patientForms.css'
 
 /** Our own synthetic slip (scripts/data/make_sample_rx_image.py): fictional clinic, no real patient. */
 const SAMPLE_PHOTO = '/demo/sample-prescription.jpg'
@@ -81,7 +82,7 @@ export default function S2Capture() {
   return (
     <AppShell>
       <main className="flex flex-1 flex-col gap-4 p-4">
-        <h1 className="text-2xl font-bold">{tr('s2.title')}</h1>
+        <ScreenHeading icon="camera" title={tr('s2.title')} />
 
         {reading ? (
           <div role="status" aria-live="polite" className="flex flex-col items-center gap-3 py-10">
@@ -89,18 +90,28 @@ export default function S2Capture() {
             <p className="text-lg font-semibold">{tr('s2.reading')}</p>
           </div>
         ) : (
-          <>
+          <div className="capture-panel">
+            <div className="capture-prompt">
+              <span className="capture-icon"><Icon name="scan" /></span>
+              <p>{tr('s2.frame')}</p>
+            </div>
             <BigButton icon="camera" disabled={!nameIndex} onClick={() => camera.current?.click()}>
               {tr('s1.takePhoto')}
             </BigButton>
-            <BigButton variant="secondary" disabled={!nameIndex} onClick={() => gallery.current?.click()}>
+            <BigButton variant="secondary" icon="document" disabled={!nameIndex} onClick={() => gallery.current?.click()}>
               {tr('s2.fromGallery')}
             </BigButton>
-            <BigButton variant="secondary" icon="pill" disabled={!nameIndex} onClick={() => void readSample()}>
+            <p className="photo-privacy"><Icon name="info" />{tr('s2.privacy')}</p>
+          </div>
+        )}
+
+        {!reading && (
+          <div className="sample-prescription">
+            <img src={SAMPLE_PHOTO} alt="" width="76" height="62" />
+            <BigButton variant="secondary" disabled={!nameIndex} onClick={() => void readSample()}>
               <DemoTag /> {tr('s2.useSample')}
             </BigButton>
-            <p className="text-base text-grey">{tr('s2.privacy')}</p>
-          </>
+          </div>
         )}
 
         <input ref={camera} type="file" accept="image/*" capture="environment" className="hidden" onChange={onPick} />
@@ -111,11 +122,10 @@ export default function S2Capture() {
             {tr('s2.typeInstead')}
           </BigButton>
           <BigButton variant="secondary" onClick={() => leave('home')}>
-            <Icon name="refresh" /> {tr('common.back')}
+            <Icon name="arrow" className="rotate-180" /> {tr('common.back')}
           </BigButton>
         </div>
       </main>
-      <Footer />
     </AppShell>
   )
 }

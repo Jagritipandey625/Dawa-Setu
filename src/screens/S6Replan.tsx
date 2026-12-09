@@ -1,14 +1,14 @@
 import { useMemo } from 'react'
+import './collection.css'
 import { formatDistance } from '../core/geo'
 import { remainingLines, replan, type Leftover, type Stop } from '../core/planner'
 import type { PlanLine } from '../core/types'
 import type { StringKey } from '../i18n/strings'
 import { useSession } from '../store'
 import {
-  AppShell,
+  AppShell, ScreenHeading,
   BigButton,
   Card,
-  Footer,
   HardStopBanner,
   Icon,
   StockBadge,
@@ -18,7 +18,7 @@ import {
   useT,
 } from '../ui'
 import { buildPlanContext } from './plan'
-import { OutletRow, Price } from './S4Plan'
+import { OutletList, Price } from './S4Plan'
 import { useBundle } from './useBundle'
 
 /**
@@ -53,30 +53,31 @@ function StopCard({
   const lang = useLang()
   const d = formatDistance(stop.distanceKm, stop.outlet.locationAccuracyKm)
   return (
-    <Card className="flex flex-col gap-3">
-      <div>
-        <p className="text-sm font-bold text-teal">{tr('s6.stop', { n: index + 1 })}</p>
-        <p className="text-lg font-bold">{lang === 'hi' ? (stop.outlet.nameHi ?? stop.outlet.name) : stop.outlet.name}</p>
-        {stop.onCampus ? <p className="text-base font-semibold text-teal">{tr('s6.onCampusFirst')}</p> : null}
-        <p className="flex flex-wrap items-center gap-3 text-base">
+    <Card className="trip-stop">
+      <header className="trip-stop-head">
+        <p className="stop-number"><Icon name="route" />{tr('s6.stop', { n: index + 1 })}</p>
+        <h3>{lang === 'hi' ? (stop.outlet.nameHi ?? stop.outlet.name) : stop.outlet.name}</h3>
+        <div className="stop-location">
           {d ? (
-            <span className="text-grey">
+            <span>
+              <Icon name="mapPin" />
               {tr(d.approximate ? 's6.distanceAbout' : 's6.distanceExact', { value: d.value, unit: d.unit })}
             </span>
           ) : null}
-          <a className="inline-flex min-h-12 items-center gap-2 text-navy underline" href={stop.mapsUrl} target="_blank" rel="noreferrer">
-            <Icon name="mapPin" /> {tr('s6.openInMaps')}
-          </a>
-        </p>
-      </div>
+          {stop.onCampus ? <span>{tr('s6.onCampusFirst')}</span> : null}
+        </div>
+        <a className="stop-map" href={stop.mapsUrl} target="_blank" rel="noreferrer">
+          {tr('s6.openInMaps')} <Icon name="arrow" />
+        </a>
+      </header>
 
-      <p className="text-base font-semibold">{tr('s6.askHere')}</p>
-      <ul className="flex flex-col gap-3">
+      <p className="stop-instruction">{tr('s6.askHere')}</p>
+      <ul className="stop-medicines">
         {stop.lines.map((sl) => {
           const plan = planLines.find((l) => l.rxLineId === sl.rxLineId)
           return (
-            <li key={sl.rxLineId} className="flex flex-col gap-2 border-t border-grey-tint pt-2">
-              <p className="text-base font-bold">{sl.product.name}</p>
+            <li key={sl.rxLineId}>
+              <h4>{sl.product.name}</h4>
               {stop.tier === 'jan_aushadhi' ? (
                 <>
                   <p className="text-base text-navy">{tr('alt.sameComposition')}</p>
@@ -135,14 +136,23 @@ export default function S6Replan() {
   return (
     <AppShell>
       <main className="flex flex-1 flex-col gap-4 p-4">
-        <h1 className="text-2xl font-bold">{tr('s6.title')}</h1>
+        <ScreenHeading icon="route" title={tr('s6.title')} />
 
-        {missing.length === 0 ? <p className="text-base text-grey">{tr('s6.nothingLeft')}</p> : null}
+        {missing.length === 0 ? (
+          <p className="route-complete"><Icon name="check" />{tr('s6.nothingLeft')}</p>
+        ) : (
+          <dl className="route-counts">
+            <div><dt>{tr('collectionView.missingCount')}</dt><dd>{missing.length}</dd></div>
+            {plan && plan.stops.length > 0 ? (
+              <div><dt>{tr('collectionView.plannedStops')}</dt><dd>{plan.stops.length}</dd></div>
+            ) : null}
+          </dl>
+        )}
 
         {missing.length > 0 ? (
           <>
             {/* ① The free counter already said no. */}
-            <section className="flex flex-col gap-2">
+            <section className="route-tier">
               <TierHeader tier="govt_free" />
               <p className="text-base text-grey">{tr('s6.notGivenAtCounter')}</p>
             </section>
@@ -158,7 +168,7 @@ export default function S6Replan() {
               ))}
 
             {/* ② Government low-cost. */}
-            <section className="flex flex-col gap-3">
+            <section className="route-tier">
               <TierHeader tier="jan_aushadhi" />
               {jaStops.length === 0 ? <p className="text-base text-grey">{tr('s6.noJaMatch')}</p> : null}
               {jaStops.map((stop, i) => (
@@ -175,7 +185,7 @@ export default function S6Replan() {
 
             {/* ③ Private, last resort, never before the tiers above. */}
             {privateStops.length > 0 ? (
-              <section className="flex flex-col gap-3">
+              <section className="route-tier">
                 <TierHeader tier="private" />
                 {privateStops.map((stop, i) => (
                   <StopCard
@@ -196,11 +206,7 @@ export default function S6Replan() {
                 <p className="text-base font-bold">{left.product.name}</p>
                 <p className="text-base text-grey">{tr(LEFTOVER_TEXT[left.reason])}</p>
                 {left.nearestKendras.length > 0 ? (
-                  <ul className="list-none">
-                    {left.nearestKendras.map((k) => (
-                      <OutletRow key={k.outlet.id} ranked={k} now={now} />
-                    ))}
-                  </ul>
+                  <OutletList outlets={left.nearestKendras} now={now} />
                 ) : null}
               </Card>
             ))}
@@ -226,12 +232,12 @@ export default function S6Replan() {
         ) : null}
 
         {/* Information only: a verified national channel, no auto-filing, no promises. */}
-        <Card className="flex items-start gap-2">
+        <aside className="collection-note">
           <Icon name="info" className="mt-1 shrink-0 text-lg text-navy" />
           <p className="text-base">{tr('complaint.card')}</p>
-        </Card>
+        </aside>
 
-        <div className="mt-auto flex flex-col gap-2">
+        <div className="collection-actions">
           <BigButton icon="check" onClick={() => setStep('summary')}>
             {tr('s6.done')}
           </BigButton>
@@ -240,7 +246,6 @@ export default function S6Replan() {
           </BigButton>
         </div>
       </main>
-      <Footer />
     </AppShell>
   )
 }

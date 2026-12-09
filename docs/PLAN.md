@@ -183,7 +183,7 @@ sheet edit on B changes the badge on A after "Refresh stock"; a "Not given" on A
 | S6 | **Remaining plan** | Only the not-got medicines: on-campus HRF/JA card, then stops "In one trip" (JA first, private last) with distance, `StockBadge` per medicine, ₹/unit, Maps link, "Refresh stock"; complaint card | "Available" only when VERIFIED + recently in; null price → "Price not available" |
 | S7 | **Trip summary** | Got free: N · JA: N (₹x) · Private: N · **Saved ≈ ₹y vs brand MRP** (only where both prices exist) · "Shared anonymously with the department" · "Check a strip" button | Saving only from known prices |
 | S8 | **About AI, data & what's real** | What AI does / doesn't do; the two human gates; data sources with dates; the **status table** (§16: implemented / demo data / needs integration); privacy; limits | Linked from every footer |
-| S9 | **Department radar** (`#radar`) | Facility × medicine "Not given" counts (7 days), trend, top 10, filter by level; live: polls `/api/signal` every 10 s | Permanent **"DEMO DATA"** watermark; full width on desktop |
+| S9 | **Department radar** (`#radar`) | Facility × medicine "Not given" counts (7 days), trend, top 10, filter by level; live: polls `/api/signal` every 10 s | Demo label beside report counts; searchable full-width report directory on desktop |
 | S10 | **Counter mode** (`#counter`) | Pharmacist picks outlet → medicine list → one tap "In stock / Out" → `/api/stock/tap` (KV) + local → patient view shows VERIFIED "from the counter, just now" | Labelled "demo counter mode"; works offline (queues the tap) |
 | S11 | **Check a strip** (`#strip`) | "Take a photo of the strip" (Gemini pre-fills) or 3 big fields: product, batch no, maker → match against NSQ list → result card | Never "fake"; no-match says "not a guarantee"; shows which months were checked |
 
@@ -600,33 +600,23 @@ export interface StripCheckResult { result: 'flagged' | 'no_match' | 'need_more'
 
 ## 8. Design system
 
-| Token | Value | Use |
+The patient desk starts with the selected hospital and three actions: scan a prescription, search by name, or check a strip. Search and photo entry are both first-class paths. The NHS App [home menu](https://design-system.nhsapp.service.nhs.uk/ios/home-menu/) informed the use of short labels paired with icons. [Tata 1mg](https://www.1mg.com/) provides a reference for offering search and upload together.
+
+| Role | Colour | Application |
 |---|---|---|
-| navy | `#0F2A43` | headers, primary text |
-| teal | `#0E8C7F` | primary buttons, govt-free badge, "Available" |
-| amber | `#E0A100` | ESTIMATED, mixed, warnings, strip "pause" card |
-| red | `#C0392B` | hard stop, reported out |
-| light | `#EEF4F7` | background |
-| grey | `#5B6B78` | UNKNOWN, secondary text, private tier |
+| Ink | `#173844` | Headings, medicine names and body text |
+| Teal | `#006c71` | Government tier, evidence with verified stock, interactive details |
+| Deep teal | `#075466` | Primary actions and selected language |
+| Amber | `#bd831b` | Estimated stock, demo labels and strip alerts, with dark text on pale amber |
+| Red | `#a43e35` | Hard stops and reported-out states |
+| Canvas | `#f2f7fa` | Cool background behind white cards |
 
-- Font: Noto Sans Devanagari (self-hosted, 400/600/700). Body 16–18 px, actions ≥18 px, slip text 20–24 px.
-- Tap targets ≥ 48 px; **one decision per screen**; bottom-anchored, thumb-reachable primary button.
-- Status = colour **+ icon + word** (never colour alone). Demo rows add a small "Demo" tag inline, never hidden.
-- Tier headers: ① Government free (teal) · ② Government low-cost — HRF / Jan Aushadhi (teal tint) · ③ Private (grey),
-  always in this order, always numbered.
-- **Card-per-medicine** is the core unit: composition line + badges left, price/saving right, the two loop buttons
-  at the bottom.
-- **Forgiving:** every Got it / Not given / counter tap has an undo toast; no blocking confirm dialogs; nothing
-  auto-submits silently.
-- **Recognition over recall:** chips and lists, never "type the key"; type-ahead only as the fallback.
-- One icon set (open-source, single style): pill, counter, map-pin, camera, check, cross, info, refresh.
-- Minimal motion (state change + toast only).
-- Layout target: 360×740, test at 320 px too. Desktop (>600 px): patient screens sit in a centred phone-width
-  column (max ~480 px); the department radar uses full width. Check at 1366 px.
-- **UX acceptance for every screen:** a first-time Hindi user completes it without help text, one-handed, at 320 and
-  360 px, with DevTools Offline on (except live refresh/OCR, which must fall back gracefully).
-
----
+- Use the cupped-hand and capsule mark in the masthead and installed app. The vector source is `public/favicon.svg`. Rebuild the PNG sizes with `python scripts/make_icons.py` after installing the project dependencies.
+- Keep Hindi first and bundle Noto Sans Devanagari locally. Body text starts at 16 px. Counter slips use larger type for reading across a counter.
+- Put navigation within thumb reach on phones. Use the masthead for navigation on larger displays. Patient forms use a centred reading column. Home and radar use the wider layout.
+- Keep the cascade in order: government free, government low-cost, private. Keep source/date, demo labels, evidence sheets and hard stops beside the claims they qualify. Every status pairs colour with an icon or wording.
+- Give interactive controls at least 48 px of height and visible keyboard focus. Limit animation to short interaction feedback and honour reduced-motion settings.
+- Check both languages at 320 px, 360 px and desktop width. On a repeat visit offline, check the logo, home artwork, medicine search, plan and counter slip.
 
 ## 9. AI and Responsible AI (judging criterion — show it in-app on S8 and in the video)
 

@@ -1,6 +1,7 @@
 // Shared UI components (issue #3). Owner: Jagriti. See docs/PLAN.md §8.
 export { AppShell } from './AppShell'
 export { BigButton, type ButtonVariant } from './BigButton'
+export { ScreenHeading } from './ScreenHeading'
 export { Card } from './Card'
 export { CompositionLine } from './CompositionLine'
 export { compositionText } from './composition'

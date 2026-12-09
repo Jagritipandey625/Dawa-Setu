@@ -1,14 +1,15 @@
 import { useRef } from 'react'
+import './collection.css'
 import { SIGNALS_STORAGE_KEY, readSignals, record } from '../core/signals'
 import type { PatientSignal, PlanLine } from '../core/types'
 import { flushSignals } from '../data/signalsSync'
 import { useSession } from '../store'
 import {
-  AppShell,
+  AppShell, ScreenHeading,
   BigButton,
   Card,
-  Footer,
   HardStopBanner,
+  Icon,
   UndoToast,
   useT,
 } from '../ui'
@@ -68,22 +69,31 @@ export default function S5Slip() {
     undoLast()
   }
 
-  const tappedLine = lastTap ? planLines.find((l) => l.rxLineId === lastTap.rxLineId) : undefined
   const unanswered = planLines.filter((l) => l.status === 'pending').length
+  const answered = planLines.length - unanswered
   const anyMissing = planLines.some((l) => l.status === 'not_got')
 
   return (
     <AppShell>
       <main className="flex flex-1 flex-col gap-4 p-4">
-        <h1 className="text-2xl font-bold">{tr('s5.title')}</h1>
-        <p className="text-base text-grey">{tr('s5.showThisScreen')}</p>
+        <ScreenHeading icon="counter" title={tr('s5.title')}>
+          <p className="text-base text-grey">{tr('s5.showThisScreen')}</p>
+        </ScreenHeading>
+
+        {planLines.length > 0 ? (
+          <div className="counter-progress">
+            <label htmlFor="counter-replies">{tr('collectionView.counterProgress')}</label>
+            <span>{tr('collectionView.ofTotal', { n: answered, total: planLines.length })}</span>
+            <progress id="counter-replies" value={answered} max={planLines.length} />
+          </div>
+        ) : null}
 
         <ul className="flex flex-col gap-3">
           {planLines.map((line) => (
             <li key={line.rxLineId}>
-              <Card className="flex flex-col gap-2">
+              <Card className="counter-medicine">
                 {/* Ask by generic name, strength, form and release — that is what the counter stocks. */}
-                <p className="text-slip font-bold">
+                <h2 className="text-slip font-bold">
                   {[
                     line.govt.askFor.genericName,
                     line.govt.askFor.strength,
@@ -92,12 +102,15 @@ export default function S5Slip() {
                   ]
                     .filter(Boolean)
                     .join(' · ')}
+                </h2>
+                <p className="prescription-reference">
+                  <Icon name="document" />
+                  <span>{tr('collectionView.prescribed')} · {line.product.name}</span>
                 </p>
-                <p className="text-base text-grey">{line.product.name}</p>
                 {line.hardStop ? <HardStopBanner /> : null}
 
                 {line.status === 'pending' ? (
-                  <div className="flex gap-2">
+                  <div className="counter-answers">
                     <BigButton icon="check" onClick={() => onGot(line)}>
                       {tr('action.gotIt')}
                     </BigButton>
@@ -105,8 +118,16 @@ export default function S5Slip() {
                       {tr('action.notGiven')}
                     </BigButton>
                   </div>
+                ) : lastTap?.rxLineId === line.rxLineId ? (
+                  <UndoToast
+                    message={tr(line.status === 'not_got' ? 's5.markedNotGiven' : 's5.markedGot', {
+                      name: line.product.name,
+                    })}
+                    onUndo={onUndo}
+                  />
                 ) : (
-                  <p className="text-base font-semibold">
+                  <p className="counter-answer">
+                    <Icon name={line.status === 'not_got' ? 'cross' : 'check'} />
                     {line.status === 'not_got' ? tr('action.notGiven') : tr('action.gotIt')}
                   </p>
                 )}
@@ -115,17 +136,8 @@ export default function S5Slip() {
           ))}
         </ul>
 
-        {lastTap && tappedLine ? (
-          <UndoToast
-            message={tr(tappedLine.status === 'not_got' ? 's5.markedNotGiven' : 's5.markedGot', {
-              name: tappedLine.product.name,
-            })}
-            onUndo={onUndo}
-          />
-        ) : null}
-
-        <div className="mt-auto flex flex-col gap-2">
-          {unanswered > 0 ? <p className="text-base text-grey">{tr('s5.answerAll')}</p> : null}
+        <div className="collection-actions">
+          {unanswered > 0 ? <p>{tr('s5.answerAll')}</p> : null}
           <BigButton
             icon="counter"
             disabled={unanswered > 0}
@@ -143,7 +155,6 @@ export default function S5Slip() {
           </BigButton>
         </div>
       </main>
-      <Footer />
     </AppShell>
   )
 }

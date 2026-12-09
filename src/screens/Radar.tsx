@@ -2,16 +2,11 @@ import { useCallback, useEffect, useMemo, useState } from 'react'
 import { aggregate, type SignalCount } from '../core/signals'
 import { cachedSignalCounts, fetchSignalCounts, unsyncedSignals } from '../data/signalsSync'
 import type { FacilityLevel, PatientSignal } from '../core/types'
-import { AppShell, BigButton, Card, DemoTag, Icon, agoLabel, compositionText, useT } from '../ui'
+import { AppShell, ScreenHeading, BigButton, Card, DemoTag, Icon, agoLabel, compositionText, useLang, useT } from '../ui'
 import { useBundle } from './useBundle'
+import './informationPages.css'
 
-/**
- * S9 department radar (#27). Every "Not given" tap is an anonymous signal; the radar is the first
- * prescribed-versus-given view the department has ever had.
- *
- * The history is generated demo data and this device's own taps — never presented as a live national
- * feed. The watermark is part of the page, not a dismissible banner.
- */
+/** The department radar combines generated history, anonymous reports and this device's unsent taps. */
 
 const LEVELS: FacilityLevel[] = ['PHC', 'CHC', 'DH', 'MC']
 const WINDOW_DAYS = 7
@@ -74,13 +69,15 @@ function useLiveCounts(): [Live, () => void] {
 
 export default function Radar() {
   const tr = useT()
+  const lang = useLang()
   const { bundle } = useBundle()
   const [level, setLevel] = useState<FacilityLevel | 'all'>('all')
+  const [query, setQuery] = useState('')
   const [live, refresh] = useLiveCounts()
   // Re-anchor "now" whenever live counts arrive, so the window and "last seen" stay current.
   const now = useMemo(() => new Date(live.fetchedAt ?? Date.now()), [live.fetchedAt])
 
-  const rows = useMemo(() => {
+  const reports = useMemo(() => {
     if (!bundle) return []
     const local = unsentSignals()
     const id = (r: SignalCount) => `${r.facilityId}|${r.key}`
@@ -92,22 +89,22 @@ export default function Radar() {
       aggregate(bundle.radarSeed, local, [], now, WINDOW_DAYS * 2).map((r) => [id(r), r.notGiven - (recent.get(id(r)) ?? 0)]),
     )
 
-    return current
-      .filter((row) => level === 'all' || bundle.outletById.get(row.facilityId)?.level === level)
-      .map((row) => ({ row, trend: row.notGiven - (previous.get(id(row)) ?? 0) }))
-      .slice(0, 10)
-  }, [bundle, level, now, live.counts])
+    return current.map((row) => {
+      const product = bundle.byKey.get(row.key)?.[0]
+      const medicine = product ? compositionText(product.components, product.dosageForm, product.releaseType) : row.key
+      const facility = bundle.outletById.get(row.facilityId)
+      return { row, trend: row.notGiven - (previous.get(id(row)) ?? 0), medicine, facility }
+    })
+  }, [bundle, now, live.counts])
 
+  const term = query.trim().toLocaleLowerCase()
+  const rows = reports.filter(({ medicine, facility }) =>
+    (level === 'all' || facility?.level === level) &&
+    (!term || [medicine, facility?.name, facility?.nameHi].some((value) => value?.toLocaleLowerCase().includes(term))),
+  ).slice(0, 10)
   const liveAgoLabel = agoLabel(live.fetchedAt, now)
   const liveAgo = liveAgoLabel ? tr(liveAgoLabel.key, liveAgoLabel.params) : ''
-
   const max = rows.reduce((m, r) => Math.max(m, r.row.notGiven), 0) || 1
-
-  /** The department plans by composition, not brand: "Telmisartan 40 mg · tablet · IR". */
-  function medicineName(row: SignalCount): string {
-    const product = bundle?.byKey.get(row.key)?.[0]
-    return product ? compositionText(product.components, product.dosageForm, product.releaseType) : row.key
-  }
 
   function trendText(trend: number): string {
     if (trend > 0) return tr('radar.trendUp', { n: trend })
@@ -117,17 +114,29 @@ export default function Radar() {
 
   return (
     <AppShell wide>
-      {/* Permanent, not dismissible: this is generated data (CLAUDE.md §2). */}
-      <p className="flex items-center justify-center gap-2 bg-amber px-3 py-2 text-center text-sm font-bold text-navy">
-        <Icon name="alert" className="shrink-0" />
-        {tr('radar.watermark')}
-      </p>
-
       <main className="mx-auto flex w-full max-w-5xl flex-1 flex-col gap-4 p-4">
-        <header>
-          <h1 className="text-2xl font-bold">{tr('radar.title')}</h1>
+        <ScreenHeading icon="radar" title={tr('radar.title')}>
           <p className="text-base text-grey">{tr('radar.subtitle')}</p>
-          <div className="mt-2 flex flex-wrap items-center gap-3">
+        </ScreenHeading>
+        <section className="report-panel" aria-label={tr('radar.title')}>
+          <div className="report-tools">
+            <label className="report-search">
+              <span>{tr('radar.search')}</span>
+              <span className="search-field">
+                <Icon name="search" />
+                <input type="search" value={query} onChange={(event) => setQuery(event.target.value)} />
+              </span>
+            </label>
+            <label className="report-filter">
+              <span>{tr('radar.facilityLevel')}</span>
+              <select value={level} onChange={(e) => setLevel(e.target.value as FacilityLevel | 'all')}>
+                {(['all', ...LEVELS] as const).map((l) => (
+                  <option key={l} value={l}>{l === 'all' ? tr('radar.allLevels') : tr(`level.${l}`)}</option>
+                ))}
+              </select>
+            </label>
+          </div>
+          <div className="report-sync">
             <p role="status" className="text-base">
               {live.offline
                 ? tr('radar.offline')
@@ -139,60 +148,52 @@ export default function Radar() {
               {tr('radar.refresh')}
             </BigButton>
           </div>
-        </header>
 
-        <div className="flex flex-wrap gap-2">
-          {(['all', ...LEVELS] as const).map((l) => (
-            <button
-              key={l}
-              type="button"
-              onClick={() => setLevel(l)}
-              className={`min-h-12 rounded-xl border-2 px-4 text-base font-semibold ${
-                level === l ? 'border-teal bg-teal text-white' : 'border-grey-tint bg-white text-navy'
-              }`}
-            >
-              {l === 'all' ? tr('radar.allLevels') : tr(`level.${l}`)}
-            </button>
-          ))}
-        </div>
-
-        {rows.length === 0 ? (
-          <p className="text-base text-grey">{tr('radar.empty')}</p>
-        ) : (
-          <ul className="flex flex-col gap-2">
-            {rows.map(({ row, trend }) => {
-              const facility = bundle?.outletById.get(row.facilityId)
-              const ago = agoLabel(row.last, now)
-              return (
-                <li key={`${row.facilityId}-${row.key}`}>
-                  <Card className="flex flex-col gap-2 sm:flex-row sm:items-center sm:gap-4">
-                    <div className="sm:w-2/5">
-                      <p className="text-base font-bold">{medicineName(row)}</p>
-                      <p className="text-sm text-grey">{facility?.name ?? row.facilityId}</p>
-                    </div>
-                    <div className="flex-1">
-                      {/* Plain CSS bar — no chart library. */}
-                      <div className="h-5 w-full rounded bg-grey-tint">
-                        <div
-                          className="h-5 rounded bg-red"
-                          style={{ width: `${Math.round((row.notGiven / max) * 100)}%` }}
-                        />
+          {rows.length === 0 ? (
+            <p className="report-empty">{tr(!bundle ? 'common.loading' : term || level !== 'all' ? 'radar.noMatch' : 'radar.empty')}</p>
+          ) : (
+            <>
+              <div className="report-columns" aria-hidden="true">
+                <span>{tr('radar.medicineFacility')}</span>
+                <span>{tr('radar.reports')}</span>
+                <span>{tr('radar.trend')}</span>
+              </div>
+              <ul>
+                {rows.map(({ row, trend, medicine, facility }) => {
+                  const facilityName = lang === 'hi' ? facility?.nameHi ?? facility?.name : facility?.name
+                  const ago = agoLabel(row.last, now)
+                  return (
+                    <li className="report-row" key={`${row.facilityId}-${row.key}`}>
+                      <div className="report-identity">
+                        <h2>{medicine}</h2>
+                        <p><Icon name="hospital" />{facilityName ?? row.facilityId}</p>
                       </div>
-                      <p className="mt-1 flex flex-wrap items-center gap-2 text-sm">
-                        <span className="font-bold">{tr('radar.notGiven', { n: row.notGiven })}</span>
-                        {ago ? <span className="text-grey">{tr('radar.lastSeen', { ago: tr(ago.key, ago.params) })}</span> : null}
-                        <span className="text-grey">{trendText(trend)}</span>
-                        <DemoTag />
-                      </p>
-                    </div>
-                  </Card>
-                </li>
-              )
-            })}
-          </ul>
-        )}
+                      <div className="report-count">
+                        <div className="flex flex-wrap items-center gap-2">
+                          <strong>{tr('radar.notGiven', { n: row.notGiven })}</strong>
+                          <DemoTag />
+                        </div>
+                        <div className="report-meter" aria-hidden="true">
+                          <div
+                            style={{ width: `${Math.round((row.notGiven / max) * 100)}%` }}
+                          />
+                        </div>
+                      </div>
+                      <div className="report-trend">
+                        <p className={`trend-label ${trend > 0 ? 'trend-rising' : trend < 0 ? 'trend-falling' : ''}`}>
+                          <Icon name="arrow" />{trendText(trend)}
+                        </p>
+                        {ago && <p className="report-age"><Icon name="clock" />{tr('radar.lastSeen', { ago: tr(ago.key, ago.params) })}</p>}
+                      </div>
+                    </li>
+                  )
+                })}
+              </ul>
+            </>
+          )}
+        </section>
 
-        <Card className="flex items-start gap-2">
+        <Card className="radar-note flex items-start gap-2">
           <Icon name="info" className="mt-1 shrink-0 text-lg text-navy" />
           <p className="text-base">{tr('radar.whyItMatters')}</p>
         </Card>

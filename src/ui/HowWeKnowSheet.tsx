@@ -1,4 +1,4 @@
-import { useEffect } from 'react'
+import { useEffect, useRef } from 'react'
 import type { StockOutlook } from '../core/types'
 import { evidenceText, strengthWord } from './badge'
 import { BigButton } from './BigButton'
@@ -25,13 +25,18 @@ export function HowWeKnowSheet({
 }) {
   const tr = useT()
 
+  const dialogRef = useRef<HTMLDialogElement>(null)
   useEffect(() => {
-    const onKey = (e: KeyboardEvent) => {
-      if (e.key === 'Escape') onClose()
-    }
-    window.addEventListener('keydown', onKey)
-    return () => window.removeEventListener('keydown', onKey)
-  }, [onClose])
+    const dialog = dialogRef.current
+    dialog?.showModal()
+    return () => dialog?.close()
+  }, [])
+
+  function dismiss() {
+    // Native close restores focus to the stock badge while both elements are still mounted.
+    dialogRef.current?.close()
+    onClose()
+  }
 
   const lines = outlook.lines
     .map(evidenceText)
@@ -43,28 +48,31 @@ export function HowWeKnowSheet({
     })
 
   return (
-    <div className="fixed inset-0 z-50 flex items-end justify-center bg-navy/40" onClick={onClose}>
-      <div
-        role="dialog"
-        aria-modal="true"
-        aria-label={tr('evidence.howWeKnow')}
-        className="flex w-full max-w-phone flex-col gap-3 rounded-t-2xl bg-white p-4 pb-6 text-navy"
-        onClick={(e) => e.stopPropagation()}
-      >
-        <h2 className="text-lg font-bold">{tr('evidence.howWeKnow')}</h2>
+    <dialog
+      ref={dialogRef}
+      className="evidence-dialog"
+      aria-label={tr('evidence.howWeKnow')}
+      onCancel={(event) => {
+        event.preventDefault()
+        dismiss()
+      }}
+      onClick={(event) => { if (event.target === event.currentTarget) dismiss() }}
+    >
+      <div className="evidence-sheet flex flex-col gap-3 rounded-t-2xl bg-white p-5 text-navy">
+        <div className="evidence-heading">
+          <Icon name="info" />
+          <h2>{tr('evidence.howWeKnow')}</h2>
+        </div>
+        <p className="evidence-strength">{tr(strengthWord(outlook.strength))}</p>
 
         {lines.length > 0 ? (
-          <ul className="flex flex-col gap-2">
+          <ul className="evidence-list">
             {lines.map((text) => (
-              <li key={text} className="flex items-start gap-2 text-base">
-                <Icon name="info" className="mt-1 shrink-0" />
-                <span>{text}</span>
-              </li>
+              <li key={text}>{text}</li>
             ))}
           </ul>
         ) : null}
 
-        <p className="text-base font-semibold">{tr(strengthWord(outlook.strength))}</p>
         <p className="text-base text-grey">{tr('how.rule')}</p>
         {demo ? (
           <p className="flex items-center gap-2 text-base">
@@ -72,10 +80,10 @@ export function HowWeKnowSheet({
           </p>
         ) : null}
 
-        <BigButton variant="secondary" onClick={onClose}>
+        <BigButton variant="secondary" onClick={dismiss}>
           {tr('common.close')}
         </BigButton>
       </div>
-    </div>
+    </dialog>
   )
 }

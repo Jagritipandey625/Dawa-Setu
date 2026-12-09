@@ -9,20 +9,21 @@ import { Icon } from './icons'
 export function SourceChip({ source, className = '' }: { source: SourceRef; className?: string }) {
   const body = (
     <>
-      <Icon name="info" className="shrink-0 text-sm" />
-      <span className="min-w-0 [overflow-wrap:anywhere]">{source.label}</span>
-      {source.date ? <span className="text-grey">· {source.date}</span> : null}
-      {source.demo ? <DemoTag /> : null}
+      <Icon name="document" />
+      <span className="source-credit-copy">
+        <span className="source-credit-title">{source.label}</span>
+        {source.date && <> · <span className="source-credit-date">{source.date}</span></>}
+        {source.demo && <> <DemoTag /></>}
+      </span>
     </>
   )
 
-  // max-w-full + flex-wrap: a long source name (a file path, a URL) wraps instead of widening the page at 320 px.
-  const shared = `inline-flex max-w-full flex-wrap items-center gap-1.5 rounded-md bg-grey-tint px-2 py-1 text-sm text-navy ${className}`
+  const shared = `source-credit ${className}`
 
   if (!source.url) return <span className={shared}>{body}</span>
 
   return (
-    <a className={`${shared} underline`} href={source.url} target="_blank" rel="noreferrer">
+    <a className={shared} href={source.url} target="_blank" rel="noreferrer">
       {body}
     </a>
   )

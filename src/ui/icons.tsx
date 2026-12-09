@@ -17,11 +17,29 @@ export const ICON_NAMES = [
   'mapPin',
   'camera',
   'refresh',
+  'arrow',
+  'search',
+  'hospital',
+  'radar',
+  'home',
+  'scan',
+  'document',
+  'route',
+  'language',
 ] as const
 
 export type IconName = (typeof ICON_NAMES)[number]
 
 const PATHS: Record<IconName, ReactNode> = {
+  arrow: <path d="M4 12h15m-6-6 6 6-6 6" />,
+  search: <><circle cx="10" cy="10" r="6.5" /><path d="m15 15 6 6" /></>,
+  hospital: <><path d="M5 21V4h14v17M3 21h18M10 21v-5h4v5M9 9h6m-3-3v6" /></>,
+  radar: <><circle cx="12" cy="12" r="9" /><circle cx="12" cy="12" r="5" /><path d="m12 12 7-8" /></>,
+  home: <path d="m3 10 9-7 9 7M5 9v11h5v-6h4v6h5V9" />,
+  scan: <><path d="M3 8V4h4m10 0h4v4M3 16v4h4m10 0h4v-4M2 12h20" /><rect x="8" y="7" width="8" height="10" rx="1" /></>,
+  document: <><path d="M6 3h8l4 4v14H6zM14 3v5h4M9 12h6m-6 4h5" /></>,
+  route: <><circle cx="5" cy="6" r="2" /><circle cx="19" cy="18" r="2" /><path d="M7 6h8a3 3 0 0 1 0 6H9a3 3 0 0 0 0 6h8" /></>,
+  language: <><path d="M2 5h12M8 3v2m3 0c0 5-4 8-8 10m1-7c1 2 3 4 6 6m3 6 4-11 4 11m-6.5-4h5" /></>,
   check: <path d="M20 6 9 17l-5-5" />,
   cross: <path d="M18 6 6 18M6 6l12 12" />,
   clock: (

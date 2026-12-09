@@ -82,12 +82,23 @@ describe('matchLine (#9, PLAN §6.2)', () => {
 })
 
 describe('search (type-ahead)', () => {
-  it('prefix matches first, shortest first; nothing for 1 character', () => {
+  it('returns prefix matches first, shortest first', () => {
     const r = search('glycomet', index).map((p) => p.name)
     expect(r[0]).toBe('Glycomet Tablet')
     expect(r.every((n) => n.toLowerCase().startsWith('glycomet'))).toBe(true)
-    expect(search('g', index)).toEqual([])
     expect(search('amlopres 5', index)[0]?.name).toBe('Amlopres 5 Tablet')
+  })
+
+  it('suggests matching medicines from the first letter and clears them for empty input', () => {
+    for (const query of ['D', 'Do', 'Dol', 'Dolo']) {
+      const matches = search(query, index, 3)
+      expect(matches).toHaveLength(3)
+      expect(matches.every(product => [product.name, ...product.aliases].some(name =>
+        normalize(name).startsWith(query.toLowerCase()),
+      ))).toBe(true)
+    }
+    expect(search(' ', index)).toEqual([])
+    expect(search('-', index)).toEqual([])
   })
 
   it('falls back to fuzzy matches when nothing starts with the text', () => {
@@ -109,7 +120,7 @@ describe('search (type-ahead)', () => {
       return best
     }
     let worst = 0
-    for (let k = 2; k <= typed.length; k++) worst = Math.max(worst, bestOf3(() => search(typed.slice(0, k), index)))
+    for (let k = 1; k <= typed.length; k++) worst = Math.max(worst, bestOf3(() => search(typed.slice(0, k), index)))
     for (const q of ['amlodipine 5', 'Glycomet 5OO SR', 'paracetamol 500', 'atorvastatin 10']) worst = Math.max(worst, bestOf3(() => matchLine(q, index)))
     console.info(`name index build ${buildMs.toFixed(0)} ms, worst keystroke ${worst.toFixed(1)} ms`)
     // The 50 ms target is checked alone: `npm run test:perf`. In the full parallel suite other workers load the same
