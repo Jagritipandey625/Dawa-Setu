@@ -15,6 +15,7 @@ import {
   StockBadge,
   TierHeader,
   UndoToast,
+  useLang,
   useT,
 } from '../ui'
 import { buildPlanContext } from './plan'
@@ -50,12 +51,13 @@ function StopCard({
   onGot: (rxLineId: string) => void
 }) {
   const tr = useT()
+  const lang = useLang()
   const d = formatDistance(stop.distanceKm, stop.outlet.locationAccuracyKm)
   return (
     <Card className="flex flex-col gap-3">
       <div>
         <p className="text-sm font-bold text-teal">{tr('s6.stop', { n: index + 1 })}</p>
-        <p className="text-lg font-bold">{stop.outlet.nameHi ?? stop.outlet.name}</p>
+        <p className="text-lg font-bold">{lang === 'hi' ? (stop.outlet.nameHi ?? stop.outlet.name) : stop.outlet.name}</p>
         {stop.onCampus ? <p className="text-base font-semibold text-teal">{tr('s6.onCampusFirst')}</p> : null}
         <p className="flex flex-wrap items-center gap-3 text-base">
           {d ? (
