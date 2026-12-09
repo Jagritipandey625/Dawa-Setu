@@ -192,6 +192,18 @@ describe('GET /api/stock (#37, PLAN §7.5)', () => {
     ])
   })
 
+  it('trims whitespace and quotes a pasted key carries', async () => {
+    let sent = ''
+    const f = (async (_url: string, init?: RequestInit) => {
+      sent = new Headers(init?.headers).get('x-goog-api-key') ?? ''
+      return ok([['name', 'qty'], ['x', 1]])
+    }) as unknown as typeof fetch
+    const env2 = { SHEETS_API_KEY: ` "${KEY}"
+`, STOCK_SHEETS: JSON.stringify({ a_1x: SHEET_A }) }
+    await handleStock(req(), env2, { ids: IDS, fetchImpl: f, now: () => NOW, cache: null })
+    expect(sent).toBe(KEY)
+  })
+
   it('502 when every sheet fails (network error, unreadable body, missing columns)', async () => {
     const env2 = { SHEETS_API_KEY: KEY, STOCK_SHEETS: JSON.stringify({ a_1x: SHEET_A, b_1x: SHEET_B, c_1x: '2' + SHEET_A.slice(1) }) }
     const f = (async (url: string) => {

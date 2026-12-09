@@ -284,7 +284,9 @@ function edgeCache(): CacheLike | null {
 export async function handleStock(request: Request, env: SheetsEnv, deps: StockDeps): Promise<Response> {
   if (request.method !== 'GET') return fail(405, 'method_not_allowed')
   const sheets = parseSheetsConfig(env.STOCK_SHEETS)
-  if (!env.SHEETS_API_KEY || !sheets.length) return fail(503, 'stock_unavailable')
+  // A pasted key often carries a newline, space or quotes; any of those makes fetch() reject the header.
+  const key = (env.SHEETS_API_KEY ?? '').replace(/\s+/g, '').replace(/^["']+|["']+$/g, '')
+  if (!key || !sheets.length) return fail(503, 'stock_unavailable')
 
   const cache = deps.cache === undefined ? edgeCache() : deps.cache
   // One cache entry for everyone: the response holds no per-user data. The query string is ignored.
@@ -300,7 +302,7 @@ export async function handleStock(request: Request, env: SheetsEnv, deps: StockD
 
   const now = (deps.now ?? (() => new Date()))()
   const full = { ids: deps.ids, fetchImpl: deps.fetchImpl ?? fetch, timeoutMs: deps.timeoutMs ?? SHEET_TIMEOUT_MS }
-  const results = await Promise.all(sheets.map((c) => readSheet(c, env.SHEETS_API_KEY!, full, now)))
+  const results = await Promise.all(sheets.map((c) => readSheet(c, key, full, now)))
   if (!results.some((r) => r.result.ok)) {
     // Codes only (never the key or sheet content), so a misconfigured key can be told from a timeout.
     const why = results.map((r) => ({ outletId: r.result.outletId, error: r.result.error ?? null, status: r.result.status ?? null }))
